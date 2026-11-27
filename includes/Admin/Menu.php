@@ -8,6 +8,7 @@
 namespace SmokySystems\SmokyForms\Admin;
 
 use SmokySystems\SmokyForms\Forms;
+use SmokySystems\SmokyForms\Preview;
 use SmokySystems\SmokyForms\Undelivered;
 
 defined( 'ABSPATH' ) || exit;
@@ -187,6 +188,7 @@ final class Menu {
 		if ( 'trash' !== $post->post_status ) {
 			$url                  = wp_nonce_url( admin_url( 'admin-post.php?action=smokyforms_duplicate&form=' . $post->ID ), 'smokyforms_duplicate_' . $post->ID );
 			$actions['duplicate'] = '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Duplicate', 'smokyforms' ) . '</a>';
+			$actions['view']      = '<a href="' . esc_url( Preview::url( $post->ID ) ) . '" target="_blank" rel="noopener">' . esc_html__( 'View', 'smokyforms' ) . '</a>';
 		}
 		return $actions;
 	}

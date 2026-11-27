@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Chọn biểu mẫu"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:153 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
 msgid "Form"
 msgstr "Biểu mẫu"
 
@@ -206,7 +206,7 @@ msgstr "Chuyển lên"
 msgid "Move down"
 msgstr "Chuyển xuống"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:189
+#: assets/js/builder.js:433 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "Nhân bản"
 
@@ -264,11 +264,11 @@ msgstr "Viết công thức"
 msgid "Undo"
 msgstr "Hoàn tác"
 
-#: assets/js/builder.js:620 includes/Renderer.php:408
+#: assets/js/builder.js:620 includes/Renderer.php:414
 msgid "Clear"
 msgstr "Xóa hết"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1890 includes/Admin/Menu.php:155
+#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "Trường"
 
@@ -549,7 +549,7 @@ msgstr "Nhiều hàng nhất"
 msgid "Text of the add button"
 msgstr "Chữ trên nút thêm"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:419
+#: assets/js/builder.js:1132 includes/Renderer.php:425
 msgid "Add another"
 msgstr "Thêm một mục nữa"
 
@@ -557,7 +557,7 @@ msgstr "Thêm một mục nữa"
 msgid "Next button"
 msgstr "Nút Tiếp"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:227
+#: assets/js/builder.js:1140 includes/Renderer.php:233
 msgid "Next"
 msgstr "Tiếp"
 
@@ -565,7 +565,7 @@ msgstr "Tiếp"
 msgid "Back button"
 msgstr "Nút Quay lại"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:228
+#: assets/js/builder.js:1143 includes/Renderer.php:234
 msgid "Previous"
 msgstr "Trước"
 
@@ -838,7 +838,7 @@ msgstr "Địa chỉ lấy từ trường"
 msgid "Add an Email field to the form first."
 msgstr "Hãy thêm trường email vào biểu mẫu trước."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Thêm biểu mẫu mới"
 
@@ -850,7 +850,7 @@ msgstr "Bắt đầu với biểu mẫu có sẵn hoặc biểu mẫu trống. M
 msgid "The form could not be saved."
 msgstr "Không thể lưu biểu mẫu."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:85 includes/Admin/Menu.php:85 includes/Forms.php:33
+#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Tất cả biểu mẫu"
 
@@ -858,35 +858,39 @@ msgstr "Tất cả biểu mẫu"
 msgid "Form name"
 msgstr "Tên biểu mẫu"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:154 includes/Admin/Menu.php:168
+#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "Mã ngắn"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+msgid "View"
+msgstr "Xem"
+
+#: assets/js/builder.js:1885
 msgid "Saving…"
 msgstr "Đang lưu…"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1885
 msgid "Save form"
 msgstr "Lưu biểu mẫu"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1891
 msgid "Price tables"
 msgstr "Bảng giá"
 
-#: assets/js/builder.js:1890 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Admin/Menu.php:222
+#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: assets/js/builder.js:2012
+#: assets/js/builder.js:2013
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Thêm vào trang bằng khối SmokyForms hoặc mã ngắn."
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2014
 msgid "You have unsaved changes."
 msgstr "Bạn có thay đổi chưa lưu."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:219 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "Biểu mẫu này không tồn tại."
 
@@ -904,33 +908,33 @@ msgstr "Đã lưu biểu mẫu."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Sửa biểu mẫu &lsaquo; %s"
 
-#: includes/Admin/Builder.php:215 includes/Admin/Menu.php:201 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Bạn không có quyền làm việc này."
 
-#: includes/Admin/Builder.php:219 includes/Forms.php:32
+#: includes/Admin/Builder.php:220 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "Sửa biểu mẫu"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "Loading the form builder…"
 msgstr "Đang tải trình tạo biểu mẫu…"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "The form builder needs JavaScript."
 msgstr "Trình tạo biểu mẫu cần JavaScript."
 
-#: includes/Admin/Menu.php:88 includes/Admin/Menu.php:92
+#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
 msgid "Undelivered"
 msgstr "Chưa gửi được"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:206
+#: includes/Admin/Menu.php:208
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (bản sao)"
 
-#: includes/Admin/Menu.php:221 includes/Forms.php:28
+#: includes/Admin/Menu.php:223 includes/Forms.php:28
 msgid "Forms"
 msgstr "Biểu mẫu"
 
@@ -1081,7 +1085,7 @@ msgstr "Xóa vĩnh viễn bài gửi này?"
 msgid "Yes, delete"
 msgstr "Có, xóa"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:234
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Không kiểm tra được biểu mẫu. Vui lòng tải lại trang và thử lại."
 
@@ -1161,7 +1165,7 @@ msgstr "Chữ ký"
 msgid "Page break"
 msgstr "Ngắt trang"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:641 includes/Uploads.php:194
+#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Trường này là bắt buộc."
 
@@ -1183,11 +1187,11 @@ msgstr[0] "Vui lòng điền tối đa %s hàng."
 msgid "The signature could not be read. Please sign again."
 msgstr "Không đọc được chữ ký. Vui lòng ký lại."
 
-#: includes/Fields.php:316 includes/Renderer.php:642
+#: includes/Fields.php:316 includes/Renderer.php:648
 msgid "Please enter a valid email address."
 msgstr "Vui lòng nhập địa chỉ email hợp lệ."
 
-#: includes/Fields.php:324 includes/Renderer.php:643
+#: includes/Fields.php:324 includes/Renderer.php:649
 msgid "Please enter a valid website address."
 msgstr "Vui lòng nhập địa chỉ trang web hợp lệ."
 
@@ -1195,7 +1199,7 @@ msgstr "Vui lòng nhập địa chỉ trang web hợp lệ."
 msgid "Please enter a valid phone number."
 msgstr "Vui lòng nhập số điện thoại hợp lệ."
 
-#: includes/Fields.php:336 includes/Renderer.php:644
+#: includes/Fields.php:336 includes/Renderer.php:650
 msgid "Please enter a number."
 msgstr "Vui lòng nhập một số."
 
@@ -1215,7 +1219,7 @@ msgstr "Vui lòng nhập số nhiều nhất là %s."
 msgid "Please enter a valid date."
 msgstr "Vui lòng nhập ngày hợp lệ."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:654
+#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
 msgid "Please choose one of the options."
 msgstr "Vui lòng chọn một trong các lựa chọn."
 
@@ -1489,72 +1493,72 @@ msgstr "Trang web không gửi được email."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: biểu mẫu này không tồn tại."
 
-#: includes/Renderer.php:245
+#: includes/Renderer.php:251
 msgid "Leave this field empty"
 msgstr "Để trống trường này"
 
-#: includes/Renderer.php:264 includes/Renderer.php:646 includes/Submission.php:184
+#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Vui lòng kiểm tra biểu mẫu và thử lại."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:380
+#: includes/Renderer.php:386
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s sao"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:392
+#: includes/Renderer.php:398
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Loại tệp được phép: %1$s. Tối đa %2$s MB mỗi tệp."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:394 includes/Uploads.php:198
+#: includes/Renderer.php:400 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Bạn có thể tải lên tối đa %s tệp."
 
-#: includes/Renderer.php:410
+#: includes/Renderer.php:416
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Cần JavaScript để ký. Vui lòng bật nó trong trình duyệt."
 
-#: includes/Renderer.php:432
+#: includes/Renderer.php:438
 msgid "Choose…"
 msgstr "Chọn…"
 
-#: includes/Renderer.php:518 includes/Renderer.php:518
+#: includes/Renderer.php:524 includes/Renderer.php:524
 msgid "Remove this row"
 msgstr "Xóa hàng này"
 
-#: includes/Renderer.php:606
+#: includes/Renderer.php:612
 msgid "Security question"
 msgstr "Câu hỏi bảo mật"
 
-#: includes/Renderer.php:645
+#: includes/Renderer.php:651
 msgid "Sending…"
 msgstr "Đang gửi…"
 
-#: includes/Renderer.php:647
+#: includes/Renderer.php:653
 msgid "The form could not be sent. Please try again."
 msgstr "Không gửi được biểu mẫu. Vui lòng thử lại."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:649
+#: includes/Renderer.php:655
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Bước %1$s/%2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:651 includes/Uploads.php:211
+#: includes/Renderer.php:657 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s lớn hơn %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:653 includes/Uploads.php:216
+#: includes/Renderer.php:659 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: loại tệp này không được phép."
@@ -1563,11 +1567,11 @@ msgstr "%s: loại tệp này không được phép."
 msgid "None"
 msgstr "Không có"
 
-#: includes/Submission.php:237
+#: includes/Submission.php:249
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Gửi quá nhanh. Hãy chờ một chút rồi gửi lại biểu mẫu."
 
-#: includes/Submission.php:245
+#: includes/Submission.php:257
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Gửi quá nhiều lần. Hãy chờ một phút rồi thử lại."
 

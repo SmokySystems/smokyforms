@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "选择表单"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:153 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
 msgid "Form"
 msgstr "表单"
 
@@ -206,7 +206,7 @@ msgstr "上移"
 msgid "Move down"
 msgstr "下移"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:189
+#: assets/js/builder.js:433 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "复制"
 
@@ -264,11 +264,11 @@ msgstr "编写公式"
 msgid "Undo"
 msgstr "撤销"
 
-#: assets/js/builder.js:620 includes/Renderer.php:408
+#: assets/js/builder.js:620 includes/Renderer.php:414
 msgid "Clear"
 msgstr "清除"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1890 includes/Admin/Menu.php:155
+#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "字段"
 
@@ -549,7 +549,7 @@ msgstr "最多行数"
 msgid "Text of the add button"
 msgstr "添加按钮的文字"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:419
+#: assets/js/builder.js:1132 includes/Renderer.php:425
 msgid "Add another"
 msgstr "再添加一项"
 
@@ -557,7 +557,7 @@ msgstr "再添加一项"
 msgid "Next button"
 msgstr "下一步按钮"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:227
+#: assets/js/builder.js:1140 includes/Renderer.php:233
 msgid "Next"
 msgstr "下一步"
 
@@ -565,7 +565,7 @@ msgstr "下一步"
 msgid "Back button"
 msgstr "返回按钮"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:228
+#: assets/js/builder.js:1143 includes/Renderer.php:234
 msgid "Previous"
 msgstr "上一步"
 
@@ -838,7 +838,7 @@ msgstr "地址来自字段"
 msgid "Add an Email field to the form first."
 msgstr "请先在表单中添加邮箱字段。"
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "添加新表单"
 
@@ -850,7 +850,7 @@ msgstr "从现成的表单或空白表单开始。所有模板（包括计算器
 msgid "The form could not be saved."
 msgstr "无法保存表单。"
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:85 includes/Admin/Menu.php:85 includes/Forms.php:33
+#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "所有表单"
 
@@ -858,35 +858,39 @@ msgstr "所有表单"
 msgid "Form name"
 msgstr "表单名称"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:154 includes/Admin/Menu.php:168
+#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "简码"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+msgid "View"
+msgstr "查看"
+
+#: assets/js/builder.js:1885
 msgid "Saving…"
 msgstr "正在保存…"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1885
 msgid "Save form"
 msgstr "保存表单"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1891
 msgid "Price tables"
 msgstr "价格表"
 
-#: assets/js/builder.js:1890 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Admin/Menu.php:222
+#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "设置"
 
-#: assets/js/builder.js:2012
+#: assets/js/builder.js:2013
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "使用 SmokyForms 区块或简码将其添加到页面。"
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2014
 msgid "You have unsaved changes."
 msgstr "您有未保存的更改。"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:219 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "此表单不存在。"
 
@@ -904,33 +908,33 @@ msgstr "表单已保存。"
 msgid "Edit Form &lsaquo; %s"
 msgstr "编辑表单 &lsaquo; %s"
 
-#: includes/Admin/Builder.php:215 includes/Admin/Menu.php:201 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "您无权执行此操作。"
 
-#: includes/Admin/Builder.php:219 includes/Forms.php:32
+#: includes/Admin/Builder.php:220 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "编辑表单"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "Loading the form builder…"
 msgstr "正在加载表单构建器…"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "The form builder needs JavaScript."
 msgstr "表单构建器需要 JavaScript。"
 
-#: includes/Admin/Menu.php:88 includes/Admin/Menu.php:92
+#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
 msgid "Undelivered"
 msgstr "未送达"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:206
+#: includes/Admin/Menu.php:208
 #, php-format
 msgid "%s (copy)"
 msgstr "%s（副本）"
 
-#: includes/Admin/Menu.php:221 includes/Forms.php:28
+#: includes/Admin/Menu.php:223 includes/Forms.php:28
 msgid "Forms"
 msgstr "表单"
 
@@ -1081,7 +1085,7 @@ msgstr "永久删除此提交内容？"
 msgid "Yes, delete"
 msgstr "是，删除"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:234
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "无法验证表单。请刷新页面后重试。"
 
@@ -1161,7 +1165,7 @@ msgstr "签名"
 msgid "Page break"
 msgstr "分页"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:641 includes/Uploads.php:194
+#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "此项为必填项。"
 
@@ -1183,11 +1187,11 @@ msgstr[0] "请最多填写 %s 行。"
 msgid "The signature could not be read. Please sign again."
 msgstr "无法读取签名。请重新签名。"
 
-#: includes/Fields.php:316 includes/Renderer.php:642
+#: includes/Fields.php:316 includes/Renderer.php:648
 msgid "Please enter a valid email address."
 msgstr "请输入有效的邮箱地址。"
 
-#: includes/Fields.php:324 includes/Renderer.php:643
+#: includes/Fields.php:324 includes/Renderer.php:649
 msgid "Please enter a valid website address."
 msgstr "请输入有效的网址。"
 
@@ -1195,7 +1199,7 @@ msgstr "请输入有效的网址。"
 msgid "Please enter a valid phone number."
 msgstr "请输入有效的电话号码。"
 
-#: includes/Fields.php:336 includes/Renderer.php:644
+#: includes/Fields.php:336 includes/Renderer.php:650
 msgid "Please enter a number."
 msgstr "请输入数字。"
 
@@ -1215,7 +1219,7 @@ msgstr "请输入不大于 %s 的数字。"
 msgid "Please enter a valid date."
 msgstr "请输入有效的日期。"
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:654
+#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
 msgid "Please choose one of the options."
 msgstr "请选择其中一个选项。"
 
@@ -1489,72 +1493,72 @@ msgstr "站点无法发送邮件。"
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms：此表单不存在。"
 
-#: includes/Renderer.php:245
+#: includes/Renderer.php:251
 msgid "Leave this field empty"
 msgstr "请将此字段留空"
 
-#: includes/Renderer.php:264 includes/Renderer.php:646 includes/Submission.php:184
+#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "请检查表单后重试。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:380
+#: includes/Renderer.php:386
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s 颗星"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:392
+#: includes/Renderer.php:398
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "允许的文件类型：%1$s。每个文件最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:394 includes/Uploads.php:198
+#: includes/Renderer.php:400 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "最多可以上传 %s 个文件。"
 
-#: includes/Renderer.php:410
+#: includes/Renderer.php:416
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "签名需要 JavaScript。请在浏览器中启用。"
 
-#: includes/Renderer.php:432
+#: includes/Renderer.php:438
 msgid "Choose…"
 msgstr "请选择…"
 
-#: includes/Renderer.php:518 includes/Renderer.php:518
+#: includes/Renderer.php:524 includes/Renderer.php:524
 msgid "Remove this row"
 msgstr "删除此行"
 
-#: includes/Renderer.php:606
+#: includes/Renderer.php:612
 msgid "Security question"
 msgstr "安全问题"
 
-#: includes/Renderer.php:645
+#: includes/Renderer.php:651
 msgid "Sending…"
 msgstr "正在发送…"
 
-#: includes/Renderer.php:647
+#: includes/Renderer.php:653
 msgid "The form could not be sent. Please try again."
 msgstr "无法发送表单。请重试。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:649
+#: includes/Renderer.php:655
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "第 %1$s 步，共 %2$s 步"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:651 includes/Uploads.php:211
+#: includes/Renderer.php:657 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 超过 %2$s MB。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:653 includes/Uploads.php:216
+#: includes/Renderer.php:659 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s：不允许此文件类型。"
@@ -1563,11 +1567,11 @@ msgstr "%s：不允许此文件类型。"
 msgid "None"
 msgstr "无"
 
-#: includes/Submission.php:237
+#: includes/Submission.php:249
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "提交得太快了。请稍等片刻后重新提交。"
 
-#: includes/Submission.php:245
+#: includes/Submission.php:257
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "提交次数过多。请等待一分钟后重试。"
 

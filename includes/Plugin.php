@@ -42,6 +42,7 @@ final class Plugin {
 		add_action( 'rest_api_init', array( Submission::class, 'routes' ) );
 		Submission::boot();
 		Uploads::boot();
+		Preview::hooks();
 		add_action( 'rest_api_init', array( Admin\Builder::class, 'routes' ) );
 		add_action( Undelivered::CRON, array( Undelivered::class, 'purge' ) );
 		add_action( Undelivered::CRON, array( Uploads::class, 'purge' ) );

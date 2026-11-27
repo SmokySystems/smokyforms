@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Vyberte formulár"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:153 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
 msgid "Form"
 msgstr "Formulár"
 
@@ -206,7 +206,7 @@ msgstr "Posunúť nahor"
 msgid "Move down"
 msgstr "Posunúť nadol"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:189
+#: assets/js/builder.js:433 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "Duplikovať"
 
@@ -264,11 +264,11 @@ msgstr "Napísať vzorec"
 msgid "Undo"
 msgstr "Späť"
 
-#: assets/js/builder.js:620 includes/Renderer.php:408
+#: assets/js/builder.js:620 includes/Renderer.php:414
 msgid "Clear"
 msgstr "Vymazať"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1890 includes/Admin/Menu.php:155
+#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "Polia"
 
@@ -549,7 +549,7 @@ msgstr "Najviac riadkov"
 msgid "Text of the add button"
 msgstr "Text tlačidla na pridanie"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:419
+#: assets/js/builder.js:1132 includes/Renderer.php:425
 msgid "Add another"
 msgstr "Pridať ďalší"
 
@@ -557,7 +557,7 @@ msgstr "Pridať ďalší"
 msgid "Next button"
 msgstr "Tlačidlo Ďalej"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:227
+#: assets/js/builder.js:1140 includes/Renderer.php:233
 msgid "Next"
 msgstr "Ďalej"
 
@@ -565,7 +565,7 @@ msgstr "Ďalej"
 msgid "Back button"
 msgstr "Tlačidlo Späť"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:228
+#: assets/js/builder.js:1143 includes/Renderer.php:234
 msgid "Previous"
 msgstr "Predchádzajúce"
 
@@ -838,7 +838,7 @@ msgstr "Adresa z poľa"
 msgid "Add an Email field to the form first."
 msgstr "Najprv do formulára pridajte pole E-mail."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Pridať nový formulár"
 
@@ -850,7 +850,7 @@ msgstr "Začnite hotovým formulárom alebo prázdnym. Všetky šablóny vrátan
 msgid "The form could not be saved."
 msgstr "Formulár sa nepodarilo uložiť."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:85 includes/Admin/Menu.php:85 includes/Forms.php:33
+#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Všetky formuláre"
 
@@ -858,35 +858,39 @@ msgstr "Všetky formuláre"
 msgid "Form name"
 msgstr "Názov formulára"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:154 includes/Admin/Menu.php:168
+#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+msgid "View"
+msgstr "Zobraziť"
+
+#: assets/js/builder.js:1885
 msgid "Saving…"
 msgstr "Ukladá sa…"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1885
 msgid "Save form"
 msgstr "Uložiť formulár"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1891
 msgid "Price tables"
 msgstr "Cenníky"
 
-#: assets/js/builder.js:1890 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Admin/Menu.php:222
+#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "Nastavenia"
 
-#: assets/js/builder.js:2012
+#: assets/js/builder.js:2013
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Pridajte ho na stránku blokom SmokyForms alebo shortcodom."
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2014
 msgid "You have unsaved changes."
 msgstr "Máte neuložené zmeny."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:219 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "Tento formulár neexistuje."
 
@@ -904,33 +908,33 @@ msgstr "Formulár uložený."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Upraviť formulár &lsaquo; %s"
 
-#: includes/Admin/Builder.php:215 includes/Admin/Menu.php:201 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Na to nemáte oprávnenie."
 
-#: includes/Admin/Builder.php:219 includes/Forms.php:32
+#: includes/Admin/Builder.php:220 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "Upraviť formulár"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "Loading the form builder…"
 msgstr "Načítava sa tvorca formulárov…"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "The form builder needs JavaScript."
 msgstr "Tvorca formulárov vyžaduje JavaScript."
 
-#: includes/Admin/Menu.php:88 includes/Admin/Menu.php:92
+#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
 msgid "Undelivered"
 msgstr "Nedoručené"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:206
+#: includes/Admin/Menu.php:208
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (kópia)"
 
-#: includes/Admin/Menu.php:221 includes/Forms.php:28
+#: includes/Admin/Menu.php:223 includes/Forms.php:28
 msgid "Forms"
 msgstr "Formuláre"
 
@@ -1083,7 +1087,7 @@ msgstr "Odstrániť tento záznam natrvalo?"
 msgid "Yes, delete"
 msgstr "Áno, odstrániť"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:234
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formulár sa nepodarilo overiť. Obnovte stránku a skúste to znova."
 
@@ -1163,7 +1167,7 @@ msgstr "Podpis"
 msgid "Page break"
 msgstr "Zalomenie stránky"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:641 includes/Uploads.php:194
+#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Toto pole je povinné."
 
@@ -1189,11 +1193,11 @@ msgstr[2] "Vyplňte najviac %s riadkov."
 msgid "The signature could not be read. Please sign again."
 msgstr "Podpis sa nepodarilo prečítať. Podpíšte sa znova."
 
-#: includes/Fields.php:316 includes/Renderer.php:642
+#: includes/Fields.php:316 includes/Renderer.php:648
 msgid "Please enter a valid email address."
 msgstr "Zadajte platnú e-mailovú adresu."
 
-#: includes/Fields.php:324 includes/Renderer.php:643
+#: includes/Fields.php:324 includes/Renderer.php:649
 msgid "Please enter a valid website address."
 msgstr "Zadajte platnú adresu webovej stránky."
 
@@ -1201,7 +1205,7 @@ msgstr "Zadajte platnú adresu webovej stránky."
 msgid "Please enter a valid phone number."
 msgstr "Zadajte platné telefónne číslo."
 
-#: includes/Fields.php:336 includes/Renderer.php:644
+#: includes/Fields.php:336 includes/Renderer.php:650
 msgid "Please enter a number."
 msgstr "Zadajte číslo."
 
@@ -1221,7 +1225,7 @@ msgstr "Zadajte číslo najviac %s."
 msgid "Please enter a valid date."
 msgstr "Zadajte platný dátum."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:654
+#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
 msgid "Please choose one of the options."
 msgstr "Vyberte jednu z možností."
 
@@ -1495,16 +1499,16 @@ msgstr "Web nemohol e-mail odoslať."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: tento formulár neexistuje."
 
-#: includes/Renderer.php:245
+#: includes/Renderer.php:251
 msgid "Leave this field empty"
 msgstr "Toto pole nechajte prázdne"
 
-#: includes/Renderer.php:264 includes/Renderer.php:646 includes/Submission.php:184
+#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Skontrolujte formulár a skúste to znova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:380
+#: includes/Renderer.php:386
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1513,13 +1517,13 @@ msgstr[1] "%s hviezdičky"
 msgstr[2] "%s hviezdičiek"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:392
+#: includes/Renderer.php:398
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Povolené typy súborov: %1$s. Až %2$s MB na súbor."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:394 includes/Uploads.php:198
+#: includes/Renderer.php:400 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1527,44 +1531,44 @@ msgstr[0] "Môžete nahrať najviac %s súbor."
 msgstr[1] "Môžete nahrať najviac %s súbory."
 msgstr[2] "Môžete nahrať najviac %s súborov."
 
-#: includes/Renderer.php:410
+#: includes/Renderer.php:416
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Na podpis je potrebný JavaScript. Zapnite ho v prehliadači."
 
-#: includes/Renderer.php:432
+#: includes/Renderer.php:438
 msgid "Choose…"
 msgstr "Vyberte…"
 
-#: includes/Renderer.php:518 includes/Renderer.php:518
+#: includes/Renderer.php:524 includes/Renderer.php:524
 msgid "Remove this row"
 msgstr "Odstrániť tento riadok"
 
-#: includes/Renderer.php:606
+#: includes/Renderer.php:612
 msgid "Security question"
 msgstr "Bezpečnostná otázka"
 
-#: includes/Renderer.php:645
+#: includes/Renderer.php:651
 msgid "Sending…"
 msgstr "Odosiela sa…"
 
-#: includes/Renderer.php:647
+#: includes/Renderer.php:653
 msgid "The form could not be sent. Please try again."
 msgstr "Formulár sa nepodarilo odoslať. Skúste to znova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:649
+#: includes/Renderer.php:655
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Krok %1$s z %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:651 includes/Uploads.php:211
+#: includes/Renderer.php:657 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je väčší ako %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:653 includes/Uploads.php:216
+#: includes/Renderer.php:659 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: tento typ súboru nie je povolený."
@@ -1573,11 +1577,11 @@ msgstr "%s: tento typ súboru nie je povolený."
 msgid "None"
 msgstr "Žiadna"
 
-#: includes/Submission.php:237
+#: includes/Submission.php:249
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To bolo veľmi rýchle. Chvíľu počkajte a odošlite formulár znova."
 
-#: includes/Submission.php:245
+#: includes/Submission.php:257
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Príliš veľa odoslaní. Počkajte minútu a skúste to znova."
 

@@ -191,6 +191,7 @@ final class Builder {
 					'tags'          => Notifications::tags(),
 					'captchaReady'  => ! empty( PluginSettings::get( 'math' ) ) || ( 'none' !== PluginSettings::get( 'captcha' ) && '' !== PluginSettings::get( 'captcha_site_key' ) ),
 					'listUrl'       => admin_url( Menu::PARENT ),
+					'previewUrl'    => home_url( '/' ),
 					'settingsUrl'   => admin_url( Menu::PARENT . '&page=' . Settings::SLUG ),
 					'builderUrl'    => Menu::builder_url(),
 					'upload'        => array(

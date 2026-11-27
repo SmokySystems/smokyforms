@@ -1881,6 +1881,7 @@
 			shortcode ? el( 'input', { type: 'text', readOnly: true, className: 'smokyforms-shortcode code', value: shortcode, 'aria-label': __( 'Shortcode', 'smokyforms' ), onFocus: function ( e ) {
 				e.target.select();
 			} } ) : null,
+			id[ 0 ] ? el( c.Button, { variant: 'secondary', href: data.previewUrl + '?smokyforms_preview=' + id[ 0 ], target: '_blank', rel: 'noopener' }, __( 'View', 'smokyforms' ) ) : null,
 			el( c.Button, { variant: 'primary', isBusy: saving[ 0 ], disabled: saving[ 0 ], onClick: save }, saving[ 0 ] ? __( 'Saving…', 'smokyforms' ) : __( 'Save form', 'smokyforms' ) )
 		);
 

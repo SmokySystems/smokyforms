@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "양식 선택"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:153 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
 msgid "Form"
 msgstr "양식"
 
@@ -206,7 +206,7 @@ msgstr "위로 이동"
 msgid "Move down"
 msgstr "아래로 이동"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:189
+#: assets/js/builder.js:433 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "복제"
 
@@ -264,11 +264,11 @@ msgstr "수식 직접 쓰기"
 msgid "Undo"
 msgstr "실행 취소"
 
-#: assets/js/builder.js:620 includes/Renderer.php:408
+#: assets/js/builder.js:620 includes/Renderer.php:414
 msgid "Clear"
 msgstr "지우기"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1890 includes/Admin/Menu.php:155
+#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "필드"
 
@@ -549,7 +549,7 @@ msgstr "최대 행 수"
 msgid "Text of the add button"
 msgstr "추가 버튼 텍스트"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:419
+#: assets/js/builder.js:1132 includes/Renderer.php:425
 msgid "Add another"
 msgstr "하나 더 추가"
 
@@ -557,7 +557,7 @@ msgstr "하나 더 추가"
 msgid "Next button"
 msgstr "다음 버튼"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:227
+#: assets/js/builder.js:1140 includes/Renderer.php:233
 msgid "Next"
 msgstr "다음"
 
@@ -565,7 +565,7 @@ msgstr "다음"
 msgid "Back button"
 msgstr "이전 버튼"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:228
+#: assets/js/builder.js:1143 includes/Renderer.php:234
 msgid "Previous"
 msgstr "이전"
 
@@ -838,7 +838,7 @@ msgstr "주소를 가져올 필드"
 msgid "Add an Email field to the form first."
 msgstr "먼저 양식에 이메일 필드를 추가하세요."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "새 양식 추가"
 
@@ -850,7 +850,7 @@ msgstr "준비된 양식이나 빈 양식으로 시작하세요. 계산기를 �
 msgid "The form could not be saved."
 msgstr "양식을 저장할 수 없습니다."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:85 includes/Admin/Menu.php:85 includes/Forms.php:33
+#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "모든 양식"
 
@@ -858,35 +858,39 @@ msgstr "모든 양식"
 msgid "Form name"
 msgstr "양식 이름"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:154 includes/Admin/Menu.php:168
+#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "숏코드"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+msgid "View"
+msgstr "보기"
+
+#: assets/js/builder.js:1885
 msgid "Saving…"
 msgstr "저장 중…"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1885
 msgid "Save form"
 msgstr "양식 저장"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1891
 msgid "Price tables"
 msgstr "가격표"
 
-#: assets/js/builder.js:1890 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Admin/Menu.php:222
+#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "설정"
 
-#: assets/js/builder.js:2012
+#: assets/js/builder.js:2013
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "SmokyForms 블록이나 숏코드로 페이지에 추가하세요."
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2014
 msgid "You have unsaved changes."
 msgstr "저장하지 않은 변경 사항이 있습니다."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:219 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "이 양식은 존재하지 않습니다."
 
@@ -904,33 +908,33 @@ msgstr "양식을 저장했습니다."
 msgid "Edit Form &lsaquo; %s"
 msgstr "양식 편집 &lsaquo; %s"
 
-#: includes/Admin/Builder.php:215 includes/Admin/Menu.php:201 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "이 작업을 할 권한이 없습니다."
 
-#: includes/Admin/Builder.php:219 includes/Forms.php:32
+#: includes/Admin/Builder.php:220 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "양식 편집"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "Loading the form builder…"
 msgstr "양식 빌더를 불러오는 중…"
 
-#: includes/Admin/Builder.php:222
+#: includes/Admin/Builder.php:223
 msgid "The form builder needs JavaScript."
 msgstr "양식 빌더에는 JavaScript가 필요합니다."
 
-#: includes/Admin/Menu.php:88 includes/Admin/Menu.php:92
+#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
 msgid "Undelivered"
 msgstr "미전송"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:206
+#: includes/Admin/Menu.php:208
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (사본)"
 
-#: includes/Admin/Menu.php:221 includes/Forms.php:28
+#: includes/Admin/Menu.php:223 includes/Forms.php:28
 msgid "Forms"
 msgstr "양식"
 
@@ -1081,7 +1085,7 @@ msgstr "이 제출 내용을 영구 삭제할까요?"
 msgid "Yes, delete"
 msgstr "예, 삭제합니다"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:234
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "양식을 확인할 수 없습니다. 페이지를 새로 고친 뒤 다시 시도하세요."
 
@@ -1161,7 +1165,7 @@ msgstr "서명"
 msgid "Page break"
 msgstr "페이지 나누기"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:641 includes/Uploads.php:194
+#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "필수 항목입니다."
 
@@ -1183,11 +1187,11 @@ msgstr[0] "최대 %s개 행까지 입력하세요."
 msgid "The signature could not be read. Please sign again."
 msgstr "서명을 읽을 수 없습니다. 다시 서명하세요."
 
-#: includes/Fields.php:316 includes/Renderer.php:642
+#: includes/Fields.php:316 includes/Renderer.php:648
 msgid "Please enter a valid email address."
 msgstr "올바른 이메일 주소를 입력하세요."
 
-#: includes/Fields.php:324 includes/Renderer.php:643
+#: includes/Fields.php:324 includes/Renderer.php:649
 msgid "Please enter a valid website address."
 msgstr "올바른 웹사이트 주소를 입력하세요."
 
@@ -1195,7 +1199,7 @@ msgstr "올바른 웹사이트 주소를 입력하세요."
 msgid "Please enter a valid phone number."
 msgstr "올바른 전화번호를 입력하세요."
 
-#: includes/Fields.php:336 includes/Renderer.php:644
+#: includes/Fields.php:336 includes/Renderer.php:650
 msgid "Please enter a number."
 msgstr "숫자를 입력하세요."
 
@@ -1215,7 +1219,7 @@ msgstr "%s 이하인 숫자를 입력하세요."
 msgid "Please enter a valid date."
 msgstr "올바른 날짜를 입력하세요."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:654
+#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
 msgid "Please choose one of the options."
 msgstr "선택지 중 하나를 고르세요."
 
@@ -1489,72 +1493,72 @@ msgstr "사이트에서 이메일을 보낼 수 없습니다."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: 이 양식은 존재하지 않습니다."
 
-#: includes/Renderer.php:245
+#: includes/Renderer.php:251
 msgid "Leave this field empty"
 msgstr "이 필드는 비워 두세요"
 
-#: includes/Renderer.php:264 includes/Renderer.php:646 includes/Submission.php:184
+#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "양식을 확인하고 다시 시도하세요."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:380
+#: includes/Renderer.php:386
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "별 %s개"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:392
+#: includes/Renderer.php:398
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "허용되는 파일 형식: %1$s. 파일당 최대 %2$s MB."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:394 includes/Uploads.php:198
+#: includes/Renderer.php:400 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "최대 %s개 파일을 업로드할 수 있습니다."
 
-#: includes/Renderer.php:410
+#: includes/Renderer.php:416
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "서명하려면 JavaScript가 필요합니다. 브라우저에서 켜 주세요."
 
-#: includes/Renderer.php:432
+#: includes/Renderer.php:438
 msgid "Choose…"
 msgstr "선택하세요…"
 
-#: includes/Renderer.php:518 includes/Renderer.php:518
+#: includes/Renderer.php:524 includes/Renderer.php:524
 msgid "Remove this row"
 msgstr "이 행 삭제"
 
-#: includes/Renderer.php:606
+#: includes/Renderer.php:612
 msgid "Security question"
 msgstr "보안 질문"
 
-#: includes/Renderer.php:645
+#: includes/Renderer.php:651
 msgid "Sending…"
 msgstr "보내는 중…"
 
-#: includes/Renderer.php:647
+#: includes/Renderer.php:653
 msgid "The form could not be sent. Please try again."
 msgstr "양식을 보낼 수 없습니다. 다시 시도하세요."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:649
+#: includes/Renderer.php:655
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%2$s단계 중 %1$s단계"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:651 includes/Uploads.php:211
+#: includes/Renderer.php:657 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 파일이 %2$s MB보다 큽니다."
 
 #. translators: %s: file name
-#: includes/Renderer.php:653 includes/Uploads.php:216
+#: includes/Renderer.php:659 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: 이 파일 형식은 허용되지 않습니다."
@@ -1563,11 +1567,11 @@ msgstr "%s: 이 파일 형식은 허용되지 않습니다."
 msgid "None"
 msgstr "없음"
 
-#: includes/Submission.php:237
+#: includes/Submission.php:249
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "너무 빨리 제출했습니다. 잠시 기다린 뒤 다시 제출하세요."
 
-#: includes/Submission.php:245
+#: includes/Submission.php:257
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "제출이 너무 많습니다. 1분 뒤 다시 시도하세요."
 

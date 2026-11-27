@@ -142,6 +142,7 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 == Changelog ==
 
 = 0.3.1 =
+* New: View opens a private preview of a form on your site, from the form list and the builder.
 * Add-ons can close a form and refuse a submission with their own message.
 
 = 0.3.0 =
