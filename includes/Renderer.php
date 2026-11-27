@@ -116,6 +116,12 @@ final class Renderer {
 		if ( ! $form || 'publish' !== $form['status'] ) {
 			return current_user_can( 'edit_posts' ) ? '<p>' . esc_html__( 'SmokyForms: this form does not exist.', 'smokyforms' ) . '</p>' : '';
 		}
+		// An add-on can close a form: its text is shown instead of the form.
+		$closed = (string) apply_filters( 'smokyforms_closed_message', '', $form );
+		if ( '' !== $closed ) {
+			wp_enqueue_style( 'smokyforms' );
+			return '<div class="smokyforms-message smokyforms-closed" data-state="error" role="status">' . wp_kses_post( $closed ) . '</div>';
+		}
 		self::$count++;
 		$uid   = 'smokyforms-' . $form['id'] . '-' . self::$count;
 		$types = wp_list_pluck( $form['fields'], 'type' );

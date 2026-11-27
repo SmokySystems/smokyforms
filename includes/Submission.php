@@ -176,12 +176,24 @@ final class Submission {
 		}
 		$values = array_diff_key( $values, $hidden );
 
-		$errors = apply_filters( 'smokyforms_validation_errors', $errors, $form, $values );
+		$errors  = apply_filters( 'smokyforms_validation_errors', $errors, $form, $values );
+		$message = __( 'Please check the form and try again.', 'smokyforms' );
+		// An add-on can refuse the whole form (for example a closed form) with the key `_form`: its text becomes the message.
+		if ( isset( $errors['_form'] ) ) {
+			$message = (string) $errors['_form'];
+			unset( $errors['_form'] );
+			return array(
+				'ok'      => false,
+				'status'  => 422,
+				'message' => $message,
+				'errors'  => $errors,
+			);
+		}
 		if ( $errors ) {
 			return array(
 				'ok'      => false,
 				'status'  => 422,
-				'message' => __( 'Please check the form and try again.', 'smokyforms' ),
+				'message' => $message,
 				'errors'  => $errors,
 			);
 		}

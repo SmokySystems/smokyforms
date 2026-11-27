@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.0
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -140,6 +140,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.3.1 =
+* Add-ons can close a form and refuse a submission with their own message.
 
 = 0.3.0 =
 * Export and import forms: Export a single form from the Forms list, or select several and export them in one .json file. Import the file on this or another site under Forms; imported forms are added as new forms and nothing is overwritten.
