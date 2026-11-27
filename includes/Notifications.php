@@ -109,7 +109,9 @@ final class Notifications {
 				}
 				$subject = self::replace( $notify['subject'], $form, $values, false );
 				$body    = self::html( self::replace( $notify['message'], $form, $values, true ) );
-				$ok      = self::mail( $to, $subject, $body, $headers, Uploads::attachments( $form, $values ) );
+				// Add-ons may attach more files, for example a PDF of the entry.
+				$files = apply_filters( 'smokyforms_notification_attachments', Uploads::attachments( $form, $values ), $form, $values );
+				$ok    = self::mail( $to, $subject, $body, $headers, is_array( $files ) ? $files : array() );
 				if ( ! $ok ) {
 					Undelivered::store( $form, $values, $to, self::$last_error );
 				}
