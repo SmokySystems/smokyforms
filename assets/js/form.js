@@ -732,6 +732,12 @@
 		for ( i = 0; i < groups.length; i++ ) {
 			setupRanking( groups[ i ] );
 		}
+		// Lets add-ons check one field the way the form does and show its error.
+		form.smokyformsCheck = function ( field ) {
+			var msg = check( field );
+			showError( field, msg );
+			return ! msg;
+		};
 		form.addEventListener( 'submit', function ( e ) {
 			submit( form, e );
 		} );
