@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,7 +33,7 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 = Forms =
 
 * Drag and drop builder with field settings beside the form.
-* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, date, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
+* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, Net Promoter Score (0 to 10), Likert scale, ranking, date, address, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
 * **Conditional logic.** Show or hide any field depending on other answers, calculation results included.
 * **Multi-page forms.** Split a long form into steps with a progress bar; each step is checked before the next one opens.
 * **File uploads.** Choose the file types, size and number of files. Files are linked in the email and can be attached.
@@ -141,6 +141,10 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.3.2 =
+* New fields: Net Promoter Score (0 to 10), Likert scale (statements and answers you choose), ranking (visitors put items in order with arrow buttons) and address (street, apartment, city, state, ZIP and country; each part except the street can be switched off).
+* Two new templates: Net Promoter Score survey and Satisfaction survey.
 
 = 0.3.1 =
 * New: View opens a private preview of a form on your site, from the form list and the builder.

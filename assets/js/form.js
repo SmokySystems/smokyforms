@@ -110,6 +110,33 @@
 			input = field.querySelector( 'input[data-signature]' );
 			return required && input && ! input.value ? text.required : '';
 		}
+		if ( type === 'likert' ) {
+			boxes = field.querySelectorAll( 'tbody tr' );
+			filled = 0;
+			for ( i = 0; i < boxes.length; i++ ) {
+				if ( boxes[ i ].querySelector( 'input:checked' ) ) {
+					filled++;
+				}
+			}
+			return required && filled < boxes.length ? ( filled ? text.likert : text.required ) : '';
+		}
+		if ( type === 'ranking' ) {
+			return '';
+		}
+		if ( type === 'address' ) {
+			boxes = field.querySelectorAll( 'input[type="text"]' );
+			filled = 0;
+			checked = 0;
+			for ( i = 0; i < boxes.length; i++ ) {
+				if ( String( boxes[ i ].value ).trim() ) {
+					filled++;
+				}
+				if ( ! String( boxes[ i ].value ).trim() && ! /-line2$/.test( boxes[ i ].id ) ) {
+					checked++;
+				}
+			}
+			return required && checked ? ( filled ? text.address : text.required ) : '';
+		}
 		row = field.closest( '.smokyforms-row' );
 		if ( row && rowEmpty( row ) ) {
 			return '';
@@ -224,7 +251,7 @@
 				if ( ! list.length || w === '' || ! isFinite( Number( w ) ) ) {
 					return false;
 				}
-				if ( [ 'number', 'calculation', 'rating', 'text' ].indexOf( type ) !== -1 || ! type ) {
+				if ( [ 'number', 'calculation', 'rating', 'nps', 'text' ].indexOf( type ) !== -1 || ! type ) {
 					n = parseFloat( String( list[ 0 ] ).replace( ',', '.' ) ) || 0;
 				} else if ( type === 'date' ) {
 					d = /^(\d{4})-(\d{2})-(\d{2})$/.exec( list[ 0 ] );
@@ -446,6 +473,56 @@
 
 	/* Repeating groups */
 
+	function setupRanking( box ) {
+		var list = box.querySelector( '.smokyforms-ranking-list' ), live = box.querySelector( '[aria-live]' ), buttons = box.querySelectorAll( '.smokyforms-ranking-buttons' ), i;
+		if ( ! list ) {
+			return;
+		}
+		function refresh() {
+			var items = list.children, j, up, down;
+			for ( j = 0; j < items.length; j++ ) {
+				up = items[ j ].querySelector( '.smokyforms-rank-up' );
+				down = items[ j ].querySelector( '.smokyforms-rank-down' );
+				up.disabled = j === 0;
+				down.disabled = j === items.length - 1;
+			}
+		}
+		for ( i = 0; i < buttons.length; i++ ) {
+			buttons[ i ].hidden = false;
+		}
+		list.addEventListener( 'click', function ( e ) {
+			var btn = e.target.closest( 'button' ), item, other, place;
+			if ( ! btn || ! list.contains( btn ) ) {
+				return;
+			}
+			item = btn.closest( '.smokyforms-ranking-item' );
+			if ( btn.classList.contains( 'smokyforms-rank-up' ) ) {
+				other = item.previousElementSibling;
+				if ( other ) {
+					list.insertBefore( item, other );
+				}
+			} else if ( btn.classList.contains( 'smokyforms-rank-down' ) ) {
+				other = item.nextElementSibling;
+				if ( other ) {
+					list.insertBefore( other, item );
+				}
+			} else {
+				return;
+			}
+			refresh();
+			place = Array.prototype.indexOf.call( list.children, item ) + 1;
+			if ( live ) {
+				live.textContent = fmt( box.getAttribute( 'data-moved' ), item.querySelector( '.smokyforms-ranking-text' ).textContent, place, list.children.length );
+			}
+			// Keep the focus on the button that was used (it is disabled at the ends).
+			if ( btn.disabled ) {
+				btn = item.querySelector( btn.classList.contains( 'smokyforms-rank-up' ) ? '.smokyforms-rank-down' : '.smokyforms-rank-up' );
+			}
+			btn.focus();
+		} );
+		refresh();
+	}
+
 	function setupRepeater( form, box ) {
 		var rows = box.querySelector( '.smokyforms-rows' ), tpl = box.querySelector( 'template' ), add = box.querySelector( '.smokyforms-add-row' ),
 			min = parseInt( box.getAttribute( 'data-min' ), 10 ) || 0, max = parseInt( box.getAttribute( 'data-max' ), 10 ) || 10,
@@ -650,6 +727,10 @@
 		}
 		for ( i = 0; i < groups.length; i++ ) {
 			setupRepeater( form, groups[ i ] );
+		}
+		groups = form.querySelectorAll( '.smokyforms-ranking' );
+		for ( i = 0; i < groups.length; i++ ) {
+			setupRanking( groups[ i ] );
 		}
 		form.addEventListener( 'submit', function ( e ) {
 			submit( form, e );

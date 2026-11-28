@@ -341,6 +341,46 @@ final class Templates {
 				),
 			),
 			array(
+				'key'         => 'nps',
+				'name'        => __( 'Net Promoter Score survey', 'smokyforms' ),
+				'description' => __( '0 to 10 recommendation score with a follow-up question that depends on the score.', 'smokyforms' ),
+				'calc'        => false,
+				'title'       => __( 'Net Promoter Score survey', 'smokyforms' ),
+				'fields'      => array(
+					self::f( 'score', 'nps', __( 'How likely are you to recommend us to a friend or colleague?', 'smokyforms' ), array( 'required' => true, 'low_label' => __( 'Not at all likely', 'smokyforms' ), 'high_label' => __( 'Extremely likely', 'smokyforms' ) ) ),
+					self::f( 'why_high', 'textarea', __( 'What do you like most about us?', 'smokyforms' ), array( 'logic' => self::when( 'score', 'gt', '8' ) ) ),
+					self::f( 'why_low', 'textarea', __( 'What could we do better?', 'smokyforms' ), array( 'logic' => self::when( 'score', 'lt', '9' ) ) ),
+					self::f( 'email', 'email', __( 'Email (optional)', 'smokyforms' ) ),
+				),
+				'settings'    => array(
+					'success_message' => __( 'Thank you for your feedback!', 'smokyforms' ),
+				),
+			),
+			array(
+				'key'         => 'survey',
+				'name'        => __( 'Satisfaction survey', 'smokyforms' ),
+				'description' => __( 'A Likert scale, a ranking and an open question.', 'smokyforms' ),
+				'calc'        => false,
+				'title'       => __( 'Satisfaction survey', 'smokyforms' ),
+				'fields'      => array(
+					self::f(
+						'satisfaction',
+						'likert',
+						__( 'How much do you agree with these statements?', 'smokyforms' ),
+						array(
+							'required' => true,
+							'rows'     => array( __( 'The service met my expectations.', 'smokyforms' ), __( 'The staff were helpful.', 'smokyforms' ), __( 'The price was fair.', 'smokyforms' ) ),
+							'columns'  => array( __( 'Strongly disagree', 'smokyforms' ), __( 'Disagree', 'smokyforms' ), __( 'Neutral', 'smokyforms' ), __( 'Agree', 'smokyforms' ), __( 'Strongly agree', 'smokyforms' ) ),
+						)
+					),
+					self::f( 'priorities', 'ranking', __( 'Rank these by how important they are to you.', 'smokyforms' ), array( 'items' => array( __( 'Quality', 'smokyforms' ), __( 'Price', 'smokyforms' ), __( 'Speed', 'smokyforms' ), __( 'Support', 'smokyforms' ) ) ) ),
+					self::f( 'comments', 'textarea', __( 'Anything else you would like to tell us?', 'smokyforms' ) ),
+				),
+				'settings'    => array(
+					'success_message' => __( 'Thank you for your feedback!', 'smokyforms' ),
+				),
+			),
+			array(
 				'key'         => 'application',
 				'name'        => __( 'Job application', 'smokyforms' ),
 				'description' => __( 'Two pages with a CV upload.', 'smokyforms' ),

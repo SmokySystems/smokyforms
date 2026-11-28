@@ -42,7 +42,7 @@ msgstr "Изберете формуляра, който да се показва
 msgid "Basic fields"
 msgstr "Основни полета"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1061
+#: assets/js/builder.js:24 assets/js/builder.js:1156
 msgid "Choices"
 msgstr "Избори"
 
@@ -70,7 +70,7 @@ msgstr "Закръгляне"
 msgid "round(value, decimals)"
 msgstr "round(стойност, знаци след запетаята)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1067
+#: assets/js/builder.js:32 assets/js/builder.js:1162
 msgid "Smallest"
 msgstr "Най-малко"
 
@@ -78,7 +78,7 @@ msgstr "Най-малко"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1067
+#: assets/js/builder.js:33 assets/js/builder.js:1162
 msgid "Largest"
 msgstr "Най-голямо"
 
@@ -130,763 +130,922 @@ msgstr "Съгласие"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Съгласен/съгласна съм този уебсайт да съхранява и обработва моите данни."
 
-#: assets/js/builder.js:105 includes/Fields.php:45
+#: assets/js/builder.js:105 includes/Fields.php:49
 msgid "Text block"
 msgstr "Текстов блок"
 
-#: assets/js/builder.js:109 includes/Fields.php:44
+#: assets/js/builder.js:109 includes/Fields.php:48
 msgid "Section heading"
 msgstr "Заглавие на раздел"
 
-#: assets/js/builder.js:124 includes/Fields.php:42
+#: assets/js/builder.js:115 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Изобщо не е вероятно"
+
+#: assets/js/builder.js:116 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Изключително вероятно"
+
+#: assets/js/builder.js:119
+msgid "Statement one"
+msgstr "Първо твърдение"
+
+#: assets/js/builder.js:119
+msgid "Statement two"
+msgstr "Второ твърдение"
+
+#: assets/js/builder.js:119
+msgid "Statement three"
+msgstr "Трето твърдение"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Напълно не съм съгласен"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Не съм съгласен"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Неутрално"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Agree"
+msgstr "Съгласен съм"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Напълно съм съгласен"
+
+#: assets/js/builder.js:123
+msgid "First item"
+msgstr "Първа позиция"
+
+#: assets/js/builder.js:123
+msgid "Second item"
+msgstr "Втора позиция"
+
+#: assets/js/builder.js:123
+msgid "Third item"
+msgstr "Трета позиция"
+
+#: assets/js/builder.js:140 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Повтаряща се група"
 
-#: assets/js/builder.js:157
+#: assets/js/builder.js:173
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: брой редове"
 
-#: assets/js/builder.js:160
+#: assets/js/builder.js:176
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: общо %2$s"
 
-#: assets/js/builder.js:166
+#: assets/js/builder.js:182
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: брой файлове"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "and"
 msgstr "и"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "or"
 msgstr "или"
 
-#: assets/js/builder.js:281
+#: assets/js/builder.js:297
 msgid "Empty text block"
 msgstr "Празен текстов блок"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:313
 msgid "No formula yet"
 msgstr "Все още няма формула"
 
-#: assets/js/builder.js:305
+#: assets/js/builder.js:321
 msgid "Next page"
 msgstr "Следваща страница"
 
-#: assets/js/builder.js:322
+#: assets/js/builder.js:362 includes/Fields.php:252
+msgid "Street address"
+msgstr "Улица и номер"
+
+#: assets/js/builder.js:362 includes/Fields.php:253
+msgid "Apartment, suite, etc."
+msgstr "Апартамент, етаж и др."
+
+#: assets/js/builder.js:362 includes/Fields.php:254
+msgid "City"
+msgstr "Град"
+
+#: assets/js/builder.js:362 includes/Fields.php:255
+msgid "State / Province / Region"
+msgstr "Област / Щат / Регион"
+
+#: assets/js/builder.js:362 includes/Fields.php:256
+msgid "ZIP / Postal code"
+msgstr "Пощенски код"
+
+#: assets/js/builder.js:362 includes/Fields.php:257
+msgid "Country"
+msgstr "Държава"
+
+#: assets/js/builder.js:372
 msgid "No fields yet"
 msgstr "Още няма полета"
 
-#: assets/js/builder.js:341
+#: assets/js/builder.js:391
 msgid "No label"
 msgstr "Без етикет"
 
-#: assets/js/builder.js:348 assets/js/builder.js:819
+#: assets/js/builder.js:398 assets/js/builder.js:912
 msgid "Conditional logic"
 msgstr "Условна логика"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:422
 msgid "Click or drag fields from the list on the left."
 msgstr "Щракнете или плъзнете полета от списъка вляво."
 
-#: assets/js/builder.js:419
+#: assets/js/builder.js:469
 #, php-format
 msgid "Field: %s"
 msgstr "Поле: %s"
 
-#: assets/js/builder.js:427 assets/js/builder.js:1003
+#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
 msgid "Move up"
 msgstr "Нагоре"
 
-#: assets/js/builder.js:430
+#: assets/js/builder.js:480 assets/js/builder.js:585
 msgid "Move down"
 msgstr "Надолу"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "Дублиране"
 
-#: assets/js/builder.js:436 assets/js/builder.js:1008 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Изтриване"
 
-#: assets/js/builder.js:472 assets/js/builder.js:480
+#: assets/js/builder.js:522 assets/js/builder.js:530
 msgid "Choice"
 msgstr "Избор"
 
-#: assets/js/builder.js:473 assets/js/builder.js:483
+#: assets/js/builder.js:523 assets/js/builder.js:533
 msgid "Value in calculations"
 msgstr "Стойност в изчисленията"
 
-#: assets/js/builder.js:474 assets/js/builder.js:486
+#: assets/js/builder.js:524 assets/js/builder.js:536
 msgid "Default"
 msgstr "По подразбиране"
 
-#: assets/js/builder.js:494
+#: assets/js/builder.js:544
 msgid "Remove choice"
 msgstr "Премахване на избора"
 
-#: assets/js/builder.js:502
+#: assets/js/builder.js:552
 #, php-format
 msgid "Choice %d"
 msgstr "Избор %d"
 
-#: assets/js/builder.js:503
+#: assets/js/builder.js:553
 msgid "Add choice"
 msgstr "Добавяне на избор"
 
-#: assets/js/builder.js:504
+#: assets/js/builder.js:554
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Стойността е колко се брои този избор в изчисление, например цената му. При отметките стойностите на всички отметнати избори се събират."
 
-#: assets/js/builder.js:585 assets/js/builder.js:899
+#: assets/js/builder.js:678 assets/js/builder.js:994
 #, php-format
 msgid "Missing field: %s"
 msgstr "Липсващо поле: %s"
 
-#: assets/js/builder.js:593
+#: assets/js/builder.js:686
 msgid "Click fields and operators below to build the calculation."
 msgstr "Щракайте върху полетата и операторите по-долу, за да съставите изчислението."
 
-#: assets/js/builder.js:605
+#: assets/js/builder.js:698
 msgid "Build by clicking"
 msgstr "Съставяне с щракане"
 
-#: assets/js/builder.js:608
+#: assets/js/builder.js:701
 msgid "Write the formula"
 msgstr "Писане на формулата"
 
-#: assets/js/builder.js:617
+#: assets/js/builder.js:710
 msgid "Undo"
 msgstr "Отмяна"
 
-#: assets/js/builder.js:620 includes/Renderer.php:414
+#: assets/js/builder.js:713 includes/Renderer.php:480
 msgid "Clear"
 msgstr "Изчистване"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "Полета"
 
-#: assets/js/builder.js:631
+#: assets/js/builder.js:724
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Първо добавете числови полета, полета с избор или дати; те ще се появят тук."
 
-#: assets/js/builder.js:632
+#: assets/js/builder.js:725
 msgid "Operators"
 msgstr "Оператори"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Power"
 msgstr "Степен"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Remainder"
 msgstr "Остатък"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Comma (between values of a function)"
 msgstr "Запетая (между стойностите на функция)"
 
-#: assets/js/builder.js:642 assets/js/builder.js:653 includes/Fields.php:32
+#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
 msgid "Number"
 msgstr "Число"
 
-#: assets/js/builder.js:656
+#: assets/js/builder.js:749
 msgid "Add number"
 msgstr "Добавяне на число"
 
-#: assets/js/builder.js:658
+#: assets/js/builder.js:751
 msgid "Conditions"
 msgstr "Условия"
 
-#: assets/js/builder.js:668
+#: assets/js/builder.js:761
 msgid "Functions"
 msgstr "Функции"
 
-#: assets/js/builder.js:681 assets/js/builder.js:1365 includes/Templates.php:242
+#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
 msgid "Price table"
 msgstr "Ценова таблица"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:779
 msgid "Table"
 msgstr "Таблица"
 
-#: assets/js/builder.js:697
+#: assets/js/builder.js:790
 msgid "Row from the answer of"
 msgstr "Ред според отговора на"
 
-#: assets/js/builder.js:708
+#: assets/js/builder.js:801
 msgid "Column from the answer of"
 msgstr "Колона според отговора на"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:803
 msgid "Only one column"
 msgstr "Само една колона"
 
-#: assets/js/builder.js:720
+#: assets/js/builder.js:813
 msgid "Insert price"
 msgstr "Вмъкване на цена"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:817
 msgid "Formula"
 msgstr "Формула"
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:818
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Полетата се записват като {field_id}. Пример: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Формулата все още не е завършена. Проверете скобите, запетаите и операторите."
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is valid."
 msgstr "Формулата е валидна."
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:833
 msgid "Try it"
 msgstr "Изпробване"
 
-#: assets/js/builder.js:789
+#: assets/js/builder.js:882
 msgid "Result:"
 msgstr "Резултат:"
 
-#: assets/js/builder.js:797
+#: assets/js/builder.js:890
 msgid "is"
 msgstr "е"
 
-#: assets/js/builder.js:798
+#: assets/js/builder.js:891
 msgid "is not"
 msgstr "не е"
 
-#: assets/js/builder.js:799
+#: assets/js/builder.js:892
 msgid "is empty"
 msgstr "е празно"
 
-#: assets/js/builder.js:800
+#: assets/js/builder.js:893
 msgid "is not empty"
 msgstr "не е празно"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:894
 msgid "is greater than"
 msgstr "е по-голямо от"
 
-#: assets/js/builder.js:802
+#: assets/js/builder.js:895
 msgid "is less than"
 msgstr "е по-малко от"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:896
 msgid "contains"
 msgstr "съдържа"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:913
 msgid "Show or hide this field depending on other answers."
 msgstr "Показване или скриване на това поле според други отговори."
 
-#: assets/js/builder.js:839
+#: assets/js/builder.js:932
 msgid "Action"
 msgstr "Действие"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Show this field"
 msgstr "Показване на това поле"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Hide this field"
 msgstr "Скриване на това поле"
 
-#: assets/js/builder.js:849
+#: assets/js/builder.js:942
 msgid "Match"
 msgstr "Съвпадение"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if all rules match"
 msgstr "ако всички правила съвпадат"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if any rule matches"
 msgstr "ако някое правило съвпада"
 
-#: assets/js/builder.js:867 assets/js/builder.js:882 assets/js/builder.js:884 assets/js/builder.js:1313 assets/js/builder.js:1330
+#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
 msgid "Value"
 msgstr "Стойност"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:991
 msgid "Field"
 msgstr "Поле"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:1003
 msgid "Comparison"
 msgstr "Сравнение"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:1015
 msgid "Remove rule"
 msgstr "Премахване на правилото"
 
-#: assets/js/builder.js:931
+#: assets/js/builder.js:1026
 msgid "Add rule"
 msgstr "Добавяне на правило"
 
-#: assets/js/builder.js:969 assets/js/builder.js:1035
+#: assets/js/builder.js:1064 assets/js/builder.js:1130
 msgid "Label"
 msgstr "Етикет"
 
-#: assets/js/builder.js:979
+#: assets/js/builder.js:1074
 msgid "Type"
 msgstr "Тип"
 
-#: assets/js/builder.js:996 assets/js/builder.js:1046
+#: assets/js/builder.js:1091 assets/js/builder.js:1141
 msgid "Required"
 msgstr "Задължително"
 
-#: assets/js/builder.js:999 assets/js/builder.js:1177
+#: assets/js/builder.js:1094 assets/js/builder.js:1306
 msgid "Half width"
 msgstr "Половин ширина"
 
-#: assets/js/builder.js:1018
+#: assets/js/builder.js:1113
 msgid "Add field"
 msgstr "Добавяне на поле"
 
-#: assets/js/builder.js:1027
+#: assets/js/builder.js:1122
 msgid "Select a field to change its settings."
 msgstr "Изберете поле, за да промените настройките му."
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Heading"
 msgstr "Заглавие"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Title of the next page"
 msgstr "Заглавие на следващата страница"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "По избор. Всичко под този разделител до следващия е една страница от формуляра."
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Text before a choice is made"
 msgstr "Текст преди избора"
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Placeholder"
 msgstr "Подсказка в полето"
 
-#: assets/js/builder.js:1056
+#: assets/js/builder.js:1151
 msgid "Default value"
 msgstr "Стойност по подразбиране"
 
-#: assets/js/builder.js:1067
+#: assets/js/builder.js:1162
 msgid "Step"
 msgstr "Стъпка"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Text next to the checkbox"
 msgstr "Текст до отметката"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Разрешени са връзки, например към политиката ви за поверителност."
 
-#: assets/js/builder.js:1082 assets/js/builder.js:1650
+#: assets/js/builder.js:1177 assets/js/builder.js:1779
 msgid "Text"
 msgstr "Текст"
 
-#: assets/js/builder.js:1082
+#: assets/js/builder.js:1177
 msgid "Basic HTML is allowed."
 msgstr "Разрешен е основен HTML."
 
-#: assets/js/builder.js:1089
+#: assets/js/builder.js:1184
 msgid "Number of stars"
 msgstr "Брой звезди"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1199
+msgid "Text under 0"
+msgstr "Текст под 0"
+
+#: assets/js/builder.js:1202
+msgid "Text under 10"
+msgstr "Текст под 10"
+
+#: assets/js/builder.js:1208
+msgid "Statements (rows)"
+msgstr "Твърдения (редове)"
+
+#: assets/js/builder.js:1208
+msgid "Statement"
+msgstr "Твърдение"
+
+#: assets/js/builder.js:1208
+msgid "Remove statement"
+msgstr "Премахни твърдението"
+
+#: assets/js/builder.js:1208
+msgid "Add statement"
+msgstr "Добави твърдение"
+
+#: assets/js/builder.js:1208
+#, php-format
+msgid "Statement %d"
+msgstr "Твърдение %d"
+
+#: assets/js/builder.js:1211
+msgid "Answers (columns)"
+msgstr "Отговори (колони)"
+
+#: assets/js/builder.js:1211
+msgid "Answer"
+msgstr "Отговор"
+
+#: assets/js/builder.js:1211
+msgid "Remove answer"
+msgstr "Премахни отговора"
+
+#: assets/js/builder.js:1211
+msgid "Add answer"
+msgstr "Добави отговор"
+
+#: assets/js/builder.js:1211
+#, php-format
+msgid "Answer %d"
+msgstr "Отговор %d"
+
+#: assets/js/builder.js:1216
+msgid "Items to rank"
+msgstr "Позиции за подреждане"
+
+#: assets/js/builder.js:1216
+msgid "Item"
+msgstr "Позиция"
+
+#: assets/js/builder.js:1216
+msgid "Remove item"
+msgstr "Премахни позицията"
+
+#: assets/js/builder.js:1216
+msgid "Add item"
+msgstr "Добави позиция"
+
+#: assets/js/builder.js:1216
+#, php-format
+msgid "Item %d"
+msgstr "Позиция %d"
+
+#: assets/js/builder.js:1221
+msgid "Ask for an apartment or suite line"
+msgstr "Питай за ред за апартамент или етаж"
+
+#: assets/js/builder.js:1221
+msgid "Ask for a state, province or region"
+msgstr "Питай за област, щат или регион"
+
+#: assets/js/builder.js:1221
+msgid "Ask for the country"
+msgstr "Питай за държавата"
+
+#: assets/js/builder.js:1230
 msgid "Allowed file types"
 msgstr "Разрешени типове файлове"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1230
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Разширения на файлове, разделени със запетаи. Могат да се използват само типове, разрешени от самия WordPress."
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 msgid "Largest file (MB)"
 msgstr "Най-голям файл (MB)"
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Сървърът ви позволява до %s MB."
 
-#: assets/js/builder.js:1110
+#: assets/js/builder.js:1239
 msgid "Number of files"
 msgstr "Брой файлове"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "Attach to the notification email"
 msgstr "Прикачване към имейла с известие"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "Имейлът винаги съдържа връзка към файла. Големи прикачени файлове може да бъдат отказани от пощенските сървъри."
 
-#: assets/js/builder.js:1121
+#: assets/js/builder.js:1250
 msgid "Fields of each row"
 msgstr "Полета на всеки ред"
 
-#: assets/js/builder.js:1125
+#: assets/js/builder.js:1254
 msgid "Fewest rows"
 msgstr "Най-малко редове"
 
-#: assets/js/builder.js:1128
+#: assets/js/builder.js:1257
 msgid "Most rows"
 msgstr "Най-много редове"
 
-#: assets/js/builder.js:1132
+#: assets/js/builder.js:1261
 msgid "Text of the add button"
 msgstr "Текст на бутона за добавяне"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:425
+#: assets/js/builder.js:1261 includes/Renderer.php:491
 msgid "Add another"
 msgstr "Добавяне на още"
 
-#: assets/js/builder.js:1140
+#: assets/js/builder.js:1269
 msgid "Next button"
 msgstr "Бутон „Напред“"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:233
 msgid "Next"
 msgstr "Напред"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1272
 msgid "Back button"
 msgstr "Бутон „Назад“"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:234
 msgid "Previous"
 msgstr "Назад"
 
-#: assets/js/builder.js:1149 assets/js/builder.js:1785 includes/Fields.php:43
+#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Изчисление"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "Before the result"
 msgstr "Преди резултата"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "For example $"
 msgstr "Например $"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "After the result"
 msgstr "След резултата"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "For example € or kg"
 msgstr "Например € или кг"
 
-#: assets/js/builder.js:1159
+#: assets/js/builder.js:1288
 msgid "Decimals"
 msgstr "Знаци след запетаята"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Show the result in the form"
 msgstr "Показване на резултата във формуляра"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Изключете за междинна стъпка, която използват само други изчисления. Резултатът пак е в имейла."
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1297
 msgid "Help text"
 msgstr "Помощен текст"
 
-#: assets/js/builder.js:1175
+#: assets/js/builder.js:1304
 msgid "Width"
 msgstr "Ширина"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1306
 msgid "Full width"
 msgstr "Цяла ширина"
 
-#: assets/js/builder.js:1192
+#: assets/js/builder.js:1321
 msgid "Field ID"
 msgstr "ID на полето"
 
-#: assets/js/builder.js:1193
+#: assets/js/builder.js:1322
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Използва се във формулите като {%1$s} и в имейлите като {field:%1$s}. При промяна формулите на този формуляр се обновяват."
 
-#: assets/js/builder.js:1242
+#: assets/js/builder.js:1371
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Ценовата таблица дава стойност за всеки отговор или за всяка комбинация от два отговора (например зона и размер на пратката). Използвайте я в изчисление чрез „Ценова таблица“. Имената на редовете и колоните трябва да са написани точно като изборите на полетата."
 
-#: assets/js/builder.js:1250 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Име"
 
-#: assets/js/builder.js:1253
+#: assets/js/builder.js:1382
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1259
+#: assets/js/builder.js:1388
 msgid "Rows from the choices of"
 msgstr "Редове от изборите на"
 
-#: assets/js/builder.js:1277
+#: assets/js/builder.js:1406
 msgid "Columns from the choices of"
 msgstr "Колони от изборите на"
 
-#: assets/js/builder.js:1309
+#: assets/js/builder.js:1438
 msgid "Column name"
 msgstr "Име на колоната"
 
-#: assets/js/builder.js:1324
+#: assets/js/builder.js:1453
 msgid "Row name"
 msgstr "Име на реда"
 
-#: assets/js/builder.js:1345
+#: assets/js/builder.js:1474
 #, php-format
 msgid "Row %d"
 msgstr "Ред %d"
 
-#: assets/js/builder.js:1346
+#: assets/js/builder.js:1475
 msgid "Add row"
 msgstr "Добавяне на ред"
 
-#: assets/js/builder.js:1348
+#: assets/js/builder.js:1477
 #, php-format
 msgid "Column %d"
 msgstr "Колона %d"
 
-#: assets/js/builder.js:1349
+#: assets/js/builder.js:1478
 msgid "Add column"
 msgstr "Добавяне на колона"
 
-#: assets/js/builder.js:1352
+#: assets/js/builder.js:1481
 msgid "Remove last row"
 msgstr "Премахване на последния ред"
 
-#: assets/js/builder.js:1355
+#: assets/js/builder.js:1484
 msgid "Remove last column"
 msgstr "Премахване на последната колона"
 
-#: assets/js/builder.js:1360
+#: assets/js/builder.js:1489
 msgid "Delete table"
 msgstr "Изтриване на таблицата"
 
-#: assets/js/builder.js:1365
+#: assets/js/builder.js:1494
 msgid "Row 1"
 msgstr "Ред 1"
 
-#: assets/js/builder.js:1366
+#: assets/js/builder.js:1495
 msgid "Add price table"
 msgstr "Добавяне на ценова таблица"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Hide smart tags"
 msgstr "Скриване на умните етикети"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Show smart tags"
 msgstr "Показване на умните етикети"
 
-#: assets/js/builder.js:1493
+#: assets/js/builder.js:1622
 msgid "Smart tags"
 msgstr "Умни етикети"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1635
 msgid "Other"
 msgstr "Други"
 
-#: assets/js/builder.js:1553
+#: assets/js/builder.js:1682
 msgid "Search pages or paste an address"
 msgstr "Потърсете страници или поставете адрес"
 
-#: assets/js/builder.js:1623
+#: assets/js/builder.js:1752
 msgid "Theme"
 msgstr "Тема"
 
-#: assets/js/builder.js:1637 assets/js/builder.js:1663
+#: assets/js/builder.js:1766 assets/js/builder.js:1792
 msgid "Use the theme style"
 msgstr "Използване на стила на темата"
 
-#: assets/js/builder.js:1645
+#: assets/js/builder.js:1774
 msgid "Button style"
 msgstr "Стил на бутона"
 
-#: assets/js/builder.js:1646
+#: assets/js/builder.js:1775
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "По подразбиране бутоните изглеждат като бутоните на темата ви. Избирайте цветове, само ако ги искате различни."
 
-#: assets/js/builder.js:1648
+#: assets/js/builder.js:1777
 msgid "Background"
 msgstr "Фон"
 
-#: assets/js/builder.js:1649
+#: assets/js/builder.js:1778
 msgid "Background on hover"
 msgstr "Фон при посочване"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1780
 msgid "Text on hover"
 msgstr "Текст при посочване"
 
-#: assets/js/builder.js:1654
+#: assets/js/builder.js:1783
 msgid "Preview"
 msgstr "Преглед"
 
-#: assets/js/builder.js:1684 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Общи"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 msgid "Form description"
 msgstr "Описание на формуляра"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "По избор. Показва се над формуляра, когато в блока е включено „Показване на описанието на формуляра“, или с %s. Разрешен е HTML."
 
-#: assets/js/builder.js:1688
+#: assets/js/builder.js:1817
 msgid "Button text"
 msgstr "Текст на бутона"
 
-#: assets/js/builder.js:1691
+#: assets/js/builder.js:1820
 msgid "Message after sending"
 msgstr "Съобщение след изпращане"
 
-#: assets/js/builder.js:1691 assets/js/builder.js:1731 assets/js/builder.js:1759
+#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "Разрешен е HTML, например <strong>, <a href=\"...\"> или <img src=\"...\">."
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Or go to this page after sending"
 msgstr "Или преминаване към тази страница след изпращане"
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Leave empty to show the message instead."
 msgstr "Оставете празно, за да се покаже съобщението."
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "Show the progress bar"
 msgstr "Показване на лентата за напредък"
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "За формуляри с разделители на страници: „Стъпка 1 от 3“ над формуляра."
 
-#: assets/js/builder.js:1703 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Защита на този формуляр с CAPTCHA, настроена в Настройки."
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Все още няма настроена CAPTCHA. Можете да добавите в SmokyForms > Настройки. Полето капан и проверката на времето така или иначе защитават всеки формуляр."
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1846
 msgid "Notification to you"
 msgstr "Известие за вас"
 
-#: assets/js/builder.js:1718
+#: assets/js/builder.js:1847
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Безплатната версия на SmokyForms ви изпраща всяко попълване по имейл и не го записва. SmokyForms Pro (скоро) записва всички попълвания в таблото ви, с търсене и експорт в CSV. Ако имейлът не успее, записът се пази в SmokyForms > Недоставени."
 
-#: assets/js/builder.js:1719
+#: assets/js/builder.js:1848
 msgid "Send me an email for every entry"
 msgstr "Изпращай ми имейл за всеки запис"
 
-#: assets/js/builder.js:1725 includes/Mail.php:426
+#: assets/js/builder.js:1854 includes/Mail.php:426
 msgid "Send to"
 msgstr "Изпращане до"
 
-#: assets/js/builder.js:1725
+#: assets/js/builder.js:1854
 msgid "Separate several addresses with commas."
 msgstr "Разделете няколко адреса със запетаи."
 
-#: assets/js/builder.js:1728 assets/js/builder.js:1756
+#: assets/js/builder.js:1857 assets/js/builder.js:1885
 msgid "Subject"
 msgstr "Тема"
 
-#: assets/js/builder.js:1731 assets/js/builder.js:1759 includes/Templates.php:92
+#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
 msgid "Message"
 msgstr "Съобщение"
 
-#: assets/js/builder.js:1738
+#: assets/js/builder.js:1867
 msgid "Confirmation to the visitor"
 msgstr "Потвърждение до посетителя"
 
-#: assets/js/builder.js:1739
+#: assets/js/builder.js:1868
 msgid "Send the visitor a confirmation email"
 msgstr "Изпращане на имейл за потвърждение до посетителя"
 
-#: assets/js/builder.js:1746
+#: assets/js/builder.js:1875
 msgid "Address from the field"
 msgstr "Адрес от полето"
 
-#: assets/js/builder.js:1755
+#: assets/js/builder.js:1884
 msgid "Add an Email field to the form first."
 msgstr "Първо добавете поле за имейл към формуляра."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Добавяне на нов формуляр"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1903
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Започнете с готов или празен формуляр. Всички шаблони, включително калкулаторите, са безплатни."
 
-#: assets/js/builder.js:1865
+#: assets/js/builder.js:1994
 msgid "The form could not be saved."
 msgstr "Формулярът не можа да бъде запазен."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Всички формуляри"
 
-#: assets/js/builder.js:1877 assets/js/builder.js:1877 includes/Notifications.php:41
+#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Име на формуляра"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "Кратък код"
 
-#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
 msgid "View"
 msgstr "Преглед"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Saving…"
 msgstr "Запазване…"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Save form"
 msgstr "Запазване на формуляра"
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2020
 msgid "Price tables"
 msgstr "Ценови таблици"
 
-#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "Настройки"
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2142
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Добавете го в страница с блока SmokyForms или с краткия код."
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2143
 msgid "You have unsaved changes."
 msgstr "Имате незапазени промени."
 
@@ -1114,11 +1273,11 @@ msgstr "Текст на един ред"
 msgid "Paragraph text"
 msgstr "Абзац"
 
-#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:351
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
 msgid "Email"
 msgstr "Имейл"
 
-#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:352
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
 msgid "Phone"
 msgstr "Телефон"
 
@@ -1143,35 +1302,51 @@ msgid "Rating"
 msgstr "Оценка"
 
 #: includes/Fields.php:37
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:38
+msgid "Likert scale"
+msgstr "Скала на Ликерт"
+
+#: includes/Fields.php:39
+msgid "Ranking"
+msgstr "Класиране"
+
+#: includes/Fields.php:40
 msgid "Date"
 msgstr "Дата"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:41
+msgid "Address"
+msgstr "Адрес"
+
+#: includes/Fields.php:42
 msgid "Hidden field"
 msgstr "Скрито поле"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:43
 msgid "Consent checkbox"
 msgstr "Отметка за съгласие"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:44
 msgid "File upload"
 msgstr "Качване на файл"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:45
 msgid "Signature"
 msgstr "Подпис"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:50
 msgid "Page break"
 msgstr "Разделител на страници"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Това поле е задължително."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:265
+#: includes/Fields.php:330
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1179,58 +1354,66 @@ msgstr[0] "Попълнете поне %s ред."
 msgstr[1] "Попълнете поне %s реда."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:268
+#: includes/Fields.php:333
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Попълнете най-много %s ред."
 msgstr[1] "Попълнете най-много %s реда."
 
-#: includes/Fields.php:299
+#: includes/Fields.php:373 includes/Renderer.php:727
+msgid "Please answer every row."
+msgstr "Моля, отговорете на всеки ред."
+
+#: includes/Fields.php:405 includes/Renderer.php:728
+msgid "Please fill in the whole address."
+msgstr "Моля, попълнете целия адрес."
+
+#: includes/Fields.php:418
 msgid "The signature could not be read. Please sign again."
 msgstr "Подписът не можа да бъде прочетен. Моля, подпишете отново."
 
-#: includes/Fields.php:316 includes/Renderer.php:648
+#: includes/Fields.php:435 includes/Renderer.php:714
 msgid "Please enter a valid email address."
 msgstr "Въведете валиден имейл адрес."
 
-#: includes/Fields.php:324 includes/Renderer.php:649
+#: includes/Fields.php:443 includes/Renderer.php:715
 msgid "Please enter a valid website address."
 msgstr "Въведете валиден адрес на уебсайт."
 
-#: includes/Fields.php:330
+#: includes/Fields.php:449
 msgid "Please enter a valid phone number."
 msgstr "Въведете валиден телефонен номер."
 
-#: includes/Fields.php:336 includes/Renderer.php:650
+#: includes/Fields.php:455 includes/Renderer.php:716
 msgid "Please enter a number."
 msgstr "Въведете число."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:341
+#: includes/Fields.php:460
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Въведете число не по-малко от %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:345
+#: includes/Fields.php:464
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Въведете число не по-голямо от %s."
 
-#: includes/Fields.php:352
+#: includes/Fields.php:471
 msgid "Please enter a valid date."
 msgstr "Въведете валидна дата."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
 msgid "Please choose one of the options."
 msgstr "Изберете една от възможностите."
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "Yes"
 msgstr "Да"
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "No"
 msgstr "Не"
 
@@ -1488,7 +1671,7 @@ msgstr "Адрес за регистрация"
 msgid "Lost password address"
 msgstr "Адрес за забравена парола"
 
-#: includes/Notifications.php:151
+#: includes/Notifications.php:153
 msgid "The site could not send the email."
 msgstr "Сайтът не можа да изпрати имейла."
 
@@ -1500,7 +1683,7 @@ msgstr "SmokyForms: този формуляр не съществува."
 msgid "Leave this field empty"
 msgstr "Оставете това поле празно"
 
-#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
+#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Проверете формуляра и опитайте отново."
 
@@ -1512,58 +1695,76 @@ msgid_plural "%s stars"
 msgstr[0] "%s звезда"
 msgstr[1] "%s звезди"
 
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:428
+#, php-format
+msgid "Move up: %s"
+msgstr "Нагоре: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:430
+#, php-format
+msgid "Move down: %s"
+msgstr "Надолу: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:437
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "„%1$s“ вече е на място %2$s от %3$s."
+
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:398
+#: includes/Renderer.php:464
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Разрешени типове файлове: %1$s. До %2$s MB на файл."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:400 includes/Uploads.php:198
+#: includes/Renderer.php:466 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Можете да качите най-много %s файл."
 msgstr[1] "Можете да качите най-много %s файла."
 
-#: includes/Renderer.php:416
+#: includes/Renderer.php:482
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "За подписване е нужен JavaScript. Моля, включете го в браузъра."
 
-#: includes/Renderer.php:438
+#: includes/Renderer.php:504
 msgid "Choose…"
 msgstr "Изберете…"
 
-#: includes/Renderer.php:524 includes/Renderer.php:524
+#: includes/Renderer.php:590 includes/Renderer.php:590
 msgid "Remove this row"
 msgstr "Премахване на този ред"
 
-#: includes/Renderer.php:612
+#: includes/Renderer.php:678
 msgid "Security question"
 msgstr "Въпрос за сигурност"
 
-#: includes/Renderer.php:651
+#: includes/Renderer.php:717
 msgid "Sending…"
 msgstr "Изпращане…"
 
-#: includes/Renderer.php:653
+#: includes/Renderer.php:719
 msgid "The form could not be sent. Please try again."
 msgstr "Формулярът не можа да бъде изпратен. Опитайте отново."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:655
+#: includes/Renderer.php:721
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Стъпка %1$s от %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:657 includes/Uploads.php:211
+#: includes/Renderer.php:723 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s е по-голям от %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:659 includes/Uploads.php:216
+#: includes/Renderer.php:725 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: този тип файл не е разрешен."
@@ -1681,7 +1882,7 @@ msgstr "Междинна сума"
 msgid "Discount (10% over 100)"
 msgstr "Отстъпка (10% над 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:384
+#: includes/Templates.php:204 includes/Templates.php:424
 msgid "Total"
 msgstr "Общо"
 
@@ -1721,7 +1922,7 @@ msgstr "Апартамент – 140 на нощ"
 msgid "Nights"
 msgstr "Нощувки"
 
-#: includes/Templates.php:234
+#: includes/Templates.php:234 includes/Templates.php:376
 msgid "Price"
 msgstr "Цена"
 
@@ -1842,67 +2043,135 @@ msgstr "Какво трябва да подобрим?"
 msgid "Would you recommend us to a friend?"
 msgstr "Бихте ли ни препоръчали на приятел?"
 
-#: includes/Templates.php:340
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
 msgid "Thank you for your feedback!"
 msgstr "Благодарим за отзива!"
 
 #: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Анкета Net Promoter Score"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Оценка за препоръка от 0 до 10 с допълнителен въпрос, който зависи от оценката."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Колко е вероятно да ни препоръчате на приятел или колега?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "Кое ви харесва най-много у нас?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "Какво бихме могли да направим по-добре?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "Имейл (по желание)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Анкета за удовлетвореност"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Скала на Ликерт, класиране и отворен въпрос."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Доколко сте съгласни с тези твърдения?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "Услугата отговори на очакванията ми."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "Служителите бяха отзивчиви."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "Цената беше справедлива."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Подредете тези позиции според това колко са важни за вас."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Качество"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Бързина"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Поддръжка"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Искате ли да ни кажете още нещо?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
 msgid "Job application"
 msgstr "Кандидатура за работа"
 
-#: includes/Templates.php:346
+#: includes/Templates.php:386
 msgid "Two pages with a CV upload."
 msgstr "Две страници с качване на CV."
 
-#: includes/Templates.php:353
+#: includes/Templates.php:393
 msgid "Your application"
 msgstr "Вашата кандидатура"
 
-#: includes/Templates.php:354
+#: includes/Templates.php:394
 msgid "Position you are applying for"
 msgstr "Позиция, за която кандидатствате"
 
-#: includes/Templates.php:355
+#: includes/Templates.php:395
 msgid "Your CV"
 msgstr "Вашето CV"
 
-#: includes/Templates.php:356
+#: includes/Templates.php:396
 msgid "Cover letter"
 msgstr "Мотивационно писмо"
 
-#: includes/Templates.php:358
+#: includes/Templates.php:398
 msgid "Thank you! We received your application."
 msgstr "Благодарим! Получихме кандидатурата ви."
 
-#: includes/Templates.php:362 includes/Templates.php:365
+#: includes/Templates.php:402 includes/Templates.php:405
 msgid "Event registration"
 msgstr "Регистрация за събитие"
 
-#: includes/Templates.php:363
+#: includes/Templates.php:403
 msgid "Register several people at once; the total follows the tickets."
 msgstr "Регистрирайте няколко души наведнъж; сумата следва билетите."
 
-#: includes/Templates.php:372
+#: includes/Templates.php:412
 msgid "Attendees"
 msgstr "Участници"
 
-#: includes/Templates.php:377
+#: includes/Templates.php:417
 msgid "Add a person"
 msgstr "Добавяне на човек"
 
-#: includes/Templates.php:379
+#: includes/Templates.php:419
 msgid "Full name"
 msgstr "Пълно име"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Ticket"
 msgstr "Билет"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Adult – 25"
 msgstr "Възрастен – 25"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Дете – 10"
 

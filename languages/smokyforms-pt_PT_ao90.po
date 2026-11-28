@@ -42,7 +42,7 @@ msgstr "Escolha o formulário a mostrar aqui."
 msgid "Basic fields"
 msgstr "Campos básicos"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1061
+#: assets/js/builder.js:24 assets/js/builder.js:1156
 msgid "Choices"
 msgstr "Opções"
 
@@ -70,7 +70,7 @@ msgstr "Arredondar"
 msgid "round(value, decimals)"
 msgstr "round(valor, casas decimais)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1067
+#: assets/js/builder.js:32 assets/js/builder.js:1162
 msgid "Smallest"
 msgstr "Menor"
 
@@ -78,7 +78,7 @@ msgstr "Menor"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1067
+#: assets/js/builder.js:33 assets/js/builder.js:1162
 msgid "Largest"
 msgstr "Maior"
 
@@ -130,763 +130,922 @@ msgstr "Consentimento"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Aceito o armazenamento e o tratamento dos meus dados por este site."
 
-#: assets/js/builder.js:105 includes/Fields.php:45
+#: assets/js/builder.js:105 includes/Fields.php:49
 msgid "Text block"
 msgstr "Bloco de texto"
 
-#: assets/js/builder.js:109 includes/Fields.php:44
+#: assets/js/builder.js:109 includes/Fields.php:48
 msgid "Section heading"
 msgstr "Título de secção"
 
-#: assets/js/builder.js:124 includes/Fields.php:42
+#: assets/js/builder.js:115 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Nada provável"
+
+#: assets/js/builder.js:116 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Extremamente provável"
+
+#: assets/js/builder.js:119
+msgid "Statement one"
+msgstr "Afirmação um"
+
+#: assets/js/builder.js:119
+msgid "Statement two"
+msgstr "Afirmação dois"
+
+#: assets/js/builder.js:119
+msgid "Statement three"
+msgstr "Afirmação três"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Discordo totalmente"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Discordo"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Neutro"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Agree"
+msgstr "Concordo"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Concordo totalmente"
+
+#: assets/js/builder.js:123
+msgid "First item"
+msgstr "Primeiro item"
+
+#: assets/js/builder.js:123
+msgid "Second item"
+msgstr "Segundo item"
+
+#: assets/js/builder.js:123
+msgid "Third item"
+msgstr "Terceiro item"
+
+#: assets/js/builder.js:140 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Grupo repetível"
 
-#: assets/js/builder.js:157
+#: assets/js/builder.js:173
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: número de linhas"
 
-#: assets/js/builder.js:160
+#: assets/js/builder.js:176
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: total de %2$s"
 
-#: assets/js/builder.js:166
+#: assets/js/builder.js:182
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: número de ficheiros"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "and"
 msgstr "e"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "or"
 msgstr "ou"
 
-#: assets/js/builder.js:281
+#: assets/js/builder.js:297
 msgid "Empty text block"
 msgstr "Bloco de texto vazio"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:313
 msgid "No formula yet"
 msgstr "Ainda sem fórmula"
 
-#: assets/js/builder.js:305
+#: assets/js/builder.js:321
 msgid "Next page"
 msgstr "Página seguinte"
 
-#: assets/js/builder.js:322
+#: assets/js/builder.js:362 includes/Fields.php:252
+msgid "Street address"
+msgstr "Morada (rua e número)"
+
+#: assets/js/builder.js:362 includes/Fields.php:253
+msgid "Apartment, suite, etc."
+msgstr "Andar, fração, etc."
+
+#: assets/js/builder.js:362 includes/Fields.php:254
+msgid "City"
+msgstr "Cidade"
+
+#: assets/js/builder.js:362 includes/Fields.php:255
+msgid "State / Province / Region"
+msgstr "Distrito / Província / Região"
+
+#: assets/js/builder.js:362 includes/Fields.php:256
+msgid "ZIP / Postal code"
+msgstr "Código postal"
+
+#: assets/js/builder.js:362 includes/Fields.php:257
+msgid "Country"
+msgstr "País"
+
+#: assets/js/builder.js:372
 msgid "No fields yet"
 msgstr "Ainda sem campos"
 
-#: assets/js/builder.js:341
+#: assets/js/builder.js:391
 msgid "No label"
 msgstr "Sem etiqueta"
 
-#: assets/js/builder.js:348 assets/js/builder.js:819
+#: assets/js/builder.js:398 assets/js/builder.js:912
 msgid "Conditional logic"
 msgstr "Lógica condicional"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:422
 msgid "Click or drag fields from the list on the left."
 msgstr "Clique nos campos da lista à esquerda ou arraste-os."
 
-#: assets/js/builder.js:419
+#: assets/js/builder.js:469
 #, php-format
 msgid "Field: %s"
 msgstr "Campo: %s"
 
-#: assets/js/builder.js:427 assets/js/builder.js:1003
+#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
 msgid "Move up"
 msgstr "Mover para cima"
 
-#: assets/js/builder.js:430
+#: assets/js/builder.js:480 assets/js/builder.js:585
 msgid "Move down"
 msgstr "Mover para baixo"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: assets/js/builder.js:436 assets/js/builder.js:1008 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Eliminar"
 
-#: assets/js/builder.js:472 assets/js/builder.js:480
+#: assets/js/builder.js:522 assets/js/builder.js:530
 msgid "Choice"
 msgstr "Opção"
 
-#: assets/js/builder.js:473 assets/js/builder.js:483
+#: assets/js/builder.js:523 assets/js/builder.js:533
 msgid "Value in calculations"
 msgstr "Valor nos cálculos"
 
-#: assets/js/builder.js:474 assets/js/builder.js:486
+#: assets/js/builder.js:524 assets/js/builder.js:536
 msgid "Default"
 msgstr "Predefinida"
 
-#: assets/js/builder.js:494
+#: assets/js/builder.js:544
 msgid "Remove choice"
 msgstr "Remover opção"
 
-#: assets/js/builder.js:502
+#: assets/js/builder.js:552
 #, php-format
 msgid "Choice %d"
 msgstr "Opção %d"
 
-#: assets/js/builder.js:503
+#: assets/js/builder.js:553
 msgid "Add choice"
 msgstr "Adicionar opção"
 
-#: assets/js/builder.js:504
+#: assets/js/builder.js:554
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "O valor é o que esta opção conta num cálculo, por exemplo o seu preço. Nas caixas de verificação, somam-se os valores de todas as opções assinaladas."
 
-#: assets/js/builder.js:585 assets/js/builder.js:899
+#: assets/js/builder.js:678 assets/js/builder.js:994
 #, php-format
 msgid "Missing field: %s"
 msgstr "Campo em falta: %s"
 
-#: assets/js/builder.js:593
+#: assets/js/builder.js:686
 msgid "Click fields and operators below to build the calculation."
 msgstr "Clique nos campos e operadores abaixo para construir o cálculo."
 
-#: assets/js/builder.js:605
+#: assets/js/builder.js:698
 msgid "Build by clicking"
 msgstr "Construir com cliques"
 
-#: assets/js/builder.js:608
+#: assets/js/builder.js:701
 msgid "Write the formula"
 msgstr "Escrever a fórmula"
 
-#: assets/js/builder.js:617
+#: assets/js/builder.js:710
 msgid "Undo"
 msgstr "Anular"
 
-#: assets/js/builder.js:620 includes/Renderer.php:414
+#: assets/js/builder.js:713 includes/Renderer.php:480
 msgid "Clear"
 msgstr "Limpar"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "Campos"
 
-#: assets/js/builder.js:631
+#: assets/js/builder.js:724
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Adicione primeiro campos de número, de opção ou de data; aparecem aqui."
 
-#: assets/js/builder.js:632
+#: assets/js/builder.js:725
 msgid "Operators"
 msgstr "Operadores"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Power"
 msgstr "Potência"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Remainder"
 msgstr "Resto"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Comma (between values of a function)"
 msgstr "Vírgula (entre os valores de uma função)"
 
-#: assets/js/builder.js:642 assets/js/builder.js:653 includes/Fields.php:32
+#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
 msgid "Number"
 msgstr "Número"
 
-#: assets/js/builder.js:656
+#: assets/js/builder.js:749
 msgid "Add number"
 msgstr "Adicionar número"
 
-#: assets/js/builder.js:658
+#: assets/js/builder.js:751
 msgid "Conditions"
 msgstr "Condições"
 
-#: assets/js/builder.js:668
+#: assets/js/builder.js:761
 msgid "Functions"
 msgstr "Funções"
 
-#: assets/js/builder.js:681 assets/js/builder.js:1365 includes/Templates.php:242
+#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
 msgid "Price table"
 msgstr "Tabela de preços"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:779
 msgid "Table"
 msgstr "Tabela"
 
-#: assets/js/builder.js:697
+#: assets/js/builder.js:790
 msgid "Row from the answer of"
 msgstr "Linha segundo a resposta de"
 
-#: assets/js/builder.js:708
+#: assets/js/builder.js:801
 msgid "Column from the answer of"
 msgstr "Coluna segundo a resposta de"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:803
 msgid "Only one column"
 msgstr "Apenas uma coluna"
 
-#: assets/js/builder.js:720
+#: assets/js/builder.js:813
 msgid "Insert price"
 msgstr "Inserir preço"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:817
 msgid "Formula"
 msgstr "Fórmula"
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:818
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Os campos escrevem-se como {field_id}. Exemplo: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "A fórmula ainda não está completa. Verifique parênteses, vírgulas e operadores."
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is valid."
 msgstr "A fórmula é válida."
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:833
 msgid "Try it"
 msgstr "Experimentar"
 
-#: assets/js/builder.js:789
+#: assets/js/builder.js:882
 msgid "Result:"
 msgstr "Resultado:"
 
-#: assets/js/builder.js:797
+#: assets/js/builder.js:890
 msgid "is"
 msgstr "é"
 
-#: assets/js/builder.js:798
+#: assets/js/builder.js:891
 msgid "is not"
 msgstr "não é"
 
-#: assets/js/builder.js:799
+#: assets/js/builder.js:892
 msgid "is empty"
 msgstr "está vazio"
 
-#: assets/js/builder.js:800
+#: assets/js/builder.js:893
 msgid "is not empty"
 msgstr "não está vazio"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:894
 msgid "is greater than"
 msgstr "é maior que"
 
-#: assets/js/builder.js:802
+#: assets/js/builder.js:895
 msgid "is less than"
 msgstr "é menor que"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:896
 msgid "contains"
 msgstr "contém"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:913
 msgid "Show or hide this field depending on other answers."
 msgstr "Mostre ou oculte este campo consoante outras respostas."
 
-#: assets/js/builder.js:839
+#: assets/js/builder.js:932
 msgid "Action"
 msgstr "Ação"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Show this field"
 msgstr "Mostrar este campo"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Hide this field"
 msgstr "Ocultar este campo"
 
-#: assets/js/builder.js:849
+#: assets/js/builder.js:942
 msgid "Match"
 msgstr "Correspondência"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if all rules match"
 msgstr "se todas as regras corresponderem"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if any rule matches"
 msgstr "se alguma regra corresponder"
 
-#: assets/js/builder.js:867 assets/js/builder.js:882 assets/js/builder.js:884 assets/js/builder.js:1313 assets/js/builder.js:1330
+#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
 msgid "Value"
 msgstr "Valor"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:991
 msgid "Field"
 msgstr "Campo"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:1003
 msgid "Comparison"
 msgstr "Comparação"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:1015
 msgid "Remove rule"
 msgstr "Remover regra"
 
-#: assets/js/builder.js:931
+#: assets/js/builder.js:1026
 msgid "Add rule"
 msgstr "Adicionar regra"
 
-#: assets/js/builder.js:969 assets/js/builder.js:1035
+#: assets/js/builder.js:1064 assets/js/builder.js:1130
 msgid "Label"
 msgstr "Etiqueta"
 
-#: assets/js/builder.js:979
+#: assets/js/builder.js:1074
 msgid "Type"
 msgstr "Tipo"
 
-#: assets/js/builder.js:996 assets/js/builder.js:1046
+#: assets/js/builder.js:1091 assets/js/builder.js:1141
 msgid "Required"
 msgstr "Obrigatório"
 
-#: assets/js/builder.js:999 assets/js/builder.js:1177
+#: assets/js/builder.js:1094 assets/js/builder.js:1306
 msgid "Half width"
 msgstr "Meia largura"
 
-#: assets/js/builder.js:1018
+#: assets/js/builder.js:1113
 msgid "Add field"
 msgstr "Adicionar campo"
 
-#: assets/js/builder.js:1027
+#: assets/js/builder.js:1122
 msgid "Select a field to change its settings."
 msgstr "Selecione um campo para alterar as suas definições."
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Heading"
 msgstr "Título"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Title of the next page"
 msgstr "Título da página seguinte"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Opcional. Tudo abaixo desta quebra, até à seguinte, é uma página do formulário."
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Text before a choice is made"
 msgstr "Texto antes da escolha"
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Placeholder"
 msgstr "Texto de exemplo"
 
-#: assets/js/builder.js:1056
+#: assets/js/builder.js:1151
 msgid "Default value"
 msgstr "Valor predefinido"
 
-#: assets/js/builder.js:1067
+#: assets/js/builder.js:1162
 msgid "Step"
 msgstr "Incremento"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Text next to the checkbox"
 msgstr "Texto ao lado da caixa"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "São permitidas ligações, por exemplo para a sua política de privacidade."
 
-#: assets/js/builder.js:1082 assets/js/builder.js:1650
+#: assets/js/builder.js:1177 assets/js/builder.js:1779
 msgid "Text"
 msgstr "Texto"
 
-#: assets/js/builder.js:1082
+#: assets/js/builder.js:1177
 msgid "Basic HTML is allowed."
 msgstr "É permitido HTML básico."
 
-#: assets/js/builder.js:1089
+#: assets/js/builder.js:1184
 msgid "Number of stars"
 msgstr "Número de estrelas"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1199
+msgid "Text under 0"
+msgstr "Texto por baixo do 0"
+
+#: assets/js/builder.js:1202
+msgid "Text under 10"
+msgstr "Texto por baixo do 10"
+
+#: assets/js/builder.js:1208
+msgid "Statements (rows)"
+msgstr "Afirmações (linhas)"
+
+#: assets/js/builder.js:1208
+msgid "Statement"
+msgstr "Afirmação"
+
+#: assets/js/builder.js:1208
+msgid "Remove statement"
+msgstr "Remover afirmação"
+
+#: assets/js/builder.js:1208
+msgid "Add statement"
+msgstr "Adicionar afirmação"
+
+#: assets/js/builder.js:1208
+#, php-format
+msgid "Statement %d"
+msgstr "Afirmação %d"
+
+#: assets/js/builder.js:1211
+msgid "Answers (columns)"
+msgstr "Respostas (colunas)"
+
+#: assets/js/builder.js:1211
+msgid "Answer"
+msgstr "Resposta"
+
+#: assets/js/builder.js:1211
+msgid "Remove answer"
+msgstr "Remover resposta"
+
+#: assets/js/builder.js:1211
+msgid "Add answer"
+msgstr "Adicionar resposta"
+
+#: assets/js/builder.js:1211
+#, php-format
+msgid "Answer %d"
+msgstr "Resposta %d"
+
+#: assets/js/builder.js:1216
+msgid "Items to rank"
+msgstr "Itens a ordenar"
+
+#: assets/js/builder.js:1216
+msgid "Item"
+msgstr "Item"
+
+#: assets/js/builder.js:1216
+msgid "Remove item"
+msgstr "Remover item"
+
+#: assets/js/builder.js:1216
+msgid "Add item"
+msgstr "Adicionar item"
+
+#: assets/js/builder.js:1216
+#, php-format
+msgid "Item %d"
+msgstr "Item %d"
+
+#: assets/js/builder.js:1221
+msgid "Ask for an apartment or suite line"
+msgstr "Pedir uma linha de andar ou fração"
+
+#: assets/js/builder.js:1221
+msgid "Ask for a state, province or region"
+msgstr "Pedir distrito, província ou região"
+
+#: assets/js/builder.js:1221
+msgid "Ask for the country"
+msgstr "Pedir o país"
+
+#: assets/js/builder.js:1230
 msgid "Allowed file types"
 msgstr "Tipos de ficheiro permitidos"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1230
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Extensões de ficheiro separadas por vírgulas. Só podem ser usados tipos que o próprio WordPress permite."
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 msgid "Largest file (MB)"
 msgstr "Maior ficheiro (MB)"
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "O seu servidor permite até %s MB."
 
-#: assets/js/builder.js:1110
+#: assets/js/builder.js:1239
 msgid "Number of files"
 msgstr "Número de ficheiros"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "Attach to the notification email"
 msgstr "Anexar ao email de notificação"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "O email tem sempre uma ligação para o ficheiro. Anexos grandes podem ser recusados pelos servidores de email."
 
-#: assets/js/builder.js:1121
+#: assets/js/builder.js:1250
 msgid "Fields of each row"
 msgstr "Campos de cada linha"
 
-#: assets/js/builder.js:1125
+#: assets/js/builder.js:1254
 msgid "Fewest rows"
 msgstr "Mínimo de linhas"
 
-#: assets/js/builder.js:1128
+#: assets/js/builder.js:1257
 msgid "Most rows"
 msgstr "Máximo de linhas"
 
-#: assets/js/builder.js:1132
+#: assets/js/builder.js:1261
 msgid "Text of the add button"
 msgstr "Texto do botão de adicionar"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:425
+#: assets/js/builder.js:1261 includes/Renderer.php:491
 msgid "Add another"
 msgstr "Adicionar outro"
 
-#: assets/js/builder.js:1140
+#: assets/js/builder.js:1269
 msgid "Next button"
 msgstr "Botão Seguinte"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:233
 msgid "Next"
 msgstr "Seguinte"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1272
 msgid "Back button"
 msgstr "Botão Voltar"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:234
 msgid "Previous"
 msgstr "Anterior"
 
-#: assets/js/builder.js:1149 assets/js/builder.js:1785 includes/Fields.php:43
+#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Cálculo"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "Before the result"
 msgstr "Antes do resultado"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "For example $"
 msgstr "Por exemplo $"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "After the result"
 msgstr "Depois do resultado"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "For example € or kg"
 msgstr "Por exemplo € ou kg"
 
-#: assets/js/builder.js:1159
+#: assets/js/builder.js:1288
 msgid "Decimals"
 msgstr "Casas decimais"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Show the result in the form"
 msgstr "Mostrar o resultado no formulário"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Desative para um passo intermédio usado apenas por outros cálculos. O resultado continua no email."
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1297
 msgid "Help text"
 msgstr "Texto de ajuda"
 
-#: assets/js/builder.js:1175
+#: assets/js/builder.js:1304
 msgid "Width"
 msgstr "Largura"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1306
 msgid "Full width"
 msgstr "Largura total"
 
-#: assets/js/builder.js:1192
+#: assets/js/builder.js:1321
 msgid "Field ID"
 msgstr "ID do campo"
 
-#: assets/js/builder.js:1193
+#: assets/js/builder.js:1322
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Usado nas fórmulas como {%1$s} e nos emails como {field:%1$s}. Alterá-lo atualiza as fórmulas deste formulário."
 
-#: assets/js/builder.js:1242
+#: assets/js/builder.js:1371
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Uma tabela de preços dá um valor para cada resposta, ou para cada combinação de duas respostas (por exemplo zona e tamanho da encomenda). Use-a num cálculo com «Tabela de preços». Os nomes das linhas e colunas têm de ser escritos exatamente como as opções dos campos."
 
-#: assets/js/builder.js:1250 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Nome"
 
-#: assets/js/builder.js:1253
+#: assets/js/builder.js:1382
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1259
+#: assets/js/builder.js:1388
 msgid "Rows from the choices of"
 msgstr "Linhas a partir das opções de"
 
-#: assets/js/builder.js:1277
+#: assets/js/builder.js:1406
 msgid "Columns from the choices of"
 msgstr "Colunas a partir das opções de"
 
-#: assets/js/builder.js:1309
+#: assets/js/builder.js:1438
 msgid "Column name"
 msgstr "Nome da coluna"
 
-#: assets/js/builder.js:1324
+#: assets/js/builder.js:1453
 msgid "Row name"
 msgstr "Nome da linha"
 
-#: assets/js/builder.js:1345
+#: assets/js/builder.js:1474
 #, php-format
 msgid "Row %d"
 msgstr "Linha %d"
 
-#: assets/js/builder.js:1346
+#: assets/js/builder.js:1475
 msgid "Add row"
 msgstr "Adicionar linha"
 
-#: assets/js/builder.js:1348
+#: assets/js/builder.js:1477
 #, php-format
 msgid "Column %d"
 msgstr "Coluna %d"
 
-#: assets/js/builder.js:1349
+#: assets/js/builder.js:1478
 msgid "Add column"
 msgstr "Adicionar coluna"
 
-#: assets/js/builder.js:1352
+#: assets/js/builder.js:1481
 msgid "Remove last row"
 msgstr "Remover a última linha"
 
-#: assets/js/builder.js:1355
+#: assets/js/builder.js:1484
 msgid "Remove last column"
 msgstr "Remover a última coluna"
 
-#: assets/js/builder.js:1360
+#: assets/js/builder.js:1489
 msgid "Delete table"
 msgstr "Eliminar tabela"
 
-#: assets/js/builder.js:1365
+#: assets/js/builder.js:1494
 msgid "Row 1"
 msgstr "Linha 1"
 
-#: assets/js/builder.js:1366
+#: assets/js/builder.js:1495
 msgid "Add price table"
 msgstr "Adicionar tabela de preços"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Hide smart tags"
 msgstr "Ocultar etiquetas inteligentes"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Show smart tags"
 msgstr "Mostrar etiquetas inteligentes"
 
-#: assets/js/builder.js:1493
+#: assets/js/builder.js:1622
 msgid "Smart tags"
 msgstr "Etiquetas inteligentes"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1635
 msgid "Other"
 msgstr "Outros"
 
-#: assets/js/builder.js:1553
+#: assets/js/builder.js:1682
 msgid "Search pages or paste an address"
 msgstr "Pesquise páginas ou cole um endereço"
 
-#: assets/js/builder.js:1623
+#: assets/js/builder.js:1752
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/builder.js:1637 assets/js/builder.js:1663
+#: assets/js/builder.js:1766 assets/js/builder.js:1792
 msgid "Use the theme style"
 msgstr "Usar o estilo do tema"
 
-#: assets/js/builder.js:1645
+#: assets/js/builder.js:1774
 msgid "Button style"
 msgstr "Estilo do botão"
 
-#: assets/js/builder.js:1646
+#: assets/js/builder.js:1775
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Por predefinição, os botões têm o aspeto dos do seu tema. Escolha cores apenas se os quiser diferentes."
 
-#: assets/js/builder.js:1648
+#: assets/js/builder.js:1777
 msgid "Background"
 msgstr "Fundo"
 
-#: assets/js/builder.js:1649
+#: assets/js/builder.js:1778
 msgid "Background on hover"
 msgstr "Fundo ao passar o rato"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1780
 msgid "Text on hover"
 msgstr "Texto ao passar o rato"
 
-#: assets/js/builder.js:1654
+#: assets/js/builder.js:1783
 msgid "Preview"
 msgstr "Pré-visualização"
 
-#: assets/js/builder.js:1684 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Geral"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 msgid "Form description"
 msgstr "Descrição do formulário"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Opcional. Mostrada acima do formulário quando “Mostrar a descrição do formulário” está ativo no bloco, ou com %s. É permitido HTML."
 
-#: assets/js/builder.js:1688
+#: assets/js/builder.js:1817
 msgid "Button text"
 msgstr "Texto do botão"
 
-#: assets/js/builder.js:1691
+#: assets/js/builder.js:1820
 msgid "Message after sending"
 msgstr "Mensagem após o envio"
 
-#: assets/js/builder.js:1691 assets/js/builder.js:1731 assets/js/builder.js:1759
+#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "É permitido HTML, por exemplo <strong>, <a href=\"...\"> ou <img src=\"...\">."
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Or go to this page after sending"
 msgstr "Ou ir para esta página após o envio"
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Leave empty to show the message instead."
 msgstr "Deixe em branco para mostrar a mensagem."
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "Show the progress bar"
 msgstr "Mostrar a barra de progresso"
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Para formulários com quebras de página: “Passo 1 de 3” acima do formulário."
 
-#: assets/js/builder.js:1703 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Proteger este formulário com o CAPTCHA configurado nas Definições."
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Ainda não há nenhum CAPTCHA configurado. Pode adicionar um em SmokyForms > Definições. O campo armadilha e o controlo de tempo protegem sempre todos os formulários."
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1846
 msgid "Notification to you"
 msgstr "Notificação para si"
 
-#: assets/js/builder.js:1718
+#: assets/js/builder.js:1847
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "A versão gratuita do SmokyForms envia-lhe cada resposta por email e não a guarda. O SmokyForms Pro (brevemente) guarda todas as respostas no seu painel, com pesquisa e exportação CSV. Se o email falhar, a entrada fica guardada em SmokyForms > Não entregues."
 
-#: assets/js/builder.js:1719
+#: assets/js/builder.js:1848
 msgid "Send me an email for every entry"
 msgstr "Enviar-me um email por cada entrada"
 
-#: assets/js/builder.js:1725 includes/Mail.php:426
+#: assets/js/builder.js:1854 includes/Mail.php:426
 msgid "Send to"
 msgstr "Enviar para"
 
-#: assets/js/builder.js:1725
+#: assets/js/builder.js:1854
 msgid "Separate several addresses with commas."
 msgstr "Separe vários endereços com vírgulas."
 
-#: assets/js/builder.js:1728 assets/js/builder.js:1756
+#: assets/js/builder.js:1857 assets/js/builder.js:1885
 msgid "Subject"
 msgstr "Assunto"
 
-#: assets/js/builder.js:1731 assets/js/builder.js:1759 includes/Templates.php:92
+#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
 msgid "Message"
 msgstr "Mensagem"
 
-#: assets/js/builder.js:1738
+#: assets/js/builder.js:1867
 msgid "Confirmation to the visitor"
 msgstr "Confirmação ao visitante"
 
-#: assets/js/builder.js:1739
+#: assets/js/builder.js:1868
 msgid "Send the visitor a confirmation email"
 msgstr "Enviar ao visitante um email de confirmação"
 
-#: assets/js/builder.js:1746
+#: assets/js/builder.js:1875
 msgid "Address from the field"
 msgstr "Endereço do campo"
 
-#: assets/js/builder.js:1755
+#: assets/js/builder.js:1884
 msgid "Add an Email field to the form first."
 msgstr "Adicione primeiro um campo de email ao formulário."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Adicionar novo formulário"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1903
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Comece com um formulário pronto ou com um vazio. Todos os modelos, calculadoras incluídas, são gratuitos."
 
-#: assets/js/builder.js:1865
+#: assets/js/builder.js:1994
 msgid "The form could not be saved."
 msgstr "Não foi possível guardar o formulário."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Todos os formulários"
 
-#: assets/js/builder.js:1877 assets/js/builder.js:1877 includes/Notifications.php:41
+#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Nome do formulário"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "Código curto"
 
-#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
 msgid "View"
 msgstr "Ver"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Saving…"
 msgstr "A guardar…"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Save form"
 msgstr "Guardar formulário"
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2020
 msgid "Price tables"
 msgstr "Tabelas de preços"
 
-#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "Definições"
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2142
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Adicione-o a uma página com o bloco SmokyForms ou com o código curto."
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2143
 msgid "You have unsaved changes."
 msgstr "Tem alterações por guardar."
 
@@ -1114,11 +1273,11 @@ msgstr "Texto de uma linha"
 msgid "Paragraph text"
 msgstr "Parágrafo"
 
-#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:351
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
 msgid "Email"
 msgstr "Email"
 
-#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:352
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
 msgid "Phone"
 msgstr "Telefone"
 
@@ -1143,35 +1302,51 @@ msgid "Rating"
 msgstr "Avaliação"
 
 #: includes/Fields.php:37
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:38
+msgid "Likert scale"
+msgstr "Escala de Likert"
+
+#: includes/Fields.php:39
+msgid "Ranking"
+msgstr "Classificação"
+
+#: includes/Fields.php:40
 msgid "Date"
 msgstr "Data"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:41
+msgid "Address"
+msgstr "Morada"
+
+#: includes/Fields.php:42
 msgid "Hidden field"
 msgstr "Campo oculto"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:43
 msgid "Consent checkbox"
 msgstr "Caixa de consentimento"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:44
 msgid "File upload"
 msgstr "Envio de ficheiro"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:45
 msgid "Signature"
 msgstr "Assinatura"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:50
 msgid "Page break"
 msgstr "Quebra de página"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Este campo é obrigatório."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:265
+#: includes/Fields.php:330
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1179,58 +1354,66 @@ msgstr[0] "Preencha pelo menos %s linha."
 msgstr[1] "Preencha pelo menos %s linhas."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:268
+#: includes/Fields.php:333
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Preencha no máximo %s linha."
 msgstr[1] "Preencha no máximo %s linhas."
 
-#: includes/Fields.php:299
+#: includes/Fields.php:373 includes/Renderer.php:727
+msgid "Please answer every row."
+msgstr "Responda a todas as linhas."
+
+#: includes/Fields.php:405 includes/Renderer.php:728
+msgid "Please fill in the whole address."
+msgstr "Preencha a morada completa."
+
+#: includes/Fields.php:418
 msgid "The signature could not be read. Please sign again."
 msgstr "Não foi possível ler a assinatura. Assine novamente."
 
-#: includes/Fields.php:316 includes/Renderer.php:648
+#: includes/Fields.php:435 includes/Renderer.php:714
 msgid "Please enter a valid email address."
 msgstr "Introduza um endereço de email válido."
 
-#: includes/Fields.php:324 includes/Renderer.php:649
+#: includes/Fields.php:443 includes/Renderer.php:715
 msgid "Please enter a valid website address."
 msgstr "Introduza um endereço de site válido."
 
-#: includes/Fields.php:330
+#: includes/Fields.php:449
 msgid "Please enter a valid phone number."
 msgstr "Introduza um número de telefone válido."
 
-#: includes/Fields.php:336 includes/Renderer.php:650
+#: includes/Fields.php:455 includes/Renderer.php:716
 msgid "Please enter a number."
 msgstr "Introduza um número."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:341
+#: includes/Fields.php:460
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Introduza um número de pelo menos %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:345
+#: includes/Fields.php:464
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Introduza um número de no máximo %s."
 
-#: includes/Fields.php:352
+#: includes/Fields.php:471
 msgid "Please enter a valid date."
 msgstr "Introduza uma data válida."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
 msgid "Please choose one of the options."
 msgstr "Escolha uma das opções."
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "Yes"
 msgstr "Sim"
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "No"
 msgstr "Não"
 
@@ -1488,7 +1671,7 @@ msgstr "Endereço de registo"
 msgid "Lost password address"
 msgstr "Endereço de palavra-passe perdida"
 
-#: includes/Notifications.php:151
+#: includes/Notifications.php:153
 msgid "The site could not send the email."
 msgstr "O site não conseguiu enviar o email."
 
@@ -1500,7 +1683,7 @@ msgstr "SmokyForms: este formulário não existe."
 msgid "Leave this field empty"
 msgstr "Deixe este campo em branco"
 
-#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
+#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Verifique o formulário e tente novamente."
 
@@ -1512,58 +1695,76 @@ msgid_plural "%s stars"
 msgstr[0] "%s estrela"
 msgstr[1] "%s estrelas"
 
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:428
+#, php-format
+msgid "Move up: %s"
+msgstr "Subir: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:430
+#, php-format
+msgid "Move down: %s"
+msgstr "Descer: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:437
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s está agora na posição %2$s de %3$s."
+
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:398
+#: includes/Renderer.php:464
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Tipos de ficheiro permitidos: %1$s. Até %2$s MB por ficheiro."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:400 includes/Uploads.php:198
+#: includes/Renderer.php:466 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Pode enviar no máximo %s ficheiro."
 msgstr[1] "Pode enviar no máximo %s ficheiros."
 
-#: includes/Renderer.php:416
+#: includes/Renderer.php:482
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Para assinar é necessário JavaScript. Ative-o no seu navegador."
 
-#: includes/Renderer.php:438
+#: includes/Renderer.php:504
 msgid "Choose…"
 msgstr "Escolha…"
 
-#: includes/Renderer.php:524 includes/Renderer.php:524
+#: includes/Renderer.php:590 includes/Renderer.php:590
 msgid "Remove this row"
 msgstr "Remover esta linha"
 
-#: includes/Renderer.php:612
+#: includes/Renderer.php:678
 msgid "Security question"
 msgstr "Pergunta de segurança"
 
-#: includes/Renderer.php:651
+#: includes/Renderer.php:717
 msgid "Sending…"
 msgstr "A enviar…"
 
-#: includes/Renderer.php:653
+#: includes/Renderer.php:719
 msgid "The form could not be sent. Please try again."
 msgstr "Não foi possível enviar o formulário. Tente novamente."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:655
+#: includes/Renderer.php:721
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Passo %1$s de %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:657 includes/Uploads.php:211
+#: includes/Renderer.php:723 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s é maior do que %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:659 includes/Uploads.php:216
+#: includes/Renderer.php:725 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: este tipo de ficheiro não é permitido."
@@ -1681,7 +1882,7 @@ msgstr "Subtotal"
 msgid "Discount (10% over 100)"
 msgstr "Desconto (10% acima de 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:384
+#: includes/Templates.php:204 includes/Templates.php:424
 msgid "Total"
 msgstr "Total"
 
@@ -1721,7 +1922,7 @@ msgstr "Suite – 140 por noite"
 msgid "Nights"
 msgstr "Noites"
 
-#: includes/Templates.php:234
+#: includes/Templates.php:234 includes/Templates.php:376
 msgid "Price"
 msgstr "Preço"
 
@@ -1842,67 +2043,135 @@ msgstr "O que devemos melhorar?"
 msgid "Would you recommend us to a friend?"
 msgstr "Recomendar-nos-ia a um amigo?"
 
-#: includes/Templates.php:340
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
 msgid "Thank you for your feedback!"
 msgstr "Obrigado pela sua opinião!"
 
 #: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Inquérito Net Promoter Score"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Pontuação de recomendação de 0 a 10 com uma pergunta de seguimento que depende da pontuação."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Qual a probabilidade de nos recomendar a um amigo ou colega?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "De que gosta mais em nós?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "O que poderíamos fazer melhor?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "E-mail (opcional)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Inquérito de satisfação"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Uma escala de Likert, uma classificação e uma pergunta aberta."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Em que medida concorda com estas afirmações?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "O serviço correspondeu às minhas expectativas."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "A equipa foi prestável."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "O preço foi justo."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Ordene estes itens pela importância que têm para si."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Qualidade"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Rapidez"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Apoio"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Quer dizer-nos mais alguma coisa?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
 msgid "Job application"
 msgstr "Candidatura a emprego"
 
-#: includes/Templates.php:346
+#: includes/Templates.php:386
 msgid "Two pages with a CV upload."
 msgstr "Duas páginas com envio do CV."
 
-#: includes/Templates.php:353
+#: includes/Templates.php:393
 msgid "Your application"
 msgstr "A sua candidatura"
 
-#: includes/Templates.php:354
+#: includes/Templates.php:394
 msgid "Position you are applying for"
 msgstr "Função a que se candidata"
 
-#: includes/Templates.php:355
+#: includes/Templates.php:395
 msgid "Your CV"
 msgstr "O seu CV"
 
-#: includes/Templates.php:356
+#: includes/Templates.php:396
 msgid "Cover letter"
 msgstr "Carta de apresentação"
 
-#: includes/Templates.php:358
+#: includes/Templates.php:398
 msgid "Thank you! We received your application."
 msgstr "Obrigado! Recebemos a sua candidatura."
 
-#: includes/Templates.php:362 includes/Templates.php:365
+#: includes/Templates.php:402 includes/Templates.php:405
 msgid "Event registration"
 msgstr "Inscrição em evento"
 
-#: includes/Templates.php:363
+#: includes/Templates.php:403
 msgid "Register several people at once; the total follows the tickets."
 msgstr "Inscreva várias pessoas de uma vez; o total acompanha os bilhetes."
 
-#: includes/Templates.php:372
+#: includes/Templates.php:412
 msgid "Attendees"
 msgstr "Participantes"
 
-#: includes/Templates.php:377
+#: includes/Templates.php:417
 msgid "Add a person"
 msgstr "Adicionar uma pessoa"
 
-#: includes/Templates.php:379
+#: includes/Templates.php:419
 msgid "Full name"
 msgstr "Nome completo"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Ticket"
 msgstr "Bilhete"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Adult – 25"
 msgstr "Adulto – 25"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Criança – 10"
 

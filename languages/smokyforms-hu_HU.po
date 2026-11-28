@@ -42,7 +42,7 @@ msgstr "Válassza ki az itt megjelenő űrlapot."
 msgid "Basic fields"
 msgstr "Alapmezők"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1061
+#: assets/js/builder.js:24 assets/js/builder.js:1156
 msgid "Choices"
 msgstr "Választások"
 
@@ -70,7 +70,7 @@ msgstr "Kerekítés"
 msgid "round(value, decimals)"
 msgstr "round(érték, tizedesjegyek)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1067
+#: assets/js/builder.js:32 assets/js/builder.js:1162
 msgid "Smallest"
 msgstr "Legkisebb"
 
@@ -78,7 +78,7 @@ msgstr "Legkisebb"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1067
+#: assets/js/builder.js:33 assets/js/builder.js:1162
 msgid "Largest"
 msgstr "Legnagyobb"
 
@@ -130,763 +130,922 @@ msgstr "Hozzájárulás"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Hozzájárulok, hogy ez a weboldal tárolja és kezelje az adataimat."
 
-#: assets/js/builder.js:105 includes/Fields.php:45
+#: assets/js/builder.js:105 includes/Fields.php:49
 msgid "Text block"
 msgstr "Szövegblokk"
 
-#: assets/js/builder.js:109 includes/Fields.php:44
+#: assets/js/builder.js:109 includes/Fields.php:48
 msgid "Section heading"
 msgstr "Szakaszcím"
 
-#: assets/js/builder.js:124 includes/Fields.php:42
+#: assets/js/builder.js:115 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Egyáltalán nem valószínű"
+
+#: assets/js/builder.js:116 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Rendkívül valószínű"
+
+#: assets/js/builder.js:119
+msgid "Statement one"
+msgstr "Első állítás"
+
+#: assets/js/builder.js:119
+msgid "Statement two"
+msgstr "Második állítás"
+
+#: assets/js/builder.js:119
+msgid "Statement three"
+msgstr "Harmadik állítás"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Egyáltalán nem értek egyet"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Nem értek egyet"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Semleges"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Agree"
+msgstr "Egyetértek"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Teljesen egyetértek"
+
+#: assets/js/builder.js:123
+msgid "First item"
+msgstr "Első elem"
+
+#: assets/js/builder.js:123
+msgid "Second item"
+msgstr "Második elem"
+
+#: assets/js/builder.js:123
+msgid "Third item"
+msgstr "Harmadik elem"
+
+#: assets/js/builder.js:140 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Ismétlődő csoport"
 
-#: assets/js/builder.js:157
+#: assets/js/builder.js:173
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: sorok száma"
 
-#: assets/js/builder.js:160
+#: assets/js/builder.js:176
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: %2$s összesen"
 
-#: assets/js/builder.js:166
+#: assets/js/builder.js:182
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: fájlok száma"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "and"
 msgstr "és"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "or"
 msgstr "vagy"
 
-#: assets/js/builder.js:281
+#: assets/js/builder.js:297
 msgid "Empty text block"
 msgstr "Üres szövegblokk"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:313
 msgid "No formula yet"
 msgstr "Még nincs képlet"
 
-#: assets/js/builder.js:305
+#: assets/js/builder.js:321
 msgid "Next page"
 msgstr "Következő oldal"
 
-#: assets/js/builder.js:322
+#: assets/js/builder.js:362 includes/Fields.php:252
+msgid "Street address"
+msgstr "Utca, házszám"
+
+#: assets/js/builder.js:362 includes/Fields.php:253
+msgid "Apartment, suite, etc."
+msgstr "Lakás, emelet stb."
+
+#: assets/js/builder.js:362 includes/Fields.php:254
+msgid "City"
+msgstr "Város"
+
+#: assets/js/builder.js:362 includes/Fields.php:255
+msgid "State / Province / Region"
+msgstr "Megye / Állam / Régió"
+
+#: assets/js/builder.js:362 includes/Fields.php:256
+msgid "ZIP / Postal code"
+msgstr "Irányítószám"
+
+#: assets/js/builder.js:362 includes/Fields.php:257
+msgid "Country"
+msgstr "Ország"
+
+#: assets/js/builder.js:372
 msgid "No fields yet"
 msgstr "Még nincsenek mezők"
 
-#: assets/js/builder.js:341
+#: assets/js/builder.js:391
 msgid "No label"
 msgstr "Nincs címke"
 
-#: assets/js/builder.js:348 assets/js/builder.js:819
+#: assets/js/builder.js:398 assets/js/builder.js:912
 msgid "Conditional logic"
 msgstr "Feltételes logika"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:422
 msgid "Click or drag fields from the list on the left."
 msgstr "Kattintson a bal oldali lista mezőire, vagy húzza át őket."
 
-#: assets/js/builder.js:419
+#: assets/js/builder.js:469
 #, php-format
 msgid "Field: %s"
 msgstr "Mező: %s"
 
-#: assets/js/builder.js:427 assets/js/builder.js:1003
+#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
 msgid "Move up"
 msgstr "Fel"
 
-#: assets/js/builder.js:430
+#: assets/js/builder.js:480 assets/js/builder.js:585
 msgid "Move down"
 msgstr "Le"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "Másolat"
 
-#: assets/js/builder.js:436 assets/js/builder.js:1008 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Törlés"
 
-#: assets/js/builder.js:472 assets/js/builder.js:480
+#: assets/js/builder.js:522 assets/js/builder.js:530
 msgid "Choice"
 msgstr "Lehetőség"
 
-#: assets/js/builder.js:473 assets/js/builder.js:483
+#: assets/js/builder.js:523 assets/js/builder.js:533
 msgid "Value in calculations"
 msgstr "Érték a számításokban"
 
-#: assets/js/builder.js:474 assets/js/builder.js:486
+#: assets/js/builder.js:524 assets/js/builder.js:536
 msgid "Default"
 msgstr "Alapértelmezett"
 
-#: assets/js/builder.js:494
+#: assets/js/builder.js:544
 msgid "Remove choice"
 msgstr "Lehetőség eltávolítása"
 
-#: assets/js/builder.js:502
+#: assets/js/builder.js:552
 #, php-format
 msgid "Choice %d"
 msgstr "%d. lehetőség"
 
-#: assets/js/builder.js:503
+#: assets/js/builder.js:553
 msgid "Add choice"
 msgstr "Lehetőség hozzáadása"
 
-#: assets/js/builder.js:504
+#: assets/js/builder.js:554
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Az érték az, amennyit ez a lehetőség a számításban ér, például az ára. Jelölőnégyzeteknél az összes bejelölt lehetőség értéke összeadódik."
 
-#: assets/js/builder.js:585 assets/js/builder.js:899
+#: assets/js/builder.js:678 assets/js/builder.js:994
 #, php-format
 msgid "Missing field: %s"
 msgstr "Hiányzó mező: %s"
 
-#: assets/js/builder.js:593
+#: assets/js/builder.js:686
 msgid "Click fields and operators below to build the calculation."
 msgstr "Kattintson az alábbi mezőkre és műveleti jelekre a számítás összeállításához."
 
-#: assets/js/builder.js:605
+#: assets/js/builder.js:698
 msgid "Build by clicking"
 msgstr "Összeállítás kattintással"
 
-#: assets/js/builder.js:608
+#: assets/js/builder.js:701
 msgid "Write the formula"
 msgstr "Képlet írása"
 
-#: assets/js/builder.js:617
+#: assets/js/builder.js:710
 msgid "Undo"
 msgstr "Visszavonás"
 
-#: assets/js/builder.js:620 includes/Renderer.php:414
+#: assets/js/builder.js:713 includes/Renderer.php:480
 msgid "Clear"
 msgstr "Törlés"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "Mezők"
 
-#: assets/js/builder.js:631
+#: assets/js/builder.js:724
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Előbb adjon hozzá szám-, választó- vagy dátummezőket; itt jelennek meg."
 
-#: assets/js/builder.js:632
+#: assets/js/builder.js:725
 msgid "Operators"
 msgstr "Műveleti jelek"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Power"
 msgstr "Hatvány"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Remainder"
 msgstr "Maradék"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Comma (between values of a function)"
 msgstr "Vessző (egy függvény értékei között)"
 
-#: assets/js/builder.js:642 assets/js/builder.js:653 includes/Fields.php:32
+#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
 msgid "Number"
 msgstr "Szám"
 
-#: assets/js/builder.js:656
+#: assets/js/builder.js:749
 msgid "Add number"
 msgstr "Szám hozzáadása"
 
-#: assets/js/builder.js:658
+#: assets/js/builder.js:751
 msgid "Conditions"
 msgstr "Feltételek"
 
-#: assets/js/builder.js:668
+#: assets/js/builder.js:761
 msgid "Functions"
 msgstr "Függvények"
 
-#: assets/js/builder.js:681 assets/js/builder.js:1365 includes/Templates.php:242
+#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
 msgid "Price table"
 msgstr "Ártáblázat"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:779
 msgid "Table"
 msgstr "Táblázat"
 
-#: assets/js/builder.js:697
+#: assets/js/builder.js:790
 msgid "Row from the answer of"
 msgstr "Sor a következő mező válasza alapján"
 
-#: assets/js/builder.js:708
+#: assets/js/builder.js:801
 msgid "Column from the answer of"
 msgstr "Oszlop a következő mező válasza alapján"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:803
 msgid "Only one column"
 msgstr "Csak egy oszlop"
 
-#: assets/js/builder.js:720
+#: assets/js/builder.js:813
 msgid "Insert price"
 msgstr "Ár beszúrása"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:817
 msgid "Formula"
 msgstr "Képlet"
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:818
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "A mezőket {field_id} formában kell írni. Példa: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "A képlet még nem teljes. Ellenőrizze a zárójeleket, vesszőket és műveleti jeleket."
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is valid."
 msgstr "A képlet érvényes."
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:833
 msgid "Try it"
 msgstr "Kipróbálás"
 
-#: assets/js/builder.js:789
+#: assets/js/builder.js:882
 msgid "Result:"
 msgstr "Eredmény:"
 
-#: assets/js/builder.js:797
+#: assets/js/builder.js:890
 msgid "is"
 msgstr "egyenlő"
 
-#: assets/js/builder.js:798
+#: assets/js/builder.js:891
 msgid "is not"
 msgstr "nem egyenlő"
 
-#: assets/js/builder.js:799
+#: assets/js/builder.js:892
 msgid "is empty"
 msgstr "üres"
 
-#: assets/js/builder.js:800
+#: assets/js/builder.js:893
 msgid "is not empty"
 msgstr "nem üres"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:894
 msgid "is greater than"
 msgstr "nagyobb, mint"
 
-#: assets/js/builder.js:802
+#: assets/js/builder.js:895
 msgid "is less than"
 msgstr "kisebb, mint"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:896
 msgid "contains"
 msgstr "tartalmazza"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:913
 msgid "Show or hide this field depending on other answers."
 msgstr "A mező megjelenítése vagy elrejtése más válaszoktól függően."
 
-#: assets/js/builder.js:839
+#: assets/js/builder.js:932
 msgid "Action"
 msgstr "Művelet"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Show this field"
 msgstr "A mező megjelenítése"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Hide this field"
 msgstr "A mező elrejtése"
 
-#: assets/js/builder.js:849
+#: assets/js/builder.js:942
 msgid "Match"
 msgstr "Egyezés"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if all rules match"
 msgstr "ha minden szabály teljesül"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if any rule matches"
 msgstr "ha bármelyik szabály teljesül"
 
-#: assets/js/builder.js:867 assets/js/builder.js:882 assets/js/builder.js:884 assets/js/builder.js:1313 assets/js/builder.js:1330
+#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
 msgid "Value"
 msgstr "Érték"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:991
 msgid "Field"
 msgstr "Mező"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:1003
 msgid "Comparison"
 msgstr "Összehasonlítás"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:1015
 msgid "Remove rule"
 msgstr "Szabály eltávolítása"
 
-#: assets/js/builder.js:931
+#: assets/js/builder.js:1026
 msgid "Add rule"
 msgstr "Szabály hozzáadása"
 
-#: assets/js/builder.js:969 assets/js/builder.js:1035
+#: assets/js/builder.js:1064 assets/js/builder.js:1130
 msgid "Label"
 msgstr "Címke"
 
-#: assets/js/builder.js:979
+#: assets/js/builder.js:1074
 msgid "Type"
 msgstr "Típus"
 
-#: assets/js/builder.js:996 assets/js/builder.js:1046
+#: assets/js/builder.js:1091 assets/js/builder.js:1141
 msgid "Required"
 msgstr "Kötelező"
 
-#: assets/js/builder.js:999 assets/js/builder.js:1177
+#: assets/js/builder.js:1094 assets/js/builder.js:1306
 msgid "Half width"
 msgstr "Fél szélesség"
 
-#: assets/js/builder.js:1018
+#: assets/js/builder.js:1113
 msgid "Add field"
 msgstr "Mező hozzáadása"
 
-#: assets/js/builder.js:1027
+#: assets/js/builder.js:1122
 msgid "Select a field to change its settings."
 msgstr "Válasszon ki egy mezőt a beállításai módosításához."
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Heading"
 msgstr "Cím"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Title of the next page"
 msgstr "A következő oldal címe"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Nem kötelező. Minden, ami e töréspont alatt van a következőig, az űrlap egy oldala."
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Text before a choice is made"
 msgstr "Szöveg választás előtt"
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Placeholder"
 msgstr "Helykitöltő"
 
-#: assets/js/builder.js:1056
+#: assets/js/builder.js:1151
 msgid "Default value"
 msgstr "Alapértelmezett érték"
 
-#: assets/js/builder.js:1067
+#: assets/js/builder.js:1162
 msgid "Step"
 msgstr "Lépésköz"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Text next to the checkbox"
 msgstr "Szöveg a jelölőnégyzet mellett"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Hivatkozások megengedettek, például az adatkezelési tájékoztatóra."
 
-#: assets/js/builder.js:1082 assets/js/builder.js:1650
+#: assets/js/builder.js:1177 assets/js/builder.js:1779
 msgid "Text"
 msgstr "Szöveg"
 
-#: assets/js/builder.js:1082
+#: assets/js/builder.js:1177
 msgid "Basic HTML is allowed."
 msgstr "Egyszerű HTML megengedett."
 
-#: assets/js/builder.js:1089
+#: assets/js/builder.js:1184
 msgid "Number of stars"
 msgstr "Csillagok száma"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1199
+msgid "Text under 0"
+msgstr "Szöveg a 0 alatt"
+
+#: assets/js/builder.js:1202
+msgid "Text under 10"
+msgstr "Szöveg a 10 alatt"
+
+#: assets/js/builder.js:1208
+msgid "Statements (rows)"
+msgstr "Állítások (sorok)"
+
+#: assets/js/builder.js:1208
+msgid "Statement"
+msgstr "Állítás"
+
+#: assets/js/builder.js:1208
+msgid "Remove statement"
+msgstr "Állítás eltávolítása"
+
+#: assets/js/builder.js:1208
+msgid "Add statement"
+msgstr "Állítás hozzáadása"
+
+#: assets/js/builder.js:1208
+#, php-format
+msgid "Statement %d"
+msgstr "%d. állítás"
+
+#: assets/js/builder.js:1211
+msgid "Answers (columns)"
+msgstr "Válaszok (oszlopok)"
+
+#: assets/js/builder.js:1211
+msgid "Answer"
+msgstr "Válasz"
+
+#: assets/js/builder.js:1211
+msgid "Remove answer"
+msgstr "Válasz eltávolítása"
+
+#: assets/js/builder.js:1211
+msgid "Add answer"
+msgstr "Válasz hozzáadása"
+
+#: assets/js/builder.js:1211
+#, php-format
+msgid "Answer %d"
+msgstr "%d. válasz"
+
+#: assets/js/builder.js:1216
+msgid "Items to rank"
+msgstr "Sorba rendezendő elemek"
+
+#: assets/js/builder.js:1216
+msgid "Item"
+msgstr "Elem"
+
+#: assets/js/builder.js:1216
+msgid "Remove item"
+msgstr "Elem eltávolítása"
+
+#: assets/js/builder.js:1216
+msgid "Add item"
+msgstr "Elem hozzáadása"
+
+#: assets/js/builder.js:1216
+#, php-format
+msgid "Item %d"
+msgstr "%d. elem"
+
+#: assets/js/builder.js:1221
+msgid "Ask for an apartment or suite line"
+msgstr "Lakás vagy emelet sor kérése"
+
+#: assets/js/builder.js:1221
+msgid "Ask for a state, province or region"
+msgstr "Megye, állam vagy régió kérése"
+
+#: assets/js/builder.js:1221
+msgid "Ask for the country"
+msgstr "Ország kérése"
+
+#: assets/js/builder.js:1230
 msgid "Allowed file types"
 msgstr "Engedélyezett fájltípusok"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1230
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Fájlkiterjesztések vesszővel elválasztva. Csak a WordPress által engedélyezett típusok használhatók."
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 msgid "Largest file (MB)"
 msgstr "Legnagyobb fájl (MB)"
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "A szervere legfeljebb %s MB-ot enged."
 
-#: assets/js/builder.js:1110
+#: assets/js/builder.js:1239
 msgid "Number of files"
 msgstr "Fájlok száma"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "Attach to the notification email"
 msgstr "Csatolás az értesítő e-mailhez"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "Az e-mail mindig tartalmaz hivatkozást a fájlra. A levelezőszerverek elutasíthatják a nagy mellékleteket."
 
-#: assets/js/builder.js:1121
+#: assets/js/builder.js:1250
 msgid "Fields of each row"
 msgstr "Az egyes sorok mezői"
 
-#: assets/js/builder.js:1125
+#: assets/js/builder.js:1254
 msgid "Fewest rows"
 msgstr "Legkevesebb sor"
 
-#: assets/js/builder.js:1128
+#: assets/js/builder.js:1257
 msgid "Most rows"
 msgstr "Legtöbb sor"
 
-#: assets/js/builder.js:1132
+#: assets/js/builder.js:1261
 msgid "Text of the add button"
 msgstr "A hozzáadás gomb szövege"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:425
+#: assets/js/builder.js:1261 includes/Renderer.php:491
 msgid "Add another"
 msgstr "Még egy hozzáadása"
 
-#: assets/js/builder.js:1140
+#: assets/js/builder.js:1269
 msgid "Next button"
 msgstr "Tovább gomb"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:233
 msgid "Next"
 msgstr "Tovább"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1272
 msgid "Back button"
 msgstr "Vissza gomb"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:234
 msgid "Previous"
 msgstr "Vissza"
 
-#: assets/js/builder.js:1149 assets/js/builder.js:1785 includes/Fields.php:43
+#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Számítás"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "Before the result"
 msgstr "Az eredmény előtt"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "For example $"
 msgstr "Például $"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "After the result"
 msgstr "Az eredmény után"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "For example € or kg"
 msgstr "Például € vagy kg"
 
-#: assets/js/builder.js:1159
+#: assets/js/builder.js:1288
 msgid "Decimals"
 msgstr "Tizedesjegyek"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Show the result in the form"
 msgstr "Eredmény megjelenítése az űrlapon"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Kapcsolja ki egy olyan köztes lépésnél, amelyet csak más számítások használnak. Az eredmény az e-mailben így is szerepel."
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1297
 msgid "Help text"
 msgstr "Súgószöveg"
 
-#: assets/js/builder.js:1175
+#: assets/js/builder.js:1304
 msgid "Width"
 msgstr "Szélesség"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1306
 msgid "Full width"
 msgstr "Teljes szélesség"
 
-#: assets/js/builder.js:1192
+#: assets/js/builder.js:1321
 msgid "Field ID"
 msgstr "Mezőazonosító"
 
-#: assets/js/builder.js:1193
+#: assets/js/builder.js:1322
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Képletekben {%1$s}, e-mailekben {field:%1$s} formában használható. Módosításakor az űrlap képletei frissülnek."
 
-#: assets/js/builder.js:1242
+#: assets/js/builder.js:1371
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Az ártáblázat minden válaszhoz vagy két válasz minden kombinációjához (például zóna és csomagméret) ad egy értéket. Használja egy számításban az „Ártáblázat” gombbal. A sorok és oszlopok neveit pontosan úgy kell írni, mint a mezők lehetőségeit."
 
-#: assets/js/builder.js:1250 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Név"
 
-#: assets/js/builder.js:1253
+#: assets/js/builder.js:1382
 #, php-format
 msgid "ID: %s"
 msgstr "Azonosító: %s"
 
-#: assets/js/builder.js:1259
+#: assets/js/builder.js:1388
 msgid "Rows from the choices of"
 msgstr "Sorok a következő mező lehetőségeiből"
 
-#: assets/js/builder.js:1277
+#: assets/js/builder.js:1406
 msgid "Columns from the choices of"
 msgstr "Oszlopok a következő mező lehetőségeiből"
 
-#: assets/js/builder.js:1309
+#: assets/js/builder.js:1438
 msgid "Column name"
 msgstr "Oszlopnév"
 
-#: assets/js/builder.js:1324
+#: assets/js/builder.js:1453
 msgid "Row name"
 msgstr "Sornév"
 
-#: assets/js/builder.js:1345
+#: assets/js/builder.js:1474
 #, php-format
 msgid "Row %d"
 msgstr "%d. sor"
 
-#: assets/js/builder.js:1346
+#: assets/js/builder.js:1475
 msgid "Add row"
 msgstr "Sor hozzáadása"
 
-#: assets/js/builder.js:1348
+#: assets/js/builder.js:1477
 #, php-format
 msgid "Column %d"
 msgstr "%d. oszlop"
 
-#: assets/js/builder.js:1349
+#: assets/js/builder.js:1478
 msgid "Add column"
 msgstr "Oszlop hozzáadása"
 
-#: assets/js/builder.js:1352
+#: assets/js/builder.js:1481
 msgid "Remove last row"
 msgstr "Utolsó sor eltávolítása"
 
-#: assets/js/builder.js:1355
+#: assets/js/builder.js:1484
 msgid "Remove last column"
 msgstr "Utolsó oszlop eltávolítása"
 
-#: assets/js/builder.js:1360
+#: assets/js/builder.js:1489
 msgid "Delete table"
 msgstr "Táblázat törlése"
 
-#: assets/js/builder.js:1365
+#: assets/js/builder.js:1494
 msgid "Row 1"
 msgstr "1. sor"
 
-#: assets/js/builder.js:1366
+#: assets/js/builder.js:1495
 msgid "Add price table"
 msgstr "Ártáblázat hozzáadása"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Hide smart tags"
 msgstr "Intelligens címkék elrejtése"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Show smart tags"
 msgstr "Intelligens címkék megjelenítése"
 
-#: assets/js/builder.js:1493
+#: assets/js/builder.js:1622
 msgid "Smart tags"
 msgstr "Intelligens címkék"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1635
 msgid "Other"
 msgstr "Egyéb"
 
-#: assets/js/builder.js:1553
+#: assets/js/builder.js:1682
 msgid "Search pages or paste an address"
 msgstr "Oldalak keresése vagy cím beillesztése"
 
-#: assets/js/builder.js:1623
+#: assets/js/builder.js:1752
 msgid "Theme"
 msgstr "Sablon"
 
-#: assets/js/builder.js:1637 assets/js/builder.js:1663
+#: assets/js/builder.js:1766 assets/js/builder.js:1792
 msgid "Use the theme style"
 msgstr "A sablon stílusának használata"
 
-#: assets/js/builder.js:1645
+#: assets/js/builder.js:1774
 msgid "Button style"
 msgstr "Gomb stílusa"
 
-#: assets/js/builder.js:1646
+#: assets/js/builder.js:1775
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Alapértelmezés szerint a gombok a sablon gombjaihoz hasonlítanak. Csak akkor válasszon színt, ha másmilyennek szeretné őket."
 
-#: assets/js/builder.js:1648
+#: assets/js/builder.js:1777
 msgid "Background"
 msgstr "Háttér"
 
-#: assets/js/builder.js:1649
+#: assets/js/builder.js:1778
 msgid "Background on hover"
 msgstr "Háttér rámutatáskor"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1780
 msgid "Text on hover"
 msgstr "Szöveg rámutatáskor"
 
-#: assets/js/builder.js:1654
+#: assets/js/builder.js:1783
 msgid "Preview"
 msgstr "Előnézet"
 
-#: assets/js/builder.js:1684 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Általános"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 msgid "Form description"
 msgstr "Űrlap leírása"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Nem kötelező. Az űrlap fölött jelenik meg, ha a blokkban be van kapcsolva az „Űrlap leírásának megjelenítése”, vagy ezzel: %s. HTML használható."
 
-#: assets/js/builder.js:1688
+#: assets/js/builder.js:1817
 msgid "Button text"
 msgstr "Gomb szövege"
 
-#: assets/js/builder.js:1691
+#: assets/js/builder.js:1820
 msgid "Message after sending"
 msgstr "Üzenet küldés után"
 
-#: assets/js/builder.js:1691 assets/js/builder.js:1731 assets/js/builder.js:1759
+#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML használható, például <strong>, <a href=\"...\"> vagy <img src=\"...\">."
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Or go to this page after sending"
 msgstr "Vagy küldés után ugrás erre az oldalra"
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Leave empty to show the message instead."
 msgstr "Hagyja üresen, hogy helyette az üzenet jelenjen meg."
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "Show the progress bar"
 msgstr "Folyamatjelző megjelenítése"
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Oldaltöréses űrlapoknál: „1. lépés / 3” az űrlap fölött."
 
-#: assets/js/builder.js:1703 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Az űrlap védelme a Beállításokban megadott CAPTCHA-val."
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Még nincs beállítva CAPTCHA. A SmokyForms > Beállítások menüpontban adhat hozzá. A csapdamező és az időellenőrzés így is véd minden űrlapot."
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1846
 msgid "Notification to you"
 msgstr "Értesítés Önnek"
 
-#: assets/js/builder.js:1718
+#: assets/js/builder.js:1847
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "A SmokyForms ingyenes verziója minden beküldést e-mailben küld el Önnek, és nem menti el. A SmokyForms Pro (hamarosan) minden beküldést elment a vezérlőpulton, kereséssel és CSV-exporttal. Ha az e-mail sikertelen, a beküldés megmarad a SmokyForms > Kézbesítetlen menüpontban."
 
-#: assets/js/builder.js:1719
+#: assets/js/builder.js:1848
 msgid "Send me an email for every entry"
 msgstr "E-mail küldése nekem minden beküldésről"
 
-#: assets/js/builder.js:1725 includes/Mail.php:426
+#: assets/js/builder.js:1854 includes/Mail.php:426
 msgid "Send to"
 msgstr "Címzett"
 
-#: assets/js/builder.js:1725
+#: assets/js/builder.js:1854
 msgid "Separate several addresses with commas."
 msgstr "Több címet vesszővel válasszon el."
 
-#: assets/js/builder.js:1728 assets/js/builder.js:1756
+#: assets/js/builder.js:1857 assets/js/builder.js:1885
 msgid "Subject"
 msgstr "Tárgy"
 
-#: assets/js/builder.js:1731 assets/js/builder.js:1759 includes/Templates.php:92
+#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
 msgid "Message"
 msgstr "Üzenet"
 
-#: assets/js/builder.js:1738
+#: assets/js/builder.js:1867
 msgid "Confirmation to the visitor"
 msgstr "Visszaigazolás a látogatónak"
 
-#: assets/js/builder.js:1739
+#: assets/js/builder.js:1868
 msgid "Send the visitor a confirmation email"
 msgstr "Visszaigazoló e-mail küldése a látogatónak"
 
-#: assets/js/builder.js:1746
+#: assets/js/builder.js:1875
 msgid "Address from the field"
 msgstr "Cím a következő mezőből"
 
-#: assets/js/builder.js:1755
+#: assets/js/builder.js:1884
 msgid "Add an Email field to the form first."
 msgstr "Előbb adjon hozzá egy E-mail mezőt az űrlaphoz."
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Új űrlap hozzáadása"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1903
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Kezdjen kész vagy üres űrlappal. Minden sablon, a kalkulátorokat is beleértve, ingyenes."
 
-#: assets/js/builder.js:1865
+#: assets/js/builder.js:1994
 msgid "The form could not be saved."
 msgstr "Az űrlapot nem sikerült menteni."
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Összes űrlap"
 
-#: assets/js/builder.js:1877 assets/js/builder.js:1877 includes/Notifications.php:41
+#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Űrlap neve"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "Rövidkód"
 
-#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
 msgid "View"
 msgstr "Megtekintés"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Saving…"
 msgstr "Mentés…"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Save form"
 msgstr "Űrlap mentése"
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2020
 msgid "Price tables"
 msgstr "Ártáblázatok"
 
-#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "Beállítások"
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2142
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Adja hozzá egy oldalhoz a SmokyForms blokkal vagy a rövidkóddal."
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2143
 msgid "You have unsaved changes."
 msgstr "Nem mentett módosításai vannak."
 
@@ -1114,11 +1273,11 @@ msgstr "Egysoros szöveg"
 msgid "Paragraph text"
 msgstr "Bekezdés"
 
-#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:351
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
 msgid "Email"
 msgstr "E-mail"
 
-#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:352
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
 msgid "Phone"
 msgstr "Telefon"
 
@@ -1143,35 +1302,51 @@ msgid "Rating"
 msgstr "Értékelés"
 
 #: includes/Fields.php:37
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:38
+msgid "Likert scale"
+msgstr "Likert-skála"
+
+#: includes/Fields.php:39
+msgid "Ranking"
+msgstr "Rangsor"
+
+#: includes/Fields.php:40
 msgid "Date"
 msgstr "Dátum"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:41
+msgid "Address"
+msgstr "Cím"
+
+#: includes/Fields.php:42
 msgid "Hidden field"
 msgstr "Rejtett mező"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:43
 msgid "Consent checkbox"
 msgstr "Hozzájárulási jelölőnégyzet"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:44
 msgid "File upload"
 msgstr "Fájlfeltöltés"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:45
 msgid "Signature"
 msgstr "Aláírás"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:50
 msgid "Page break"
 msgstr "Oldaltörés"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Ez a mező kötelező."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:265
+#: includes/Fields.php:330
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1179,58 +1354,66 @@ msgstr[0] "Töltsön ki legalább %s sort."
 msgstr[1] "Töltsön ki legalább %s sort."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:268
+#: includes/Fields.php:333
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Legfeljebb %s sort töltsön ki."
 msgstr[1] "Legfeljebb %s sort töltsön ki."
 
-#: includes/Fields.php:299
+#: includes/Fields.php:373 includes/Renderer.php:727
+msgid "Please answer every row."
+msgstr "Kérjük, válaszoljon minden sorra."
+
+#: includes/Fields.php:405 includes/Renderer.php:728
+msgid "Please fill in the whole address."
+msgstr "Kérjük, töltse ki a teljes címet."
+
+#: includes/Fields.php:418
 msgid "The signature could not be read. Please sign again."
 msgstr "Az aláírás nem olvasható. Kérjük, írja alá újra."
 
-#: includes/Fields.php:316 includes/Renderer.php:648
+#: includes/Fields.php:435 includes/Renderer.php:714
 msgid "Please enter a valid email address."
 msgstr "Adjon meg érvényes e-mail-címet."
 
-#: includes/Fields.php:324 includes/Renderer.php:649
+#: includes/Fields.php:443 includes/Renderer.php:715
 msgid "Please enter a valid website address."
 msgstr "Adjon meg érvényes webcímet."
 
-#: includes/Fields.php:330
+#: includes/Fields.php:449
 msgid "Please enter a valid phone number."
 msgstr "Adjon meg érvényes telefonszámot."
 
-#: includes/Fields.php:336 includes/Renderer.php:650
+#: includes/Fields.php:455 includes/Renderer.php:716
 msgid "Please enter a number."
 msgstr "Adjon meg egy számot."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:341
+#: includes/Fields.php:460
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Adjon meg legalább %s értékű számot."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:345
+#: includes/Fields.php:464
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Adjon meg legfeljebb %s értékű számot."
 
-#: includes/Fields.php:352
+#: includes/Fields.php:471
 msgid "Please enter a valid date."
 msgstr "Adjon meg érvényes dátumot."
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
 msgid "Please choose one of the options."
 msgstr "Válasszon a lehetőségek közül."
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "Yes"
 msgstr "Igen"
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "No"
 msgstr "Nem"
 
@@ -1488,7 +1671,7 @@ msgstr "Regisztrációs cím"
 msgid "Lost password address"
 msgstr "Elfelejtett jelszó címe"
 
-#: includes/Notifications.php:151
+#: includes/Notifications.php:153
 msgid "The site could not send the email."
 msgstr "A webhely nem tudta elküldeni az e-mailt."
 
@@ -1500,7 +1683,7 @@ msgstr "SmokyForms: ez az űrlap nem létezik."
 msgid "Leave this field empty"
 msgstr "Hagyja üresen ezt a mezőt"
 
-#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
+#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Ellenőrizze az űrlapot, és próbálja újra."
 
@@ -1512,58 +1695,76 @@ msgid_plural "%s stars"
 msgstr[0] "%s csillag"
 msgstr[1] "%s csillag"
 
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:428
+#, php-format
+msgid "Move up: %s"
+msgstr "Mozgatás felfelé: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:430
+#, php-format
+msgid "Move down: %s"
+msgstr "Mozgatás lefelé: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:437
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "A(z) %1$s most a(z) %2$s. helyen áll a(z) %3$s elemből."
+
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:398
+#: includes/Renderer.php:464
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Engedélyezett fájltípusok: %1$s. Fájlonként legfeljebb %2$s MB."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:400 includes/Uploads.php:198
+#: includes/Renderer.php:466 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Legfeljebb %s fájlt tölthet fel."
 msgstr[1] "Legfeljebb %s fájlt tölthet fel."
 
-#: includes/Renderer.php:416
+#: includes/Renderer.php:482
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Az aláíráshoz JavaScript szükséges. Kérjük, kapcsolja be a böngészőben."
 
-#: includes/Renderer.php:438
+#: includes/Renderer.php:504
 msgid "Choose…"
 msgstr "Válasszon…"
 
-#: includes/Renderer.php:524 includes/Renderer.php:524
+#: includes/Renderer.php:590 includes/Renderer.php:590
 msgid "Remove this row"
 msgstr "Sor eltávolítása"
 
-#: includes/Renderer.php:612
+#: includes/Renderer.php:678
 msgid "Security question"
 msgstr "Biztonsági kérdés"
 
-#: includes/Renderer.php:651
+#: includes/Renderer.php:717
 msgid "Sending…"
 msgstr "Küldés…"
 
-#: includes/Renderer.php:653
+#: includes/Renderer.php:719
 msgid "The form could not be sent. Please try again."
 msgstr "Az űrlapot nem sikerült elküldeni. Próbálja újra."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:655
+#: includes/Renderer.php:721
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s. lépés / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:657 includes/Uploads.php:211
+#: includes/Renderer.php:723 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s nagyobb, mint %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:659 includes/Uploads.php:216
+#: includes/Renderer.php:725 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ez a fájltípus nem engedélyezett."
@@ -1681,7 +1882,7 @@ msgstr "Részösszeg"
 msgid "Discount (10% over 100)"
 msgstr "Kedvezmény (10% 100 felett)"
 
-#: includes/Templates.php:204 includes/Templates.php:384
+#: includes/Templates.php:204 includes/Templates.php:424
 msgid "Total"
 msgstr "Összesen"
 
@@ -1721,7 +1922,7 @@ msgstr "Lakosztály – 140 / éj"
 msgid "Nights"
 msgstr "Éjszakák"
 
-#: includes/Templates.php:234
+#: includes/Templates.php:234 includes/Templates.php:376
 msgid "Price"
 msgstr "Ár"
 
@@ -1842,67 +2043,135 @@ msgstr "Min kellene javítanunk?"
 msgid "Would you recommend us to a friend?"
 msgstr "Ajánlana minket egy barátjának?"
 
-#: includes/Templates.php:340
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
 msgid "Thank you for your feedback!"
 msgstr "Köszönjük a visszajelzést!"
 
 #: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score felmérés"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "0-tól 10-ig terjedő ajánlási pontszám a pontszámtól függő kiegészítő kérdéssel."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Mekkora valószínűséggel ajánlana minket egy barátjának vagy kollégájának?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "Mit szeret leginkább nálunk?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "Mit tehetnénk jobban?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "E-mail (nem kötelező)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Elégedettségi felmérés"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Likert-skála, rangsor és egy nyitott kérdés."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Mennyire ért egyet ezekkel az állításokkal?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "A szolgáltatás megfelelt az elvárásaimnak."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "A munkatársak segítőkészek voltak."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "Az ár tisztességes volt."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Rendezze sorba ezeket az elemeket aszerint, mennyire fontosak Önnek."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Minőség"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Sebesség"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Támogatás"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Szeretne még valamit elmondani nekünk?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
 msgid "Job application"
 msgstr "Álláspályázat"
 
-#: includes/Templates.php:346
+#: includes/Templates.php:386
 msgid "Two pages with a CV upload."
 msgstr "Két oldal önéletrajz-feltöltéssel."
 
-#: includes/Templates.php:353
+#: includes/Templates.php:393
 msgid "Your application"
 msgstr "Az Ön pályázata"
 
-#: includes/Templates.php:354
+#: includes/Templates.php:394
 msgid "Position you are applying for"
 msgstr "A megpályázott pozíció"
 
-#: includes/Templates.php:355
+#: includes/Templates.php:395
 msgid "Your CV"
 msgstr "Az Ön önéletrajza"
 
-#: includes/Templates.php:356
+#: includes/Templates.php:396
 msgid "Cover letter"
 msgstr "Motivációs levél"
 
-#: includes/Templates.php:358
+#: includes/Templates.php:398
 msgid "Thank you! We received your application."
 msgstr "Köszönjük! Megkaptuk a pályázatát."
 
-#: includes/Templates.php:362 includes/Templates.php:365
+#: includes/Templates.php:402 includes/Templates.php:405
 msgid "Event registration"
 msgstr "Rendezvényre jelentkezés"
 
-#: includes/Templates.php:363
+#: includes/Templates.php:403
 msgid "Register several people at once; the total follows the tickets."
 msgstr "Több személy jelentkeztetése egyszerre; az összeg a jegyeket követi."
 
-#: includes/Templates.php:372
+#: includes/Templates.php:412
 msgid "Attendees"
 msgstr "Résztvevők"
 
-#: includes/Templates.php:377
+#: includes/Templates.php:417
 msgid "Add a person"
 msgstr "Személy hozzáadása"
 
-#: includes/Templates.php:379
+#: includes/Templates.php:419
 msgid "Full name"
 msgstr "Teljes név"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Ticket"
 msgstr "Jegy"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Adult – 25"
 msgstr "Felnőtt – 25"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Gyermek – 10"
 

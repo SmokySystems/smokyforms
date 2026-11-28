@@ -42,7 +42,7 @@ msgstr "यहाँ दिखाने के लिए फ़ॉर्म च�
 msgid "Basic fields"
 msgstr "बुनियादी फ़ील्ड"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1061
+#: assets/js/builder.js:24 assets/js/builder.js:1156
 msgid "Choices"
 msgstr "विकल्प"
 
@@ -70,7 +70,7 @@ msgstr "पूर्णांकन"
 msgid "round(value, decimals)"
 msgstr "round(मान, दशमलव अंक)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1067
+#: assets/js/builder.js:32 assets/js/builder.js:1162
 msgid "Smallest"
 msgstr "सबसे छोटा"
 
@@ -78,7 +78,7 @@ msgstr "सबसे छोटा"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1067
+#: assets/js/builder.js:33 assets/js/builder.js:1162
 msgid "Largest"
 msgstr "सबसे बड़ा"
 
@@ -130,763 +130,922 @@ msgstr "सहमति"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "मैं सहमत हूँ कि यह वेबसाइट मेरा डेटा सहेजे और इस्तेमाल करे।"
 
-#: assets/js/builder.js:105 includes/Fields.php:45
+#: assets/js/builder.js:105 includes/Fields.php:49
 msgid "Text block"
 msgstr "टेक्स्ट ब्लॉक"
 
-#: assets/js/builder.js:109 includes/Fields.php:44
+#: assets/js/builder.js:109 includes/Fields.php:48
 msgid "Section heading"
 msgstr "अनुभाग शीर्षक"
 
-#: assets/js/builder.js:124 includes/Fields.php:42
+#: assets/js/builder.js:115 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "बिल्कुल संभावना नहीं"
+
+#: assets/js/builder.js:116 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "अत्यंत संभावना है"
+
+#: assets/js/builder.js:119
+msgid "Statement one"
+msgstr "पहला कथन"
+
+#: assets/js/builder.js:119
+msgid "Statement two"
+msgstr "दूसरा कथन"
+
+#: assets/js/builder.js:119
+msgid "Statement three"
+msgstr "तीसरा कथन"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "पूरी तरह असहमत"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Disagree"
+msgstr "असहमत"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Neutral"
+msgstr "तटस्थ"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Agree"
+msgstr "सहमत"
+
+#: assets/js/builder.js:120 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "पूरी तरह सहमत"
+
+#: assets/js/builder.js:123
+msgid "First item"
+msgstr "पहला आइटम"
+
+#: assets/js/builder.js:123
+msgid "Second item"
+msgstr "दूसरा आइटम"
+
+#: assets/js/builder.js:123
+msgid "Third item"
+msgstr "तीसरा आइटम"
+
+#: assets/js/builder.js:140 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "दोहराया जाने वाला समूह"
 
-#: assets/js/builder.js:157
+#: assets/js/builder.js:173
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: पंक्तियों की संख्या"
 
-#: assets/js/builder.js:160
+#: assets/js/builder.js:176
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: %2$s का योग"
 
-#: assets/js/builder.js:166
+#: assets/js/builder.js:182
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: फ़ाइलों की संख्या"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "and"
 msgstr "और"
 
-#: assets/js/builder.js:225
+#: assets/js/builder.js:241
 msgid "or"
 msgstr "या"
 
-#: assets/js/builder.js:281
+#: assets/js/builder.js:297
 msgid "Empty text block"
 msgstr "खाली टेक्स्ट ब्लॉक"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:313
 msgid "No formula yet"
 msgstr "अभी कोई सूत्र नहीं"
 
-#: assets/js/builder.js:305
+#: assets/js/builder.js:321
 msgid "Next page"
 msgstr "अगला पेज"
 
-#: assets/js/builder.js:322
+#: assets/js/builder.js:362 includes/Fields.php:252
+msgid "Street address"
+msgstr "सड़क का पता"
+
+#: assets/js/builder.js:362 includes/Fields.php:253
+msgid "Apartment, suite, etc."
+msgstr "अपार्टमेंट, मंज़िल आदि"
+
+#: assets/js/builder.js:362 includes/Fields.php:254
+msgid "City"
+msgstr "शहर"
+
+#: assets/js/builder.js:362 includes/Fields.php:255
+msgid "State / Province / Region"
+msgstr "राज्य / प्रांत / क्षेत्र"
+
+#: assets/js/builder.js:362 includes/Fields.php:256
+msgid "ZIP / Postal code"
+msgstr "पिन कोड"
+
+#: assets/js/builder.js:362 includes/Fields.php:257
+msgid "Country"
+msgstr "देश"
+
+#: assets/js/builder.js:372
 msgid "No fields yet"
 msgstr "अभी कोई फ़ील्ड नहीं"
 
-#: assets/js/builder.js:341
+#: assets/js/builder.js:391
 msgid "No label"
 msgstr "कोई लेबल नहीं"
 
-#: assets/js/builder.js:348 assets/js/builder.js:819
+#: assets/js/builder.js:398 assets/js/builder.js:912
 msgid "Conditional logic"
 msgstr "सशर्त तर्क"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:422
 msgid "Click or drag fields from the list on the left."
 msgstr "बाईं ओर की सूची से फ़ील्ड पर क्लिक करें या उन्हें खींचें।"
 
-#: assets/js/builder.js:419
+#: assets/js/builder.js:469
 #, php-format
 msgid "Field: %s"
 msgstr "फ़ील्ड: %s"
 
-#: assets/js/builder.js:427 assets/js/builder.js:1003
+#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
 msgid "Move up"
 msgstr "ऊपर ले जाएँ"
 
-#: assets/js/builder.js:430
+#: assets/js/builder.js:480 assets/js/builder.js:585
 msgid "Move down"
 msgstr "नीचे ले जाएँ"
 
-#: assets/js/builder.js:433 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:190
 msgid "Duplicate"
 msgstr "डुप्लिकेट करें"
 
-#: assets/js/builder.js:436 assets/js/builder.js:1008 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "हटाएँ"
 
-#: assets/js/builder.js:472 assets/js/builder.js:480
+#: assets/js/builder.js:522 assets/js/builder.js:530
 msgid "Choice"
 msgstr "विकल्प"
 
-#: assets/js/builder.js:473 assets/js/builder.js:483
+#: assets/js/builder.js:523 assets/js/builder.js:533
 msgid "Value in calculations"
 msgstr "गणना में मान"
 
-#: assets/js/builder.js:474 assets/js/builder.js:486
+#: assets/js/builder.js:524 assets/js/builder.js:536
 msgid "Default"
 msgstr "डिफ़ॉल्ट"
 
-#: assets/js/builder.js:494
+#: assets/js/builder.js:544
 msgid "Remove choice"
 msgstr "विकल्प हटाएँ"
 
-#: assets/js/builder.js:502
+#: assets/js/builder.js:552
 #, php-format
 msgid "Choice %d"
 msgstr "विकल्प %d"
 
-#: assets/js/builder.js:503
+#: assets/js/builder.js:553
 msgid "Add choice"
 msgstr "विकल्प जोड़ें"
 
-#: assets/js/builder.js:504
+#: assets/js/builder.js:554
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "मान वह है जो यह विकल्प गणना में गिना जाता है, जैसे इसकी कीमत। चेकबॉक्स में चुने गए सभी विकल्पों के मान जोड़े जाते हैं।"
 
-#: assets/js/builder.js:585 assets/js/builder.js:899
+#: assets/js/builder.js:678 assets/js/builder.js:994
 #, php-format
 msgid "Missing field: %s"
 msgstr "फ़ील्ड नहीं मिला: %s"
 
-#: assets/js/builder.js:593
+#: assets/js/builder.js:686
 msgid "Click fields and operators below to build the calculation."
 msgstr "गणना बनाने के लिए नीचे दिए फ़ील्ड और ऑपरेटर पर क्लिक करें।"
 
-#: assets/js/builder.js:605
+#: assets/js/builder.js:698
 msgid "Build by clicking"
 msgstr "क्लिक करके बनाएँ"
 
-#: assets/js/builder.js:608
+#: assets/js/builder.js:701
 msgid "Write the formula"
 msgstr "सूत्र लिखें"
 
-#: assets/js/builder.js:617
+#: assets/js/builder.js:710
 msgid "Undo"
 msgstr "पूर्ववत करें"
 
-#: assets/js/builder.js:620 includes/Renderer.php:414
+#: assets/js/builder.js:713 includes/Renderer.php:480
 msgid "Clear"
 msgstr "साफ़ करें"
 
-#: assets/js/builder.js:622 assets/js/builder.js:1498 assets/js/builder.js:1891 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
 msgid "Fields"
 msgstr "फ़ील्ड"
 
-#: assets/js/builder.js:631
+#: assets/js/builder.js:724
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "पहले संख्या, विकल्प या तारीख वाले फ़ील्ड जोड़ें; वे यहाँ दिखेंगे।"
 
-#: assets/js/builder.js:632
+#: assets/js/builder.js:725
 msgid "Operators"
 msgstr "ऑपरेटर"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Power"
 msgstr "घात"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Remainder"
 msgstr "शेषफल"
 
-#: assets/js/builder.js:637
+#: assets/js/builder.js:730
 msgid "Comma (between values of a function)"
 msgstr "कॉमा (फ़ंक्शन के मानों के बीच)"
 
-#: assets/js/builder.js:642 assets/js/builder.js:653 includes/Fields.php:32
+#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
 msgid "Number"
 msgstr "संख्या"
 
-#: assets/js/builder.js:656
+#: assets/js/builder.js:749
 msgid "Add number"
 msgstr "संख्या जोड़ें"
 
-#: assets/js/builder.js:658
+#: assets/js/builder.js:751
 msgid "Conditions"
 msgstr "शर्तें"
 
-#: assets/js/builder.js:668
+#: assets/js/builder.js:761
 msgid "Functions"
 msgstr "फ़ंक्शन"
 
-#: assets/js/builder.js:681 assets/js/builder.js:1365 includes/Templates.php:242
+#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
 msgid "Price table"
 msgstr "मूल्य तालिका"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:779
 msgid "Table"
 msgstr "तालिका"
 
-#: assets/js/builder.js:697
+#: assets/js/builder.js:790
 msgid "Row from the answer of"
 msgstr "पंक्ति इस फ़ील्ड के जवाब से"
 
-#: assets/js/builder.js:708
+#: assets/js/builder.js:801
 msgid "Column from the answer of"
 msgstr "कॉलम इस फ़ील्ड के जवाब से"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:803
 msgid "Only one column"
 msgstr "सिर्फ़ एक कॉलम"
 
-#: assets/js/builder.js:720
+#: assets/js/builder.js:813
 msgid "Insert price"
 msgstr "कीमत डालें"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:817
 msgid "Formula"
 msgstr "सूत्र"
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:818
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "फ़ील्ड {field_id} के रूप में लिखे जाते हैं। उदाहरण: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "सूत्र अभी पूरा नहीं है। कोष्ठक, कॉमा और ऑपरेटर जाँचें।"
 
-#: assets/js/builder.js:735
+#: assets/js/builder.js:828
 msgid "The formula is valid."
 msgstr "सूत्र सही है।"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:833
 msgid "Try it"
 msgstr "आज़माएँ"
 
-#: assets/js/builder.js:789
+#: assets/js/builder.js:882
 msgid "Result:"
 msgstr "परिणाम:"
 
-#: assets/js/builder.js:797
+#: assets/js/builder.js:890
 msgid "is"
 msgstr "है"
 
-#: assets/js/builder.js:798
+#: assets/js/builder.js:891
 msgid "is not"
 msgstr "नहीं है"
 
-#: assets/js/builder.js:799
+#: assets/js/builder.js:892
 msgid "is empty"
 msgstr "खाली है"
 
-#: assets/js/builder.js:800
+#: assets/js/builder.js:893
 msgid "is not empty"
 msgstr "खाली नहीं है"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:894
 msgid "is greater than"
 msgstr "से बड़ा है"
 
-#: assets/js/builder.js:802
+#: assets/js/builder.js:895
 msgid "is less than"
 msgstr "से छोटा है"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:896
 msgid "contains"
 msgstr "में शामिल है"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:913
 msgid "Show or hide this field depending on other answers."
 msgstr "दूसरे जवाबों के अनुसार इस फ़ील्ड को दिखाएँ या छिपाएँ।"
 
-#: assets/js/builder.js:839
+#: assets/js/builder.js:932
 msgid "Action"
 msgstr "कार्रवाई"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Show this field"
 msgstr "यह फ़ील्ड दिखाएँ"
 
-#: assets/js/builder.js:842
+#: assets/js/builder.js:935
 msgid "Hide this field"
 msgstr "यह फ़ील्ड छिपाएँ"
 
-#: assets/js/builder.js:849
+#: assets/js/builder.js:942
 msgid "Match"
 msgstr "मिलान"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if all rules match"
 msgstr "अगर सभी नियम मेल खाएँ"
 
-#: assets/js/builder.js:852
+#: assets/js/builder.js:945
 msgid "if any rule matches"
 msgstr "अगर कोई भी नियम मेल खाए"
 
-#: assets/js/builder.js:867 assets/js/builder.js:882 assets/js/builder.js:884 assets/js/builder.js:1313 assets/js/builder.js:1330
+#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
 msgid "Value"
 msgstr "मान"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:991
 msgid "Field"
 msgstr "फ़ील्ड"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:1003
 msgid "Comparison"
 msgstr "तुलना"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:1015
 msgid "Remove rule"
 msgstr "नियम हटाएँ"
 
-#: assets/js/builder.js:931
+#: assets/js/builder.js:1026
 msgid "Add rule"
 msgstr "नियम जोड़ें"
 
-#: assets/js/builder.js:969 assets/js/builder.js:1035
+#: assets/js/builder.js:1064 assets/js/builder.js:1130
 msgid "Label"
 msgstr "लेबल"
 
-#: assets/js/builder.js:979
+#: assets/js/builder.js:1074
 msgid "Type"
 msgstr "प्रकार"
 
-#: assets/js/builder.js:996 assets/js/builder.js:1046
+#: assets/js/builder.js:1091 assets/js/builder.js:1141
 msgid "Required"
 msgstr "ज़रूरी"
 
-#: assets/js/builder.js:999 assets/js/builder.js:1177
+#: assets/js/builder.js:1094 assets/js/builder.js:1306
 msgid "Half width"
 msgstr "आधी चौड़ाई"
 
-#: assets/js/builder.js:1018
+#: assets/js/builder.js:1113
 msgid "Add field"
 msgstr "फ़ील्ड जोड़ें"
 
-#: assets/js/builder.js:1027
+#: assets/js/builder.js:1122
 msgid "Select a field to change its settings."
 msgstr "सेटिंग बदलने के लिए कोई फ़ील्ड चुनें।"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Heading"
 msgstr "शीर्षक"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Title of the next page"
 msgstr "अगले पेज का शीर्षक"
 
-#: assets/js/builder.js:1035
+#: assets/js/builder.js:1130
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "वैकल्पिक। इस ब्रेक के नीचे, अगले ब्रेक तक, सब कुछ फ़ॉर्म का एक पेज है।"
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Text before a choice is made"
 msgstr "चुनने से पहले का टेक्स्ट"
 
-#: assets/js/builder.js:1051
+#: assets/js/builder.js:1146
 msgid "Placeholder"
 msgstr "प्लेसहोल्डर"
 
-#: assets/js/builder.js:1056
+#: assets/js/builder.js:1151
 msgid "Default value"
 msgstr "डिफ़ॉल्ट मान"
 
-#: assets/js/builder.js:1067
+#: assets/js/builder.js:1162
 msgid "Step"
 msgstr "स्टेप"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Text next to the checkbox"
 msgstr "चेकबॉक्स के पास का टेक्स्ट"
 
-#: assets/js/builder.js:1077
+#: assets/js/builder.js:1172
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "लिंक जोड़ सकते हैं, जैसे आपकी गोपनीयता नीति का लिंक।"
 
-#: assets/js/builder.js:1082 assets/js/builder.js:1650
+#: assets/js/builder.js:1177 assets/js/builder.js:1779
 msgid "Text"
 msgstr "टेक्स्ट"
 
-#: assets/js/builder.js:1082
+#: assets/js/builder.js:1177
 msgid "Basic HTML is allowed."
 msgstr "बुनियादी HTML की अनुमति है।"
 
-#: assets/js/builder.js:1089
+#: assets/js/builder.js:1184
 msgid "Number of stars"
 msgstr "तारों की संख्या"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1199
+msgid "Text under 0"
+msgstr "0 के नीचे का पाठ"
+
+#: assets/js/builder.js:1202
+msgid "Text under 10"
+msgstr "10 के नीचे का पाठ"
+
+#: assets/js/builder.js:1208
+msgid "Statements (rows)"
+msgstr "कथन (पंक्तियाँ)"
+
+#: assets/js/builder.js:1208
+msgid "Statement"
+msgstr "कथन"
+
+#: assets/js/builder.js:1208
+msgid "Remove statement"
+msgstr "कथन हटाएँ"
+
+#: assets/js/builder.js:1208
+msgid "Add statement"
+msgstr "कथन जोड़ें"
+
+#: assets/js/builder.js:1208
+#, php-format
+msgid "Statement %d"
+msgstr "कथन %d"
+
+#: assets/js/builder.js:1211
+msgid "Answers (columns)"
+msgstr "उत्तर (कॉलम)"
+
+#: assets/js/builder.js:1211
+msgid "Answer"
+msgstr "उत्तर"
+
+#: assets/js/builder.js:1211
+msgid "Remove answer"
+msgstr "उत्तर हटाएँ"
+
+#: assets/js/builder.js:1211
+msgid "Add answer"
+msgstr "उत्तर जोड़ें"
+
+#: assets/js/builder.js:1211
+#, php-format
+msgid "Answer %d"
+msgstr "उत्तर %d"
+
+#: assets/js/builder.js:1216
+msgid "Items to rank"
+msgstr "क्रम में रखने वाले आइटम"
+
+#: assets/js/builder.js:1216
+msgid "Item"
+msgstr "आइटम"
+
+#: assets/js/builder.js:1216
+msgid "Remove item"
+msgstr "आइटम हटाएँ"
+
+#: assets/js/builder.js:1216
+msgid "Add item"
+msgstr "आइटम जोड़ें"
+
+#: assets/js/builder.js:1216
+#, php-format
+msgid "Item %d"
+msgstr "आइटम %d"
+
+#: assets/js/builder.js:1221
+msgid "Ask for an apartment or suite line"
+msgstr "अपार्टमेंट या मंज़िल की पंक्ति पूछें"
+
+#: assets/js/builder.js:1221
+msgid "Ask for a state, province or region"
+msgstr "राज्य, प्रांत या क्षेत्र पूछें"
+
+#: assets/js/builder.js:1221
+msgid "Ask for the country"
+msgstr "देश पूछें"
+
+#: assets/js/builder.js:1230
 msgid "Allowed file types"
 msgstr "अनुमत फ़ाइल प्रकार"
 
-#: assets/js/builder.js:1101
+#: assets/js/builder.js:1230
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "अल्पविराम से अलग की गई फ़ाइल एक्सटेंशन। केवल वही प्रकार इस्तेमाल हो सकते हैं जिनकी WordPress स्वयं अनुमति देता है।"
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 msgid "Largest file (MB)"
 msgstr "सबसे बड़ी फ़ाइल (MB)"
 
-#: assets/js/builder.js:1107
+#: assets/js/builder.js:1236
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "आपका सर्वर अधिकतम %s MB की अनुमति देता है।"
 
-#: assets/js/builder.js:1110
+#: assets/js/builder.js:1239
 msgid "Number of files"
 msgstr "फ़ाइलों की संख्या"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "Attach to the notification email"
 msgstr "सूचना ईमेल के साथ संलग्न करें"
 
-#: assets/js/builder.js:1116
+#: assets/js/builder.js:1245
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "ईमेल में हमेशा फ़ाइल का लिंक होता है। मेल सर्वर बड़ी अटैचमेंट अस्वीकार कर सकते हैं।"
 
-#: assets/js/builder.js:1121
+#: assets/js/builder.js:1250
 msgid "Fields of each row"
 msgstr "हर पंक्ति के फ़ील्ड"
 
-#: assets/js/builder.js:1125
+#: assets/js/builder.js:1254
 msgid "Fewest rows"
 msgstr "कम से कम पंक्तियाँ"
 
-#: assets/js/builder.js:1128
+#: assets/js/builder.js:1257
 msgid "Most rows"
 msgstr "अधिकतम पंक्तियाँ"
 
-#: assets/js/builder.js:1132
+#: assets/js/builder.js:1261
 msgid "Text of the add button"
 msgstr "जोड़ें बटन का टेक्स्ट"
 
-#: assets/js/builder.js:1132 includes/Renderer.php:425
+#: assets/js/builder.js:1261 includes/Renderer.php:491
 msgid "Add another"
 msgstr "एक और जोड़ें"
 
-#: assets/js/builder.js:1140
+#: assets/js/builder.js:1269
 msgid "Next button"
 msgstr "अगला बटन"
 
-#: assets/js/builder.js:1140 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:233
 msgid "Next"
 msgstr "अगला"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1272
 msgid "Back button"
 msgstr "वापस बटन"
 
-#: assets/js/builder.js:1143 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:234
 msgid "Previous"
 msgstr "पिछला"
 
-#: assets/js/builder.js:1149 assets/js/builder.js:1785 includes/Fields.php:43
+#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
 msgid "Calculation"
 msgstr "गणना"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "Before the result"
 msgstr "परिणाम से पहले"
 
-#: assets/js/builder.js:1153
+#: assets/js/builder.js:1282
 msgid "For example $"
 msgstr "उदाहरण के लिए ₹"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "After the result"
 msgstr "परिणाम के बाद"
 
-#: assets/js/builder.js:1156
+#: assets/js/builder.js:1285
 msgid "For example € or kg"
 msgstr "उदाहरण के लिए € या kg"
 
-#: assets/js/builder.js:1159
+#: assets/js/builder.js:1288
 msgid "Decimals"
 msgstr "दशमलव अंक"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Show the result in the form"
 msgstr "परिणाम फ़ॉर्म में दिखाएँ"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1292
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "ऐसे बीच के चरण के लिए बंद करें जिसे सिर्फ़ दूसरी गणनाएँ इस्तेमाल करती हैं। परिणाम ईमेल में फिर भी रहेगा।"
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1297
 msgid "Help text"
 msgstr "सहायता टेक्स्ट"
 
-#: assets/js/builder.js:1175
+#: assets/js/builder.js:1304
 msgid "Width"
 msgstr "चौड़ाई"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1306
 msgid "Full width"
 msgstr "पूरी चौड़ाई"
 
-#: assets/js/builder.js:1192
+#: assets/js/builder.js:1321
 msgid "Field ID"
 msgstr "फ़ील्ड ID"
 
-#: assets/js/builder.js:1193
+#: assets/js/builder.js:1322
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "सूत्रों में {%1$s} और ईमेल में {field:%1$s} के रूप में इस्तेमाल होता है। बदलने पर इस फ़ॉर्म के सूत्र भी अपडेट हो जाते हैं।"
 
-#: assets/js/builder.js:1242
+#: assets/js/builder.js:1371
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "मूल्य तालिका हर जवाब के लिए, या दो जवाबों के हर मेल के लिए (जैसे ज़ोन और पार्सल का आकार) एक मान देती है। इसे गणना में \"मूल्य तालिका\" से इस्तेमाल करें। पंक्तियों और कॉलम के नाम फ़ील्ड के विकल्पों जैसे ही लिखे होने चाहिए।"
 
-#: assets/js/builder.js:1250 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "नाम"
 
-#: assets/js/builder.js:1253
+#: assets/js/builder.js:1382
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1259
+#: assets/js/builder.js:1388
 msgid "Rows from the choices of"
 msgstr "पंक्तियाँ इस फ़ील्ड के विकल्पों से"
 
-#: assets/js/builder.js:1277
+#: assets/js/builder.js:1406
 msgid "Columns from the choices of"
 msgstr "कॉलम इस फ़ील्ड के विकल्पों से"
 
-#: assets/js/builder.js:1309
+#: assets/js/builder.js:1438
 msgid "Column name"
 msgstr "कॉलम का नाम"
 
-#: assets/js/builder.js:1324
+#: assets/js/builder.js:1453
 msgid "Row name"
 msgstr "पंक्ति का नाम"
 
-#: assets/js/builder.js:1345
+#: assets/js/builder.js:1474
 #, php-format
 msgid "Row %d"
 msgstr "पंक्ति %d"
 
-#: assets/js/builder.js:1346
+#: assets/js/builder.js:1475
 msgid "Add row"
 msgstr "पंक्ति जोड़ें"
 
-#: assets/js/builder.js:1348
+#: assets/js/builder.js:1477
 #, php-format
 msgid "Column %d"
 msgstr "कॉलम %d"
 
-#: assets/js/builder.js:1349
+#: assets/js/builder.js:1478
 msgid "Add column"
 msgstr "कॉलम जोड़ें"
 
-#: assets/js/builder.js:1352
+#: assets/js/builder.js:1481
 msgid "Remove last row"
 msgstr "आख़िरी पंक्ति हटाएँ"
 
-#: assets/js/builder.js:1355
+#: assets/js/builder.js:1484
 msgid "Remove last column"
 msgstr "आख़िरी कॉलम हटाएँ"
 
-#: assets/js/builder.js:1360
+#: assets/js/builder.js:1489
 msgid "Delete table"
 msgstr "तालिका हटाएँ"
 
-#: assets/js/builder.js:1365
+#: assets/js/builder.js:1494
 msgid "Row 1"
 msgstr "पंक्ति 1"
 
-#: assets/js/builder.js:1366
+#: assets/js/builder.js:1495
 msgid "Add price table"
 msgstr "मूल्य तालिका जोड़ें"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Hide smart tags"
 msgstr "स्मार्ट टैग छिपाएँ"
 
-#: assets/js/builder.js:1487
+#: assets/js/builder.js:1616
 msgid "Show smart tags"
 msgstr "स्मार्ट टैग दिखाएँ"
 
-#: assets/js/builder.js:1493
+#: assets/js/builder.js:1622
 msgid "Smart tags"
 msgstr "स्मार्ट टैग"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1635
 msgid "Other"
 msgstr "अन्य"
 
-#: assets/js/builder.js:1553
+#: assets/js/builder.js:1682
 msgid "Search pages or paste an address"
 msgstr "पेज खोजें या पता चिपकाएँ"
 
-#: assets/js/builder.js:1623
+#: assets/js/builder.js:1752
 msgid "Theme"
 msgstr "थीम"
 
-#: assets/js/builder.js:1637 assets/js/builder.js:1663
+#: assets/js/builder.js:1766 assets/js/builder.js:1792
 msgid "Use the theme style"
 msgstr "थीम की शैली इस्तेमाल करें"
 
-#: assets/js/builder.js:1645
+#: assets/js/builder.js:1774
 msgid "Button style"
 msgstr "बटन की शैली"
 
-#: assets/js/builder.js:1646
+#: assets/js/builder.js:1775
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "डिफ़ॉल्ट रूप से बटन आपकी थीम के बटन जैसे दिखते हैं। रंग तभी चुनें जब आप उन्हें अलग चाहते हों।"
 
-#: assets/js/builder.js:1648
+#: assets/js/builder.js:1777
 msgid "Background"
 msgstr "पृष्ठभूमि"
 
-#: assets/js/builder.js:1649
+#: assets/js/builder.js:1778
 msgid "Background on hover"
 msgstr "होवर पर पृष्ठभूमि"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1780
 msgid "Text on hover"
 msgstr "होवर पर टेक्स्ट"
 
-#: assets/js/builder.js:1654
+#: assets/js/builder.js:1783
 msgid "Preview"
 msgstr "पूर्वावलोकन"
 
-#: assets/js/builder.js:1684 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "सामान्य"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 msgid "Form description"
 msgstr "फ़ॉर्म का विवरण"
 
-#: assets/js/builder.js:1685
+#: assets/js/builder.js:1814
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "वैकल्पिक। ब्लॉक में \"फ़ॉर्म का विवरण दिखाएँ\" चालू होने पर, या %s के साथ, फ़ॉर्म के ऊपर दिखता है। HTML इस्तेमाल कर सकते हैं।"
 
-#: assets/js/builder.js:1688
+#: assets/js/builder.js:1817
 msgid "Button text"
 msgstr "बटन टेक्स्ट"
 
-#: assets/js/builder.js:1691
+#: assets/js/builder.js:1820
 msgid "Message after sending"
 msgstr "भेजने के बाद संदेश"
 
-#: assets/js/builder.js:1691 assets/js/builder.js:1731 assets/js/builder.js:1759
+#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML इस्तेमाल कर सकते हैं, जैसे <strong>, <a href=\"...\"> या <img src=\"...\">।"
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Or go to this page after sending"
 msgstr "या भेजने के बाद इस पेज पर जाएँ"
 
-#: assets/js/builder.js:1694
+#: assets/js/builder.js:1823
 msgid "Leave empty to show the message instead."
 msgstr "इसके बजाय संदेश दिखाने के लिए खाली छोड़ें।"
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "Show the progress bar"
 msgstr "प्रगति पट्टी दिखाएँ"
 
-#: assets/js/builder.js:1699
+#: assets/js/builder.js:1828
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "पेज ब्रेक वाले फ़ॉर्म के लिए: फ़ॉर्म के ऊपर \"चरण 1 / 3\"।"
 
-#: assets/js/builder.js:1703 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "सेटिंग में सेट किए गए CAPTCHA से इस फ़ॉर्म को सुरक्षित करें।"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1833
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "अभी कोई CAPTCHA सेट नहीं है। आप इसे SmokyForms > सेटिंग में जोड़ सकते हैं। ट्रैप फ़ील्ड और समय जाँच हर फ़ॉर्म को वैसे भी सुरक्षित रखते हैं।"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1846
 msgid "Notification to you"
 msgstr "आपके लिए सूचना"
 
-#: assets/js/builder.js:1718
+#: assets/js/builder.js:1847
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "SmokyForms का मुफ़्त संस्करण हर प्रविष्टि आपको ईमेल करता है और उसे सहेजता नहीं। SmokyForms Pro (जल्द आ रहा है) सभी प्रविष्टियाँ आपके डैशबोर्ड में खोज और CSV निर्यात के साथ सहेजता है। ईमेल न जा पाए तो प्रविष्टि SmokyForms > नहीं पहुँचीं में रखी जाती है।"
 
-#: assets/js/builder.js:1719
+#: assets/js/builder.js:1848
 msgid "Send me an email for every entry"
 msgstr "हर प्रविष्टि पर मुझे ईमेल भेजें"
 
-#: assets/js/builder.js:1725 includes/Mail.php:426
+#: assets/js/builder.js:1854 includes/Mail.php:426
 msgid "Send to"
 msgstr "इन्हें भेजें"
 
-#: assets/js/builder.js:1725
+#: assets/js/builder.js:1854
 msgid "Separate several addresses with commas."
 msgstr "कई पतों को कॉमा से अलग करें।"
 
-#: assets/js/builder.js:1728 assets/js/builder.js:1756
+#: assets/js/builder.js:1857 assets/js/builder.js:1885
 msgid "Subject"
 msgstr "विषय"
 
-#: assets/js/builder.js:1731 assets/js/builder.js:1759 includes/Templates.php:92
+#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
 msgid "Message"
 msgstr "संदेश"
 
-#: assets/js/builder.js:1738
+#: assets/js/builder.js:1867
 msgid "Confirmation to the visitor"
 msgstr "आगंतुक को पुष्टि"
 
-#: assets/js/builder.js:1739
+#: assets/js/builder.js:1868
 msgid "Send the visitor a confirmation email"
 msgstr "आगंतुक को पुष्टि ईमेल भेजें"
 
-#: assets/js/builder.js:1746
+#: assets/js/builder.js:1875
 msgid "Address from the field"
 msgstr "पता इस फ़ील्ड से"
 
-#: assets/js/builder.js:1755
+#: assets/js/builder.js:1884
 msgid "Add an Email field to the form first."
 msgstr "पहले फ़ॉर्म में ईमेल फ़ील्ड जोड़ें।"
 
-#: assets/js/builder.js:1773 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "नया फ़ॉर्म जोड़ें"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1903
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "तैयार फ़ॉर्म या खाली फ़ॉर्म से शुरू करें। कैलकुलेटर समेत सभी टेम्पलेट मुफ़्त हैं।"
 
-#: assets/js/builder.js:1865
+#: assets/js/builder.js:1994
 msgid "The form could not be saved."
 msgstr "फ़ॉर्म सहेजा नहीं जा सका।"
 
-#: assets/js/builder.js:1876 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "सभी फ़ॉर्म"
 
-#: assets/js/builder.js:1877 assets/js/builder.js:1877 includes/Notifications.php:41
+#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
 msgid "Form name"
 msgstr "फ़ॉर्म का नाम"
 
-#: assets/js/builder.js:1881 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
 msgid "Shortcode"
 msgstr "शॉर्टकोड"
 
-#: assets/js/builder.js:1884 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
 msgid "View"
 msgstr "देखें"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Saving…"
 msgstr "सहेजा जा रहा है…"
 
-#: assets/js/builder.js:1885
+#: assets/js/builder.js:2014
 msgid "Save form"
 msgstr "फ़ॉर्म सहेजें"
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2020
 msgid "Price tables"
 msgstr "मूल्य तालिकाएँ"
 
-#: assets/js/builder.js:1891 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
 msgid "Settings"
 msgstr "सेटिंग"
 
-#: assets/js/builder.js:2013
+#: assets/js/builder.js:2142
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "इसे SmokyForms ब्लॉक या शॉर्टकोड से किसी पेज में जोड़ें।"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2143
 msgid "You have unsaved changes."
 msgstr "आपके कुछ बदलाव सहेजे नहीं गए हैं।"
 
@@ -1114,11 +1273,11 @@ msgstr "एक पंक्ति का टेक्स्ट"
 msgid "Paragraph text"
 msgstr "पैराग्राफ़ टेक्स्ट"
 
-#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:351
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
 msgid "Email"
 msgstr "ईमेल"
 
-#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:352
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
 msgid "Phone"
 msgstr "फ़ोन"
 
@@ -1143,35 +1302,51 @@ msgid "Rating"
 msgstr "रेटिंग"
 
 #: includes/Fields.php:37
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:38
+msgid "Likert scale"
+msgstr "लिकर्ट स्केल"
+
+#: includes/Fields.php:39
+msgid "Ranking"
+msgstr "रैंकिंग"
+
+#: includes/Fields.php:40
 msgid "Date"
 msgstr "तारीख"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:41
+msgid "Address"
+msgstr "पता"
+
+#: includes/Fields.php:42
 msgid "Hidden field"
 msgstr "छिपा फ़ील्ड"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:43
 msgid "Consent checkbox"
 msgstr "सहमति चेकबॉक्स"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:44
 msgid "File upload"
 msgstr "फ़ाइल अपलोड"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:45
 msgid "Signature"
 msgstr "हस्ताक्षर"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:50
 msgid "Page break"
 msgstr "पेज ब्रेक"
 
-#: includes/Fields.php:262 includes/Fields.php:283 includes/Renderer.php:647 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "यह फ़ील्ड ज़रूरी है।"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:265
+#: includes/Fields.php:330
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1179,58 +1354,66 @@ msgstr[0] "कृपया कम से कम %s पंक्ति भरे�
 msgstr[1] "कृपया कम से कम %s पंक्तियाँ भरें।"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:268
+#: includes/Fields.php:333
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "कृपया अधिकतम %s पंक्ति भरें।"
 msgstr[1] "कृपया अधिकतम %s पंक्तियाँ भरें।"
 
-#: includes/Fields.php:299
+#: includes/Fields.php:373 includes/Renderer.php:727
+msgid "Please answer every row."
+msgstr "कृपया हर पंक्ति का उत्तर दें।"
+
+#: includes/Fields.php:405 includes/Renderer.php:728
+msgid "Please fill in the whole address."
+msgstr "कृपया पूरा पता भरें।"
+
+#: includes/Fields.php:418
 msgid "The signature could not be read. Please sign again."
 msgstr "हस्ताक्षर पढ़ा नहीं जा सका। कृपया फिर से हस्ताक्षर करें।"
 
-#: includes/Fields.php:316 includes/Renderer.php:648
+#: includes/Fields.php:435 includes/Renderer.php:714
 msgid "Please enter a valid email address."
 msgstr "कृपया सही ईमेल पता डालें।"
 
-#: includes/Fields.php:324 includes/Renderer.php:649
+#: includes/Fields.php:443 includes/Renderer.php:715
 msgid "Please enter a valid website address."
 msgstr "कृपया सही वेबसाइट पता डालें।"
 
-#: includes/Fields.php:330
+#: includes/Fields.php:449
 msgid "Please enter a valid phone number."
 msgstr "कृपया सही फ़ोन नंबर डालें।"
 
-#: includes/Fields.php:336 includes/Renderer.php:650
+#: includes/Fields.php:455 includes/Renderer.php:716
 msgid "Please enter a number."
 msgstr "कृपया एक संख्या डालें।"
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:341
+#: includes/Fields.php:460
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "कृपया कम से कम %s की संख्या डालें।"
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:345
+#: includes/Fields.php:464
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "कृपया ज़्यादा से ज़्यादा %s की संख्या डालें।"
 
-#: includes/Fields.php:352
+#: includes/Fields.php:471
 msgid "Please enter a valid date."
 msgstr "कृपया सही तारीख डालें।"
 
-#: includes/Fields.php:358 includes/Fields.php:363 includes/Renderer.php:660
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
 msgid "Please choose one of the options."
 msgstr "कृपया कोई एक विकल्प चुनें।"
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "Yes"
 msgstr "हाँ"
 
-#: includes/Fields.php:446 includes/Templates.php:335
+#: includes/Fields.php:599 includes/Templates.php:335
 msgid "No"
 msgstr "नहीं"
 
@@ -1488,7 +1671,7 @@ msgstr "पंजीकरण पता"
 msgid "Lost password address"
 msgstr "भूले पासवर्ड का पता"
 
-#: includes/Notifications.php:151
+#: includes/Notifications.php:153
 msgid "The site could not send the email."
 msgstr "साइट ईमेल नहीं भेज सकी।"
 
@@ -1500,7 +1683,7 @@ msgstr "SmokyForms: यह फ़ॉर्म मौजूद नहीं ह�
 msgid "Leave this field empty"
 msgstr "यह फ़ील्ड खाली छोड़ें"
 
-#: includes/Renderer.php:270 includes/Renderer.php:652 includes/Submission.php:180
+#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "कृपया फ़ॉर्म जाँचें और फिर से कोशिश करें।"
 
@@ -1512,58 +1695,76 @@ msgid_plural "%s stars"
 msgstr[0] "%s तारा"
 msgstr[1] "%s तारे"
 
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:428
+#, php-format
+msgid "Move up: %s"
+msgstr "ऊपर ले जाएँ: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:430
+#, php-format
+msgid "Move down: %s"
+msgstr "नीचे ले जाएँ: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:437
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s अब %3$s में से %2$s नंबर पर है।"
+
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:398
+#: includes/Renderer.php:464
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "अनुमत फ़ाइल प्रकार: %1$s। हर फ़ाइल अधिकतम %2$s MB।"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:400 includes/Uploads.php:198
+#: includes/Renderer.php:466 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "आप अधिकतम %s फ़ाइल अपलोड कर सकते हैं।"
 msgstr[1] "आप अधिकतम %s फ़ाइलें अपलोड कर सकते हैं।"
 
-#: includes/Renderer.php:416
+#: includes/Renderer.php:482
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "हस्ताक्षर के लिए JavaScript ज़रूरी है। कृपया इसे अपने ब्राउज़र में चालू करें।"
 
-#: includes/Renderer.php:438
+#: includes/Renderer.php:504
 msgid "Choose…"
 msgstr "चुनें…"
 
-#: includes/Renderer.php:524 includes/Renderer.php:524
+#: includes/Renderer.php:590 includes/Renderer.php:590
 msgid "Remove this row"
 msgstr "यह पंक्ति हटाएँ"
 
-#: includes/Renderer.php:612
+#: includes/Renderer.php:678
 msgid "Security question"
 msgstr "सुरक्षा प्रश्न"
 
-#: includes/Renderer.php:651
+#: includes/Renderer.php:717
 msgid "Sending…"
 msgstr "भेजा जा रहा है…"
 
-#: includes/Renderer.php:653
+#: includes/Renderer.php:719
 msgid "The form could not be sent. Please try again."
 msgstr "फ़ॉर्म नहीं भेजा जा सका। कृपया फिर से कोशिश करें।"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:655
+#: includes/Renderer.php:721
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "चरण %1$s / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:657 includes/Uploads.php:211
+#: includes/Renderer.php:723 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s %2$s MB से बड़ी है।"
 
 #. translators: %s: file name
-#: includes/Renderer.php:659 includes/Uploads.php:216
+#: includes/Renderer.php:725 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: इस प्रकार की फ़ाइल की अनुमति नहीं है।"
@@ -1681,7 +1882,7 @@ msgstr "उप-योग"
 msgid "Discount (10% over 100)"
 msgstr "छूट (100 से ऊपर 10%)"
 
-#: includes/Templates.php:204 includes/Templates.php:384
+#: includes/Templates.php:204 includes/Templates.php:424
 msgid "Total"
 msgstr "कुल"
 
@@ -1721,7 +1922,7 @@ msgstr "सुइट – 140 प्रति रात"
 msgid "Nights"
 msgstr "रातें"
 
-#: includes/Templates.php:234
+#: includes/Templates.php:234 includes/Templates.php:376
 msgid "Price"
 msgstr "कीमत"
 
@@ -1842,67 +2043,135 @@ msgstr "हमें क्या बेहतर करना चाहिए?"
 msgid "Would you recommend us to a friend?"
 msgstr "क्या आप हमें किसी दोस्त को सुझाएँगे?"
 
-#: includes/Templates.php:340
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
 msgid "Thank you for your feedback!"
 msgstr "आपकी प्रतिक्रिया के लिए धन्यवाद!"
 
 #: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score सर्वेक्षण"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "0 से 10 तक का सिफ़ारिश स्कोर, साथ में एक अनुवर्ती प्रश्न जो स्कोर पर निर्भर करता है।"
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "आप हमें किसी मित्र या सहकर्मी को कितनी संभावना से सुझाएँगे?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "आपको हमारे बारे में सबसे अच्छा क्या लगता है?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "हम और बेहतर क्या कर सकते हैं?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "ईमेल (वैकल्पिक)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "संतुष्टि सर्वेक्षण"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "एक लिकर्ट स्केल, एक रैंकिंग और एक खुला प्रश्न।"
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "आप इन कथनों से कितने सहमत हैं?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "सेवा ने मेरी अपेक्षाएँ पूरी कीं।"
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "कर्मचारी मददगार थे।"
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "कीमत उचित थी।"
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "इन आइटमों को आपके लिए उनके महत्व के अनुसार क्रम में रखें।"
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "गुणवत्ता"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "गति"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "सहायता"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "क्या आप हमें कुछ और बताना चाहते हैं?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
 msgid "Job application"
 msgstr "नौकरी के लिए आवेदन"
 
-#: includes/Templates.php:346
+#: includes/Templates.php:386
 msgid "Two pages with a CV upload."
 msgstr "CV अपलोड के साथ दो पेज।"
 
-#: includes/Templates.php:353
+#: includes/Templates.php:393
 msgid "Your application"
 msgstr "आपका आवेदन"
 
-#: includes/Templates.php:354
+#: includes/Templates.php:394
 msgid "Position you are applying for"
 msgstr "जिस पद के लिए आप आवेदन कर रहे हैं"
 
-#: includes/Templates.php:355
+#: includes/Templates.php:395
 msgid "Your CV"
 msgstr "आपका CV"
 
-#: includes/Templates.php:356
+#: includes/Templates.php:396
 msgid "Cover letter"
 msgstr "कवर लेटर"
 
-#: includes/Templates.php:358
+#: includes/Templates.php:398
 msgid "Thank you! We received your application."
 msgstr "धन्यवाद! हमें आपका आवेदन मिल गया है।"
 
-#: includes/Templates.php:362 includes/Templates.php:365
+#: includes/Templates.php:402 includes/Templates.php:405
 msgid "Event registration"
 msgstr "इवेंट पंजीकरण"
 
-#: includes/Templates.php:363
+#: includes/Templates.php:403
 msgid "Register several people at once; the total follows the tickets."
 msgstr "एक साथ कई लोगों का पंजीकरण करें; कुल राशि टिकटों के अनुसार होती है।"
 
-#: includes/Templates.php:372
+#: includes/Templates.php:412
 msgid "Attendees"
 msgstr "प्रतिभागी"
 
-#: includes/Templates.php:377
+#: includes/Templates.php:417
 msgid "Add a person"
 msgstr "व्यक्ति जोड़ें"
 
-#: includes/Templates.php:379
+#: includes/Templates.php:419
 msgid "Full name"
 msgstr "पूरा नाम"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Ticket"
 msgstr "टिकट"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Adult – 25"
 msgstr "वयस्क – 25"
 
-#: includes/Templates.php:380
+#: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "बच्चा – 10"
 

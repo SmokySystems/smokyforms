@@ -34,7 +34,11 @@ final class Fields {
 			'radio'       => array( 'label' => __( 'Multiple choice', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'checkbox'    => array( 'label' => __( 'Checkboxes', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'rating'      => array( 'label' => __( 'Rating', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
+			'nps'         => array( 'label' => __( 'Net Promoter Score', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
+			'likert'      => array( 'label' => __( 'Likert scale', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
+			'ranking'     => array( 'label' => __( 'Ranking', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
 			'date'        => array( 'label' => __( 'Date', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => true ),
+			'address'     => array( 'label' => __( 'Address', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => false ),
 			'hidden'      => array( 'label' => __( 'Hidden field', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => true ),
 			'consent'     => array( 'label' => __( 'Consent checkbox', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => false ),
 			'file'        => array( 'label' => __( 'File upload', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => true ),
@@ -156,6 +160,26 @@ final class Fields {
 			$out['max'] = isset( $f['max'] ) ? max( 3, min( 10, absint( $f['max'] ) ) ) : 5;
 		}
 
+		if ( 'nps' === $type ) {
+			$out['low_label']  = isset( $f['low_label'] ) ? sanitize_text_field( $f['low_label'] ) : '';
+			$out['high_label'] = isset( $f['high_label'] ) ? sanitize_text_field( $f['high_label'] ) : '';
+		}
+
+		if ( 'likert' === $type ) {
+			$out['rows']    = self::clean_list( $f['rows'] ?? array(), 30 );
+			$out['columns'] = self::clean_list( $f['columns'] ?? array(), 10 );
+		}
+
+		if ( 'ranking' === $type ) {
+			$out['items'] = self::clean_list( $f['items'] ?? array(), 20 );
+		}
+
+		if ( 'address' === $type ) {
+			$out['line2']   = ! isset( $f['line2'] ) || ! empty( $f['line2'] );
+			$out['state']   = ! isset( $f['state'] ) || ! empty( $f['state'] );
+			$out['country'] = ! isset( $f['country'] ) || ! empty( $f['country'] );
+		}
+
 		if ( 'file' === $type ) {
 			$out['extensions'] = self::clean_extensions( isset( $f['extensions'] ) ? (string) $f['extensions'] : self::DEFAULT_EXTENSIONS );
 			$limit             = max( 1, floor( wp_max_upload_size() / MB_IN_BYTES ) );
@@ -197,6 +221,47 @@ final class Fields {
 		}
 
 		return apply_filters( 'smokyforms_sanitize_field', $out, $f );
+	}
+
+	/**
+	 * Cleans a list of short texts: no empty or repeated entries.
+	 *
+	 * @param mixed $list Raw list.
+	 * @param int   $max  Most entries kept.
+	 * @return string[]
+	 */
+	public static function clean_list( $list, $max ) {
+		$out = array();
+		foreach ( is_array( $list ) ? $list : array() as $item ) {
+			$item = is_scalar( $item ) ? sanitize_text_field( (string) $item ) : '';
+			if ( '' !== $item && ! in_array( $item, $out, true ) ) {
+				$out[] = $item;
+			}
+		}
+		return array_slice( $out, 0, $max );
+	}
+
+	/**
+	 * Parts of an address field, in the order they are shown.
+	 *
+	 * @param array $field Address field.
+	 * @return array<string,string> Part key => label.
+	 */
+	public static function address_parts( $field ) {
+		$parts = array(
+			'line1' => __( 'Street address', 'smokyforms' ),
+			'line2' => __( 'Apartment, suite, etc.', 'smokyforms' ),
+			'city'  => __( 'City', 'smokyforms' ),
+			'state' => __( 'State / Province / Region', 'smokyforms' ),
+			'zip'   => __( 'ZIP / Postal code', 'smokyforms' ),
+			'country' => __( 'Country', 'smokyforms' ),
+		);
+		foreach ( array( 'line2', 'state', 'country' ) as $k ) {
+			if ( isset( $field[ $k ] ) && ! $field[ $k ] ) {
+				unset( $parts[ $k ] );
+			}
+		}
+		return $parts;
 	}
 
 	/**
@@ -290,6 +355,60 @@ final class Fields {
 			return array( $value, $message );
 		}
 
+		if ( 'likert' === $type ) {
+			$raw    = is_array( $raw ) ? $raw : array();
+			$value  = array();
+			$missed = false;
+			foreach ( $field['rows'] as $i => $row ) {
+				$answer = isset( $raw[ $i ] ) && is_scalar( $raw[ $i ] ) ? wp_unslash( (string) $raw[ $i ] ) : '';
+				if ( in_array( $answer, $field['columns'], true ) ) {
+					$value[ $row ] = $answer;
+				} else {
+					$missed = true;
+				}
+			}
+			if ( ! $value ) {
+				return array( array(), $required ? $empty : '' );
+			}
+			return array( $value, ( $required && $missed ) ? __( 'Please answer every row.', 'smokyforms' ) : '' );
+		}
+
+		if ( 'ranking' === $type ) {
+			$raw   = is_array( $raw ) ? array_values( $raw ) : array();
+			$value = array();
+			foreach ( $raw as $item ) {
+				$item = is_scalar( $item ) ? wp_unslash( (string) $item ) : '';
+				if ( in_array( $item, $field['items'], true ) && ! in_array( $item, $value, true ) ) {
+					$value[] = $item;
+				}
+			}
+			if ( ! $value ) {
+				return array( array(), $required ? $empty : '' );
+			}
+			// Items that were left out keep their order at the end.
+			$value = array_merge( $value, array_values( array_diff( $field['items'], $value ) ) );
+			return array( $value, '' );
+		}
+
+		if ( 'address' === $type ) {
+			$raw   = is_array( $raw ) ? $raw : array();
+			$value = array();
+			foreach ( array_keys( self::address_parts( $field ) ) as $k ) {
+				$value[ $k ] = isset( $raw[ $k ] ) && is_scalar( $raw[ $k ] ) ? sanitize_text_field( wp_unslash( (string) $raw[ $k ] ) ) : '';
+			}
+			if ( '' === implode( '', $value ) ) {
+				return array( array(), $required ? $empty : '' );
+			}
+			if ( $required ) {
+				foreach ( array_diff( array_keys( $value ), array( 'line2' ) ) as $k ) {
+					if ( '' === $value[ $k ] ) {
+						return array( $value, __( 'Please fill in the whole address.', 'smokyforms' ) );
+					}
+				}
+			}
+			return array( $value, '' );
+		}
+
 		$raw = is_scalar( $raw ) ? wp_unslash( (string) $raw ) : '';
 
 		if ( 'signature' === $type ) {
@@ -358,6 +477,12 @@ final class Fields {
 					return array( '', __( 'Please choose one of the options.', 'smokyforms' ) );
 				}
 				break;
+			case 'nps':
+				if ( ! ctype_digit( $value ) || (int) $value > 10 ) {
+					return array( '', __( 'Please choose one of the options.', 'smokyforms' ) );
+				}
+				$value = (string) (int) $value;
+				break;
 			case 'rating':
 				if ( ! ctype_digit( $value ) || (int) $value < 1 || (int) $value > $field['max'] ) {
 					return array( '', __( 'Please choose one of the options.', 'smokyforms' ) );
@@ -384,6 +509,8 @@ final class Fields {
 			case 'repeater':
 				return (float) ( is_array( $value ) ? count( $value ) : 0 );
 			case 'signature':
+			case 'address':
+			case 'ranking':
 				return 0.0;
 			case 'select':
 			case 'radio':
@@ -438,6 +565,32 @@ final class Fields {
 		}
 		if ( 'rating' === $field['type'] && '' !== $value ) {
 			return $value . ' / ' . $field['max'];
+		}
+		if ( 'nps' === $field['type'] && '' !== $value ) {
+			return $value . ' / 10';
+		}
+		if ( 'likert' === $field['type'] ) {
+			$lines = array();
+			foreach ( (array) $value as $row => $answer ) {
+				$lines[] = $row . ': ' . $answer;
+			}
+			return implode( "\n", $lines );
+		}
+		if ( 'ranking' === $field['type'] ) {
+			$lines = array();
+			foreach ( array_values( (array) $value ) as $i => $item ) {
+				$lines[] = ( $i + 1 ) . '. ' . $item;
+			}
+			return implode( "\n", $lines );
+		}
+		if ( 'address' === $field['type'] ) {
+			$v     = is_array( $value ) ? $value : array();
+			$lines = array(
+				trim( ( $v['line1'] ?? '' ) . ' ' . ( $v['line2'] ?? '' ) ),
+				trim( implode( ', ', array_filter( array( (string) ( $v['city'] ?? '' ), trim( ( $v['state'] ?? '' ) . ' ' . ( $v['zip'] ?? '' ) ) ), 'strlen' ) ) ),
+				trim( (string) ( $v['country'] ?? '' ) ),
+			);
+			return implode( "\n", array_filter( $lines, 'strlen' ) );
 		}
 		if ( is_array( $value ) ) {
 			return implode( ', ', $value );

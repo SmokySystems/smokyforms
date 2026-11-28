@@ -111,6 +111,22 @@
 		if ( type === 'rating' ) {
 			f.max = 5;
 		}
+		if ( type === 'nps' ) {
+			f.low_label = __( 'Not at all likely', 'smokyforms' );
+			f.high_label = __( 'Extremely likely', 'smokyforms' );
+		}
+		if ( type === 'likert' ) {
+			f.rows = [ __( 'Statement one', 'smokyforms' ), __( 'Statement two', 'smokyforms' ), __( 'Statement three', 'smokyforms' ) ];
+			f.columns = [ __( 'Strongly disagree', 'smokyforms' ), __( 'Disagree', 'smokyforms' ), __( 'Neutral', 'smokyforms' ), __( 'Agree', 'smokyforms' ), __( 'Strongly agree', 'smokyforms' ) ];
+		}
+		if ( type === 'ranking' ) {
+			f.items = [ __( 'First item', 'smokyforms' ), __( 'Second item', 'smokyforms' ), __( 'Third item', 'smokyforms' ) ];
+		}
+		if ( type === 'address' ) {
+			f.line2 = true;
+			f.state = true;
+			f.country = true;
+		}
 		if ( type === 'file' ) {
 			f.extensions = data.upload.extensions;
 			f.max_size = Math.min( 5, data.upload.maxSize );
@@ -312,6 +328,40 @@
 					el( 'span', { className: 'smokyforms-preview-stars', 'aria-hidden': true }, new Array( ( f.max || 5 ) + 1 ).join( '★' ) )
 				);
 				break;
+			case 'nps':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-options' }, '0 · 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8 · 9 · 10' + ( f.low_label || f.high_label ? ' (' + ( f.low_label || '' ) + ' – ' + ( f.high_label || '' ) + ')' : '' ) )
+				);
+				break;
+			case 'likert':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-options' }, ( f.rows || [] ).join( ' · ' ) + ' → ' + ( f.columns || [] ).join( ' · ' ) )
+				);
+				break;
+			case 'ranking':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-options' }, ( f.items || [] ).map( function ( x, n ) {
+						return ( n + 1 ) + '. ' + x;
+					} ).join( '  ' ) )
+				);
+				break;
+			case 'address':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-options' }, [ __( 'Street address', 'smokyforms' ), f.line2 ? __( 'Apartment, suite, etc.', 'smokyforms' ) : '', __( 'City', 'smokyforms' ), f.state ? __( 'State / Province / Region', 'smokyforms' ) : '', __( 'ZIP / Postal code', 'smokyforms' ), f.country ? __( 'Country', 'smokyforms' ) : '' ].filter( Boolean ).join( ' · ' ) )
+				);
+				break;
 			case 'repeater':
 				body = el(
 					Fragment,
@@ -502,6 +552,49 @@
 				set( opts.concat( [ { label: sprintf( __( 'Choice %d', 'smokyforms' ), opts.length + 1 ), calc: 0, selected: false } ] ) );
 			} }, __( 'Add choice', 'smokyforms' ) ),
 			el( 'p', { className: 'description' }, __( 'The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up.', 'smokyforms' ) )
+		);
+	}
+
+	/* List editor: a list of short texts (rows and columns of a Likert scale, items of a ranking) */
+
+	function ListEditor( props ) {
+		var list = props.items || [];
+		function set( next ) {
+			props.onChange( next );
+		}
+		function move( i, by ) {
+			var next = list.slice(), item = next.splice( i, 1 )[ 0 ];
+			next.splice( i + by, 0, item );
+			set( next );
+		}
+		return el(
+			'div',
+			{ className: 'smokyforms-options smokyforms-list' },
+			list.map( function ( text, i ) {
+				return el(
+					'div',
+					{ key: i, className: 'smokyforms-option smokyforms-list-item' },
+					el( 'input', { type: 'text', value: text, 'aria-label': props.itemLabel, onChange: function ( e ) {
+						var next = list.slice();
+						next[ i ] = e.target.value;
+						set( next );
+					} } ),
+					el( c.Button, { icon: 'arrow-up-alt2', size: 'small', disabled: i === 0, label: __( 'Move up', 'smokyforms' ), onClick: function () {
+						move( i, -1 );
+					} } ),
+					el( c.Button, { icon: 'arrow-down-alt2', size: 'small', disabled: i === list.length - 1, label: __( 'Move down', 'smokyforms' ), onClick: function () {
+						move( i, 1 );
+					} } ),
+					el( c.Button, { icon: 'no-alt', size: 'small', label: props.removeLabel, onClick: function () {
+						var next = list.slice();
+						next.splice( i, 1 );
+						set( next );
+					} } )
+				);
+			} ),
+			el( c.Button, { variant: 'secondary', size: 'compact', onClick: function () {
+				set( list.concat( [ sprintf( props.newText, list.length + 1 ) ] ) );
+			} }, props.addLabel )
 		);
 	}
 
@@ -805,7 +898,7 @@
 
 	function LogicEditor( props ) {
 		var f = props.field, logic = f.logic, candidates = props.fields.filter( function ( x ) {
-			return x.id !== f.id && TYPES[ x.type ] && TYPES[ x.type ].input;
+			return x.id !== f.id && TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address' ].indexOf( x.type ) === -1;
 		} );
 		function set( next ) {
 			props.onChange( { logic: next } );
@@ -862,13 +955,15 @@
 					} )[ 0 ],
 					needsValue = r.op !== 'empty' && r.op !== 'not_empty',
 					valueControl = null;
-				if ( needsValue && target && ( target.options || target.type === 'rating' ) && ( r.op === 'is' || r.op === 'is_not' ) ) {
+				if ( needsValue && target && ( target.options || target.type === 'rating' || target.type === 'nps' ) && ( r.op === 'is' || r.op === 'is_not' ) ) {
 					valueControl = el( c.SelectControl, {
 						label: __( 'Value', 'smokyforms' ),
 						hideLabelFromVision: true,
 						value: r.value,
 						options: [ { value: '', label: '—' } ].concat( target.options ? target.options.map( function ( o ) {
 							return { value: o.label, label: o.label };
+						} ) : target.type === 'nps' ? [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ].map( function ( n ) {
+							return { value: String( n ), label: String( n ) };
 						} ) : new Array( target.max || 5 ).join( ',' ).split( ',' ).map( function ( u, n ) {
 							return { value: String( n + 1 ), label: String( n + 1 ) };
 						} ) ),
@@ -1096,6 +1191,40 @@
 				},
 				__nextHasNoMarginBottom: true,
 			} ) );
+		}
+		if ( f.type === 'nps' ) {
+			controls.push( el(
+				'div',
+				{ key: 'ends', className: 'smokyforms-row' },
+				el( c.TextControl, { label: __( 'Text under 0', 'smokyforms' ), value: f.low_label || '', onChange: function ( v ) {
+					set( { low_label: v } );
+				}, __nextHasNoMarginBottom: true } ),
+				el( c.TextControl, { label: __( 'Text under 10', 'smokyforms' ), value: f.high_label || '', onChange: function ( v ) {
+					set( { high_label: v } );
+				}, __nextHasNoMarginBottom: true } )
+			) );
+		}
+		if ( f.type === 'likert' ) {
+			controls.push( el( 'div', { key: 'rows', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Statements (rows)', 'smokyforms' ) ), el( ListEditor, { items: f.rows, itemLabel: __( 'Statement', 'smokyforms' ), removeLabel: __( 'Remove statement', 'smokyforms' ), addLabel: __( 'Add statement', 'smokyforms' ), newText: __( 'Statement %d', 'smokyforms' ), onChange: function ( v ) {
+				set( { rows: v } );
+			} } ) ) );
+			controls.push( el( 'div', { key: 'columns', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Answers (columns)', 'smokyforms' ) ), el( ListEditor, { items: f.columns, itemLabel: __( 'Answer', 'smokyforms' ), removeLabel: __( 'Remove answer', 'smokyforms' ), addLabel: __( 'Add answer', 'smokyforms' ), newText: __( 'Answer %d', 'smokyforms' ), onChange: function ( v ) {
+				set( { columns: v } );
+			} } ) ) );
+		}
+		if ( f.type === 'ranking' ) {
+			controls.push( el( 'div', { key: 'items', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Items to rank', 'smokyforms' ) ), el( ListEditor, { items: f.items, itemLabel: __( 'Item', 'smokyforms' ), removeLabel: __( 'Remove item', 'smokyforms' ), addLabel: __( 'Add item', 'smokyforms' ), newText: __( 'Item %d', 'smokyforms' ), onChange: function ( v ) {
+				set( { items: v } );
+			} } ) ) );
+		}
+		if ( f.type === 'address' ) {
+			[ [ 'line2', __( 'Ask for an apartment or suite line', 'smokyforms' ) ], [ 'state', __( 'Ask for a state, province or region', 'smokyforms' ) ], [ 'country', __( 'Ask for the country', 'smokyforms' ) ] ].forEach( function ( p ) {
+				controls.push( el( c.ToggleControl, { key: p[ 0 ], label: p[ 1 ], checked: !! f[ p[ 0 ] ], onChange: function ( v ) {
+					var patch = {};
+					patch[ p[ 0 ] ] = v;
+					set( patch );
+				}, __nextHasNoMarginBottom: true } ) );
+			} );
 		}
 		if ( f.type === 'file' ) {
 			controls.push( el( c.TextControl, { key: 'extensions', label: __( 'Allowed file types', 'smokyforms' ), help: __( 'File extensions, separated by commas. Only types WordPress itself allows can be used.', 'smokyforms' ), value: f.extensions, onChange: function ( v ) {

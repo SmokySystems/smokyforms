@@ -333,7 +333,7 @@ final class Renderer {
 					}
 				}
 				$values[ $f['id'] ] = 'checkbox' === $f['type'] ? $chosen : (string) reset( $chosen );
-			} elseif ( in_array( $f['type'], array( 'file', 'repeater' ), true ) ) {
+			} elseif ( in_array( $f['type'], array( 'file', 'repeater', 'likert', 'ranking', 'address' ), true ) ) {
 				$values[ $f['id'] ] = array();
 			} else {
 				$values[ $f['id'] ] = (string) $f['default'];
@@ -389,6 +389,72 @@ final class Renderer {
 						. '<label class="smokyforms-star" for="' . esc_attr( $oid ) . '" title="' . esc_attr( $stars ) . '"><span class="smokyforms-star-icon" aria-hidden="true">&#9733;</span><span class="smokyforms-sr">' . esc_html( $stars ) . '</span></label>';
 				}
 				$inner = '<fieldset class="smokyforms-choices smokyforms-rating" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend><span class="smokyforms-stars">' . $items . '</span></fieldset>';
+				break;
+
+			case 'nps':
+				$items = '';
+				for ( $i = 0; $i <= 10; $i++ ) {
+					$oid    = $id . '-' . $i;
+					$items .= '<input type="radio" class="smokyforms-nps-input" id="' . esc_attr( $oid ) . '" name="' . esc_attr( $name ) . '" value="' . $i . '"' . checked( (string) $i, $value, false ) . '>'
+						. '<label class="smokyforms-nps-option" for="' . esc_attr( $oid ) . '">' . esc_html( number_format_i18n( $i ) ) . '</label>';
+				}
+				$ends  = ( '' !== $f['low_label'] || '' !== $f['high_label'] ) ? '<span class="smokyforms-nps-ends"><span>' . esc_html( $f['low_label'] ) . '</span><span>' . esc_html( $f['high_label'] ) . '</span></span>' : '';
+				$inner = '<fieldset class="smokyforms-choices smokyforms-nps" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend><span class="smokyforms-nps-scale">' . $items . '</span>' . $ends . '</fieldset>';
+				break;
+
+			case 'likert':
+				$head = '<tr><td></td>';
+				foreach ( $f['columns'] as $col ) {
+					$head .= '<th scope="col">' . esc_html( $col ) . '</th>';
+				}
+				$head .= '</tr>';
+				$body  = '';
+				foreach ( $f['rows'] as $r => $row ) {
+					$body .= '<tr><th scope="row">' . esc_html( $row ) . '</th>';
+					foreach ( $f['columns'] as $c => $col ) {
+						$oid   = $id . '-' . $r . '-' . $c;
+						$body .= '<td><label for="' . esc_attr( $oid ) . '"><input type="radio" id="' . esc_attr( $oid ) . '" name="' . esc_attr( $name . '[' . $r . ']' ) . '" value="' . esc_attr( $col ) . '"> <span class="smokyforms-likert-text">' . esc_html( $col ) . '</span></label></td>';
+					}
+					$body .= '</tr>';
+				}
+				$inner = '<fieldset class="smokyforms-choices smokyforms-likert" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend>'
+					. '<div class="smokyforms-likert-scroll"><table class="smokyforms-likert-table"><thead>' . $head . '</thead><tbody>' . $body . '</tbody></table></div></fieldset>';
+				break;
+
+			case 'ranking':
+				$items = '';
+				foreach ( $f['items'] as $i => $item ) {
+					/* translators: %s: item of a ranking */
+					$up = sprintf( __( 'Move up: %s', 'smokyforms' ), $item );
+					/* translators: %s: item of a ranking */
+					$down   = sprintf( __( 'Move down: %s', 'smokyforms' ), $item );
+					$items .= '<li class="smokyforms-ranking-item"><span class="smokyforms-ranking-row"><span class="smokyforms-ranking-text">' . esc_html( $item ) . '</span>'
+						. '<input type="hidden" name="' . esc_attr( $name . '[]' ) . '" value="' . esc_attr( $item ) . '">'
+						. '<span class="smokyforms-ranking-buttons" hidden><button type="button" class="smokyforms-rank-up" aria-label="' . esc_attr( $up ) . '">&#9650;</button>'
+						. '<button type="button" class="smokyforms-rank-down" aria-label="' . esc_attr( $down ) . '">&#9660;</button></span></span></li>';
+				}
+				/* translators: 1: item of a ranking, 2: its new place, 3: number of items */
+				$moved = __( '%1$s is now number %2$s of %3$s.', 'smokyforms' );
+				$inner = '<fieldset class="smokyforms-choices smokyforms-ranking" id="' . esc_attr( $id ) . '"' . $aria . ' data-moved="' . esc_attr( $moved ) . '"><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend>'
+					. '<ol class="smokyforms-ranking-list">' . $items . '</ol><span class="smokyforms-sr" aria-live="polite"></span></fieldset>';
+				break;
+
+			case 'address':
+				$autocomplete = array(
+					'line1'   => 'address-line1',
+					'line2'   => 'address-line2',
+					'city'    => 'address-level2',
+					'state'   => 'address-level1',
+					'zip'     => 'postal-code',
+					'country' => 'country-name',
+				);
+				$items = '';
+				foreach ( Fields::address_parts( $f ) as $part => $part_label ) {
+					$oid    = $id . '-' . $part;
+					$items .= '<span class="smokyforms-address-part smokyforms-address-' . esc_attr( $part ) . '"><label class="smokyforms-sublabel" for="' . esc_attr( $oid ) . '">' . esc_html( $part_label ) . '</label>'
+						. '<input type="text" id="' . esc_attr( $oid ) . '" name="' . esc_attr( $name . '[' . $part . ']' ) . '" autocomplete="' . esc_attr( $autocomplete[ $part ] ) . '"' . ( $req && 'line2' !== $part ? ' required' : '' ) . '></span>';
+				}
+				$inner = '<fieldset class="smokyforms-choices smokyforms-address" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend>' . $items . '</fieldset>';
 				break;
 
 			case 'file':
@@ -658,6 +724,8 @@ final class Renderer {
 				/* translators: %s: file name */
 				'badType'  => __( '%s: this file type is not allowed.', 'smokyforms' ),
 				'rating'   => __( 'Please choose one of the options.', 'smokyforms' ),
+				'likert'   => __( 'Please answer every row.', 'smokyforms' ),
+				'address'  => __( 'Please fill in the whole address.', 'smokyforms' ),
 			)
 		);
 	}
