@@ -340,7 +340,7 @@ msgstr "Написати формулу"
 msgid "Undo"
 msgstr "Скасувати"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "Очистити"
 
@@ -708,7 +708,7 @@ msgstr "Найбільше рядків"
 msgid "Text of the add button"
 msgstr "Текст кнопки додавання"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "Додати ще"
 
@@ -716,7 +716,7 @@ msgstr "Додати ще"
 msgid "Next button"
 msgstr "Кнопка «Далі»"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "Далі"
 
@@ -724,7 +724,7 @@ msgstr "Далі"
 msgid "Back button"
 msgstr "Кнопка «Назад»"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "Назад"
 
@@ -1342,7 +1342,7 @@ msgstr "Підпис"
 msgid "Page break"
 msgstr "Розрив сторінки"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Це поле обов’язкове."
 
@@ -1364,11 +1364,11 @@ msgstr[0] "Заповніть не більше %s рядка."
 msgstr[1] "Заповніть не більше %s рядків."
 msgstr[2] "Заповніть не більше %s рядків."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "Дайте відповідь у кожному рядку."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "Заповніть адресу повністю."
 
@@ -1376,11 +1376,11 @@ msgstr "Заповніть адресу повністю."
 msgid "The signature could not be read. Please sign again."
 msgstr "Не вдалося прочитати підпис. Підпишіть ще раз."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "Введіть правильну адресу ел. пошти."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "Введіть правильну адресу сайту."
 
@@ -1388,7 +1388,7 @@ msgstr "Введіть правильну адресу сайту."
 msgid "Please enter a valid phone number."
 msgstr "Введіть правильний номер телефону."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "Введіть число."
 
@@ -1408,7 +1408,7 @@ msgstr "Введіть число не більше %s."
 msgid "Please enter a valid date."
 msgstr "Введіть правильну дату."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "Виберіть один із варіантів."
 
@@ -1682,16 +1682,16 @@ msgstr "Сайту не вдалося надіслати лист."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: такої форми не існує."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "Залиште це поле порожнім"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Перевірте форму та спробуйте ще раз."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1700,31 +1700,31 @@ msgstr[1] "%s зірки"
 msgstr[2] "%s зірок"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "Вгору: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "Вниз: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "«%1$s» тепер на місці %2$s із %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Дозволені типи файлів: %1$s. До %2$s МБ на файл."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1732,44 +1732,44 @@ msgstr[0] "Можна завантажити не більше %s файлу."
 msgstr[1] "Можна завантажити не більше %s файлів."
 msgstr[2] "Можна завантажити не більше %s файлів."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Для підпису потрібен JavaScript. Увімкніть його в браузері."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "Виберіть…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "Вилучити цей рядок"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "Контрольне питання"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "Надсилання…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "Не вдалося надіслати форму. Спробуйте ще раз."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Крок %1$s з %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s більший за %2$s МБ."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: цей тип файлу не дозволено."

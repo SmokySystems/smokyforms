@@ -142,6 +142,12 @@ final class Renderer {
 		}
 		wp_enqueue_script( 'smokyforms' );
 		self::localize();
+		/**
+		 * Fires when a form is about to be shown on a page (not for a closed form). Add-ons enqueue their scripts here.
+		 *
+		 * @param array $form Form.
+		 */
+		do_action( 'smokyforms_render', $form );
 
 		// Fields hidden by their logic with the default answers start hidden (shown again when JavaScript is off).
 		$hidden = $logic ? Logic::hidden( $form, Forms::calculate( $form, self::default_values( $form ) ) ) : array();

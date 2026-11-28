@@ -340,7 +340,7 @@ msgstr "撰寫公式"
 msgid "Undo"
 msgstr "復原"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "清除"
 
@@ -708,7 +708,7 @@ msgstr "最多列數"
 msgid "Text of the add button"
 msgstr "新增按鈕的文字"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "再新增一項"
 
@@ -716,7 +716,7 @@ msgstr "再新增一項"
 msgid "Next button"
 msgstr "下一步按鈕"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "下一步"
 
@@ -724,7 +724,7 @@ msgstr "下一步"
 msgid "Back button"
 msgstr "返回按鈕"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "上一步"
 
@@ -1340,7 +1340,7 @@ msgstr "簽名"
 msgid "Page break"
 msgstr "分頁"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "此欄位為必填。"
 
@@ -1358,11 +1358,11 @@ msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "請最多填寫 %s 列。"
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "請回答每一列。"
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "請填寫完整地址。"
 
@@ -1370,11 +1370,11 @@ msgstr "請填寫完整地址。"
 msgid "The signature could not be read. Please sign again."
 msgstr "無法讀取簽名。請重新簽名。"
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "請輸入有效的電子郵件地址。"
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "請輸入有效的網址。"
 
@@ -1382,7 +1382,7 @@ msgstr "請輸入有效的網址。"
 msgid "Please enter a valid phone number."
 msgstr "請輸入有效的電話號碼。"
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "請輸入數字。"
 
@@ -1402,7 +1402,7 @@ msgstr "請輸入不大於 %s 的數字。"
 msgid "Please enter a valid date."
 msgstr "請輸入有效的日期。"
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "請從選項中擇一。"
 
@@ -1676,90 +1676,90 @@ msgstr "網站無法寄出電子郵件。"
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms：此表單不存在。"
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "請將此欄位留白"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "請檢查表單後再試一次。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s 顆星"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "上移：%s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "下移：%s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "「%1$s」現在排在第 %2$s 位，共 %3$s 項。"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "允許的檔案類型：%1$s。每個檔案最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "最多可以上傳 %s 個檔案。"
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "簽名需要 JavaScript。請在瀏覽器中啟用。"
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "請選擇…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "移除此列"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "安全問題"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "傳送中…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "無法送出表單。請再試一次。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "第 %1$s 步，共 %2$s 步"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 超過 %2$s MB。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s：不允許此檔案類型。"

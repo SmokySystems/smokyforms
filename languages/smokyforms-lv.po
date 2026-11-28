@@ -340,7 +340,7 @@ msgstr "Rakstīt formulu"
 msgid "Undo"
 msgstr "Atsaukt"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "Notīrīt"
 
@@ -708,7 +708,7 @@ msgstr "Lielākais rindu skaits"
 msgid "Text of the add button"
 msgstr "Pievienošanas pogas teksts"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "Pievienot vēl vienu"
 
@@ -716,7 +716,7 @@ msgstr "Pievienot vēl vienu"
 msgid "Next button"
 msgstr "Poga “Tālāk”"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "Tālāk"
 
@@ -724,7 +724,7 @@ msgstr "Tālāk"
 msgid "Back button"
 msgstr "Poga “Atpakaļ”"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "Atpakaļ"
 
@@ -1342,7 +1342,7 @@ msgstr "Paraksts"
 msgid "Page break"
 msgstr "Lapas pārtraukums"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Šis lauks ir obligāts."
 
@@ -1364,11 +1364,11 @@ msgstr[0] "Lūdzu, aizpildiet ne vairāk kā %s rindu."
 msgstr[1] "Lūdzu, aizpildiet ne vairāk kā %s rindas."
 msgstr[2] "Lūdzu, aizpildiet ne vairāk kā %s rindu."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "Atbildiet uz katru rindu."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "Aizpildiet visu adresi."
 
@@ -1376,11 +1376,11 @@ msgstr "Aizpildiet visu adresi."
 msgid "The signature could not be read. Please sign again."
 msgstr "Parakstu neizdevās nolasīt. Lūdzu, parakstieties vēlreiz."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "Ievadiet derīgu e-pasta adresi."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "Ievadiet derīgu vietnes adresi."
 
@@ -1388,7 +1388,7 @@ msgstr "Ievadiet derīgu vietnes adresi."
 msgid "Please enter a valid phone number."
 msgstr "Ievadiet derīgu tālruņa numuru."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "Ievadiet skaitli."
 
@@ -1408,7 +1408,7 @@ msgstr "Ievadiet skaitli, kas nav lielāks par %s."
 msgid "Please enter a valid date."
 msgstr "Ievadiet derīgu datumu."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "Izvēlieties vienu no iespējām."
 
@@ -1682,16 +1682,16 @@ msgstr "Vietne nevarēja nosūtīt e-pastu."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: šī veidlapa neeksistē."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "Atstājiet šo lauku tukšu"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Pārbaudiet veidlapu un mēģiniet vēlreiz."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1700,31 +1700,31 @@ msgstr[1] "%s zvaigznes"
 msgstr[2] "%s zvaigžņu"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "Pārvietot uz augšu: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "Pārvietot uz leju: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s tagad ir %2$s. vietā no %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Atļautie failu veidi: %1$s. Līdz %2$s MB vienam failam."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1732,44 +1732,44 @@ msgstr[0] "Varat augšupielādēt ne vairāk kā %s failu."
 msgstr[1] "Varat augšupielādēt ne vairāk kā %s failus."
 msgstr[2] "Varat augšupielādēt ne vairāk kā %s failu."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Parakstīšanai nepieciešams JavaScript. Lūdzu, ieslēdziet to pārlūkā."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "Izvēlieties…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "Noņemt šo rindu"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "Drošības jautājums"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "Sūta…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "Veidlapu neizdevās nosūtīt. Mēģiniet vēlreiz."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s. solis no %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s ir lielāks par %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: šis faila veids nav atļauts."

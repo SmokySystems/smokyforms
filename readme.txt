@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.2
+Stable tag: 0.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -141,6 +141,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.3.3 =
+* Add-ons can add to a form when it is shown (`smokyforms_render`). SmokyForms Pro uses it for "Save and continue later".
 
 = 0.3.2 =
 * New fields: Net Promoter Score (0 to 10), Likert scale (statements and answers you choose), ranking (visitors put items in order with arrow buttons) and address (street, apartment, city, state, ZIP and country; each part except the street can be switched off).

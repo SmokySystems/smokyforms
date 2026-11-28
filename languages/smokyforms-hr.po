@@ -340,7 +340,7 @@ msgstr "Napiši formulu"
 msgid "Undo"
 msgstr "Poništi"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "Očisti"
 
@@ -708,7 +708,7 @@ msgstr "Najviše redaka"
 msgid "Text of the add button"
 msgstr "Tekst gumba za dodavanje"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "Dodaj još jedan"
 
@@ -716,7 +716,7 @@ msgstr "Dodaj još jedan"
 msgid "Next button"
 msgstr "Gumb Dalje"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "Dalje"
 
@@ -724,7 +724,7 @@ msgstr "Dalje"
 msgid "Back button"
 msgstr "Gumb Natrag"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "Prethodno"
 
@@ -1342,7 +1342,7 @@ msgstr "Potpis"
 msgid "Page break"
 msgstr "Prijelom stranice"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Ovo polje je obavezno."
 
@@ -1364,11 +1364,11 @@ msgstr[0] "Ispunite najviše %s redak."
 msgstr[1] "Ispunite najviše %s retka."
 msgstr[2] "Ispunite najviše %s redaka."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "Odgovorite na svaki redak."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "Ispunite cijelu adresu."
 
@@ -1376,11 +1376,11 @@ msgstr "Ispunite cijelu adresu."
 msgid "The signature could not be read. Please sign again."
 msgstr "Potpis nije moguće pročitati. Potpišite se ponovno."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "Unesite valjanu adresu e-pošte."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "Unesite valjanu adresu web-stranice."
 
@@ -1388,7 +1388,7 @@ msgstr "Unesite valjanu adresu web-stranice."
 msgid "Please enter a valid phone number."
 msgstr "Unesite valjan broj telefona."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "Unesite broj."
 
@@ -1408,7 +1408,7 @@ msgstr "Unesite broj od najviše %s."
 msgid "Please enter a valid date."
 msgstr "Unesite valjan datum."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "Odaberite jednu od mogućnosti."
 
@@ -1682,16 +1682,16 @@ msgstr "Web-stranica nije mogla poslati e-poruku."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ovaj obrazac ne postoji."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "Ostavite ovo polje prazno"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Provjerite obrazac i pokušajte ponovno."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1700,31 +1700,31 @@ msgstr[1] "%s zvjezdice"
 msgstr[2] "%s zvjezdica"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "Pomakni gore: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "Pomakni dolje: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Stavka %1$s sada je na mjestu %2$s od %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Dopuštene vrste datoteka: %1$s. Do %2$s MB po datoteci."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1732,44 +1732,44 @@ msgstr[0] "Možete učitati najviše %s datoteku."
 msgstr[1] "Možete učitati najviše %s datoteke."
 msgstr[2] "Možete učitati najviše %s datoteka."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Za potpis je potreban JavaScript. Uključite ga u pregledniku."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "Odaberite…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "Ukloni ovaj redak"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "Sigurnosno pitanje"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "Slanje…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "Obrazac nije moguće poslati. Pokušajte ponovno."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Korak %1$s od %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je veća od %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ova vrsta datoteke nije dopuštena."

@@ -340,7 +340,7 @@ msgstr "كتابة المعادلة"
 msgid "Undo"
 msgstr "تراجع"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "مسح"
 
@@ -708,7 +708,7 @@ msgstr "أكبر عدد من الصفوف"
 msgid "Text of the add button"
 msgstr "نص زر الإضافة"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "إضافة واحد آخر"
 
@@ -716,7 +716,7 @@ msgstr "إضافة واحد آخر"
 msgid "Next button"
 msgstr "زر التالي"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "التالي"
 
@@ -724,7 +724,7 @@ msgstr "التالي"
 msgid "Back button"
 msgstr "زر الرجوع"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "السابق"
 
@@ -1345,7 +1345,7 @@ msgstr "التوقيع"
 msgid "Page break"
 msgstr "فاصل صفحة"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "هذا الحقل مطلوب."
 
@@ -1373,11 +1373,11 @@ msgstr[3] "يرجى ملء %s صفوف على الأكثر."
 msgstr[4] "يرجى ملء %s صفًا على الأكثر."
 msgstr[5] "يرجى ملء %s صف على الأكثر."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "يُرجى الإجابة عن كل صف."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "يُرجى تعبئة العنوان بالكامل."
 
@@ -1385,11 +1385,11 @@ msgstr "يُرجى تعبئة العنوان بالكامل."
 msgid "The signature could not be read. Please sign again."
 msgstr "تعذّرت قراءة التوقيع. يرجى التوقيع مرة أخرى."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "يرجى إدخال بريد إلكتروني صحيح."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "يرجى إدخال عنوان موقع صحيح."
 
@@ -1397,7 +1397,7 @@ msgstr "يرجى إدخال عنوان موقع صحيح."
 msgid "Please enter a valid phone number."
 msgstr "يرجى إدخال رقم هاتف صحيح."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "يرجى إدخال رقم."
 
@@ -1417,7 +1417,7 @@ msgstr "يرجى إدخال رقم لا يزيد عن %s."
 msgid "Please enter a valid date."
 msgstr "يرجى إدخال تاريخ صحيح."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "يرجى اختيار أحد الخيارات."
 
@@ -1691,16 +1691,16 @@ msgstr "تعذّر على الموقع إرسال البريد."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: هذا النموذج غير موجود."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "اترك هذا الحقل فارغًا"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "يرجى مراجعة النموذج والمحاولة مرة أخرى."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1712,31 +1712,31 @@ msgstr[4] "%s نجمة"
 msgstr[5] "%s نجمة"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "نقل لأعلى: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "نقل لأسفل: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "أصبح «%1$s» الآن في المرتبة %2$s من %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "أنواع الملفات المسموح بها: %1$s. حتى %2$s ميغابايت لكل ملف."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1747,44 +1747,44 @@ msgstr[3] "يمكنك رفع %s ملفات كحد أقصى."
 msgstr[4] "يمكنك رفع %s ملفًا كحد أقصى."
 msgstr[5] "يمكنك رفع %s ملف كحد أقصى."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "يحتاج التوقيع إلى JavaScript. يرجى تفعيله في المتصفح."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "اختر…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "إزالة هذا الصف"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "سؤال أمني"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "جارٍ الإرسال…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "الخطوة %1$s من %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s أكبر من %2$s ميغابايت."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: نوع الملف هذا غير مسموح به."

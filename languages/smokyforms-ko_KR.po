@@ -340,7 +340,7 @@ msgstr "수식 직접 쓰기"
 msgid "Undo"
 msgstr "실행 취소"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "지우기"
 
@@ -708,7 +708,7 @@ msgstr "최대 행 수"
 msgid "Text of the add button"
 msgstr "추가 버튼 텍스트"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "하나 더 추가"
 
@@ -716,7 +716,7 @@ msgstr "하나 더 추가"
 msgid "Next button"
 msgstr "다음 버튼"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "다음"
 
@@ -724,7 +724,7 @@ msgstr "다음"
 msgid "Back button"
 msgstr "이전 버튼"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "이전"
 
@@ -1340,7 +1340,7 @@ msgstr "서명"
 msgid "Page break"
 msgstr "페이지 나누기"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "필수 항목입니다."
 
@@ -1358,11 +1358,11 @@ msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "최대 %s개 행까지 입력하세요."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "모든 행에 답해 주세요."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "주소를 모두 입력해 주세요."
 
@@ -1370,11 +1370,11 @@ msgstr "주소를 모두 입력해 주세요."
 msgid "The signature could not be read. Please sign again."
 msgstr "서명을 읽을 수 없습니다. 다시 서명하세요."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "올바른 이메일 주소를 입력하세요."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "올바른 웹사이트 주소를 입력하세요."
 
@@ -1382,7 +1382,7 @@ msgstr "올바른 웹사이트 주소를 입력하세요."
 msgid "Please enter a valid phone number."
 msgstr "올바른 전화번호를 입력하세요."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "숫자를 입력하세요."
 
@@ -1402,7 +1402,7 @@ msgstr "%s 이하인 숫자를 입력하세요."
 msgid "Please enter a valid date."
 msgstr "올바른 날짜를 입력하세요."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "선택지 중 하나를 고르세요."
 
@@ -1676,90 +1676,90 @@ msgstr "사이트에서 이메일을 보낼 수 없습니다."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: 이 양식은 존재하지 않습니다."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "이 필드는 비워 두세요"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "양식을 확인하고 다시 시도하세요."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "별 %s개"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "위로 이동: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "아래로 이동: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s 항목이 이제 %3$s개 중 %2$s번째입니다."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "허용되는 파일 형식: %1$s. 파일당 최대 %2$s MB."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "최대 %s개 파일을 업로드할 수 있습니다."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "서명하려면 JavaScript가 필요합니다. 브라우저에서 켜 주세요."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "선택하세요…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "이 행 삭제"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "보안 질문"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "보내는 중…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "양식을 보낼 수 없습니다. 다시 시도하세요."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%2$s단계 중 %1$s단계"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 파일이 %2$s MB보다 큽니다."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: 이 파일 형식은 허용되지 않습니다."

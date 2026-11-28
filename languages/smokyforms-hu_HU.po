@@ -340,7 +340,7 @@ msgstr "Képlet írása"
 msgid "Undo"
 msgstr "Visszavonás"
 
-#: assets/js/builder.js:713 includes/Renderer.php:480
+#: assets/js/builder.js:713 includes/Renderer.php:486
 msgid "Clear"
 msgstr "Törlés"
 
@@ -708,7 +708,7 @@ msgstr "Legtöbb sor"
 msgid "Text of the add button"
 msgstr "A hozzáadás gomb szövege"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:491
+#: assets/js/builder.js:1261 includes/Renderer.php:497
 msgid "Add another"
 msgstr "Még egy hozzáadása"
 
@@ -716,7 +716,7 @@ msgstr "Még egy hozzáadása"
 msgid "Next button"
 msgstr "Tovább gomb"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:233
+#: assets/js/builder.js:1269 includes/Renderer.php:239
 msgid "Next"
 msgstr "Tovább"
 
@@ -724,7 +724,7 @@ msgstr "Tovább"
 msgid "Back button"
 msgstr "Vissza gomb"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:234
+#: assets/js/builder.js:1272 includes/Renderer.php:240
 msgid "Previous"
 msgstr "Vissza"
 
@@ -1341,7 +1341,7 @@ msgstr "Aláírás"
 msgid "Page break"
 msgstr "Oldaltörés"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:713 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
 msgid "This field is required."
 msgstr "Ez a mező kötelező."
 
@@ -1361,11 +1361,11 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Legfeljebb %s sort töltsön ki."
 msgstr[1] "Legfeljebb %s sort töltsön ki."
 
-#: includes/Fields.php:373 includes/Renderer.php:727
+#: includes/Fields.php:373 includes/Renderer.php:733
 msgid "Please answer every row."
 msgstr "Kérjük, válaszoljon minden sorra."
 
-#: includes/Fields.php:405 includes/Renderer.php:728
+#: includes/Fields.php:405 includes/Renderer.php:734
 msgid "Please fill in the whole address."
 msgstr "Kérjük, töltse ki a teljes címet."
 
@@ -1373,11 +1373,11 @@ msgstr "Kérjük, töltse ki a teljes címet."
 msgid "The signature could not be read. Please sign again."
 msgstr "Az aláírás nem olvasható. Kérjük, írja alá újra."
 
-#: includes/Fields.php:435 includes/Renderer.php:714
+#: includes/Fields.php:435 includes/Renderer.php:720
 msgid "Please enter a valid email address."
 msgstr "Adjon meg érvényes e-mail-címet."
 
-#: includes/Fields.php:443 includes/Renderer.php:715
+#: includes/Fields.php:443 includes/Renderer.php:721
 msgid "Please enter a valid website address."
 msgstr "Adjon meg érvényes webcímet."
 
@@ -1385,7 +1385,7 @@ msgstr "Adjon meg érvényes webcímet."
 msgid "Please enter a valid phone number."
 msgstr "Adjon meg érvényes telefonszámot."
 
-#: includes/Fields.php:455 includes/Renderer.php:716
+#: includes/Fields.php:455 includes/Renderer.php:722
 msgid "Please enter a number."
 msgstr "Adjon meg egy számot."
 
@@ -1405,7 +1405,7 @@ msgstr "Adjon meg legfeljebb %s értékű számot."
 msgid "Please enter a valid date."
 msgstr "Adjon meg érvényes dátumot."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:726
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
 msgid "Please choose one of the options."
 msgstr "Válasszon a lehetőségek közül."
 
@@ -1679,16 +1679,16 @@ msgstr "A webhely nem tudta elküldeni az e-mailt."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ez az űrlap nem létezik."
 
-#: includes/Renderer.php:251
+#: includes/Renderer.php:257
 msgid "Leave this field empty"
 msgstr "Hagyja üresen ezt a mezőt"
 
-#: includes/Renderer.php:270 includes/Renderer.php:718 includes/Submission.php:180
+#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Ellenőrizze az űrlapot, és próbálja újra."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:386
+#: includes/Renderer.php:392
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1696,75 +1696,75 @@ msgstr[0] "%s csillag"
 msgstr[1] "%s csillag"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:428
+#: includes/Renderer.php:434
 #, php-format
 msgid "Move up: %s"
 msgstr "Mozgatás felfelé: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:436
 #, php-format
 msgid "Move down: %s"
 msgstr "Mozgatás lefelé: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:437
+#: includes/Renderer.php:443
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "A(z) %1$s most a(z) %2$s. helyen áll a(z) %3$s elemből."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:464
+#: includes/Renderer.php:470
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Engedélyezett fájltípusok: %1$s. Fájlonként legfeljebb %2$s MB."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:466 includes/Uploads.php:198
+#: includes/Renderer.php:472 includes/Uploads.php:198
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Legfeljebb %s fájlt tölthet fel."
 msgstr[1] "Legfeljebb %s fájlt tölthet fel."
 
-#: includes/Renderer.php:482
+#: includes/Renderer.php:488
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Az aláíráshoz JavaScript szükséges. Kérjük, kapcsolja be a böngészőben."
 
-#: includes/Renderer.php:504
+#: includes/Renderer.php:510
 msgid "Choose…"
 msgstr "Válasszon…"
 
-#: includes/Renderer.php:590 includes/Renderer.php:590
+#: includes/Renderer.php:596 includes/Renderer.php:596
 msgid "Remove this row"
 msgstr "Sor eltávolítása"
 
-#: includes/Renderer.php:678
+#: includes/Renderer.php:684
 msgid "Security question"
 msgstr "Biztonsági kérdés"
 
-#: includes/Renderer.php:717
+#: includes/Renderer.php:723
 msgid "Sending…"
 msgstr "Küldés…"
 
-#: includes/Renderer.php:719
+#: includes/Renderer.php:725
 msgid "The form could not be sent. Please try again."
 msgstr "Az űrlapot nem sikerült elküldeni. Próbálja újra."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:721
+#: includes/Renderer.php:727
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s. lépés / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:723 includes/Uploads.php:211
+#: includes/Renderer.php:729 includes/Uploads.php:211
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s nagyobb, mint %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:725 includes/Uploads.php:216
+#: includes/Renderer.php:731 includes/Uploads.php:216
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ez a fájltípus nem engedélyezett."
