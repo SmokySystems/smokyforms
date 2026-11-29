@@ -117,11 +117,24 @@
 .smokyforms-template-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 16px; }
 .smokyforms-template.card {
 	display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 6px; text-align: start; cursor: pointer; margin: 0; max-width: none;
-	font: inherit; border: 1px solid var(--sf-border); background: #fff;
+	font: inherit; border: 1px solid #dcdcde; border: 1px solid var(--sf-border, #dcdcde); background: #fff;
 }
-.smokyforms-template.card:hover, .smokyforms-template.card:focus-visible { border-color: var(--sf-accent); box-shadow: 0 0 0 1px var(--sf-accent); outline: none; }
+.smokyforms-template.card:hover, .smokyforms-template.card:focus-visible { border-color: #2271b1; border-color: var(--sf-accent, #2271b1); box-shadow: 0 0 0 1px #2271b1; outline: none; }
 .smokyforms-template strong { font-size: 15px; }
-.smokyforms-template-icon.dashicons { box-sizing: content-box; width: 22px; height: 22px; padding: 9px; margin-block-end: 6px; border-radius: 10px; background: #eef1ff; color: var(--sf-accent); font-size: 22px; line-height: 22px; }
+.smokyforms-template.card { padding: 0; overflow: hidden; gap: 0; }
+.smokyforms-template.card > strong { padding: 14px 16px 0; }
+.smokyforms-template.card > span:not(.smokyforms-template-preview):not(.smokyforms-badge) { padding: 4px 16px 16px; color: #50575e; }
+.smokyforms-template.card > .smokyforms-badge { margin: 6px 16px 0; background: #2271b1; background: var(--sf-accent, #2271b1); }
+.smokyforms-template-preview { display: block; width: 100%; height: 170px; box-sizing: border-box; padding: 14px 24px 0; background: #f4f7fb; border-block-end: 1px solid #e2e6ea; overflow: hidden; }
+.smokyforms-tp-page { display: flex; flex-direction: column; gap: 7px; height: 100%; box-sizing: border-box; padding: 12px 14px; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.12); border-radius: 4px 4px 0 0; overflow: hidden; }
+.smokyforms-tp-title { font-size: 10px; font-weight: 600; text-align: center; color: #1d2327; }
+.smokyforms-tp-row { display: flex; flex-direction: column; gap: 2px; }
+.smokyforms-tp-label { font-size: 6.5px; line-height: 1.2; color: #50575e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.smokyforms-tp-box { display: block; height: 11px; border: 1px solid #c3c4c7; border-radius: 2px; background: #fff; }
+.smokyforms-tp-box.is-tall { height: 24px; }
+.smokyforms-tp-box.is-choice { height: 7px; width: 55%; border-radius: 6px; background: #e6edf7; }
+.smokyforms-tp-section { font-size: 7px; font-weight: 600; color: #1d2327; border-block-end: 1px solid #e2e6ea; padding-block-end: 2px; }
+.smokyforms-tp-button { display: block; width: 38px; height: 11px; border-radius: 2px; background: #2271b1; background: var(--sf-accent, #2271b1); margin-block-start: 2px; }
 .smokyforms-badge { align-self: flex-start; font-size: 11px; padding: 2px 8px; border-radius: 10px; background: var(--sf-accent); color: #fff; }
 .smokyforms-preview-page {
 	border-top: 2px dashed #8c8f94;

@@ -1895,7 +1895,38 @@
 
 	/* Templates */
 
-	var templateIcons = { blank: 'plus-alt2', contact: 'email-alt', quote: 'media-spreadsheet', order: 'cart', booking: 'calendar-alt', shipping: 'archive', bmi: 'heart', loan: 'money-alt', feedback: 'format-chat', nps: 'chart-bar', survey: 'star-filled', application: 'id-alt', event: 'tickets-alt' };
+	// A small picture of a template: its first fields drawn as labels and empty boxes.
+	function templatePreview( t ) {
+		var rows = [], list = t.fields || [], i, f, box, n = 0;
+		for ( i = 0; i < list.length && n < 5; i++ ) {
+			f = list[ i ];
+			if ( [ 'hidden', 'calculation', 'html', 'text_block', 'consent' ].indexOf( f.type ) !== -1 ) {
+				continue;
+			}
+			if ( f.type === 'page' ) {
+				continue;
+			}
+			n++;
+			if ( f.type === 'heading' ) {
+				rows.push( el( 'div', { key: i, className: 'smokyforms-tp-section' }, f.label ) );
+				continue;
+			}
+			box = 'smokyforms-tp-box';
+			if ( f.type === 'textarea' ) {
+				box += ' is-tall';
+			} else if ( [ 'radio', 'checkbox', 'rating', 'nps', 'likert', 'ranking' ].indexOf( f.type ) !== -1 ) {
+				box += ' is-choice';
+			} else if ( f.type === 'file' || f.type === 'signature' ) {
+				box += ' is-tall';
+			}
+			rows.push( el( 'div', { key: i, className: 'smokyforms-tp-row' }, el( 'span', { className: 'smokyforms-tp-label' }, f.label ), el( 'span', { className: box } ) ) );
+		}
+		return el(
+			'span',
+			{ className: 'smokyforms-template-preview', 'aria-hidden': 'true' },
+			el( 'span', { className: 'smokyforms-tp-page' }, el( 'span', { className: 'smokyforms-tp-title' }, t.name ), rows, el( 'span', { className: 'smokyforms-tp-button' } ) )
+		);
+	}
 
 	function Templates( props ) {
 		return el(
@@ -1912,7 +1943,7 @@
 						{ key: t.key, type: 'button', className: 'smokyforms-template card', onClick: function () {
 							props.onPick( t );
 						} },
-						el( 'span', { className: 'smokyforms-template-icon dashicons dashicons-' + ( templateIcons[ t.key ] || 'forms' ), 'aria-hidden': 'true' } ),
+						templatePreview( t ),
 						el( 'strong', null, t.name ),
 						t.calc ? el( 'span', { className: 'smokyforms-badge' }, __( 'Calculation', 'smokyforms' ) ) : null,
 						el( 'span', null, t.description )

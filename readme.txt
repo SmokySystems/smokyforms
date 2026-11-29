@@ -142,7 +142,7 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 == Changelog ==
 
 = 0.3.8 =
-* Template cards on the Add New Form screen are aligned to the top and have icons.
+* Template cards on the Add New Form screen show a small preview of the form and no longer leave a gap under the title.
 
 = 0.3.7 =
 * Internal rename in the upload code so code checkers no longer mistake a method for a database call.
