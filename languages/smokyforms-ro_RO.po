@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Alege un formular"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Formular"
 
@@ -282,7 +282,7 @@ msgstr "Mută în sus"
 msgid "Move down"
 msgstr "Mută în jos"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Duplică"
 
@@ -340,11 +340,11 @@ msgstr "Scrie formula"
 msgid "Undo"
 msgstr "Anulează"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Golește"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Câmpuri"
 
@@ -708,7 +708,7 @@ msgstr "Cele mai multe rânduri"
 msgid "Text of the add button"
 msgstr "Textul butonului de adăugare"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Adaugă încă unul"
 
@@ -716,7 +716,7 @@ msgstr "Adaugă încă unul"
 msgid "Next button"
 msgstr "Butonul Înainte"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Înainte"
 
@@ -724,11 +724,11 @@ msgstr "Înainte"
 msgid "Back button"
 msgstr "Butonul Înapoi"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Înapoi"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Calcul"
 
@@ -997,55 +997,55 @@ msgstr "Adresa din câmpul"
 msgid "Add an Email field to the form first."
 msgstr "Adaugă mai întâi un câmp Email în formular."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Adaugă un formular nou"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Începe cu un formular gata făcut sau cu unul gol. Toate șabloanele, inclusiv calculatoarele, sunt gratuite."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Formularul nu a putut fi salvat."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Toate formularele"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Numele formularului"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Cod scurt"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Vezi"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Se salvează…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Salvează formularul"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Tabele de prețuri"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Setări"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Adaugă-l într-o pagină cu blocul SmokyForms sau cu codul scurt."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Ai modificări nesalvate."
 
@@ -1067,7 +1067,7 @@ msgstr "Formular salvat."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Editează formularul &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Nu ai permisiunea să faci asta."
 
@@ -1083,17 +1083,69 @@ msgstr "Se încarcă constructorul de formulare…"
 msgid "The form builder needs JavaScript."
 msgstr "Constructorul de formulare are nevoie de JavaScript."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Bifați cel puțin un formular de importat."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Alegeți un fișier de importat."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Fișierul este prea mare. Un fișier de export are sub 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Din acest fișier nu s-a putut citi niciun formular."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Importă din alte pluginuri"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Aduceți-vă formularele dintr-un alt plugin de formulare, calculele incluse, fără a plăti pentru exportul lui. Formularele sunt copiate ca formulare noi; în celălalt plugin nu se modifică și nu se șterge nimic."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Importă formularele bifate"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Pe acest site nu au fost găsite formulare din Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms sau Ninja Forms."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Instalați SmokyForms pe site-ul care are formularele sau importați mai jos un fișier de export."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Importă un fișier de export"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Alegeți fișierul .json creat cu exportul din WPForms sau Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Importă"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Import încheiat."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Nelivrate"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (copie)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Formulare"
 
@@ -1113,75 +1165,71 @@ msgstr "Protecție împotriva spamului"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Fiecare formular are un câmp capcană ascuns și o verificare a timpului. Poți adăuga în plus un CAPTCHA; este folosit în fiecare formular unde e activat în setările formularului."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "Cloudflare Turnstile este gratuit și de obicei nu le cere vizitatorilor să rezolve puzzle-uri."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Întrebare de matematică"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Pune o întrebare simplă de matematică"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "Vizitatorii rezolvă un calcul mic, cum ar fi 7 + 4. Nu are nevoie de cont sau cheie și funcționează singur sau împreună cu un CAPTCHA."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Cheia site-ului"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Cheia secretă"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Salvată. Lasă gol pentru a o păstra."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Verificarea timpului"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "secunde"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Formularele trimise mai repede de atât după încărcarea paginii sunt considerate spam. 0 dezactivează verificarea."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Notificări nelivrate"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Versiunea gratuită SmokyForms îți trimite fiecare răspuns pe email și nu îl salvează. SmokyForms Pro (în curând) salvează toate răspunsurile în panoul tău, cu căutare și export CSV. Când un email de notificare nu poate fi trimis, înregistrarea este păstrată ca să nu se piardă și o poți trimite din nou din SmokyForms > Nelivrate."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Păstrează timp de"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "zile"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Fișiere încărcate"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Fișierele și semnăturile trimise cu un formular sunt salvate în dosarul uploads/smokyforms cu linkuri greu de ghicit, iar emailul conține linkuri către ele."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Șterge fișierele încărcate după"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 păstrează fișierele până le ștergi tu."
 
@@ -1258,11 +1306,11 @@ msgstr "Răspunde la întrebarea de matematică."
 msgid "The answer to the math question is not right."
 msgstr "Răspunsul la întrebarea de matematică nu este corect."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Confirmă că nu ești un robot."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "Verificarea anti-robot a eșuat. Încearcă din nou."
 
@@ -1342,7 +1390,7 @@ msgstr "Semnătură"
 msgid "Page break"
 msgstr "Întrerupere de pagină"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Acest câmp este obligatoriu."
 
@@ -1364,11 +1412,11 @@ msgstr[0] "Completează cel mult %s rând."
 msgstr[1] "Completează cel mult %s rânduri."
 msgstr[2] "Completează cel mult %s de rânduri."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Vă rugăm să răspundeți la fiecare rând."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Vă rugăm să completați adresa în întregime."
 
@@ -1376,11 +1424,11 @@ msgstr "Vă rugăm să completați adresa în întregime."
 msgid "The signature could not be read. Please sign again."
 msgstr "Semnătura nu a putut fi citită. Semnează din nou."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Introdu o adresă de email validă."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Introdu o adresă web validă."
 
@@ -1388,7 +1436,7 @@ msgstr "Introdu o adresă web validă."
 msgid "Please enter a valid phone number."
 msgstr "Introdu un număr de telefon valid."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Introdu un număr."
 
@@ -1408,7 +1456,7 @@ msgstr "Introdu un număr de cel mult %s."
 msgid "Please enter a valid date."
 msgstr "Introdu o dată validă."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Alege una dintre opțiuni."
 
@@ -1461,6 +1509,80 @@ msgstr ""
 "mulțumim că ne-ai contactat. Am primit mesajul tău și îți vom răspunde în curând.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Eticheta „%s” nu are echivalent și a fost omisă."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Câmpul „%1$s” (%2$s) nu are echivalent și a fost omis."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Regulile condiționale ale câmpului „%s” nu au fost preluate. Adăugați-le în generator."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Unele opțiuni ale câmpului „%s” au valori care nu sunt numere; valoarea lor de calcul este 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Formula câmpului „%1$s” nu a putut fi convertită și a rămas goală. Original: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Unele reguli condiționale ale câmpului „%s” nu au putut fi preluate. Verificați-le în generator."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Produsul „%s” a devenit un câmp numeric. Plățile nu sunt preluate."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "A fost preluată doar prima notificare."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Regulile condiționale și calculele din Ninja Forms nu au fost preluate. Adăugați-le în generator."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Totalul plății „%s” a fost omis. Folosiți un câmp de calcul pentru a aduna prețurile."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Câmpul de plată „%s” a fost omis. SmokyForms Pro primește plăți prin PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Adresa de răspuns a notificării nu a fost preluată."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Acest formular nu are câmpuri care să poată fi citite."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Formular importat"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1682,16 +1804,16 @@ msgstr "Site-ul nu a putut trimite emailul."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: acest formular nu există."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "Lasă acest câmp gol"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Verifică formularul și încearcă din nou."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1700,31 +1822,31 @@ msgstr[1] "%s stele"
 msgstr[2] "%s de stele"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Mută în sus: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Mută în jos: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s este acum pe locul %2$s din %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Tipuri de fișiere permise: %1$s. Până la %2$s MB pe fișier."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1732,44 +1854,44 @@ msgstr[0] "Poți încărca cel mult %s fișier."
 msgstr[1] "Poți încărca cel mult %s fișiere."
 msgstr[2] "Poți încărca cel mult %s de fișiere."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Pentru semnătură este nevoie de JavaScript. Activează-l în browser."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Alege…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Elimină acest rând"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Întrebare de securitate"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Se trimite…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Formularul nu a putut fi trimis. Încearcă din nou."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Pasul %1$s din %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s depășește %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: acest tip de fișier nu este permis."
@@ -2184,10 +2306,6 @@ msgstr "Copil – 10"
 msgid "Export"
 msgstr "Exportă"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Formular importat"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2210,14 +2328,6 @@ msgstr[2] "%d de formulare au fost omise deoarece nu aveau câmpuri."
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "Acesta nu este un fișier de export SmokyForms. Alegeți un fișier .json creat cu Exportă."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "Fișierul este prea mare. Un fișier de export are sub 2 MB."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Alegeți un fișier de importat."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Importă formulare"
@@ -2226,20 +2336,16 @@ msgstr "Importă formulare"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Alegeți un fișier .json creat cu Exportă pe acest site sau pe altul. Formularele se adaugă ca formulare noi; nimic nu se suprascrie."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Importă"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "%s nu a putut fi încărcat. Încearcă din nou."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Constructor de formulare drag and drop cu calcule"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Generator de formulare cu calcule"
 
 #. Description of the plugin
 #: smokyforms.php:5

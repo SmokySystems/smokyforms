@@ -53,6 +53,7 @@ final class Plugin {
 			Admin\Builder::hooks();
 			Admin\Settings::hooks();
 			Admin\UndeliveredPage::hooks();
+			Admin\ImportPage::hooks();
 			Transfer::hooks();
 		}
 	}

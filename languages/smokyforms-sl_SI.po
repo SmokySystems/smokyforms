@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Izberite obrazec"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Obrazec"
 
@@ -282,7 +282,7 @@ msgstr "Premakni gor"
 msgid "Move down"
 msgstr "Premakni dol"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Podvoji"
 
@@ -340,11 +340,11 @@ msgstr "Napiši formulo"
 msgid "Undo"
 msgstr "Razveljavi"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Počisti"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Polja"
 
@@ -708,7 +708,7 @@ msgstr "Največ vrstic"
 msgid "Text of the add button"
 msgstr "Besedilo gumba za dodajanje"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Dodaj še enega"
 
@@ -716,7 +716,7 @@ msgstr "Dodaj še enega"
 msgid "Next button"
 msgstr "Gumb Naprej"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Naprej"
 
@@ -724,11 +724,11 @@ msgstr "Naprej"
 msgid "Back button"
 msgstr "Gumb Nazaj"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Nazaj"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Izračun"
 
@@ -997,55 +997,55 @@ msgstr "Naslov iz polja"
 msgid "Add an Email field to the form first."
 msgstr "Najprej v obrazec dodajte polje za e-pošto."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Dodaj nov obrazec"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Začnite z že pripravljenim ali praznim obrazcem. Vse predloge, vključno s kalkulatorji, so brezplačne."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Obrazca ni bilo mogoče shraniti."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Vsi obrazci"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Ime obrazca"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Kratka koda"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Poglej"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Shranjevanje…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Shrani obrazec"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Ceniki"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Nastavitve"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Dodajte ga na stran z blokom SmokyForms ali kratko kodo."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Imate neshranjene spremembe."
 
@@ -1067,7 +1067,7 @@ msgstr "Obrazec je shranjen."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Uredi obrazec &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Za to nimate dovoljenja."
 
@@ -1083,17 +1083,69 @@ msgstr "Nalaganje graditelja obrazcev…"
 msgid "The form builder needs JavaScript."
 msgstr "Graditelj obrazcev potrebuje JavaScript."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Označite vsaj en obrazec za uvoz."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Izberite datoteko za uvoz."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Datoteka je prevelika. Izvozna datoteka je manjša od 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Iz te datoteke ni bilo mogoče prebrati nobenega obrazca."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Uvoz iz drugih vtičnikov"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Prenesite svoje obrazce iz drugega vtičnika za obrazce, vključno z izračuni, ne da bi plačali za njegov izvoz. Obrazci se kopirajo kot novi obrazci; v drugem vtičniku se nič ne spremeni ali izbriše."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Uvozi označene obrazce"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Na tem spletnem mestu nismo našli obrazcev Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ali Ninja Forms."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Namestite SmokyForms na spletno mesto z obrazci ali spodaj uvozite izvozno datoteko."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Uvoz izvozne datoteke"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Izberite datoteko .json, ustvarjeno z izvozom iz WPForms ali Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Uvozi"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Uvoz je končan."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Nedostavljeno"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (kopija)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Obrazci"
 
@@ -1113,75 +1165,71 @@ msgstr "Zaščita pred neželeno pošto"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Vsak obrazec ima skrito polje-past in preverjanje časa. Dodatno lahko dodate CAPTCHA; uporablja se v vsakem obrazcu, kjer je vklopljena v nastavitvah obrazca."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "Cloudflare Turnstile je brezplačen in obiskovalcem običajno ne postavlja ugank."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Računsko vprašanje"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Postavi preprosto računsko vprašanje"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "Obiskovalci rešijo majhen račun, na primer 7 + 4. Ne potrebuje računa ali ključa in deluje samostojno ali skupaj s CAPTCHA."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Ključ spletnega mesta"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Skrivni ključ"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Shranjeno. Pustite prazno, da ga obdržite."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Preverjanje časa"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "sekund"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Obrazci, poslani hitreje od tega po nalaganju strani, veljajo za neželeno pošto. 0 izklopi preverjanje."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Nedostavljena obvestila"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Brezplačna različica SmokyForms vam vsako oddajo pošlje po e-pošti in je ne shrani. SmokyForms Pro (kmalu) shrani vse oddaje na nadzorni plošči, z iskanjem in izvozom CSV. Če obvestila ni mogoče poslati, se vnos ohrani, da se ne izgubi, in ga lahko znova pošljete v SmokyForms > Nedostavljeno."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Hrani"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "dni"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Naložene datoteke"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Datoteke in podpisi, poslani z obrazcem, se shranijo v mapo uploads/smokyforms s povezavami, ki jih je težko uganiti, e-pošta pa vsebuje povezave do njih."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Izbriši naložene datoteke po"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 ohrani datoteke, dokler jih sami ne izbrišete."
 
@@ -1259,11 +1307,11 @@ msgstr "Odgovorite na računsko vprašanje."
 msgid "The answer to the math question is not right."
 msgstr "Odgovor na računsko vprašanje ni pravilen."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Potrdite, da niste robot."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "Preverjanje robota ni uspelo. Poskusite znova."
 
@@ -1343,7 +1391,7 @@ msgstr "Podpis"
 msgid "Page break"
 msgstr "Prelom strani"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "To polje je obvezno."
 
@@ -1367,11 +1415,11 @@ msgstr[1] "Izpolnite največ %s vrstici."
 msgstr[2] "Izpolnite največ %s vrstice."
 msgstr[3] "Izpolnite največ %s vrstic."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Odgovorite na vsako vrstico."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Izpolnite celoten naslov."
 
@@ -1379,11 +1427,11 @@ msgstr "Izpolnite celoten naslov."
 msgid "The signature could not be read. Please sign again."
 msgstr "Podpisa ni bilo mogoče prebrati. Podpišite se znova."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Vnesite veljaven e-poštni naslov."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Vnesite veljaven spletni naslov."
 
@@ -1391,7 +1439,7 @@ msgstr "Vnesite veljaven spletni naslov."
 msgid "Please enter a valid phone number."
 msgstr "Vnesite veljavno telefonsko številko."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Vnesite število."
 
@@ -1411,7 +1459,7 @@ msgstr "Vnesite število, ki je največ %s."
 msgid "Please enter a valid date."
 msgstr "Vnesite veljaven datum."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Izberite eno od možnosti."
 
@@ -1464,6 +1512,80 @@ msgstr ""
 "hvala, ker ste nas kontaktirali. Vaše sporočilo smo prejeli in bomo kmalu odgovorili.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Oznaka »%s« nima ustreznice in je bila izpuščena."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Polje »%1$s« (%2$s) nima ustreznice in je bilo izpuščeno."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Pogojna pravila polja »%s« niso bila prenesena. Dodajte jih v urejevalniku."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Nekatere izbire polja »%s« imajo vrednosti, ki niso števila; njihova vrednost v izračunu je 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Formule polja »%1$s« ni bilo mogoče pretvoriti in je ostala prazna. Izvirnik: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Nekaterih pogojnih pravil polja »%s« ni bilo mogoče prenesti. Preverite jih v urejevalniku."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Izdelek »%s« je postal številsko polje. Plačila se ne prenesejo."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Preneseno je bilo samo prvo obvestilo."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Pogojna pravila in izračuni iz Ninja Forms niso bili preneseni. Dodajte jih v urejevalniku."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Skupni znesek plačila »%s« je bil izpuščen. Za seštevanje cen uporabite polje izračuna."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Plačilno polje »%s« je bilo izpuščeno. SmokyForms Pro sprejema plačila prek PayPala."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Naslov za odgovor v obvestilu ni bil prenesen."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Ta obrazec nima polj, ki bi jih bilo mogoče prebrati."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Uvožen obrazec"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1685,16 +1807,16 @@ msgstr "Spletno mesto ni moglo poslati e-pošte."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ta obrazec ne obstaja."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "To polje pustite prazno"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Preverite obrazec in poskusite znova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1704,31 +1826,31 @@ msgstr[2] "%s zvezdice"
 msgstr[3] "%s zvezdic"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Premakni navzgor: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Premakni navzdol: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Postavka %1$s je zdaj na mestu %2$s od %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Dovoljene vrste datotek: %1$s. Do %2$s MB na datoteko."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1737,44 +1859,44 @@ msgstr[1] "Naložite lahko največ %s datoteki."
 msgstr[2] "Naložite lahko največ %s datoteke."
 msgstr[3] "Naložite lahko največ %s datotek."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Za podpis je potreben JavaScript. Vklopite ga v brskalniku."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Izberite…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Odstrani to vrstico"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Varnostno vprašanje"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Pošiljanje…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Obrazca ni bilo mogoče poslati. Poskusite znova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Korak %1$s od %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je večja od %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ta vrsta datoteke ni dovoljena."
@@ -2189,10 +2311,6 @@ msgstr "Otrok – 10"
 msgid "Export"
 msgstr "Izvozi"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Uvožen obrazec"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2217,14 +2335,6 @@ msgstr[3] "%d obrazcev je bilo preskočenih, ker nimajo polj."
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "To ni izvozna datoteka SmokyForms. Izberite datoteko .json, ustvarjeno z možnostjo Izvozi."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "Datoteka je prevelika. Izvozna datoteka je manjša od 2 MB."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Izberite datoteko za uvoz."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Uvozi obrazce"
@@ -2233,20 +2343,16 @@ msgstr "Uvozi obrazce"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Izberite datoteko .json, ustvarjeno z možnostjo Izvozi na tem ali drugem spletnem mestu. Obrazci se dodajo kot novi obrazci; nič se ne prepiše."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Uvozi"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "%s ni bilo mogoče naložiti. Poskusite znova."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Graditelj obrazcev s povleci in spusti ter izračuni"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Graditelj obrazcev z izračuni"
 
 #. Description of the plugin
 #: smokyforms.php:5

@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Επιλέξτε φόρμα"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Φόρμα"
 
@@ -282,7 +282,7 @@ msgstr "Μετακίνηση πάνω"
 msgid "Move down"
 msgstr "Μετακίνηση κάτω"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Αντιγραφή"
 
@@ -340,11 +340,11 @@ msgstr "Γράψτε τον τύπο"
 msgid "Undo"
 msgstr "Αναίρεση"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Καθαρισμός"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Πεδία"
 
@@ -708,7 +708,7 @@ msgstr "Περισσότερες γραμμές"
 msgid "Text of the add button"
 msgstr "Κείμενο του κουμπιού προσθήκης"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Προσθήκη άλλου"
 
@@ -716,7 +716,7 @@ msgstr "Προσθήκη άλλου"
 msgid "Next button"
 msgstr "Κουμπί Επόμενο"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Επόμενο"
 
@@ -724,11 +724,11 @@ msgstr "Επόμενο"
 msgid "Back button"
 msgstr "Κουμπί Πίσω"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Προηγούμενο"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Υπολογισμός"
 
@@ -997,55 +997,55 @@ msgstr "Διεύθυνση από το πεδίο"
 msgid "Add an Email field to the form first."
 msgstr "Προσθέστε πρώτα ένα πεδίο email στη φόρμα."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Προσθήκη νέας φόρμας"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Ξεκινήστε με έτοιμη ή κενή φόρμα. Όλα τα πρότυπα, μαζί με τους υπολογιστές, είναι δωρεάν."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Δεν ήταν δυνατή η αποθήκευση της φόρμας."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Όλες οι φόρμες"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Όνομα φόρμας"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Προβολή"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Αποθήκευση…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Αποθήκευση φόρμας"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Τιμοκατάλογοι"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Προσθέστε τη σε μια σελίδα με το μπλοκ SmokyForms ή με το shortcode."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Έχετε αλλαγές που δεν έχουν αποθηκευτεί."
 
@@ -1067,7 +1067,7 @@ msgstr "Η φόρμα αποθηκεύτηκε."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Επεξεργασία φόρμας &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Δεν έχετε δικαίωμα να το κάνετε αυτό."
 
@@ -1083,17 +1083,69 @@ msgstr "Φόρτωση του δημιουργού φορμών…"
 msgid "The form builder needs JavaScript."
 msgstr "Ο δημιουργός φορμών χρειάζεται JavaScript."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Επιλέξτε τουλάχιστον μία φόρμα για εισαγωγή."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Επιλέξτε ένα αρχείο για εισαγωγή."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Το αρχείο είναι πολύ μεγάλο. Ένα αρχείο εξαγωγής είναι μικρότερο από 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Δεν ήταν δυνατή η ανάγνωση καμίας φόρμας από αυτό το αρχείο."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Εισαγωγή από άλλα πρόσθετα"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Μεταφέρετε τις φόρμες σας από άλλο πρόσθετο φορμών, μαζί με τους υπολογισμούς, χωρίς να πληρώσετε για την εξαγωγή του. Οι φόρμες αντιγράφονται ως νέες φόρμες· στο άλλο πρόσθετο δεν αλλάζει ούτε διαγράφεται τίποτα."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Εισαγωγή των επιλεγμένων φορμών"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Δεν βρέθηκαν φόρμες των Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ή Ninja Forms σε αυτόν τον ιστότοπο."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Εγκαταστήστε το SmokyForms στον ιστότοπο που έχει τις φόρμες ή εισαγάγετε παρακάτω ένα αρχείο εξαγωγής."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Εισαγωγή αρχείου εξαγωγής"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Επιλέξτε το αρχείο .json που δημιουργήθηκε με την εξαγωγή του WPForms ή του Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Εισαγωγή"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Η εισαγωγή ολοκληρώθηκε."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Μη παραδοθείσες"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (αντίγραφο)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Φόρμες"
 
@@ -1113,75 +1165,71 @@ msgstr "Προστασία από spam"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Κάθε φόρμα έχει ένα κρυφό πεδίο-παγίδα και έλεγχο χρόνου. Επιπλέον μπορείτε να προσθέσετε CAPTCHA· χρησιμοποιείται σε κάθε φόρμα όπου είναι ενεργό στις ρυθμίσεις της φόρμας."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "Το Cloudflare Turnstile είναι δωρεάν και συνήθως δεν ζητά γρίφους από τους επισκέπτες σας."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Μαθηματική ερώτηση"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Εμφάνιση απλής μαθηματικής ερώτησης"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "Οι επισκέπτες λύνουν ένα μικρό άθροισμα όπως 7 + 4. Δεν χρειάζεται λογαριασμός ή κλειδί και λειτουργεί μόνο του ή μαζί με CAPTCHA."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Κλειδί ιστότοπου"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Μυστικό κλειδί"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Αποθηκεύτηκε. Αφήστε το κενό για να διατηρηθεί."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Έλεγχος χρόνου"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "δευτερόλεπτα"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Φόρμες που στέλνονται πιο γρήγορα από αυτό μετά τη φόρτωση της σελίδας θεωρούνται spam. Το 0 απενεργοποιεί τον έλεγχο."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Μη παραδοθείσες ειδοποιήσεις"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Η δωρεάν έκδοση του SmokyForms σας στέλνει κάθε υποβολή με email και δεν την αποθηκεύει. Το SmokyForms Pro (σύντομα) αποθηκεύει όλες τις υποβολές στον πίνακα ελέγχου, με αναζήτηση και εξαγωγή CSV. Όταν ένα email ειδοποίησης δεν μπορεί να σταλεί, η υποβολή φυλάσσεται για να μη χαθεί και μπορείτε να τη στείλετε ξανά από το SmokyForms > Μη παραδοθείσες."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Διατήρηση για"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "ημέρες"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Ανεβασμένα αρχεία"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Τα αρχεία και οι υπογραφές που στέλνονται με μια φόρμα αποθηκεύονται στον φάκελο uploads/smokyforms με συνδέσμους που δύσκολα μαντεύονται, και το email περιέχει συνδέσμους προς αυτά."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Διαγραφή ανεβασμένων αρχείων μετά από"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "Το 0 κρατά τα αρχεία μέχρι να τα διαγράψετε εσείς."
 
@@ -1257,11 +1305,11 @@ msgstr "Απαντήστε στη μαθηματική ερώτηση."
 msgid "The answer to the math question is not right."
 msgstr "Η απάντηση στη μαθηματική ερώτηση δεν είναι σωστή."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Επιβεβαιώστε ότι δεν είστε ρομπότ."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "Ο έλεγχος ρομπότ απέτυχε. Δοκιμάστε ξανά."
 
@@ -1341,7 +1389,7 @@ msgstr "Υπογραφή"
 msgid "Page break"
 msgstr "Αλλαγή σελίδας"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Αυτό το πεδίο είναι υποχρεωτικό."
 
@@ -1361,11 +1409,11 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Συμπληρώστε το πολύ %s γραμμή."
 msgstr[1] "Συμπληρώστε το πολύ %s γραμμές."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Απαντήστε σε κάθε γραμμή."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Συμπληρώστε ολόκληρη τη διεύθυνση."
 
@@ -1373,11 +1421,11 @@ msgstr "Συμπληρώστε ολόκληρη τη διεύθυνση."
 msgid "The signature could not be read. Please sign again."
 msgstr "Η υπογραφή δεν μπόρεσε να διαβαστεί. Υπογράψτε ξανά."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Εισαγάγετε έγκυρη διεύθυνση email."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Εισαγάγετε έγκυρη διεύθυνση ιστότοπου."
 
@@ -1385,7 +1433,7 @@ msgstr "Εισαγάγετε έγκυρη διεύθυνση ιστότοπου.
 msgid "Please enter a valid phone number."
 msgstr "Εισαγάγετε έγκυρο αριθμό τηλεφώνου."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Εισαγάγετε αριθμό."
 
@@ -1405,7 +1453,7 @@ msgstr "Εισαγάγετε αριθμό το πολύ %s."
 msgid "Please enter a valid date."
 msgstr "Εισαγάγετε έγκυρη ημερομηνία."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Επιλέξτε μία από τις επιλογές."
 
@@ -1458,6 +1506,80 @@ msgstr ""
 "ευχαριστούμε που επικοινωνήσατε μαζί μας. Λάβαμε το μήνυμά σας και θα απαντήσουμε σύντομα.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Η ετικέτα «%s» δεν έχει αντίστοιχο και παραλείφθηκε."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Το πεδίο «%1$s» (%2$s) δεν έχει αντίστοιχο και παραλείφθηκε."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Οι συνθήκες του «%s» δεν μεταφέρθηκαν. Προσθέστε τις στον δημιουργό."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Ορισμένες επιλογές του «%s» έχουν τιμές που δεν είναι αριθμοί· η τιμή υπολογισμού τους είναι 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Ο τύπος του «%1$s» δεν μπόρεσε να μετατραπεί και έμεινε κενός. Πρωτότυπο: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Ορισμένες συνθήκες του «%s» δεν μπόρεσαν να μεταφερθούν. Ελέγξτε τις στον δημιουργό."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Το προϊόν «%s» έγινε αριθμητικό πεδίο. Οι πληρωμές δεν μεταφέρονται."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Μεταφέρθηκε μόνο η πρώτη ειδοποίηση."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Οι συνθήκες και οι υπολογισμοί του Ninja Forms δεν μεταφέρθηκαν. Προσθέστε τους στον δημιουργό."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Το σύνολο πληρωμής «%s» παραλείφθηκε. Χρησιμοποιήστε πεδίο υπολογισμού για να προσθέσετε τις τιμές."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Το πεδίο πληρωμής «%s» παραλείφθηκε. Το SmokyForms Pro δέχεται πληρωμές μέσω PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Η διεύθυνση απάντησης της ειδοποίησης δεν μεταφέρθηκε."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Αυτή η φόρμα δεν έχει πεδία που να μπορούν να διαβαστούν."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Εισαγόμενη φόρμα"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1679,16 +1801,16 @@ msgstr "Ο ιστότοπος δεν μπόρεσε να στείλει το ema
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: αυτή η φόρμα δεν υπάρχει."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "Αφήστε αυτό το πεδίο κενό"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Ελέγξτε τη φόρμα και δοκιμάστε ξανά."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1696,75 +1818,75 @@ msgstr[0] "%s αστέρι"
 msgstr[1] "%s αστέρια"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Μετακίνηση πάνω: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Μετακίνηση κάτω: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Το στοιχείο «%1$s» βρίσκεται τώρα στη θέση %2$s από %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Επιτρεπόμενοι τύποι αρχείων: %1$s. Έως %2$s MB ανά αρχείο."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Μπορείτε να ανεβάσετε το πολύ %s αρχείο."
 msgstr[1] "Μπορείτε να ανεβάσετε το πολύ %s αρχεία."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Για την υπογραφή χρειάζεται JavaScript. Ενεργοποιήστε το στο πρόγραμμα περιήγησης."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Επιλέξτε…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Αφαίρεση αυτής της γραμμής"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Ερώτηση ασφαλείας"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Αποστολή…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Δεν ήταν δυνατή η αποστολή της φόρμας. Δοκιμάστε ξανά."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Βήμα %1$s από %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "Το %1$s είναι μεγαλύτερο από %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: αυτός ο τύπος αρχείου δεν επιτρέπεται."
@@ -2179,10 +2301,6 @@ msgstr "Παιδί – 10"
 msgid "Export"
 msgstr "Εξαγωγή"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Εισαγόμενη φόρμα"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2203,14 +2321,6 @@ msgstr[1] "%d φόρμες παραλείφθηκαν επειδή δεν είχ
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "Αυτό δεν είναι αρχείο εξαγωγής του SmokyForms. Επιλέξτε ένα αρχείο .json που δημιουργήθηκε με την Εξαγωγή."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "Το αρχείο είναι πολύ μεγάλο. Ένα αρχείο εξαγωγής είναι μικρότερο από 2 MB."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Επιλέξτε ένα αρχείο για εισαγωγή."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Εισαγωγή φορμών"
@@ -2219,20 +2329,16 @@ msgstr "Εισαγωγή φορμών"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Επιλέξτε ένα αρχείο .json που δημιουργήθηκε με την Εξαγωγή σε αυτόν ή σε άλλον ιστότοπο. Οι φόρμες προστίθενται ως νέες φόρμες· δεν αντικαθίσταται τίποτα."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Εισαγωγή"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "Το %s δεν μπόρεσε να ανέβει. Δοκιμάστε ξανά."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Δημιουργός φορμών με μεταφορά και απόθεση και υπολογισμούς"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Δημιουργός φορμών με υπολογισμούς"
 
 #. Description of the plugin
 #: smokyforms.php:5

@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Válasszon űrlapot"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Űrlap"
 
@@ -282,7 +282,7 @@ msgstr "Fel"
 msgid "Move down"
 msgstr "Le"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Másolat"
 
@@ -340,11 +340,11 @@ msgstr "Képlet írása"
 msgid "Undo"
 msgstr "Visszavonás"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Törlés"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Mezők"
 
@@ -708,7 +708,7 @@ msgstr "Legtöbb sor"
 msgid "Text of the add button"
 msgstr "A hozzáadás gomb szövege"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Még egy hozzáadása"
 
@@ -716,7 +716,7 @@ msgstr "Még egy hozzáadása"
 msgid "Next button"
 msgstr "Tovább gomb"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Tovább"
 
@@ -724,11 +724,11 @@ msgstr "Tovább"
 msgid "Back button"
 msgstr "Vissza gomb"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Vissza"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Számítás"
 
@@ -997,55 +997,55 @@ msgstr "Cím a következő mezőből"
 msgid "Add an Email field to the form first."
 msgstr "Előbb adjon hozzá egy E-mail mezőt az űrlaphoz."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Új űrlap hozzáadása"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Kezdjen kész vagy üres űrlappal. Minden sablon, a kalkulátorokat is beleértve, ingyenes."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Az űrlapot nem sikerült menteni."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Összes űrlap"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Űrlap neve"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Rövidkód"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Megtekintés"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Mentés…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Űrlap mentése"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Ártáblázatok"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Beállítások"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Adja hozzá egy oldalhoz a SmokyForms blokkal vagy a rövidkóddal."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Nem mentett módosításai vannak."
 
@@ -1067,7 +1067,7 @@ msgstr "Űrlap mentve."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Űrlap szerkesztése &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Nincs jogosultsága ehhez."
 
@@ -1083,17 +1083,69 @@ msgstr "Az űrlapszerkesztő betöltése…"
 msgid "The form builder needs JavaScript."
 msgstr "Az űrlapszerkesztőhöz JavaScript szükséges."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Jelöljön ki legalább egy importálandó űrlapot."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Válasszon importálandó fájlt."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "A fájl túl nagy. Az exportfájl kisebb 2 MB-nál."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Ebből a fájlból egyetlen űrlap sem volt olvasható."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Importálás más bővítményekből"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Vigye át űrlapjait egy másik űrlapbővítményből, a számításokkal együtt, anélkül, hogy fizetne az exportálásért. Az űrlapok új űrlapként másolódnak; a másik bővítményben semmi nem változik és nem törlődik."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Kijelölt űrlapok importálása"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Ezen a webhelyen nem található Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms vagy Ninja Forms űrlap."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Telepítse a SmokyFormst arra a webhelyre, ahol az űrlapok vannak, vagy importáljon lent egy exportfájlt."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Exportfájl importálása"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Válassza ki a WPForms vagy a Gravity Forms exportjával készült .json fájlt."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Importálás"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Az importálás befejeződött."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Kézbesítetlen"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (másolat)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Űrlapok"
 
@@ -1113,75 +1165,71 @@ msgstr "Spam elleni védelem"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Minden űrlapon van egy rejtett csapdamező és egy időellenőrzés. Ezen felül CAPTCHA is használható; minden olyan űrlapon működik, ahol az űrlap beállításaiban be van kapcsolva."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "A Cloudflare Turnstile ingyenes, és általában nem kér rejtvényt a látogatóktól."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Számolási kérdés"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Egyszerű számolási kérdés feltevése"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "A látogatók megoldanak egy kis műveletet, például 7 + 4. Nem kell hozzá fiók vagy kulcs, és önmagában vagy CAPTCHA mellett is működik."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Webhelykulcs"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Titkos kulcs"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Mentve. Hagyja üresen a megtartásához."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Időellenőrzés"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "másodperc"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Az oldal betöltése után ennél gyorsabban elküldött űrlapok spamnek számítanak. A 0 kikapcsolja az ellenőrzést."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Kézbesítetlen értesítések"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "A SmokyForms ingyenes verziója minden beküldést e-mailben küld el Önnek, és nem menti el. A SmokyForms Pro (hamarosan) minden beküldést elment a vezérlőpulton, kereséssel és CSV-exporttal. Ha egy értesítő e-mailt nem lehet elküldeni, a beküldés megmarad, hogy ne vesszen el, és újra elküldheti a SmokyForms > Kézbesítetlen menüpontban."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Megőrzés"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "nap"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Feltöltött fájlok"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Az űrlappal küldött fájlok és aláírások nehezen kitalálható hivatkozásokkal az uploads/smokyforms mappába kerülnek, és az e-mail hivatkozik rájuk."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Feltöltött fájlok törlése ennyi idő után"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 esetén a fájlok megmaradnak, amíg Ön nem törli őket."
 
@@ -1257,11 +1305,11 @@ msgstr "Kérjük, válaszoljon a számolási kérdésre."
 msgid "The answer to the math question is not right."
 msgstr "A számolási kérdésre adott válasz nem helyes."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Erősítse meg, hogy nem robot."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "A robotellenőrzés sikertelen. Próbálja újra."
 
@@ -1341,7 +1389,7 @@ msgstr "Aláírás"
 msgid "Page break"
 msgstr "Oldaltörés"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Ez a mező kötelező."
 
@@ -1361,11 +1409,11 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Legfeljebb %s sort töltsön ki."
 msgstr[1] "Legfeljebb %s sort töltsön ki."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Kérjük, válaszoljon minden sorra."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Kérjük, töltse ki a teljes címet."
 
@@ -1373,11 +1421,11 @@ msgstr "Kérjük, töltse ki a teljes címet."
 msgid "The signature could not be read. Please sign again."
 msgstr "Az aláírás nem olvasható. Kérjük, írja alá újra."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Adjon meg érvényes e-mail-címet."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Adjon meg érvényes webcímet."
 
@@ -1385,7 +1433,7 @@ msgstr "Adjon meg érvényes webcímet."
 msgid "Please enter a valid phone number."
 msgstr "Adjon meg érvényes telefonszámot."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Adjon meg egy számot."
 
@@ -1405,7 +1453,7 @@ msgstr "Adjon meg legfeljebb %s értékű számot."
 msgid "Please enter a valid date."
 msgstr "Adjon meg érvényes dátumot."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Válasszon a lehetőségek közül."
 
@@ -1458,6 +1506,80 @@ msgstr ""
 "Köszönjük, hogy felvette velünk a kapcsolatot. Üzenetét megkaptuk, hamarosan válaszolunk.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "A(z) „%s” címkének nincs megfelelője, ezért kimaradt."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "A(z) „%1$s” mezőnek (%2$s) nincs megfelelője, ezért kimaradt."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "A(z) „%s” feltételes szabályai nem kerültek át. Adja hozzá őket a szerkesztőben."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "A(z) „%s” néhány választási lehetőségének értéke nem szám; a számítási értékük 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "A(z) „%1$s” képletét nem sikerült átalakítani, ezért üresen maradt. Eredeti: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "A(z) „%s” néhány feltételes szabályát nem sikerült átvinni. Ellenőrizze őket a szerkesztőben."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "A(z) „%s” termék számmezővé vált. A fizetések nem kerülnek át."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Csak az első értesítés került át."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "A Ninja Forms feltételes szabályai és számításai nem kerültek át. Adja hozzá őket a szerkesztőben."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "A(z) „%s” fizetési összeg kimaradt. Az árak összeadásához használjon számítási mezőt."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "A(z) „%s” fizetési mező kimaradt. A SmokyForms Pro PayPalon keresztül fogad fizetést."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Az értesítés válaszcíme nem került át."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Ennek az űrlapnak nincs olvasható mezője."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Importált űrlap"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1679,16 +1801,16 @@ msgstr "A webhely nem tudta elküldeni az e-mailt."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ez az űrlap nem létezik."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "Hagyja üresen ezt a mezőt"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Ellenőrizze az űrlapot, és próbálja újra."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1696,75 +1818,75 @@ msgstr[0] "%s csillag"
 msgstr[1] "%s csillag"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Mozgatás felfelé: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Mozgatás lefelé: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "A(z) %1$s most a(z) %2$s. helyen áll a(z) %3$s elemből."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Engedélyezett fájltípusok: %1$s. Fájlonként legfeljebb %2$s MB."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Legfeljebb %s fájlt tölthet fel."
 msgstr[1] "Legfeljebb %s fájlt tölthet fel."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Az aláíráshoz JavaScript szükséges. Kérjük, kapcsolja be a böngészőben."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Válasszon…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Sor eltávolítása"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Biztonsági kérdés"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Küldés…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Az űrlapot nem sikerült elküldeni. Próbálja újra."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s. lépés / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s nagyobb, mint %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ez a fájltípus nem engedélyezett."
@@ -2179,10 +2301,6 @@ msgstr "Gyermek – 10"
 msgid "Export"
 msgstr "Exportálás"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Importált űrlap"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2203,14 +2321,6 @@ msgstr[1] "%d űrlap kimaradt, mert nem volt bennük mező."
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "Ez nem SmokyForms exportfájl. Válasszon egy .json fájlt, amelyet az Exportálás hozott létre."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "A fájl túl nagy. Az exportfájl kisebb 2 MB-nál."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Válasszon importálandó fájlt."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Űrlapok importálása"
@@ -2219,20 +2329,16 @@ msgstr "Űrlapok importálása"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Válasszon egy .json fájlt, amelyet az Exportálás hozott létre ezen vagy egy másik webhelyen. Az űrlapok új űrlapként kerülnek hozzáadásra; semmi sem íródik felül."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Importálás"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "%s nem tölthető fel. Próbálja újra."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Fogd és vidd űrlapkészítő számításokkal"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Űrlapkészítő számításokkal"
 
 #. Description of the plugin
 #: smokyforms.php:5

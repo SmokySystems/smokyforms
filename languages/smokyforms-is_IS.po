@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Veldu eyðublað"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Eyðublað"
 
@@ -282,7 +282,7 @@ msgstr "Færa upp"
 msgid "Move down"
 msgstr "Færa niður"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Afrita"
 
@@ -340,11 +340,11 @@ msgstr "Skrifa formúluna"
 msgid "Undo"
 msgstr "Afturkalla"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Hreinsa"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Reitir"
 
@@ -708,7 +708,7 @@ msgstr "Flestar raðir"
 msgid "Text of the add button"
 msgstr "Texti bæta við-hnappsins"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Bæta við öðrum"
 
@@ -716,7 +716,7 @@ msgstr "Bæta við öðrum"
 msgid "Next button"
 msgstr "Áfram-hnappur"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Áfram"
 
@@ -724,11 +724,11 @@ msgstr "Áfram"
 msgid "Back button"
 msgstr "Til baka-hnappur"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Til baka"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Útreikningur"
 
@@ -997,55 +997,55 @@ msgstr "Netfang úr reitnum"
 msgid "Add an Email field to the form first."
 msgstr "Bættu fyrst netfangsreit við eyðublaðið."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Bæta við nýju eyðublaði"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Byrjaðu með tilbúnu eyðublaði eða tómu. Öll sniðmát, líka reiknivélarnar, eru ókeypis."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Ekki tókst að vista eyðublaðið."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Öll eyðublöð"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Heiti eyðublaðs"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Stuttkóði"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Skoða"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Vista…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Vista eyðublað"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Verðtöflur"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Stillingar"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Bættu því á síðu með SmokyForms-bálkinum eða stuttkóðanum."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Þú átt óvistaðar breytingar."
 
@@ -1067,7 +1067,7 @@ msgstr "Eyðublaðið var vistað."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Breyta eyðublaði &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Þú hefur ekki heimild til þess."
 
@@ -1083,17 +1083,69 @@ msgstr "Hleð eyðublaðasmiðnum…"
 msgid "The form builder needs JavaScript."
 msgstr "Eyðublaðasmiðurinn þarf JavaScript."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Merktu við að minnsta kosti eitt eyðublað til að flytja inn."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Veldu skrá til að flytja inn."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Skráin er of stór. Útflutningsskrá er minni en 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Ekki tókst að lesa neitt eyðublað úr þessari skrá."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Flytja inn úr öðrum viðbótum"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Færðu eyðublöðin þín úr annarri eyðublaðaviðbót, ásamt útreikningum, án þess að borga fyrir útflutning hennar. Eyðublöðin eru afrituð sem ný eyðublöð; engu er breytt eða eytt í hinni viðbótinni."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Flytja inn merktu eyðublöðin"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Engin eyðublöð frá Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms eða Ninja Forms fundust á þessum vef."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Settu SmokyForms upp á vefnum sem hefur eyðublöðin, eða fluttu inn útflutningsskrá hér að neðan."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Flytja inn útflutningsskrá"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Veldu .json skrána sem var gerð með útflutningi úr WPForms eða Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Flytja inn"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Innflutningi lokið."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Óafhent"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (afrit)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Eyðublöð"
 
@@ -1113,75 +1165,71 @@ msgstr "Ruslpóstvörn"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Hvert eyðublað hefur falinn gildrureit og tímaathugun. Auk þess geturðu bætt við CAPTCHA; það er notað á öllum eyðublöðum þar sem kveikt er á því í stillingum eyðublaðsins."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "Cloudflare Turnstile er ókeypis og biður gesti yfirleitt ekki um að leysa þrautir."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Reikningsspurning"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Spyrja einfaldrar reikningsspurningar"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "Gestir leysa lítið dæmi eins og 7 + 4. Það þarf hvorki aðgang né lykil og virkar eitt og sér eða með CAPTCHA."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Vefsvæðislykill"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Leynilykill"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Vistað. Hafðu autt til að halda honum."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Tímaathugun"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "sekúndur"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Eyðublöð sem eru send hraðar en þetta eftir að síðan hlóðst teljast ruslpóstur. 0 slekkur á athuguninni."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Óafhentar tilkynningar"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Ókeypis útgáfa SmokyForms sendir þér hverja innsendingu í tölvupósti og vistar hana ekki. SmokyForms Pro (væntanlegt) vistar allar innsendingar í stjórnborðinu, með leit og CSV-útflutningi. Ef ekki er hægt að senda tilkynningu er innsendingin geymd svo hún glatist ekki og þú getur sent hana aftur undir SmokyForms > Óafhent."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Geyma í"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "daga"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Innsendar skrár"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Skrár og undirskriftir sem sendar eru með formi eru vistaðar í möppunni uploads/smokyforms með tenglum sem erfitt er að giska á, og pósturinn tengir á þær."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Eyða innsendum skrám eftir"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 geymir skrárnar þar til þú eyðir þeim sjálf(ur)."
 
@@ -1257,11 +1305,11 @@ msgstr "Svaraðu reikningsspurningunni."
 msgid "The answer to the math question is not right."
 msgstr "Svarið við reikningsspurningunni er ekki rétt."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Staðfestu að þú sért ekki vélmenni."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "Vélmennaathugun mistókst. Reyndu aftur."
 
@@ -1341,7 +1389,7 @@ msgstr "Undirskrift"
 msgid "Page break"
 msgstr "Síðuskil"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Þessi reitur er áskilinn."
 
@@ -1361,11 +1409,11 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Fylltu út í mesta lagi %s röð."
 msgstr[1] "Fylltu út í mesta lagi %s raðir."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Svaraðu hverri línu."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Fylltu út allt heimilisfangið."
 
@@ -1373,11 +1421,11 @@ msgstr "Fylltu út allt heimilisfangið."
 msgid "The signature could not be read. Please sign again."
 msgstr "Ekki tókst að lesa undirskriftina. Skrifaðu undir aftur."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Sláðu inn gilt netfang."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Sláðu inn gilda vefslóð."
 
@@ -1385,7 +1433,7 @@ msgstr "Sláðu inn gilda vefslóð."
 msgid "Please enter a valid phone number."
 msgstr "Sláðu inn gilt símanúmer."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Sláðu inn tölu."
 
@@ -1405,7 +1453,7 @@ msgstr "Sláðu inn tölu sem er í mesta lagi %s."
 msgid "Please enter a valid date."
 msgstr "Sláðu inn gilda dagsetningu."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Veldu einn af valkostunum."
 
@@ -1458,6 +1506,80 @@ msgstr ""
 "takk fyrir að hafa samband. Við höfum fengið skilaboðin þín og svörum fljótlega.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Merkið „%s“ á sér enga samsvörun og var sleppt."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Reiturinn „%1$s“ (%2$s) á sér enga samsvörun og var sleppt."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Skilyrðisreglur „%s“ voru ekki fluttar. Bættu þeim við í smíðatólinu."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Sumir valkostir í „%s“ hafa gildi sem eru ekki tölur; útreikningsgildi þeirra er 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Ekki tókst að breyta formúlu „%1$s“ og hún var skilin eftir tóm. Upprunalegt: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Ekki tókst að flytja sumar skilyrðisreglur „%s“. Athugaðu þær í smíðatólinu."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Varan „%s“ varð að tölureit. Greiðslur eru ekki fluttar."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Aðeins fyrsta tilkynningin var flutt."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Skilyrðisreglur og útreikningar úr Ninja Forms voru ekki fluttir. Bættu þeim við í smíðatólinu."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Greiðsluupphæðinni „%s“ var sleppt. Notaðu útreikningsreit til að leggja saman verð."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Greiðslureitnum „%s“ var sleppt. SmokyForms Pro tekur við greiðslum í gegnum PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Svarnetfang tilkynningarinnar var ekki flutt."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Þetta eyðublað hefur enga reiti sem hægt var að lesa."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Innflutt eyðublað"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1679,16 +1801,16 @@ msgstr "Vefurinn gat ekki sent tölvupóstinn."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: þetta eyðublað er ekki til."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "Hafðu þennan reit auðan"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Athugaðu eyðublaðið og reyndu aftur."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1696,75 +1818,75 @@ msgstr[0] "%s stjarna"
 msgstr[1] "%s stjörnur"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Færa upp: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Færa niður: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s er nú númer %2$s af %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Leyfðar skráagerðir: %1$s. Allt að %2$s MB á skrá."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Þú getur sent í mesta lagi %s skrá."
 msgstr[1] "Þú getur sent í mesta lagi %s skrár."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Til að skrifa undir þarf JavaScript. Kveiktu á því í vafranum."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Veldu…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Fjarlægja þessa röð"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Öryggisspurning"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Sendi…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Ekki tókst að senda eyðublaðið. Reyndu aftur."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Skref %1$s af %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s er stærri en %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: þessi skráagerð er ekki leyfð."
@@ -2179,10 +2301,6 @@ msgstr "Barn – 10"
 msgid "Export"
 msgstr "Flytja út"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Innflutt eyðublað"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2203,14 +2321,6 @@ msgstr[1] "%d eyðublöðum var sleppt því þau höfðu enga reiti."
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "Þetta er ekki útflutningsskrá frá SmokyForms. Veldu .json skrá sem var búin til með Flytja út."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "Skráin er of stór. Útflutningsskrá er minni en 2 MB."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Veldu skrá til að flytja inn."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Flytja inn eyðublöð"
@@ -2219,20 +2329,16 @@ msgstr "Flytja inn eyðublöð"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Veldu .json skrá sem var búin til með Flytja út á þessum eða öðrum vef. Eyðublöðin bætast við sem ný eyðublöð; engu er skrifað yfir."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Flytja inn"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "Ekki tókst að senda %s. Reyndu aftur."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Eyðublaðasmiður með draga og sleppa og útreikningum"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Eyðublaðasmiður með útreikningum"
 
 #. Description of the plugin
 #: smokyforms.php:5

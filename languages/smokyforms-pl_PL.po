@@ -14,7 +14,7 @@ msgstr ""
 msgid "Choose a form"
 msgstr "Wybierz formularz"
 
-#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:154 includes/Forms.php:29
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
 msgid "Form"
 msgstr "Formularz"
 
@@ -282,7 +282,7 @@ msgstr "Przesuń w górę"
 msgid "Move down"
 msgstr "Przesuń w dół"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:190
+#: assets/js/builder.js:483 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Duplikuj"
 
@@ -340,11 +340,11 @@ msgstr "Wpisz formułę"
 msgid "Undo"
 msgstr "Cofnij"
 
-#: assets/js/builder.js:713 includes/Renderer.php:486
+#: assets/js/builder.js:713 includes/Renderer.php:482
 msgid "Clear"
 msgstr "Wyczyść"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2020 includes/Admin/Menu.php:156
+#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Pola"
 
@@ -708,7 +708,7 @@ msgstr "Najwięcej wierszy"
 msgid "Text of the add button"
 msgstr "Tekst przycisku dodawania"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:497
+#: assets/js/builder.js:1261 includes/Renderer.php:493
 msgid "Add another"
 msgstr "Dodaj kolejny"
 
@@ -716,7 +716,7 @@ msgstr "Dodaj kolejny"
 msgid "Next button"
 msgstr "Przycisk Dalej"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:239
+#: assets/js/builder.js:1269 includes/Renderer.php:235
 msgid "Next"
 msgstr "Dalej"
 
@@ -724,11 +724,11 @@ msgstr "Dalej"
 msgid "Back button"
 msgstr "Przycisk Wstecz"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:240
+#: assets/js/builder.js:1272 includes/Renderer.php:236
 msgid "Previous"
 msgstr "Wstecz"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1914 includes/Fields.php:47
+#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Obliczenie"
 
@@ -997,55 +997,55 @@ msgstr "Adres z pola"
 msgid "Add an Email field to the form first."
 msgstr "Najpierw dodaj do formularza pole e-mail."
 
-#: assets/js/builder.js:1902 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Dodaj nowy formularz"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1936
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Zacznij od gotowego lub pustego formularza. Wszystkie szablony, łącznie z kalkulatorami, są bezpłatne."
 
-#: assets/js/builder.js:1994
+#: assets/js/builder.js:2028 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Nie udało się zapisać formularza."
 
-#: assets/js/builder.js:2005 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Wszystkie formularze"
 
-#: assets/js/builder.js:2006 assets/js/builder.js:2006 includes/Notifications.php:41
+#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Nazwa formularza"
 
-#: assets/js/builder.js:2010 includes/Admin/Menu.php:155 includes/Admin/Menu.php:169
+#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Krótki kod"
 
-#: assets/js/builder.js:2013 includes/Admin/Menu.php:191
+#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Zobacz"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Saving…"
 msgstr "Zapisywanie…"
 
-#: assets/js/builder.js:2014
+#: assets/js/builder.js:2048
 msgid "Save form"
 msgstr "Zapisz formularz"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2054
 msgid "Price tables"
 msgstr "Tabele cen"
 
-#: assets/js/builder.js:2020 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:224
+#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: assets/js/builder.js:2142
+#: assets/js/builder.js:2176
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Dodaj go do strony za pomocą bloku SmokyForms lub krótkiego kodu."
 
-#: assets/js/builder.js:2143
+#: assets/js/builder.js:2177
 msgid "You have unsaved changes."
 msgstr "Masz niezapisane zmiany."
 
@@ -1067,7 +1067,7 @@ msgstr "Formularz zapisany."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Edytuj formularz &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/Menu.php:203 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Nie masz uprawnień do tej czynności."
 
@@ -1083,17 +1083,69 @@ msgstr "Ładowanie kreatora formularzy…"
 msgid "The form builder needs JavaScript."
 msgstr "Kreator formularzy wymaga JavaScriptu."
 
-#: includes/Admin/Menu.php:89 includes/Admin/Menu.php:93
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Zaznacz co najmniej jeden formularz do zaimportowania."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Wybierz plik do zaimportowania."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Plik jest zbyt duży. Plik eksportu ma mniej niż 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Z tego pliku nie udało się odczytać żadnego formularza."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Importuj z innych wtyczek"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Przenieś swoje formularze z innej wtyczki formularzy, wraz z obliczeniami, bez płacenia za jej eksport. Formularze są kopiowane jako nowe formularze; w drugiej wtyczce nic nie jest zmieniane ani usuwane."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Importuj zaznaczone formularze"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Na tej stronie nie znaleziono formularzy Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ani Ninja Forms."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Zainstaluj SmokyForms na stronie, która ma formularze, lub zaimportuj poniżej plik eksportu."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Importuj plik eksportu"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Wybierz plik .json utworzony eksportem z WPForms lub Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Importuj"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Import zakończony."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
 msgid "Undelivered"
 msgstr "Niedostarczone"
 
 #. translators: %s: name of the copied form
-#: includes/Admin/Menu.php:208
+#: includes/Admin/Menu.php:209
 #, php-format
 msgid "%s (copy)"
 msgstr "%s (kopia)"
 
-#: includes/Admin/Menu.php:223 includes/Forms.php:28
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
 msgid "Forms"
 msgstr "Formularze"
 
@@ -1113,75 +1165,71 @@ msgstr "Ochrona przed spamem"
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
 msgstr "Każdy formularz ma ukryte pole-pułapkę i kontrolę czasu. Dodatkowo możesz użyć CAPTCHA; działa w każdym formularzu, w którym jest włączona w ustawieniach formularza."
 
-#: includes/Admin/Settings.php:77
-msgid "Cloudflare Turnstile is free and usually needs no puzzle from your visitors."
-msgstr "Cloudflare Turnstile jest bezpłatny i zwykle nie wymaga od odwiedzających rozwiązywania łamigłówek."
-
-#: includes/Admin/Settings.php:81
+#: includes/Admin/Settings.php:80
 msgid "Math question"
 msgstr "Pytanie matematyczne"
 
-#: includes/Admin/Settings.php:83
+#: includes/Admin/Settings.php:82
 msgid "Ask a simple math question"
 msgstr "Zadaj proste pytanie matematyczne"
 
-#: includes/Admin/Settings.php:84
+#: includes/Admin/Settings.php:83
 msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
 msgstr "Odwiedzający rozwiązują małe działanie, na przykład 7 + 4. Nie potrzeba konta ani klucza, a działa samodzielnie lub razem z CAPTCHA."
 
-#: includes/Admin/Settings.php:88
+#: includes/Admin/Settings.php:87
 msgid "Site key"
 msgstr "Klucz witryny"
 
-#: includes/Admin/Settings.php:92
+#: includes/Admin/Settings.php:91
 msgid "Secret key"
 msgstr "Klucz tajny"
 
-#: includes/Admin/Settings.php:94
+#: includes/Admin/Settings.php:93
 msgid "Saved. Leave empty to keep it."
 msgstr "Zapisany. Zostaw puste, aby go zachować."
 
-#: includes/Admin/Settings.php:98
+#: includes/Admin/Settings.php:97
 msgid "Time check"
 msgstr "Kontrola czasu"
 
-#: includes/Admin/Settings.php:101
+#: includes/Admin/Settings.php:100
 msgid "seconds"
 msgstr "sekund"
 
-#: includes/Admin/Settings.php:102
+#: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
 msgstr "Formularze wysłane szybciej niż ten czas od załadowania strony są traktowane jako spam. 0 wyłącza kontrolę."
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:105
 msgid "Undelivered notifications"
 msgstr "Niedostarczone powiadomienia"
 
-#: includes/Admin/Settings.php:107
+#: includes/Admin/Settings.php:106
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Darmowa wersja SmokyForms wysyła Ci każde zgłoszenie e-mailem i go nie zapisuje. SmokyForms Pro (wkrótce) zapisuje wszystkie zgłoszenia w kokpicie, z wyszukiwaniem i eksportem CSV. Gdy e-mail z powiadomieniem nie może zostać wysłany, zgłoszenie jest zachowywane, aby nie przepadło, i możesz je wysłać ponownie w SmokyForms > Niedostarczone."
 
-#: includes/Admin/Settings.php:110
+#: includes/Admin/Settings.php:109
 msgid "Keep for"
 msgstr "Przechowuj przez"
 
-#: includes/Admin/Settings.php:113 includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
 msgid "days"
 msgstr "dni"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:116
 msgid "Uploaded files"
 msgstr "Przesłane pliki"
 
-#: includes/Admin/Settings.php:118
+#: includes/Admin/Settings.php:117
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Pliki i podpisy wysłane z formularzem są zapisywane w folderze uploads/smokyforms z trudnymi do odgadnięcia linkami, a e-mail zawiera do nich linki."
 
-#: includes/Admin/Settings.php:121
+#: includes/Admin/Settings.php:120
 msgid "Delete uploaded files after"
 msgstr "Usuń przesłane pliki po"
 
-#: includes/Admin/Settings.php:125
+#: includes/Admin/Settings.php:124
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 zachowuje pliki, dopóki sam ich nie usuniesz."
 
@@ -1258,11 +1306,11 @@ msgstr "Odpowiedz na pytanie matematyczne."
 msgid "The answer to the math question is not right."
 msgstr "Odpowiedź na pytanie matematyczne jest nieprawidłowa."
 
-#: includes/Captcha.php:153
+#: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
 msgstr "Potwierdź, że nie jesteś robotem."
 
-#: includes/Captcha.php:172
+#: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
 msgstr "Weryfikacja antyrobotowa nie powiodła się. Spróbuj ponownie."
 
@@ -1342,7 +1390,7 @@ msgstr "Podpis"
 msgid "Page break"
 msgstr "Podział strony"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:719 includes/Uploads.php:194
+#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "To pole jest wymagane."
 
@@ -1364,11 +1412,11 @@ msgstr[0] "Wypełnij najwyżej %s wiersz."
 msgstr[1] "Wypełnij najwyżej %s wiersze."
 msgstr[2] "Wypełnij najwyżej %s wierszy."
 
-#: includes/Fields.php:373 includes/Renderer.php:733
+#: includes/Fields.php:373 includes/Renderer.php:728
 msgid "Please answer every row."
 msgstr "Odpowiedz w każdym wierszu."
 
-#: includes/Fields.php:405 includes/Renderer.php:734
+#: includes/Fields.php:405 includes/Renderer.php:729
 msgid "Please fill in the whole address."
 msgstr "Wypełnij cały adres."
 
@@ -1376,11 +1424,11 @@ msgstr "Wypełnij cały adres."
 msgid "The signature could not be read. Please sign again."
 msgstr "Nie udało się odczytać podpisu. Podpisz się ponownie."
 
-#: includes/Fields.php:435 includes/Renderer.php:720
+#: includes/Fields.php:435 includes/Renderer.php:715
 msgid "Please enter a valid email address."
 msgstr "Podaj poprawny adres e-mail."
 
-#: includes/Fields.php:443 includes/Renderer.php:721
+#: includes/Fields.php:443 includes/Renderer.php:716
 msgid "Please enter a valid website address."
 msgstr "Podaj poprawny adres strony."
 
@@ -1388,7 +1436,7 @@ msgstr "Podaj poprawny adres strony."
 msgid "Please enter a valid phone number."
 msgstr "Podaj poprawny numer telefonu."
 
-#: includes/Fields.php:455 includes/Renderer.php:722
+#: includes/Fields.php:455 includes/Renderer.php:717
 msgid "Please enter a number."
 msgstr "Podaj liczbę."
 
@@ -1408,7 +1456,7 @@ msgstr "Podaj liczbę co najwyżej %s."
 msgid "Please enter a valid date."
 msgstr "Podaj poprawną datę."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:732
+#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
 msgid "Please choose one of the options."
 msgstr "Wybierz jedną z opcji."
 
@@ -1461,6 +1509,80 @@ msgstr ""
 "dziękujemy za kontakt. Otrzymaliśmy Twoją wiadomość i wkrótce odpowiemy.\n"
 "\n"
 "{all_fields}"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:121
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Tag „%s” nie ma odpowiednika i został pominięty."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Pole „%1$s” (%2$s) nie ma odpowiednika i zostało pominięte."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Reguły warunkowe pola „%s” nie zostały przeniesione. Dodaj je w kreatorze."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Niektóre opcje pola „%s” mają wartości, które nie są liczbami; ich wartość w obliczeniach to 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Wzoru pola „%1$s” nie udało się przekonwertować i został pusty. Oryginał: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Niektórych reguł warunkowych pola „%s” nie udało się przenieść. Sprawdź je w kreatorze."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Produkt „%s” stał się polem liczbowym. Płatności nie są przenoszone."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Przeniesiono tylko pierwsze powiadomienie."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Reguły warunkowe i obliczenia z Ninja Forms nie zostały przeniesione. Dodaj je w kreatorze."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Suma płatności „%s” została pominięta. Użyj pola obliczeniowego, aby zsumować ceny."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Pole płatności „%s” zostało pominięte. SmokyForms Pro przyjmuje płatności przez PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Adres odpowiedzi powiadomienia nie został przeniesiony."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Ten formularz nie ma pól, które dałoby się odczytać."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Zaimportowany formularz"
 
 #: includes/Mail.php:319 includes/Mail.php:421
 msgid "Test email"
@@ -1682,16 +1804,16 @@ msgstr "Witryna nie mogła wysłać e-maila."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ten formularz nie istnieje."
 
-#: includes/Renderer.php:257
+#: includes/Renderer.php:253
 msgid "Leave this field empty"
 msgstr "Zostaw to pole puste"
 
-#: includes/Renderer.php:276 includes/Renderer.php:724 includes/Submission.php:180
+#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
 msgid "Please check the form and try again."
 msgstr "Sprawdź formularz i spróbuj ponownie."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:392
+#: includes/Renderer.php:388
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1700,31 +1822,31 @@ msgstr[1] "%s gwiazdki"
 msgstr[2] "%s gwiazdek"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:434
+#: includes/Renderer.php:430
 #, php-format
 msgid "Move up: %s"
 msgstr "Przesuń w górę: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:436
+#: includes/Renderer.php:432
 #, php-format
 msgid "Move down: %s"
 msgstr "Przesuń w dół: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:443
+#: includes/Renderer.php:439
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Pozycja „%1$s” jest teraz na miejscu %2$s z %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:470
+#: includes/Renderer.php:466
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Dozwolone typy plików: %1$s. Do %2$s MB na plik."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:472 includes/Uploads.php:198
+#: includes/Renderer.php:468 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1732,44 +1854,44 @@ msgstr[0] "Możesz przesłać najwyżej %s plik."
 msgstr[1] "Możesz przesłać najwyżej %s pliki."
 msgstr[2] "Możesz przesłać najwyżej %s plików."
 
-#: includes/Renderer.php:488
+#: includes/Renderer.php:484
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Do podpisu potrzebny jest JavaScript. Włącz go w przeglądarce."
 
-#: includes/Renderer.php:510
+#: includes/Renderer.php:506
 msgid "Choose…"
 msgstr "Wybierz…"
 
-#: includes/Renderer.php:596 includes/Renderer.php:596
+#: includes/Renderer.php:592 includes/Renderer.php:592
 msgid "Remove this row"
 msgstr "Usuń ten wiersz"
 
-#: includes/Renderer.php:684
+#: includes/Renderer.php:680
 msgid "Security question"
 msgstr "Pytanie zabezpieczające"
 
-#: includes/Renderer.php:723
+#: includes/Renderer.php:718
 msgid "Sending…"
 msgstr "Wysyłanie…"
 
-#: includes/Renderer.php:725
+#: includes/Renderer.php:720
 msgid "The form could not be sent. Please try again."
 msgstr "Nie udało się wysłać formularza. Spróbuj ponownie."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:727
+#: includes/Renderer.php:722
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Krok %1$s z %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:729 includes/Uploads.php:211
+#: includes/Renderer.php:724 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s jest większy niż %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:731 includes/Uploads.php:216
+#: includes/Renderer.php:726 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ten typ pliku jest niedozwolony."
@@ -2184,10 +2306,6 @@ msgstr "Dziecko – 10"
 msgid "Export"
 msgstr "Eksportuj"
 
-#: includes/Transfer.php:158
-msgid "Imported form"
-msgstr "Zaimportowany formularz"
-
 #. translators: %d: number of imported forms
 #: includes/Transfer.php:234
 #, php-format
@@ -2210,14 +2328,6 @@ msgstr[2] "Pominięto %d formularzy, ponieważ nie miały pól."
 msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
 msgstr "To nie jest plik eksportu SmokyForms. Wybierz plik .json utworzony za pomocą Eksportuj."
 
-#: includes/Transfer.php:243
-msgid "The file is too large. An export file is smaller than 2 MB."
-msgstr "Plik jest zbyt duży. Plik eksportu ma mniej niż 2 MB."
-
-#: includes/Transfer.php:245
-msgid "Choose a file to import."
-msgstr "Wybierz plik do zaimportowania."
-
 #: includes/Transfer.php:249
 msgid "Import forms"
 msgstr "Importuj formularze"
@@ -2226,20 +2336,16 @@ msgstr "Importuj formularze"
 msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
 msgstr "Wybierz plik .json utworzony za pomocą Eksportuj na tej lub innej witrynie. Formularze są dodawane jako nowe formularze; nic nie jest nadpisywane."
 
-#: includes/Transfer.php:255
-msgid "Import"
-msgstr "Importuj"
-
 #. translators: %s: file name
-#: includes/Uploads.php:207
+#: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
 msgstr "Nie udało się przesłać pliku %s. Spróbuj ponownie."
 
 #. Name of the plugin
 #: smokyforms.php:3
-msgid "SmokyForms – Drag and Drop Form Builder with Calculations"
-msgstr "SmokyForms – Kreator formularzy „przeciągnij i upuść” z obliczeniami"
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Kreator formularzy z obliczeniami"
 
 #. Description of the plugin
 #: smokyforms.php:5

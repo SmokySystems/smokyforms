@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.8
+Stable tag: 0.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,7 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 * Buttons follow your theme, or pick your own colours.
 * Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application and event registration. All free.
 * **Export and import forms.** Download one form or several as a .json file and import it on the same site or another site. Fields, logic, calculations, price tables and settings come along.
+* **Import from other form plugins.** Move your forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms without paying for their export. Install SmokyForms on the same site, tick the forms and import; calculations, conditions, choices with values and email settings are converted where possible, and a report lists what could not be carried over. WPForms and Gravity Forms export files work too.
 * **Preview a form.** Open any form on its own private page in your theme, from the Forms list or the form builder, before you put it on a page. Only you can see it, and search engines are told to stay away.
 * Add a form with the SmokyForms block or the shortcode `[smokyforms id="123"]`.
 * Works without JavaScript too.
@@ -140,6 +141,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.3.9 =
+* New screen SmokyForms > Import: move forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms and Ninja Forms, including calculations and conditions. A report shows what could not be converted.
 
 = 0.3.8 =
 * Template cards on the Add New Form screen show a small preview of the form and no longer leave a gap under the title.

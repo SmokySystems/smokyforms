@@ -86,6 +86,7 @@ final class Menu {
 		add_submenu_page( self::PARENT, __( 'All Forms', 'smokyforms' ), __( 'All Forms', 'smokyforms' ), $cap, self::PARENT );
 		add_submenu_page( self::PARENT, __( 'Add New Form', 'smokyforms' ), __( 'Add New Form', 'smokyforms' ), $cap, Builder::SLUG, array( Builder::class, 'page' ) );
 		add_submenu_page( self::PARENT, __( 'Settings', 'smokyforms' ), __( 'Settings', 'smokyforms' ), $cap, Settings::SLUG, array( Settings::class, 'page' ) );
+		add_submenu_page( self::PARENT, __( 'Import from other plugins', 'smokyforms' ), __( 'Import', 'smokyforms' ), $cap, ImportPage::SLUG, array( ImportPage::class, 'page' ) );
 		$label = __( 'Undelivered', 'smokyforms' );
 		if ( $count ) {
 			$label .= ' <span class="awaiting-mod"><span class="pending-count">' . (int) $count . '</span></span>';
