@@ -127,7 +127,7 @@ final class Uploads {
 	 *
 	 * @return string Base path.
 	 */
-	private static function prepare() {
+	private static function protect_base() {
 		$base = self::base()['path'];
 		wp_mkdir_p( $base );
 		if ( ! file_exists( $base . '/index.php' ) ) {
@@ -281,7 +281,7 @@ final class Uploads {
 		$dir    = '';
 		$open   = static function () use ( &$folder, &$dir ) {
 			if ( '' === $folder ) {
-				$base   = self::prepare();
+				$base   = self::protect_base();
 				$folder = gmdate( 'Y/m' ) . '/' . wp_generate_password( 24, false );
 				$dir    = $base . '/' . $folder;
 				wp_mkdir_p( $dir );
