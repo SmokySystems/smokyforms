@@ -1,4 +1,4 @@
-=== SmokyForms – Drag and Drop Form Builder with Calculations ===
+=== SmokyForms – Form Builder with Calculations ===
 Contributors: smokysystems
 Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2

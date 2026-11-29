@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       SmokyForms – Drag and Drop Form Builder with Calculations
+ * Plugin Name:       SmokyForms – Form Builder with Calculations
  * Plugin URI:        https://www.smokyforms.com
  * Description:       Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas.
  * Version:           0.3.8

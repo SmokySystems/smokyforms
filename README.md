@@ -1,4 +1,4 @@
-# SmokyForms – Drag and Drop Form Builder with Calculations
+# SmokyForms – Form Builder with Calculations
 
 A WordPress form builder where calculations are free. Build quote forms, order forms, booking forms and calculators by clicking fields and operators, without writing formulas.
 
