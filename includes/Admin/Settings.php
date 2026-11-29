@@ -74,7 +74,6 @@ final class Settings {
 									<option value="<?php echo esc_attr( $key ); ?>" <?php selected( $s['captcha'], $key ); ?>><?php echo esc_html( $label ); ?></option>
 								<?php endforeach; ?>
 							</select>
-							<p class="description"><?php esc_html_e( 'Cloudflare Turnstile is free and usually needs no puzzle from your visitors.', 'smokyforms' ); ?></p>
 						</td>
 					</tr>
 					<tr>

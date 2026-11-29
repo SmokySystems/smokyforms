@@ -14,7 +14,7 @@ A WordPress form builder where calculations are free. Build quote forms, order f
 - Notification and confirmation emails with smart tags
 - Built-in SMTP settings (SmokyForms keeps its own), test email
 - Entries are emailed, not stored; if an email fails, the entry is kept so it is not lost
-- Spam protection: trap field, time check, rate limit, optional Cloudflare Turnstile, reCAPTCHA or hCaptcha
+- Spam protection: trap field, time check, rate limit, optional reCAPTCHA or hCaptcha
 - Block and shortcode `[smokyforms id="123"]`, works without JavaScript
 - Light: assets only on pages with a form, no jQuery, calculation script only when needed
 - English by default, follows the site language, 63 languages included

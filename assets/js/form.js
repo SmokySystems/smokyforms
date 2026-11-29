@@ -608,9 +608,6 @@
 
 	function resetCaptcha() {
 		try {
-			if ( window.turnstile ) {
-				window.turnstile.reset();
-			}
 			if ( window.grecaptcha ) {
 				window.grecaptcha.reset();
 			}

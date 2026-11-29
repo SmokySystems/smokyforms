@@ -684,7 +684,6 @@ final class Renderer {
 		$service = Settings::get( 'captcha' );
 		$key     = Settings::get( 'captcha_site_key' );
 		$scripts = array(
-			'turnstile' => array( 'https://challenges.cloudflare.com/turnstile/v0/api.js', 'cf-turnstile' ),
 			'recaptcha' => array( 'https://www.google.com/recaptcha/api.js', 'g-recaptcha' ),
 			'hcaptcha'  => array( 'https://js.hcaptcha.com/1/api.js', 'h-captcha' ),
 		);

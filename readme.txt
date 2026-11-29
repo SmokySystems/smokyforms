@@ -63,7 +63,7 @@ Files and signatures are saved in the folder `wp-content/uploads/smokyforms` wit
 = Spam protection =
 
 * Hidden trap field and a time check on every form.
-* Optional math question (no account or outside service) and Cloudflare Turnstile, Google reCAPTCHA v2 or hCaptcha, alone or together.
+* Optional math question (no account or outside service) and Google reCAPTCHA v2 or hCaptcha, alone or together.
 * At most 10 submissions per minute per visitor and form.
 
 = Light and fast =
@@ -85,7 +85,6 @@ Support is given in the WordPress.org forum, in English.
 
 SmokyForms works without any outside service. Only when you switch on a CAPTCHA under SmokyForms > Settings does it use the service you chose:
 
-* **Cloudflare Turnstile.** The visitor's browser loads the widget from challenges.cloudflare.com, and when the form is sent your site sends the visitor's answer token and IP address to Cloudflare to check it. [Terms](https://www.cloudflare.com/website-terms/), [Privacy policy](https://www.cloudflare.com/privacypolicy/).
 * **Google reCAPTCHA v2.** The widget is loaded from www.google.com, and the answer token and IP address are sent to Google to check it. [Terms](https://policies.google.com/terms), [Privacy policy](https://policies.google.com/privacy).
 * **hCaptcha.** The widget is loaded from js.hcaptcha.com, and the answer token and IP address are sent to hCaptcha to check it. [Terms](https://www.hcaptcha.com/terms), [Privacy policy](https://www.hcaptcha.com/privacy).
 
@@ -144,6 +143,7 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 
 = 0.3.6 =
 * Database queries on the undelivered-submissions table use prepared identifiers.
+* Cloudflare Turnstile is no longer offered; the math question, Google reCAPTCHA v2 and hCaptcha remain.
 * Smaller IIS protection file for the upload folder.
 
 = 0.3.5 =

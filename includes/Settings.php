@@ -24,7 +24,6 @@ final class Settings {
 	public static function captcha_services() {
 		return array(
 			'none'      => __( 'None', 'smokyforms' ),
-			'turnstile' => 'Cloudflare Turnstile',
 			'recaptcha' => 'Google reCAPTCHA v2',
 			'hcaptcha'  => 'hCaptcha',
 		);
