@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.4
+Stable tag: 0.3.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -141,6 +141,10 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.3.5 =
+* Uploaded files and signatures are saved under random names, so they cannot be found by guessing a file name even on servers that ignore the .htaccess file. Links in emails still download the file under its original name.
+* The rule that shows fields hidden by logic when JavaScript is off is now part of the main stylesheet.
 
 = 0.3.4 =
 * Add-ons can check a single field of a form (`form.smokyformsCheck`).

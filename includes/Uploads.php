@@ -39,30 +39,33 @@ final class Uploads {
 	}
 
 	/**
-	 * Signature of a file path below uploads/smokyforms.
+	 * Signature of a file path below uploads/smokyforms, and of the name the file is downloaded as.
 	 *
-	 * @param string $rel Path below the base folder.
+	 * @param string $rel  Path below the base folder.
+	 * @param string $name Download name, empty for the name of the file itself.
 	 * @return string
 	 */
-	private static function sign( $rel ) {
-		return substr( hash_hmac( 'sha256', 'smokyforms-file|' . $rel, wp_salt( 'auth' ) ), 0, 32 );
+	private static function sign( $rel, $name = '' ) {
+		return substr( hash_hmac( 'sha256', 'smokyforms-file|' . $rel . ( '' === $name ? '' : '|' . $name ), wp_salt( 'auth' ) ), 0, 32 );
 	}
 
 	/**
 	 * Signed address of a saved file.
 	 *
-	 * @param string $rel Path below the base folder.
+	 * @param string $rel  Path below the base folder.
+	 * @param string $name Name the file is downloaded as; files are stored under random names.
 	 * @return string
 	 */
-	public static function link( $rel ) {
-		return add_query_arg(
-			array(
-				'action' => 'smokyforms_file',
-				'f'      => $rel,
-				's'      => self::sign( $rel ),
-			),
-			admin_url( 'admin-post.php' )
+	public static function link( $rel, $name = '' ) {
+		$args = array(
+			'action' => 'smokyforms_file',
+			'f'      => $rel,
+			's'      => self::sign( $rel, $name ),
 		);
+		if ( '' !== $name ) {
+			$args['n'] = $name;
+		}
+		return add_query_arg( $args, admin_url( 'admin-post.php' ) );
 	}
 
 	/**
@@ -72,10 +75,11 @@ final class Uploads {
 		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- the signature in the address is the check (the links are in e-mails).
 		$rel = isset( $_GET['f'] ) ? sanitize_text_field( wp_unslash( $_GET['f'] ) ) : '';
 		$sig = isset( $_GET['s'] ) ? sanitize_text_field( wp_unslash( $_GET['s'] ) ) : '';
+		$dl  = isset( $_GET['n'] ) ? sanitize_text_field( wp_unslash( $_GET['n'] ) ) : '';
 		// phpcs:enable
 		$base = realpath( self::base()['path'] );
 		$path = '' !== $rel && $base ? realpath( $base . '/' . $rel ) : false;
-		if ( ! $path || 0 !== strpos( $path, $base . DIRECTORY_SEPARATOR ) || ! is_file( $path ) || ! hash_equals( self::sign( $rel ), $sig ) ) {
+		if ( ! $path || 0 !== strpos( $path, $base . DIRECTORY_SEPARATOR ) || ! is_file( $path ) || ! hash_equals( self::sign( $rel, $dl ), $sig ) ) {
 			status_header( 404 );
 			nocache_headers();
 			exit;
@@ -87,7 +91,7 @@ final class Uploads {
 		header( 'Content-Type: ' . $mime );
 		header( 'X-Content-Type-Options: nosniff' );
 		header( 'Content-Length: ' . filesize( $path ) );
-		header( 'Content-Disposition: ' . ( $show || 'application/pdf' === $mime ? 'inline' : 'attachment' ) . '; filename="' . sanitize_file_name( basename( $path ) ) . '"' );
+		header( 'Content-Disposition: ' . ( $show || 'application/pdf' === $mime ? 'inline' : 'attachment' ) . '; filename="' . sanitize_file_name( '' !== $dl ? $dl : basename( $path ) ) . '"' );
 		readfile( $path ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_readfile
 		exit;
 	}
@@ -132,6 +136,11 @@ final class Uploads {
 		$rules = "Options -Indexes\n<IfModule mod_authz_core.c>\n\tRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\n\tDeny from all\n</IfModule>\n";
 		if ( ! file_exists( $base . '/.htaccess' ) || file_get_contents( $base . '/.htaccess' ) !== $rules ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 			file_put_contents( $base . '/.htaccess', $rules ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
+		}
+		// The same protection for IIS.
+		$iis = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<configuration>\n\t<system.webServer>\n\t\t<authorization>\n\t\t\t<deny users=\"*\" />\n\t\t</authorization>\n\t</system.webServer>\n</configuration>\n";
+		if ( ! file_exists( $base . '/web.config' ) ) {
+			file_put_contents( $base . '/web.config', $iis ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
 		}
 		return $base;
 	}
@@ -300,6 +309,11 @@ final class Uploads {
 								array(
 									'test_form' => false,
 									'test_type' => false, // The type was checked against the field's list in validate().
+									// A random name: a file cannot be found by guessing its name even when the server ignores the .htaccess file.
+									'unique_filename_callback' => static function ( $dir, $name, $ext ) {
+										unset( $dir, $name );
+										return wp_generate_password( 24, false ) . strtolower( $ext );
+									},
 								)
 							);
 						}
@@ -308,7 +322,7 @@ final class Uploads {
 						$target  = wp_basename( $moved['file'] );
 						$saved[] = array(
 							'name' => $file['name'],
-							'url'  => self::link( $folder . '/' . $target ),
+							'url'  => self::link( $folder . '/' . $target, sanitize_file_name( $file['name'] ) ),
 							'file' => $folder . '/' . $target,
 							'size' => (int) $file['size'],
 						);
@@ -324,15 +338,15 @@ final class Uploads {
 					$bits = self::in_folder(
 						$folder,
 						static function () use ( $f, $png ) {
-							return wp_upload_bits( 'signature-' . $f['id'] . '.png', null, $png );
+							return wp_upload_bits( wp_generate_password( 24, false ) . '.png', null, $png );
 						}
 					);
 					if ( is_array( $bits ) && empty( $bits['error'] ) && ! empty( $bits['file'] ) ) {
 						$target             = wp_basename( $bits['file'] );
 						$values[ $f['id'] ] = array(
 							array(
-								'name' => $target,
-								'url'  => self::link( $folder . '/' . $target ),
+								'name' => 'signature-' . $f['id'] . '.png',
+								'url'  => self::link( $folder . '/' . $target, 'signature-' . $f['id'] . '.png' ),
 								'file' => $folder . '/' . $target,
 								'size' => strlen( $png ),
 							),

@@ -510,3 +510,6 @@
 .smokyforms-description > :last-child {
 	margin-block-end: 0;
 }
+
+/* Without JavaScript the fields hidden by logic are shown again. */
+@media (scripting:none){.smokyforms .smokyforms-field[data-logic][hidden]{display:block!important}}

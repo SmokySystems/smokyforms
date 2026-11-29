@@ -189,10 +189,6 @@ final class Renderer {
 		if ( '' !== $button_css ) {
 			wp_add_inline_style( 'smokyforms', $button_css );
 		}
-		if ( $hidden && 1 === self::$count ) {
-			// Without JavaScript the fields hidden by logic are shown again.
-			echo '<noscript><link rel="stylesheet" href="' . esc_url( SMOKYFORMS_URL . 'assets/css/noscript.css?ver=' . SMOKYFORMS_VERSION ) . '"></noscript>';
-		}
 		?>
 		<form id="<?php echo esc_attr( $uid ); ?>" class="smokyforms" method="post" novalidate
 			action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"
