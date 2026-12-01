@@ -101,6 +101,20 @@ final class Settings {
 							<p class="description"><?php esc_html_e( 'Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off.', 'smokyforms' ); ?></p>
 						</td>
 					</tr>
+					<tr>
+						<th scope="row"><label for="smokyforms-blocked"><?php esc_html_e( 'Blocked words', 'smokyforms' ); ?></label></th>
+						<td>
+							<textarea id="smokyforms-blocked" class="large-text code" rows="3" name="<?php echo esc_attr( $name ); ?>[blocked_words]"><?php echo esc_textarea( (string) $s['blocked_words'] ); ?></textarea>
+							<p class="description"><?php esc_html_e( 'One word or phrase per line. A form whose text answers contain one of them is not sent.', 'smokyforms' ); ?></p>
+						</td>
+					</tr>
+					<tr>
+						<th scope="row"><label for="smokyforms-akismet"><?php esc_html_e( 'Akismet', 'smokyforms' ); ?></label></th>
+						<td>
+							<label><input type="checkbox" id="smokyforms-akismet" name="<?php echo esc_attr( $name ); ?>[akismet]" value="1" <?php checked( ! empty( $s['akismet'] ) ); ?> <?php disabled( ! \SmokySystems\SmokyForms\Spam::akismet_ready() ); ?>> <?php esc_html_e( 'Check the text answers with Akismet', 'smokyforms' ); ?></label>
+							<p class="description"><?php echo esc_html( \SmokySystems\SmokyForms\Spam::akismet_ready() ? __( 'The text answers and the visitor address are sent to Akismet to check them.', 'smokyforms' ) : __( 'Install and set up the Akismet plugin to use this.', 'smokyforms' ) ); ?></p>
+						</td>
+					</tr>
 				</table>
 				<h2><?php esc_html_e( 'Undelivered notifications', 'smokyforms' ); ?></h2>
 				<p><?php esc_html_e( 'The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered.', 'smokyforms' ); ?></p>

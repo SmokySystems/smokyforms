@@ -42,7 +42,7 @@ msgstr "Pasirinkite formą, kuri bus rodoma čia."
 msgid "Basic fields"
 msgstr "Pagrindiniai laukai"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1156
+#: assets/js/builder.js:24 assets/js/builder.js:1178
 msgid "Choices"
 msgstr "Pasirinkimai"
 
@@ -70,7 +70,7 @@ msgstr "Apvalinti"
 msgid "round(value, decimals)"
 msgstr "round(reikšmė, skaitmenys po kablelio)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1162
+#: assets/js/builder.js:32 assets/js/builder.js:1184
 msgid "Smallest"
 msgstr "Mažiausia"
 
@@ -78,7 +78,7 @@ msgstr "Mažiausia"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1162
+#: assets/js/builder.js:33 assets/js/builder.js:1184
 msgid "Largest"
 msgstr "Didžiausia"
 
@@ -138,918 +138,970 @@ msgstr "Teksto blokas"
 msgid "Section heading"
 msgstr "Skilties antraštė"
 
-#: assets/js/builder.js:115 includes/Templates.php:350
+#: assets/js/builder.js:112
+msgid "Please check your answers"
+msgstr "Patikrinkite savo atsakymus"
+
+#: assets/js/builder.js:118 includes/Templates.php:350
 msgid "Not at all likely"
 msgstr "Visiškai neįtikėtina"
 
-#: assets/js/builder.js:116 includes/Templates.php:350
+#: assets/js/builder.js:119 includes/Templates.php:350
 msgid "Extremely likely"
 msgstr "Labai tikėtina"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement one"
 msgstr "Pirmas teiginys"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement two"
 msgstr "Antras teiginys"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement three"
 msgstr "Trečias teiginys"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly disagree"
 msgstr "Visiškai nesutinku"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Disagree"
 msgstr "Nesutinku"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Neutral"
 msgstr "Neutraliai"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Agree"
 msgstr "Sutinku"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly agree"
 msgstr "Visiškai sutinku"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "First item"
 msgstr "Pirmas punktas"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Second item"
 msgstr "Antras punktas"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Third item"
 msgstr "Trečias punktas"
 
-#: assets/js/builder.js:140 includes/Fields.php:46
+#: assets/js/builder.js:143 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Kartojama grupė"
 
-#: assets/js/builder.js:173
+#: assets/js/builder.js:176
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: eilučių skaičius"
 
-#: assets/js/builder.js:176
+#: assets/js/builder.js:179
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: %2$s suma"
 
-#: assets/js/builder.js:182
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: failų skaičius"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "and"
 msgstr "ir"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "or"
 msgstr "arba"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:303
 msgid "Empty text block"
 msgstr "Tuščias teksto blokas"
 
-#: assets/js/builder.js:313
+#: assets/js/builder.js:319
 msgid "No formula yet"
 msgstr "Formulės dar nėra"
 
-#: assets/js/builder.js:321
+#: assets/js/builder.js:327
 msgid "Next page"
 msgstr "Kitas puslapis"
 
-#: assets/js/builder.js:362 includes/Fields.php:252
+#: assets/js/builder.js:368 includes/Fields.php:258
 msgid "Street address"
 msgstr "Gatvė ir namo numeris"
 
-#: assets/js/builder.js:362 includes/Fields.php:253
+#: assets/js/builder.js:368 includes/Fields.php:259
 msgid "Apartment, suite, etc."
 msgstr "Butas, aukštas ir kt."
 
-#: assets/js/builder.js:362 includes/Fields.php:254
+#: assets/js/builder.js:368 includes/Fields.php:260
 msgid "City"
 msgstr "Miestas"
 
-#: assets/js/builder.js:362 includes/Fields.php:255
+#: assets/js/builder.js:368 includes/Fields.php:261
 msgid "State / Province / Region"
 msgstr "Apskritis / Valstija / Regionas"
 
-#: assets/js/builder.js:362 includes/Fields.php:256
+#: assets/js/builder.js:368 includes/Fields.php:262
 msgid "ZIP / Postal code"
 msgstr "Pašto kodas"
 
-#: assets/js/builder.js:362 includes/Fields.php:257
+#: assets/js/builder.js:368 includes/Fields.php:263
 msgid "Country"
 msgstr "Šalis"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:378
 msgid "No fields yet"
 msgstr "Laukų dar nėra"
 
-#: assets/js/builder.js:391
+#: assets/js/builder.js:397
 msgid "No label"
 msgstr "Be etiketės"
 
-#: assets/js/builder.js:398 assets/js/builder.js:912
+#: assets/js/builder.js:404 assets/js/builder.js:929
 msgid "Conditional logic"
 msgstr "Sąlyginė logika"
 
-#: assets/js/builder.js:422
+#: assets/js/builder.js:428
 msgid "Click or drag fields from the list on the left."
 msgstr "Spustelėkite arba vilkite laukus iš sąrašo kairėje."
 
-#: assets/js/builder.js:469
+#: assets/js/builder.js:475
 #, php-format
 msgid "Field: %s"
 msgstr "Laukas: %s"
 
-#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
+#: assets/js/builder.js:483 assets/js/builder.js:599 assets/js/builder.js:1115
 msgid "Move up"
 msgstr "Perkelti aukštyn"
 
-#: assets/js/builder.js:480 assets/js/builder.js:585
+#: assets/js/builder.js:486 assets/js/builder.js:602
 msgid "Move down"
 msgstr "Perkelti žemyn"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:191
+#: assets/js/builder.js:489 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Dubliuoti"
 
-#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:492 assets/js/builder.js:1120 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Ištrinti"
 
-#: assets/js/builder.js:522 assets/js/builder.js:530
+#: assets/js/builder.js:528 assets/js/builder.js:547
 msgid "Choice"
 msgstr "Pasirinkimas"
 
-#: assets/js/builder.js:523 assets/js/builder.js:533
+#: assets/js/builder.js:529 assets/js/builder.js:550
 msgid "Value in calculations"
 msgstr "Reikšmė skaičiavimuose"
 
-#: assets/js/builder.js:524 assets/js/builder.js:536
+#: assets/js/builder.js:530 assets/js/builder.js:553
 msgid "Default"
 msgstr "Numatytasis"
 
-#: assets/js/builder.js:544
+#: assets/js/builder.js:536 assets/js/builder.js:540
+msgid "Choose a picture"
+msgstr ""
+
+#: assets/js/builder.js:546
+msgid "Picture"
+msgstr ""
+
+#: assets/js/builder.js:561
 msgid "Remove choice"
 msgstr "Pašalinti pasirinkimą"
 
-#: assets/js/builder.js:552
+#: assets/js/builder.js:569
 #, php-format
 msgid "Choice %d"
 msgstr "Pasirinkimas %d"
 
-#: assets/js/builder.js:553
+#: assets/js/builder.js:570
 msgid "Add choice"
 msgstr "Pridėti pasirinkimą"
 
-#: assets/js/builder.js:554
+#: assets/js/builder.js:571
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Reikšmė yra tai, kiek šis pasirinkimas reiškia skaičiavime, pavyzdžiui, jo kaina. Žymimuosiuose laukeliuose visų pažymėtų pasirinkimų reikšmės sudedamos."
 
-#: assets/js/builder.js:678 assets/js/builder.js:994
+#: assets/js/builder.js:695 assets/js/builder.js:1011
 #, php-format
 msgid "Missing field: %s"
 msgstr "Trūksta lauko: %s"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:703
 msgid "Click fields and operators below to build the calculation."
 msgstr "Spustelėkite toliau esančius laukus ir operatorius, kad sudarytumėte skaičiavimą."
 
-#: assets/js/builder.js:698
+#: assets/js/builder.js:715
 msgid "Build by clicking"
 msgstr "Sudaryti spustelėjant"
 
-#: assets/js/builder.js:701
+#: assets/js/builder.js:718
 msgid "Write the formula"
 msgstr "Rašyti formulę"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:727
 msgid "Undo"
 msgstr "Atšaukti"
 
-#: assets/js/builder.js:713 includes/Renderer.php:482
+#: assets/js/builder.js:730 includes/Renderer.php:498
 msgid "Clear"
 msgstr "Išvalyti"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
+#: assets/js/builder.js:732 assets/js/builder.js:1649 assets/js/builder.js:2097 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Laukai"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:741
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Pirmiausia pridėkite skaičių, pasirinkimų ar datos laukų; jie atsiras čia."
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:742
 msgid "Operators"
 msgstr "Operatoriai"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Power"
 msgstr "Laipsnis"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Remainder"
 msgstr "Liekana"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Comma (between values of a function)"
 msgstr "Kablelis (tarp funkcijos reikšmių)"
 
-#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
+#: assets/js/builder.js:752 assets/js/builder.js:763 includes/Fields.php:32
 msgid "Number"
 msgstr "Skaičius"
 
-#: assets/js/builder.js:749
+#: assets/js/builder.js:766
 msgid "Add number"
 msgstr "Pridėti skaičių"
 
-#: assets/js/builder.js:751
+#: assets/js/builder.js:768
 msgid "Conditions"
 msgstr "Sąlygos"
 
-#: assets/js/builder.js:761
+#: assets/js/builder.js:778
 msgid "Functions"
 msgstr "Funkcijos"
 
-#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
+#: assets/js/builder.js:791 assets/js/builder.js:1516 includes/Templates.php:242
 msgid "Price table"
 msgstr "Kainų lentelė"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:796
 msgid "Table"
 msgstr "Lentelė"
 
-#: assets/js/builder.js:790
+#: assets/js/builder.js:807
 msgid "Row from the answer of"
 msgstr "Eilutė pagal atsakymą lauke"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:818
 msgid "Column from the answer of"
 msgstr "Stulpelis pagal atsakymą lauke"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:820
 msgid "Only one column"
 msgstr "Tik vienas stulpelis"
 
-#: assets/js/builder.js:813
+#: assets/js/builder.js:830
 msgid "Insert price"
 msgstr "Įterpti kainą"
 
-#: assets/js/builder.js:817
+#: assets/js/builder.js:834
 msgid "Formula"
 msgstr "Formulė"
 
-#: assets/js/builder.js:818
+#: assets/js/builder.js:835
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Laukai rašomi kaip {field_id}. Pavyzdys: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Formulė dar neužbaigta. Patikrinkite skliaustus, kablelius ir operatorius."
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is valid."
 msgstr "Formulė teisinga."
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:850
 msgid "Try it"
 msgstr "Išbandyti"
 
-#: assets/js/builder.js:882
+#: assets/js/builder.js:899
 msgid "Result:"
 msgstr "Rezultatas:"
 
-#: assets/js/builder.js:890
+#: assets/js/builder.js:907
 msgid "is"
 msgstr "yra"
 
-#: assets/js/builder.js:891
+#: assets/js/builder.js:908
 msgid "is not"
 msgstr "nėra"
 
-#: assets/js/builder.js:892
+#: assets/js/builder.js:909
 msgid "is empty"
 msgstr "tuščias"
 
-#: assets/js/builder.js:893
+#: assets/js/builder.js:910
 msgid "is not empty"
 msgstr "netuščias"
 
-#: assets/js/builder.js:894
+#: assets/js/builder.js:911
 msgid "is greater than"
 msgstr "didesnis nei"
 
-#: assets/js/builder.js:895
+#: assets/js/builder.js:912
 msgid "is less than"
 msgstr "mažesnis nei"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:913
 msgid "contains"
 msgstr "turi"
 
-#: assets/js/builder.js:913
+#: assets/js/builder.js:930
 msgid "Show or hide this field depending on other answers."
 msgstr "Rodykite arba slėpkite šį lauką pagal kitus atsakymus."
 
-#: assets/js/builder.js:932
+#: assets/js/builder.js:949
 msgid "Action"
 msgstr "Veiksmas"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Show this field"
 msgstr "Rodyti šį lauką"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Hide this field"
 msgstr "Slėpti šį lauką"
 
-#: assets/js/builder.js:942
+#: assets/js/builder.js:959
 msgid "Match"
 msgstr "Atitiktis"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if all rules match"
 msgstr "jei tinka visos taisyklės"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if any rule matches"
 msgstr "jei tinka bet kuri taisyklė"
 
-#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
+#: assets/js/builder.js:977 assets/js/builder.js:994 assets/js/builder.js:996 assets/js/builder.js:1464 assets/js/builder.js:1481
 msgid "Value"
 msgstr "Reikšmė"
 
-#: assets/js/builder.js:991
+#: assets/js/builder.js:1008
 msgid "Field"
 msgstr "Laukas"
 
-#: assets/js/builder.js:1003
+#: assets/js/builder.js:1020
 msgid "Comparison"
 msgstr "Palyginimas"
 
-#: assets/js/builder.js:1015
+#: assets/js/builder.js:1032
 msgid "Remove rule"
 msgstr "Šalinti taisyklę"
 
-#: assets/js/builder.js:1026
+#: assets/js/builder.js:1043
 msgid "Add rule"
 msgstr "Pridėti taisyklę"
 
-#: assets/js/builder.js:1064 assets/js/builder.js:1130
+#: assets/js/builder.js:1081 assets/js/builder.js:1147
 msgid "Label"
 msgstr "Etiketė"
 
-#: assets/js/builder.js:1074
+#: assets/js/builder.js:1091
 msgid "Type"
 msgstr "Tipas"
 
-#: assets/js/builder.js:1091 assets/js/builder.js:1141
+#: assets/js/builder.js:1108 assets/js/builder.js:1158
 msgid "Required"
 msgstr "Privalomas"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1306
+#: assets/js/builder.js:1111 assets/js/builder.js:1328
 msgid "Half width"
 msgstr "Pusė pločio"
 
-#: assets/js/builder.js:1113
+#: assets/js/builder.js:1130
 msgid "Add field"
 msgstr "Pridėti lauką"
 
-#: assets/js/builder.js:1122
+#: assets/js/builder.js:1139
 msgid "Select a field to change its settings."
 msgstr "Pasirinkite lauką, kad pakeistumėte jo nustatymus."
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Heading"
 msgstr "Antraštė"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Title of the next page"
 msgstr "Kito puslapio pavadinimas"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Neprivaloma. Viskas po šiuo puslapio skirtuku iki kito yra vienas formos puslapis."
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Text before a choice is made"
 msgstr "Tekstas prieš pasirinkimą"
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Placeholder"
 msgstr "Vietos rezervavimo tekstas"
 
-#: assets/js/builder.js:1151
+#: assets/js/builder.js:1168
 msgid "Default value"
 msgstr "Numatytoji reikšmė"
 
-#: assets/js/builder.js:1162
+#: assets/js/builder.js:1174
+msgid "Show the choices as pictures"
+msgstr ""
+
+#: assets/js/builder.js:1174
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr ""
+
+#: assets/js/builder.js:1184
 msgid "Step"
 msgstr "Žingsnis"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Text next to the checkbox"
 msgstr "Tekstas šalia žymimojo laukelio"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Nuorodos leidžiamos, pavyzdžiui, į jūsų privatumo politiką."
 
-#: assets/js/builder.js:1177 assets/js/builder.js:1779
+#: assets/js/builder.js:1199 assets/js/builder.js:1801
 msgid "Text"
 msgstr "Tekstas"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1199
 msgid "Basic HTML is allowed."
 msgstr "Leidžiamas paprastas HTML."
 
-#: assets/js/builder.js:1184
+#: assets/js/builder.js:1206
 msgid "Number of stars"
 msgstr "Žvaigždučių skaičius"
 
-#: assets/js/builder.js:1199
+#: assets/js/builder.js:1221
 msgid "Text under 0"
 msgstr "Tekstas po 0"
 
-#: assets/js/builder.js:1202
+#: assets/js/builder.js:1224
 msgid "Text under 10"
 msgstr "Tekstas po 10"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statements (rows)"
 msgstr "Teiginiai (eilutės)"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statement"
 msgstr "Teiginys"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Remove statement"
 msgstr "Pašalinti teiginį"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Add statement"
 msgstr "Pridėti teiginį"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 #, php-format
 msgid "Statement %d"
 msgstr "Teiginys %d"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answers (columns)"
 msgstr "Atsakymai (stulpeliai)"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answer"
 msgstr "Atsakymas"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Remove answer"
 msgstr "Pašalinti atsakymą"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Add answer"
 msgstr "Pridėti atsakymą"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 #, php-format
 msgid "Answer %d"
 msgstr "Atsakymas %d"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Items to rank"
 msgstr "Punktai, kuriuos reikia surikiuoti"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Item"
 msgstr "Punktas"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Remove item"
 msgstr "Pašalinti punktą"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Add item"
 msgstr "Pridėti punktą"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 #, php-format
 msgid "Item %d"
 msgstr "Punktas %d"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for an apartment or suite line"
 msgstr "Klausti buto ar aukšto eilutės"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for a state, province or region"
 msgstr "Klausti apskrities, valstijos ar regiono"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for the country"
 msgstr "Klausti šalies"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "Allowed file types"
 msgstr "Leidžiami failų tipai"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Failų plėtiniai, atskirti kableliais. Galima naudoti tik tuos tipus, kuriuos leidžia pats WordPress."
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 msgid "Largest file (MB)"
 msgstr "Didžiausias failas (MB)"
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Jūsų serveris leidžia iki %s MB."
 
-#: assets/js/builder.js:1239
+#: assets/js/builder.js:1261
 msgid "Number of files"
 msgstr "Failų skaičius"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "Attach to the notification email"
 msgstr "Pridėti prie pranešimo el. laiško"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "El. laiške visada yra nuoroda į failą. Pašto serveriai gali atmesti didelius priedus."
 
-#: assets/js/builder.js:1250
+#: assets/js/builder.js:1272
 msgid "Fields of each row"
 msgstr "Kiekvienos eilutės laukai"
 
-#: assets/js/builder.js:1254
+#: assets/js/builder.js:1276
 msgid "Fewest rows"
 msgstr "Mažiausiai eilučių"
 
-#: assets/js/builder.js:1257
+#: assets/js/builder.js:1279
 msgid "Most rows"
 msgstr "Daugiausiai eilučių"
 
-#: assets/js/builder.js:1261
+#: assets/js/builder.js:1283
 msgid "Text of the add button"
 msgstr "Pridėjimo mygtuko tekstas"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:493
+#: assets/js/builder.js:1283 includes/Renderer.php:509
 msgid "Add another"
 msgstr "Pridėti dar vieną"
 
-#: assets/js/builder.js:1269
+#: assets/js/builder.js:1291
 msgid "Next button"
 msgstr "Mygtukas „Toliau“"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:235
+#: assets/js/builder.js:1291 includes/Renderer.php:248
 msgid "Next"
 msgstr "Toliau"
 
-#: assets/js/builder.js:1272
+#: assets/js/builder.js:1294
 msgid "Back button"
 msgstr "Mygtukas „Atgal“"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:236
+#: assets/js/builder.js:1294 includes/Renderer.php:249
 msgid "Previous"
 msgstr "Atgal"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
+#: assets/js/builder.js:1300 assets/js/builder.js:1991 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Skaičiavimas"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "Before the result"
 msgstr "Prieš rezultatą"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "For example $"
 msgstr "Pavyzdžiui, $"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "After the result"
 msgstr "Po rezultato"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "For example € or kg"
 msgstr "Pavyzdžiui, € arba kg"
 
-#: assets/js/builder.js:1288
+#: assets/js/builder.js:1310
 msgid "Decimals"
 msgstr "Skaitmenys po kablelio"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Show the result in the form"
 msgstr "Rodyti rezultatą formoje"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Išjunkite tarpiniam žingsniui, kurį naudoja tik kiti skaičiavimai. Rezultatas vis tiek bus el. laiške."
 
-#: assets/js/builder.js:1297
+#: assets/js/builder.js:1319
 msgid "Help text"
 msgstr "Pagalbos tekstas"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1326
 msgid "Width"
 msgstr "Plotis"
 
-#: assets/js/builder.js:1306
+#: assets/js/builder.js:1328
 msgid "Full width"
 msgstr "Visas plotis"
 
-#: assets/js/builder.js:1321
+#: assets/js/builder.js:1343
 msgid "Field ID"
 msgstr "Lauko ID"
 
-#: assets/js/builder.js:1322
+#: assets/js/builder.js:1344
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Formulėse naudojamas kaip {%1$s}, el. laiškuose – kaip {field:%1$s}. Pakeitus atnaujinamos šios formos formulės."
 
-#: assets/js/builder.js:1371
+#: assets/js/builder.js:1393
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Kainų lentelė pateikia reikšmę kiekvienam atsakymui arba kiekvienam dviejų atsakymų deriniui (pavyzdžiui, zona ir siuntinio dydis). Naudokite ją skaičiavime per „Kainų lentelė“. Eilučių ir stulpelių pavadinimai turi būti parašyti tiksliai kaip laukų pasirinkimai."
 
-#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1401 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Pavadinimas"
 
-#: assets/js/builder.js:1382
+#: assets/js/builder.js:1404
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1388
+#: assets/js/builder.js:1410
 msgid "Rows from the choices of"
 msgstr "Eilutės iš lauko pasirinkimų"
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1428
 msgid "Columns from the choices of"
 msgstr "Stulpeliai iš lauko pasirinkimų"
 
-#: assets/js/builder.js:1438
+#: assets/js/builder.js:1460
 msgid "Column name"
 msgstr "Stulpelio pavadinimas"
 
-#: assets/js/builder.js:1453
+#: assets/js/builder.js:1475
 msgid "Row name"
 msgstr "Eilutės pavadinimas"
 
-#: assets/js/builder.js:1474
+#: assets/js/builder.js:1496
 #, php-format
 msgid "Row %d"
 msgstr "Eilutė %d"
 
-#: assets/js/builder.js:1475
+#: assets/js/builder.js:1497
 msgid "Add row"
 msgstr "Pridėti eilutę"
 
-#: assets/js/builder.js:1477
+#: assets/js/builder.js:1499
 #, php-format
 msgid "Column %d"
 msgstr "Stulpelis %d"
 
-#: assets/js/builder.js:1478
+#: assets/js/builder.js:1500
 msgid "Add column"
 msgstr "Pridėti stulpelį"
 
-#: assets/js/builder.js:1481
+#: assets/js/builder.js:1503
 msgid "Remove last row"
 msgstr "Pašalinti paskutinę eilutę"
 
-#: assets/js/builder.js:1484
+#: assets/js/builder.js:1506
 msgid "Remove last column"
 msgstr "Pašalinti paskutinį stulpelį"
 
-#: assets/js/builder.js:1489
+#: assets/js/builder.js:1511
 msgid "Delete table"
 msgstr "Ištrinti lentelę"
 
-#: assets/js/builder.js:1494
+#: assets/js/builder.js:1516
 msgid "Row 1"
 msgstr "Eilutė 1"
 
-#: assets/js/builder.js:1495
+#: assets/js/builder.js:1517
 msgid "Add price table"
 msgstr "Pridėti kainų lentelę"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Hide smart tags"
 msgstr "Slėpti išmaniąsias žymes"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Show smart tags"
 msgstr "Rodyti išmaniąsias žymes"
 
-#: assets/js/builder.js:1622
+#: assets/js/builder.js:1644
 msgid "Smart tags"
 msgstr "Išmaniosios žymės"
 
-#: assets/js/builder.js:1635
+#: assets/js/builder.js:1657
 msgid "Other"
 msgstr "Kita"
 
-#: assets/js/builder.js:1682
+#: assets/js/builder.js:1704
 msgid "Search pages or paste an address"
 msgstr "Ieškokite puslapių arba įklijuokite adresą"
 
-#: assets/js/builder.js:1752
+#: assets/js/builder.js:1774
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/builder.js:1766 assets/js/builder.js:1792
+#: assets/js/builder.js:1788 assets/js/builder.js:1814
 msgid "Use the theme style"
 msgstr "Naudoti temos stilių"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1796
 msgid "Button style"
 msgstr "Mygtuko stilius"
 
-#: assets/js/builder.js:1775
+#: assets/js/builder.js:1797
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Pagal numatymą mygtukai atrodo kaip jūsų temos mygtukai. Spalvas rinkitės tik tada, jei norite, kad jie atrodytų kitaip."
 
-#: assets/js/builder.js:1777
+#: assets/js/builder.js:1799
 msgid "Background"
 msgstr "Fonas"
 
-#: assets/js/builder.js:1778
+#: assets/js/builder.js:1800
 msgid "Background on hover"
 msgstr "Fonas užvedus pelę"
 
-#: assets/js/builder.js:1780
+#: assets/js/builder.js:1802
 msgid "Text on hover"
 msgstr "Tekstas užvedus pelę"
 
-#: assets/js/builder.js:1783
+#: assets/js/builder.js:1805
 msgid "Preview"
 msgstr "Peržiūra"
 
-#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1839 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Bendra"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 msgid "Form description"
 msgstr "Formos aprašymas"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Neprivaloma. Rodomas virš formos, kai bloke įjungta „Rodyti formos aprašymą“, arba su %s. Galima naudoti HTML."
 
-#: assets/js/builder.js:1817
+#: assets/js/builder.js:1843
 msgid "Button text"
 msgstr "Mygtuko tekstas"
 
-#: assets/js/builder.js:1820
+#: assets/js/builder.js:1846
 msgid "Message after sending"
 msgstr "Pranešimas po išsiuntimo"
 
-#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
+#: assets/js/builder.js:1846 assets/js/builder.js:1903 assets/js/builder.js:1931
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "Galima naudoti HTML, pavyzdžiui, <strong>, <a href=\"...\"> arba <img src=\"...\">."
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Or go to this page after sending"
 msgstr "Arba po išsiuntimo eiti į šį puslapį"
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Leave empty to show the message instead."
 msgstr "Palikite tuščią, kad būtų rodomas pranešimas."
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "Show the progress bar"
 msgstr "Rodyti eigos juostą"
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Formoms su puslapių skirtukais: „1 žingsnis iš 3“ virš formos."
 
-#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1858
+msgid "Only logged-in users can fill in this form"
+msgstr ""
+
+#: assets/js/builder.js:1866
+msgid "Form password"
+msgstr ""
+
+#: assets/js/builder.js:1867
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr ""
+
+#: assets/js/builder.js:1875 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Apsaugoti šią formą CAPTCHA, nustatyta skiltyje „Nustatymai“."
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "CAPTCHA dar nenustatyta. Ją galite pridėti skiltyje SmokyForms > Nustatymai. Spąstų laukas ir laiko patikra ir taip saugo kiekvieną formą."
 
-#: assets/js/builder.js:1846
+#: assets/js/builder.js:1889
 msgid "Notification to you"
 msgstr "Pranešimas jums"
 
-#: assets/js/builder.js:1847
+#: assets/js/builder.js:1890
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Nemokama SmokyForms versija kiekvieną pateikimą atsiunčia jums el. paštu ir jo neišsaugo. SmokyForms Pro (jau greitai) išsaugo visus pateikimus valdymo skydelyje, su paieška ir CSV eksportu. paštu. Jei laiško išsiųsti nepavyksta, pateikimas išsaugomas skiltyje SmokyForms > Nepristatyti."
 
-#: assets/js/builder.js:1848
+#: assets/js/builder.js:1891
 msgid "Send me an email for every entry"
 msgstr "Siųsti man laišką apie kiekvieną pateikimą"
 
-#: assets/js/builder.js:1854 includes/Mail.php:426
+#: assets/js/builder.js:1897 includes/Mail.php:426
 msgid "Send to"
 msgstr "Siųsti"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1897
 msgid "Separate several addresses with commas."
 msgstr "Kelis adresus atskirkite kableliais."
 
-#: assets/js/builder.js:1857 assets/js/builder.js:1885
+#: assets/js/builder.js:1900 assets/js/builder.js:1928
 msgid "Subject"
 msgstr "Tema"
 
-#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
+#: assets/js/builder.js:1903 assets/js/builder.js:1931 includes/Templates.php:92
 msgid "Message"
 msgstr "Žinutė"
 
-#: assets/js/builder.js:1867
+#: assets/js/builder.js:1910
 msgid "Confirmation to the visitor"
 msgstr "Patvirtinimas lankytojui"
 
-#: assets/js/builder.js:1868
+#: assets/js/builder.js:1911
 msgid "Send the visitor a confirmation email"
 msgstr "Siųsti lankytojui patvirtinimo laišką"
 
-#: assets/js/builder.js:1875
+#: assets/js/builder.js:1918
 msgid "Address from the field"
 msgstr "Adresas iš lauko"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1927
 msgid "Add an Email field to the form first."
 msgstr "Pirmiausia į formą pridėkite el. pašto lauką."
 
-#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1978 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Pridėti naują formą"
 
-#: assets/js/builder.js:1936
+#: assets/js/builder.js:1979
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Pradėkite nuo paruoštos arba tuščios formos. Visi šablonai, įskaitant skaičiuokles, yra nemokami."
 
-#: assets/js/builder.js:2028 includes/Importer.php:65
+#: assets/js/builder.js:2071 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Formos išsaugoti nepavyko."
 
-#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2082 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Visos formos"
 
-#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
+#: assets/js/builder.js:2083 assets/js/builder.js:2083 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Formos pavadinimas"
 
-#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2087 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Trumpasis kodas"
 
-#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2090 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Peržiūrėti"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Saving…"
 msgstr "Išsaugoma…"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Save form"
 msgstr "Išsaugoti formą"
 
-#: assets/js/builder.js:2054
+#: assets/js/builder.js:2097
 msgid "Price tables"
 msgstr "Kainų lentelės"
 
-#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2097 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Nustatymai"
 
-#: assets/js/builder.js:2176
+#: assets/js/builder.js:2219
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Pridėkite ją į puslapį su SmokyForms bloku arba trumpuoju kodu."
 
-#: assets/js/builder.js:2177
+#: assets/js/builder.js:2220
 msgid "You have unsaved changes."
 msgstr "Turite neišsaugotų pakeitimų."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Norėdami užpildyti šią formą, prisijunkite."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Prisijungti"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Slaptažodis neteisingas."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Ši forma apsaugota. Norėdami ją atidaryti, įveskite slaptažodį."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Atidaryti formą"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "Šios formos nėra."
 
@@ -1067,19 +1119,19 @@ msgstr "Forma išsaugota."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Redaguoti formą &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Neturite teisės tai daryti."
 
-#: includes/Admin/Builder.php:220 includes/Forms.php:32
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "Redaguoti formą"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "Loading the form builder…"
 msgstr "Įkeliamas formų kūrėjas…"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "The form builder needs JavaScript."
 msgstr "Formų kūrėjui reikia JavaScript."
 
@@ -1202,34 +1254,58 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Formos, išsiųstos greičiau nei per šį laiką nuo puslapio įkėlimo, laikomos šlamštu. 0 išjungia patikrą."
 
 #: includes/Admin/Settings.php:105
+msgid "Blocked words"
+msgstr ""
+
+#: includes/Admin/Settings.php:108
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr ""
+
+#: includes/Admin/Settings.php:112
+msgid "Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:114
+msgid "Check the text answers with Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "Install and set up the Akismet plugin to use this."
+msgstr ""
+
+#: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
 msgstr "Nepristatyti pranešimai"
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:120
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Nemokama SmokyForms versija kiekvieną pateikimą atsiunčia jums el. paštu ir jo neišsaugo. SmokyForms Pro (jau greitai) išsaugo visus pateikimus valdymo skydelyje, su paieška ir CSV eksportu. paštu. Jei pranešimo laiško išsiųsti nepavyksta, pateikimas išsaugomas, kad nedingtų, ir galite jį išsiųsti iš naujo skiltyje SmokyForms > Nepristatyti."
 
-#: includes/Admin/Settings.php:109
+#: includes/Admin/Settings.php:123
 msgid "Keep for"
 msgstr "Saugoti"
 
-#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
 msgid "days"
 msgstr "dienas"
 
-#: includes/Admin/Settings.php:116
+#: includes/Admin/Settings.php:130
 msgid "Uploaded files"
 msgstr "Įkelti failai"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:131
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Su forma siunčiami failai ir parašai išsaugomi aplanke uploads/smokyforms su sunkiai atspėjamomis nuorodomis, o el. laiške pateikiamos nuorodos į juos."
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:134
 msgid "Delete uploaded files after"
 msgstr "Ištrinti įkeltus failus po"
 
-#: includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:138
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 – failai laikomi, kol patys jų neištrinsite."
 
@@ -1294,7 +1370,7 @@ msgstr "Ištrinti šį pateikimą visam laikui?"
 msgid "Yes, delete"
 msgstr "Taip, ištrinti"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:247
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formos patikrinti nepavyko. Perkraukite puslapį ir bandykite dar kartą."
 
@@ -1387,15 +1463,19 @@ msgid "Signature"
 msgstr "Parašas"
 
 #: includes/Fields.php:50
+msgid "Review answers"
+msgstr ""
+
+#: includes/Fields.php:51
 msgid "Page break"
 msgstr "Puslapio skirtukas"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
+#: includes/Fields.php:333 includes/Fields.php:354 includes/Renderer.php:732 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Šis laukas privalomas."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:330
+#: includes/Fields.php:336
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1404,7 +1484,7 @@ msgstr[1] "Užpildykite bent %s eilutes."
 msgstr[2] "Užpildykite bent %s eilučių."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:333
+#: includes/Fields.php:339
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
@@ -1412,59 +1492,59 @@ msgstr[0] "Užpildykite ne daugiau kaip %s eilutę."
 msgstr[1] "Užpildykite ne daugiau kaip %s eilutes."
 msgstr[2] "Užpildykite ne daugiau kaip %s eilučių."
 
-#: includes/Fields.php:373 includes/Renderer.php:728
+#: includes/Fields.php:379 includes/Renderer.php:746
 msgid "Please answer every row."
 msgstr "Atsakykite į kiekvieną eilutę."
 
-#: includes/Fields.php:405 includes/Renderer.php:729
+#: includes/Fields.php:411 includes/Renderer.php:747
 msgid "Please fill in the whole address."
 msgstr "Užpildykite visą adresą."
 
-#: includes/Fields.php:418
+#: includes/Fields.php:424
 msgid "The signature could not be read. Please sign again."
 msgstr "Nepavyko perskaityti parašo. Pasirašykite dar kartą."
 
-#: includes/Fields.php:435 includes/Renderer.php:715
+#: includes/Fields.php:441 includes/Renderer.php:733
 msgid "Please enter a valid email address."
 msgstr "Įveskite teisingą el. pašto adresą."
 
-#: includes/Fields.php:443 includes/Renderer.php:716
+#: includes/Fields.php:449 includes/Renderer.php:734
 msgid "Please enter a valid website address."
 msgstr "Įveskite teisingą svetainės adresą."
 
-#: includes/Fields.php:449
+#: includes/Fields.php:455
 msgid "Please enter a valid phone number."
 msgstr "Įveskite teisingą telefono numerį."
 
-#: includes/Fields.php:455 includes/Renderer.php:717
+#: includes/Fields.php:461 includes/Renderer.php:735
 msgid "Please enter a number."
 msgstr "Įveskite skaičių."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:460
+#: includes/Fields.php:466
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Įveskite skaičių, ne mažesnį nei %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:464
+#: includes/Fields.php:470
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Įveskite skaičių, ne didesnį nei %s."
 
-#: includes/Fields.php:471
+#: includes/Fields.php:477
 msgid "Please enter a valid date."
 msgstr "Įveskite teisingą datą."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
+#: includes/Fields.php:483 includes/Fields.php:488 includes/Fields.php:494 includes/Renderer.php:745
 msgid "Please choose one of the options."
 msgstr "Pasirinkite vieną iš variantų."
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "Yes"
 msgstr "Taip"
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "No"
 msgstr "Ne"
 
@@ -1804,16 +1884,16 @@ msgstr "Svetainei nepavyko išsiųsti laiško."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: šios formos nėra."
 
-#: includes/Renderer.php:253
+#: includes/Renderer.php:266
 msgid "Leave this field empty"
 msgstr "Palikite šį lauką tuščią"
 
-#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
+#: includes/Renderer.php:285 includes/Renderer.php:737 includes/Submission.php:181
 msgid "Please check the form and try again."
 msgstr "Patikrinkite formą ir bandykite dar kartą."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:388
+#: includes/Renderer.php:404
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1822,31 +1902,31 @@ msgstr[1] "%s žvaigždutės"
 msgstr[2] "%s žvaigždučių"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:446
 #, php-format
 msgid "Move up: %s"
 msgstr "Perkelti aukštyn: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:432
+#: includes/Renderer.php:448
 #, php-format
 msgid "Move down: %s"
 msgstr "Perkelti žemyn: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:439
+#: includes/Renderer.php:455
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "„%1$s“ dabar yra %2$s vietoje iš %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:466
+#: includes/Renderer.php:482
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Leidžiami failų tipai: %1$s. Iki %2$s MB vienam failui."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:468 includes/Uploads.php:207
+#: includes/Renderer.php:484 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1854,44 +1934,44 @@ msgstr[0] "Galite įkelti ne daugiau kaip %s failą."
 msgstr[1] "Galite įkelti ne daugiau kaip %s failus."
 msgstr[2] "Galite įkelti ne daugiau kaip %s failų."
 
-#: includes/Renderer.php:484
+#: includes/Renderer.php:500
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Pasirašymui reikia JavaScript. Įjunkite jį naršyklėje."
 
-#: includes/Renderer.php:506
+#: includes/Renderer.php:522
 msgid "Choose…"
 msgstr "Pasirinkite…"
 
-#: includes/Renderer.php:592 includes/Renderer.php:592
+#: includes/Renderer.php:610 includes/Renderer.php:610
 msgid "Remove this row"
 msgstr "Šalinti šią eilutę"
 
-#: includes/Renderer.php:680
+#: includes/Renderer.php:698
 msgid "Security question"
 msgstr "Saugos klausimas"
 
-#: includes/Renderer.php:718
+#: includes/Renderer.php:736
 msgid "Sending…"
 msgstr "Siunčiama…"
 
-#: includes/Renderer.php:720
+#: includes/Renderer.php:738
 msgid "The form could not be sent. Please try again."
 msgstr "Formos išsiųsti nepavyko. Bandykite dar kartą."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:722
+#: includes/Renderer.php:740
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s žingsnis iš %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:724 includes/Uploads.php:220
+#: includes/Renderer.php:742 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s didesnis nei %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:726 includes/Uploads.php:225
+#: includes/Renderer.php:744 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: šis failo tipas neleidžiamas."
@@ -1900,11 +1980,19 @@ msgstr "%s: šis failo tipas neleidžiamas."
 msgid "None"
 msgstr "Nėra"
 
-#: includes/Submission.php:249
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Jūsų pranešimo nepavyko išsiųsti, nes jame yra neleidžiamas žodis."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Jūsų pranešimas buvo pažymėtas kaip šlamštas ir jo nepavyko išsiųsti."
+
+#: includes/Submission.php:250
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Tai buvo labai greita. Palaukite akimirką ir išsiųskite formą dar kartą."
 
-#: includes/Submission.php:257
+#: includes/Submission.php:258
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Per daug pateikimų. Palaukite minutę ir bandykite dar kartą."
 

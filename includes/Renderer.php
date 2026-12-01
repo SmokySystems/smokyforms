@@ -116,12 +116,19 @@ final class Renderer {
 		if ( ! $form || 'publish' !== $form['status'] ) {
 			return current_user_can( 'edit_posts' ) ? '<p>' . esc_html__( 'SmokyForms: this form does not exist.', 'smokyforms' ) . '</p>' : '';
 		}
+		// Access rules (log in, password) and add-ons: their HTML is shown instead of the form.
+		$gate = (string) apply_filters( 'smokyforms_gate', '', $form );
+		if ( '' !== $gate ) {
+			wp_enqueue_style( 'smokyforms' );
+			return $gate;
+		}
 		// An add-on can close a form: its text is shown instead of the form.
 		$closed = (string) apply_filters( 'smokyforms_closed_message', '', $form );
 		if ( '' !== $closed ) {
 			wp_enqueue_style( 'smokyforms' );
 			return '<div class="smokyforms-message smokyforms-closed" data-state="error" role="status">' . wp_kses_post( $closed ) . '</div>';
 		}
+		$form = Translate::form( $form );
 		self::$count++;
 		$uid   = 'smokyforms-' . $form['id'] . '-' . self::$count;
 		$types = wp_list_pluck( $form['fields'], 'type' );
@@ -193,6 +200,9 @@ final class Renderer {
 		<form id="<?php echo esc_attr( $uid ); ?>" class="smokyforms" method="post" novalidate
 			action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"
 			data-endpoint="<?php echo esc_url( rest_url( 'smokyforms/v1/submit/' . $form['id'] ) ); ?>"
+			<?php if ( ! empty( $form['settings']['access']['login'] ) ) : ?>
+			data-nonce="<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ); ?>"
+			<?php endif; ?>
 			<?php if ( in_array( 'file', $types, true ) ) : ?>
 			enctype="multipart/form-data"
 			<?php endif; ?>
@@ -210,6 +220,9 @@ final class Renderer {
 			<input type="hidden" name="smokyforms_id" value="<?php echo esc_attr( (string) $form['id'] ); ?>">
 			<input type="hidden" name="smokyforms_t" value="<?php echo esc_attr( Submission::time_token() ); ?>">
 			<input type="hidden" name="smokyforms_referrer" value="">
+			<?php if ( Translate::active() && '' !== Translate::current() ) : ?>
+			<input type="hidden" name="smokyforms_lang" value="<?php echo esc_attr( Translate::current() ); ?>">
+			<?php endif; ?>
 			<?php if ( ! empty( $show['title'] ) || ( ! empty( $show['description'] ) && '' !== trim( $form['settings']['description'] ) ) ) : ?>
 			<div class="smokyforms-header">
 				<?php if ( ! empty( $show['title'] ) ) : ?>
@@ -372,6 +385,9 @@ final class Renderer {
 			case 'heading':
 				return '<div class="smokyforms-field smokyforms-type-heading" data-field="' . esc_attr( $key ) . '"><h3 class="smokyforms-heading">' . esc_html( $f['label'] ) . '</h3>' . $help . '</div>';
 
+			case 'review':
+				return '<div class="smokyforms-field smokyforms-type-review" data-field="' . esc_attr( $key ) . '"><h3 class="smokyforms-heading">' . esc_html( $f['label'] ) . '</h3><dl class="smokyforms-review" aria-live="polite"></dl></div>';
+
 			case 'html':
 				return '<div class="smokyforms-field smokyforms-type-html" data-field="' . esc_attr( $key ) . '">' . wp_kses_post( wpautop( $f['content'] ) ) . '</div>';
 
@@ -505,19 +521,21 @@ final class Renderer {
 			case 'select':
 				$opts = '<option value="">' . esc_html( '' !== $f['placeholder'] ? $f['placeholder'] : __( 'Choose…', 'smokyforms' ) ) . '</option>';
 				foreach ( $f['options'] as $o ) {
-					$opts .= '<option value="' . esc_attr( $o['label'] ) . '"' . self::calc_attr( $o ) . selected( ! empty( $o['selected'] ), true, false ) . '>' . esc_html( $o['label'] ) . '</option>';
+					$opts .= '<option value="' . esc_attr( $o['label'] ) . '"' . self::calc_attr( $o ) . selected( ! empty( $o['selected'] ), true, false ) . '>' . esc_html( $o['display'] ?? $o['label'] ) . '</option>';
 				}
 				$inner = $label . '<select id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '"' . $aria . ( $req ? ' required' : '' ) . '>' . $opts . '</select>';
 				break;
 
 			case 'radio':
 			case 'checkbox':
-				$items = '';
+				$items  = '';
+				$images = ! empty( $f['images'] );
 				foreach ( $f['options'] as $i => $o ) {
 					$oid    = $id . '-' . $i;
-					$items .= '<label class="smokyforms-choice" for="' . esc_attr( $oid ) . '"><input type="' . $type . '" id="' . esc_attr( $oid ) . '" name="' . esc_attr( $name . ( 'checkbox' === $type ? '[]' : '' ) ) . '" value="' . esc_attr( $o['label'] ) . '"' . self::calc_attr( $o ) . checked( ! empty( $o['selected'] ), true, false ) . '> <span>' . esc_html( $o['label'] ) . '</span></label>';
+					$pic    = ( $images && ! empty( $o['image'] ) ) ? '<img class="smokyforms-choice-image" src="' . esc_url( $o['image'] ) . '" alt="" loading="lazy">' : '';
+					$items .= '<label class="smokyforms-choice" for="' . esc_attr( $oid ) . '">' . $pic . '<input type="' . $type . '" id="' . esc_attr( $oid ) . '" name="' . esc_attr( $name . ( 'checkbox' === $type ? '[]' : '' ) ) . '" value="' . esc_attr( $o['label'] ) . '"' . self::calc_attr( $o ) . checked( ! empty( $o['selected'] ), true, false ) . '> <span>' . esc_html( $o['display'] ?? $o['label'] ) . '</span></label>';
 				}
-				$inner = '<fieldset class="smokyforms-choices" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend>' . $items . '</fieldset>';
+				$inner = '<fieldset class="smokyforms-choices' . ( $images ? ' smokyforms-choices-images' : '' ) . '" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend>' . $items . '</fieldset>';
 				break;
 
 			case 'consent':

@@ -108,6 +108,9 @@
 		if ( type === 'heading' ) {
 			f.label = __( 'Section heading', 'smokyforms' );
 		}
+		if ( type === 'review' ) {
+			f.label = __( 'Please check your answers', 'smokyforms' );
+		}
 		if ( type === 'rating' ) {
 			f.max = 5;
 		}
@@ -291,6 +294,9 @@
 		var f = props.field, t = TYPES[ f.type ] || { label: f.type }, body;
 		switch ( f.type ) {
 			case 'heading':
+				body = el( 'h3', { className: 'smokyforms-preview-heading' }, f.label );
+				break;
+			case 'review':
 				body = el( 'h3', { className: 'smokyforms-preview-heading' }, f.label );
 				break;
 			case 'html':
@@ -526,7 +532,18 @@
 			opts.map( function ( o, i ) {
 				return el(
 					'div',
-					{ key: i, className: 'smokyforms-option' },
+					{ key: i, className: 'smokyforms-option' + ( f.images ? ' has-image' : '' ) },
+					f.images ? el( c.Button, { className: 'smokyforms-option-image', size: 'small', label: __( 'Choose a picture', 'smokyforms' ), onClick: function () {
+						if ( ! window.wp || ! wp.media ) {
+							return;
+						}
+						var frame = wp.media( { title: __( 'Choose a picture', 'smokyforms' ), library: { type: 'image' }, multiple: false } );
+						frame.on( 'select', function () {
+							var att = frame.state().get( 'selection' ).first().toJSON();
+							update( i, { image: ( att.sizes && att.sizes.medium ? att.sizes.medium.url : att.url ) } );
+						} );
+						frame.open();
+					} }, o.image ? el( 'img', { src: o.image, alt: '', width: 36, height: 36 } ) : __( 'Picture', 'smokyforms' ) ) : null,
 					el( 'input', { type: 'text', value: o.label, 'aria-label': __( 'Choice', 'smokyforms' ), onChange: function ( e ) {
 						update( i, { label: e.target.value } );
 					} } ),
@@ -1153,6 +1170,11 @@
 			}, __nextHasNoMarginBottom: true } ) );
 		}
 		if ( f.type === 'select' || f.type === 'radio' || f.type === 'checkbox' ) {
+			if ( f.type !== 'select' ) {
+				controls.push( el( c.ToggleControl, { key: 'images', label: __( 'Show the choices as pictures', 'smokyforms' ), help: __( 'Choose a picture for each choice. Visitors tap the picture to answer.', 'smokyforms' ), checked: !! f.images, onChange: function ( v ) {
+					set( { images: v } );
+				}, __nextHasNoMarginBottom: true } ) );
+			}
 			controls.push( el( 'div', { key: 'options', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Choices', 'smokyforms' ) ), el( OptionsEditor, { field: f, onChange: set } ) ) );
 		}
 		if ( f.type === 'number' ) {
@@ -1293,12 +1315,12 @@
 				set( { visible: v } );
 			}, __nextHasNoMarginBottom: true } ) );
 		}
-		if ( f.type !== 'hidden' && f.type !== 'heading' && f.type !== 'html' && f.type !== 'page' ) {
+		if ( f.type !== 'hidden' && f.type !== 'heading' && f.type !== 'html' && f.type !== 'page' && f.type !== 'review' ) {
 			controls.push( el( c.TextControl, { key: 'help', label: __( 'Help text', 'smokyforms' ), value: f.help, onChange: function ( v ) {
 				set( { help: v } );
 			}, __nextHasNoMarginBottom: true } ) );
 		}
-		if ( [ 'hidden', 'heading', 'html', 'page', 'repeater' ].indexOf( f.type ) === -1 ) {
+		if ( [ 'hidden', 'heading', 'html', 'page', 'review', 'repeater' ].indexOf( f.type ) === -1 ) {
 			controls.push( el( c.SelectControl, {
 				key: 'width',
 				label: __( 'Width', 'smokyforms' ),
@@ -1800,7 +1822,11 @@
 		function set( path, value ) {
 			var next = clone( s ), parts = path.split( '.' ), o = next;
 			while ( parts.length > 1 ) {
-				o = o[ parts.shift() ];
+				var part = parts.shift();
+				if ( ! o[ part ] || typeof o[ part ] !== 'object' ) {
+					o[ part ] = {};
+				}
+				o = o[ part ];
 			}
 			o[ parts[ 0 ] ] = value;
 			props.onChange( next );
@@ -1828,6 +1854,23 @@
 				} ) ? el( c.ToggleControl, { label: __( 'Show the progress bar', 'smokyforms' ), help: __( 'For forms with page breaks: "Step 1 of 3" above the form.', 'smokyforms' ), checked: s.progress !== false, onChange: function ( v ) {
 					set( 'progress', v );
 				}, __nextHasNoMarginBottom: true } ) : null,
+				el( c.ToggleControl, {
+					label: __( 'Only logged-in users can fill in this form', 'smokyforms' ),
+					checked: !! ( s.access && s.access.login ),
+					onChange: function ( v ) {
+						set( 'access.login', v );
+					},
+					__nextHasNoMarginBottom: true,
+				} ),
+				el( c.TextControl, {
+					label: __( 'Form password', 'smokyforms' ),
+					help: __( 'Optional. Visitors must enter it before they see the form. Leave empty for no password.', 'smokyforms' ),
+					value: ( s.access && s.access.password ) || '',
+					onChange: function ( v ) {
+						set( 'access.password', v );
+					},
+					__nextHasNoMarginBottom: true,
+				} ),
 				el( c.ToggleControl, {
 					label: __( 'CAPTCHA', 'smokyforms' ),
 					help: data.captchaReady ? __( 'Protect this form with the CAPTCHA set up under Settings.', 'smokyforms' ) : __( 'No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway.', 'smokyforms' ),

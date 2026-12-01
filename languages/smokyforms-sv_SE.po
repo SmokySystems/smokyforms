@@ -42,7 +42,7 @@ msgstr "Välj formuläret som ska visas här."
 msgid "Basic fields"
 msgstr "Grundfält"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1156
+#: assets/js/builder.js:24 assets/js/builder.js:1178
 msgid "Choices"
 msgstr "Val"
 
@@ -70,7 +70,7 @@ msgstr "Avrunda"
 msgid "round(value, decimals)"
 msgstr "round(värde, decimaler)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1162
+#: assets/js/builder.js:32 assets/js/builder.js:1184
 msgid "Smallest"
 msgstr "Minsta"
 
@@ -78,7 +78,7 @@ msgstr "Minsta"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1162
+#: assets/js/builder.js:33 assets/js/builder.js:1184
 msgid "Largest"
 msgstr "Största"
 
@@ -138,918 +138,970 @@ msgstr "Textblock"
 msgid "Section heading"
 msgstr "Avsnittsrubrik"
 
-#: assets/js/builder.js:115 includes/Templates.php:350
+#: assets/js/builder.js:112
+msgid "Please check your answers"
+msgstr "Kontrollera dina svar"
+
+#: assets/js/builder.js:118 includes/Templates.php:350
 msgid "Not at all likely"
 msgstr "Inte alls troligt"
 
-#: assets/js/builder.js:116 includes/Templates.php:350
+#: assets/js/builder.js:119 includes/Templates.php:350
 msgid "Extremely likely"
 msgstr "Mycket troligt"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement one"
 msgstr "Påstående ett"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement two"
 msgstr "Påstående två"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement three"
 msgstr "Påstående tre"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly disagree"
 msgstr "Instämmer inte alls"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Disagree"
 msgstr "Instämmer inte"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Neutral"
 msgstr "Neutral"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Agree"
 msgstr "Instämmer"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly agree"
 msgstr "Instämmer helt"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "First item"
 msgstr "Första alternativet"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Second item"
 msgstr "Andra alternativet"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Third item"
 msgstr "Tredje alternativet"
 
-#: assets/js/builder.js:140 includes/Fields.php:46
+#: assets/js/builder.js:143 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Upprepad grupp"
 
-#: assets/js/builder.js:173
+#: assets/js/builder.js:176
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: antal rader"
 
-#: assets/js/builder.js:176
+#: assets/js/builder.js:179
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: summa av %2$s"
 
-#: assets/js/builder.js:182
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: antal filer"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "and"
 msgstr "och"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "or"
 msgstr "eller"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:303
 msgid "Empty text block"
 msgstr "Tomt textblock"
 
-#: assets/js/builder.js:313
+#: assets/js/builder.js:319
 msgid "No formula yet"
 msgstr "Ingen formel ännu"
 
-#: assets/js/builder.js:321
+#: assets/js/builder.js:327
 msgid "Next page"
 msgstr "Nästa sida"
 
-#: assets/js/builder.js:362 includes/Fields.php:252
+#: assets/js/builder.js:368 includes/Fields.php:258
 msgid "Street address"
 msgstr "Gatuadress"
 
-#: assets/js/builder.js:362 includes/Fields.php:253
+#: assets/js/builder.js:368 includes/Fields.php:259
 msgid "Apartment, suite, etc."
 msgstr "Lägenhet, våning osv."
 
-#: assets/js/builder.js:362 includes/Fields.php:254
+#: assets/js/builder.js:368 includes/Fields.php:260
 msgid "City"
 msgstr "Ort"
 
-#: assets/js/builder.js:362 includes/Fields.php:255
+#: assets/js/builder.js:368 includes/Fields.php:261
 msgid "State / Province / Region"
 msgstr "Län / Delstat / Region"
 
-#: assets/js/builder.js:362 includes/Fields.php:256
+#: assets/js/builder.js:368 includes/Fields.php:262
 msgid "ZIP / Postal code"
 msgstr "Postnummer"
 
-#: assets/js/builder.js:362 includes/Fields.php:257
+#: assets/js/builder.js:368 includes/Fields.php:263
 msgid "Country"
 msgstr "Land"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:378
 msgid "No fields yet"
 msgstr "Inga fält än"
 
-#: assets/js/builder.js:391
+#: assets/js/builder.js:397
 msgid "No label"
 msgstr "Ingen etikett"
 
-#: assets/js/builder.js:398 assets/js/builder.js:912
+#: assets/js/builder.js:404 assets/js/builder.js:929
 msgid "Conditional logic"
 msgstr "Villkorlig logik"
 
-#: assets/js/builder.js:422
+#: assets/js/builder.js:428
 msgid "Click or drag fields from the list on the left."
 msgstr "Klicka på eller dra fält från listan till vänster."
 
-#: assets/js/builder.js:469
+#: assets/js/builder.js:475
 #, php-format
 msgid "Field: %s"
 msgstr "Fält: %s"
 
-#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
+#: assets/js/builder.js:483 assets/js/builder.js:599 assets/js/builder.js:1115
 msgid "Move up"
 msgstr "Flytta upp"
 
-#: assets/js/builder.js:480 assets/js/builder.js:585
+#: assets/js/builder.js:486 assets/js/builder.js:602
 msgid "Move down"
 msgstr "Flytta ner"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:191
+#: assets/js/builder.js:489 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Duplicera"
 
-#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:492 assets/js/builder.js:1120 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Ta bort"
 
-#: assets/js/builder.js:522 assets/js/builder.js:530
+#: assets/js/builder.js:528 assets/js/builder.js:547
 msgid "Choice"
 msgstr "Val"
 
-#: assets/js/builder.js:523 assets/js/builder.js:533
+#: assets/js/builder.js:529 assets/js/builder.js:550
 msgid "Value in calculations"
 msgstr "Värde i beräkningar"
 
-#: assets/js/builder.js:524 assets/js/builder.js:536
+#: assets/js/builder.js:530 assets/js/builder.js:553
 msgid "Default"
 msgstr "Förval"
 
-#: assets/js/builder.js:544
+#: assets/js/builder.js:536 assets/js/builder.js:540
+msgid "Choose a picture"
+msgstr ""
+
+#: assets/js/builder.js:546
+msgid "Picture"
+msgstr ""
+
+#: assets/js/builder.js:561
 msgid "Remove choice"
 msgstr "Ta bort val"
 
-#: assets/js/builder.js:552
+#: assets/js/builder.js:569
 #, php-format
 msgid "Choice %d"
 msgstr "Val %d"
 
-#: assets/js/builder.js:553
+#: assets/js/builder.js:570
 msgid "Add choice"
 msgstr "Lägg till val"
 
-#: assets/js/builder.js:554
+#: assets/js/builder.js:571
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Värdet är vad valet räknas som i en beräkning, till exempel priset. För kryssrutor summeras värdena för alla ikryssade val."
 
-#: assets/js/builder.js:678 assets/js/builder.js:994
+#: assets/js/builder.js:695 assets/js/builder.js:1011
 #, php-format
 msgid "Missing field: %s"
 msgstr "Fält saknas: %s"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:703
 msgid "Click fields and operators below to build the calculation."
 msgstr "Klicka på fält och operatorer nedan för att bygga beräkningen."
 
-#: assets/js/builder.js:698
+#: assets/js/builder.js:715
 msgid "Build by clicking"
 msgstr "Bygg med klick"
 
-#: assets/js/builder.js:701
+#: assets/js/builder.js:718
 msgid "Write the formula"
 msgstr "Skriv formeln"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:727
 msgid "Undo"
 msgstr "Ångra"
 
-#: assets/js/builder.js:713 includes/Renderer.php:482
+#: assets/js/builder.js:730 includes/Renderer.php:498
 msgid "Clear"
 msgstr "Rensa"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
+#: assets/js/builder.js:732 assets/js/builder.js:1649 assets/js/builder.js:2097 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Fält"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:741
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Lägg först till nummer-, val- eller datumfält; de visas här."
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:742
 msgid "Operators"
 msgstr "Operatorer"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Power"
 msgstr "Potens"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Remainder"
 msgstr "Rest"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Comma (between values of a function)"
 msgstr "Kommatecken (mellan värdena i en funktion)"
 
-#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
+#: assets/js/builder.js:752 assets/js/builder.js:763 includes/Fields.php:32
 msgid "Number"
 msgstr "Tal"
 
-#: assets/js/builder.js:749
+#: assets/js/builder.js:766
 msgid "Add number"
 msgstr "Lägg till tal"
 
-#: assets/js/builder.js:751
+#: assets/js/builder.js:768
 msgid "Conditions"
 msgstr "Villkor"
 
-#: assets/js/builder.js:761
+#: assets/js/builder.js:778
 msgid "Functions"
 msgstr "Funktioner"
 
-#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
+#: assets/js/builder.js:791 assets/js/builder.js:1516 includes/Templates.php:242
 msgid "Price table"
 msgstr "Pristabell"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:796
 msgid "Table"
 msgstr "Tabell"
 
-#: assets/js/builder.js:790
+#: assets/js/builder.js:807
 msgid "Row from the answer of"
 msgstr "Rad utifrån svaret i"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:818
 msgid "Column from the answer of"
 msgstr "Kolumn utifrån svaret i"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:820
 msgid "Only one column"
 msgstr "Bara en kolumn"
 
-#: assets/js/builder.js:813
+#: assets/js/builder.js:830
 msgid "Insert price"
 msgstr "Infoga pris"
 
-#: assets/js/builder.js:817
+#: assets/js/builder.js:834
 msgid "Formula"
 msgstr "Formel"
 
-#: assets/js/builder.js:818
+#: assets/js/builder.js:835
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Fält skrivs som {field_id}. Exempel: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Formeln är inte klar ännu. Kontrollera parenteser, kommatecken och operatorer."
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is valid."
 msgstr "Formeln är giltig."
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:850
 msgid "Try it"
 msgstr "Prova"
 
-#: assets/js/builder.js:882
+#: assets/js/builder.js:899
 msgid "Result:"
 msgstr "Resultat:"
 
-#: assets/js/builder.js:890
+#: assets/js/builder.js:907
 msgid "is"
 msgstr "är"
 
-#: assets/js/builder.js:891
+#: assets/js/builder.js:908
 msgid "is not"
 msgstr "är inte"
 
-#: assets/js/builder.js:892
+#: assets/js/builder.js:909
 msgid "is empty"
 msgstr "är tomt"
 
-#: assets/js/builder.js:893
+#: assets/js/builder.js:910
 msgid "is not empty"
 msgstr "är inte tomt"
 
-#: assets/js/builder.js:894
+#: assets/js/builder.js:911
 msgid "is greater than"
 msgstr "är större än"
 
-#: assets/js/builder.js:895
+#: assets/js/builder.js:912
 msgid "is less than"
 msgstr "är mindre än"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:913
 msgid "contains"
 msgstr "innehåller"
 
-#: assets/js/builder.js:913
+#: assets/js/builder.js:930
 msgid "Show or hide this field depending on other answers."
 msgstr "Visa eller dölj det här fältet beroende på andra svar."
 
-#: assets/js/builder.js:932
+#: assets/js/builder.js:949
 msgid "Action"
 msgstr "Åtgärd"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Show this field"
 msgstr "Visa det här fältet"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Hide this field"
 msgstr "Dölj det här fältet"
 
-#: assets/js/builder.js:942
+#: assets/js/builder.js:959
 msgid "Match"
 msgstr "Matchning"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if all rules match"
 msgstr "om alla regler stämmer"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if any rule matches"
 msgstr "om någon regel stämmer"
 
-#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
+#: assets/js/builder.js:977 assets/js/builder.js:994 assets/js/builder.js:996 assets/js/builder.js:1464 assets/js/builder.js:1481
 msgid "Value"
 msgstr "Värde"
 
-#: assets/js/builder.js:991
+#: assets/js/builder.js:1008
 msgid "Field"
 msgstr "Fält"
 
-#: assets/js/builder.js:1003
+#: assets/js/builder.js:1020
 msgid "Comparison"
 msgstr "Jämförelse"
 
-#: assets/js/builder.js:1015
+#: assets/js/builder.js:1032
 msgid "Remove rule"
 msgstr "Ta bort regel"
 
-#: assets/js/builder.js:1026
+#: assets/js/builder.js:1043
 msgid "Add rule"
 msgstr "Lägg till regel"
 
-#: assets/js/builder.js:1064 assets/js/builder.js:1130
+#: assets/js/builder.js:1081 assets/js/builder.js:1147
 msgid "Label"
 msgstr "Etikett"
 
-#: assets/js/builder.js:1074
+#: assets/js/builder.js:1091
 msgid "Type"
 msgstr "Typ"
 
-#: assets/js/builder.js:1091 assets/js/builder.js:1141
+#: assets/js/builder.js:1108 assets/js/builder.js:1158
 msgid "Required"
 msgstr "Obligatoriskt"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1306
+#: assets/js/builder.js:1111 assets/js/builder.js:1328
 msgid "Half width"
 msgstr "Halv bredd"
 
-#: assets/js/builder.js:1113
+#: assets/js/builder.js:1130
 msgid "Add field"
 msgstr "Lägg till fält"
 
-#: assets/js/builder.js:1122
+#: assets/js/builder.js:1139
 msgid "Select a field to change its settings."
 msgstr "Välj ett fält för att ändra dess inställningar."
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Heading"
 msgstr "Rubrik"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Title of the next page"
 msgstr "Rubrik för nästa sida"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Valfritt. Allt under den här sidbrytningen, fram till nästa, är en sida i formuläret."
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Text before a choice is made"
 msgstr "Text innan ett val görs"
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Placeholder"
 msgstr "Platshållare"
 
-#: assets/js/builder.js:1151
+#: assets/js/builder.js:1168
 msgid "Default value"
 msgstr "Standardvärde"
 
-#: assets/js/builder.js:1162
+#: assets/js/builder.js:1174
+msgid "Show the choices as pictures"
+msgstr ""
+
+#: assets/js/builder.js:1174
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr ""
+
+#: assets/js/builder.js:1184
 msgid "Step"
 msgstr "Steg"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Text next to the checkbox"
 msgstr "Text bredvid kryssrutan"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Länkar är tillåtna, till exempel till din integritetspolicy."
 
-#: assets/js/builder.js:1177 assets/js/builder.js:1779
+#: assets/js/builder.js:1199 assets/js/builder.js:1801
 msgid "Text"
 msgstr "Text"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1199
 msgid "Basic HTML is allowed."
 msgstr "Enkel HTML är tillåten."
 
-#: assets/js/builder.js:1184
+#: assets/js/builder.js:1206
 msgid "Number of stars"
 msgstr "Antal stjärnor"
 
-#: assets/js/builder.js:1199
+#: assets/js/builder.js:1221
 msgid "Text under 0"
 msgstr "Text under 0"
 
-#: assets/js/builder.js:1202
+#: assets/js/builder.js:1224
 msgid "Text under 10"
 msgstr "Text under 10"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statements (rows)"
 msgstr "Påståenden (rader)"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statement"
 msgstr "Påstående"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Remove statement"
 msgstr "Ta bort påstående"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Add statement"
 msgstr "Lägg till påstående"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 #, php-format
 msgid "Statement %d"
 msgstr "Påstående %d"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answers (columns)"
 msgstr "Svar (kolumner)"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answer"
 msgstr "Svar"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Remove answer"
 msgstr "Ta bort svar"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Add answer"
 msgstr "Lägg till svar"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 #, php-format
 msgid "Answer %d"
 msgstr "Svar %d"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Items to rank"
 msgstr "Alternativ att rangordna"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Item"
 msgstr "Alternativ"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Remove item"
 msgstr "Ta bort alternativ"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Add item"
 msgstr "Lägg till alternativ"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 #, php-format
 msgid "Item %d"
 msgstr "Alternativ %d"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for an apartment or suite line"
 msgstr "Fråga efter en rad för lägenhet eller våning"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for a state, province or region"
 msgstr "Fråga efter län, delstat eller region"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for the country"
 msgstr "Fråga efter land"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "Allowed file types"
 msgstr "Tillåtna filtyper"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Filändelser åtskilda med kommatecken. Endast typer som WordPress själv tillåter kan användas."
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 msgid "Largest file (MB)"
 msgstr "Största fil (MB)"
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Din server tillåter upp till %s MB."
 
-#: assets/js/builder.js:1239
+#: assets/js/builder.js:1261
 msgid "Number of files"
 msgstr "Antal filer"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "Attach to the notification email"
 msgstr "Bifoga i aviseringsmejlet"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "Mejlet länkar alltid till filen. Stora bilagor kan nekas av e-postservrar."
 
-#: assets/js/builder.js:1250
+#: assets/js/builder.js:1272
 msgid "Fields of each row"
 msgstr "Fält på varje rad"
 
-#: assets/js/builder.js:1254
+#: assets/js/builder.js:1276
 msgid "Fewest rows"
 msgstr "Minst antal rader"
 
-#: assets/js/builder.js:1257
+#: assets/js/builder.js:1279
 msgid "Most rows"
 msgstr "Högst antal rader"
 
-#: assets/js/builder.js:1261
+#: assets/js/builder.js:1283
 msgid "Text of the add button"
 msgstr "Text på lägg till-knappen"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:493
+#: assets/js/builder.js:1283 includes/Renderer.php:509
 msgid "Add another"
 msgstr "Lägg till en till"
 
-#: assets/js/builder.js:1269
+#: assets/js/builder.js:1291
 msgid "Next button"
 msgstr "Nästa-knapp"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:235
+#: assets/js/builder.js:1291 includes/Renderer.php:248
 msgid "Next"
 msgstr "Nästa"
 
-#: assets/js/builder.js:1272
+#: assets/js/builder.js:1294
 msgid "Back button"
 msgstr "Tillbaka-knapp"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:236
+#: assets/js/builder.js:1294 includes/Renderer.php:249
 msgid "Previous"
 msgstr "Föregående"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
+#: assets/js/builder.js:1300 assets/js/builder.js:1991 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Beräkning"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "Before the result"
 msgstr "Före resultatet"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "For example $"
 msgstr "Till exempel $"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "After the result"
 msgstr "Efter resultatet"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "For example € or kg"
 msgstr "Till exempel € eller kg"
 
-#: assets/js/builder.js:1288
+#: assets/js/builder.js:1310
 msgid "Decimals"
 msgstr "Decimaler"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Show the result in the form"
 msgstr "Visa resultatet i formuläret"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Stäng av för ett mellansteg som bara andra beräkningar använder. Resultatet finns ändå i e-postmeddelandet."
 
-#: assets/js/builder.js:1297
+#: assets/js/builder.js:1319
 msgid "Help text"
 msgstr "Hjälptext"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1326
 msgid "Width"
 msgstr "Bredd"
 
-#: assets/js/builder.js:1306
+#: assets/js/builder.js:1328
 msgid "Full width"
 msgstr "Full bredd"
 
-#: assets/js/builder.js:1321
+#: assets/js/builder.js:1343
 msgid "Field ID"
 msgstr "Fält-ID"
 
-#: assets/js/builder.js:1322
+#: assets/js/builder.js:1344
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Används i formler som {%1$s} och i e-post som {field:%1$s}. Om du ändrar det uppdateras formlerna i formuläret."
 
-#: assets/js/builder.js:1371
+#: assets/js/builder.js:1393
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "En pristabell ger ett värde för varje svar, eller för varje kombination av två svar (till exempel zon och paketstorlek). Använd den i en beräkning med ”Pristabell”. Rad- och kolumnnamn måste skrivas exakt som fältens val."
 
-#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1401 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Namn"
 
-#: assets/js/builder.js:1382
+#: assets/js/builder.js:1404
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1388
+#: assets/js/builder.js:1410
 msgid "Rows from the choices of"
 msgstr "Rader från valen i"
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1428
 msgid "Columns from the choices of"
 msgstr "Kolumner från valen i"
 
-#: assets/js/builder.js:1438
+#: assets/js/builder.js:1460
 msgid "Column name"
 msgstr "Kolumnnamn"
 
-#: assets/js/builder.js:1453
+#: assets/js/builder.js:1475
 msgid "Row name"
 msgstr "Radnamn"
 
-#: assets/js/builder.js:1474
+#: assets/js/builder.js:1496
 #, php-format
 msgid "Row %d"
 msgstr "Rad %d"
 
-#: assets/js/builder.js:1475
+#: assets/js/builder.js:1497
 msgid "Add row"
 msgstr "Lägg till rad"
 
-#: assets/js/builder.js:1477
+#: assets/js/builder.js:1499
 #, php-format
 msgid "Column %d"
 msgstr "Kolumn %d"
 
-#: assets/js/builder.js:1478
+#: assets/js/builder.js:1500
 msgid "Add column"
 msgstr "Lägg till kolumn"
 
-#: assets/js/builder.js:1481
+#: assets/js/builder.js:1503
 msgid "Remove last row"
 msgstr "Ta bort sista raden"
 
-#: assets/js/builder.js:1484
+#: assets/js/builder.js:1506
 msgid "Remove last column"
 msgstr "Ta bort sista kolumnen"
 
-#: assets/js/builder.js:1489
+#: assets/js/builder.js:1511
 msgid "Delete table"
 msgstr "Ta bort tabell"
 
-#: assets/js/builder.js:1494
+#: assets/js/builder.js:1516
 msgid "Row 1"
 msgstr "Rad 1"
 
-#: assets/js/builder.js:1495
+#: assets/js/builder.js:1517
 msgid "Add price table"
 msgstr "Lägg till pristabell"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Hide smart tags"
 msgstr "Dölj smarta taggar"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Show smart tags"
 msgstr "Visa smarta taggar"
 
-#: assets/js/builder.js:1622
+#: assets/js/builder.js:1644
 msgid "Smart tags"
 msgstr "Smarta taggar"
 
-#: assets/js/builder.js:1635
+#: assets/js/builder.js:1657
 msgid "Other"
 msgstr "Övrigt"
 
-#: assets/js/builder.js:1682
+#: assets/js/builder.js:1704
 msgid "Search pages or paste an address"
 msgstr "Sök sidor eller klistra in en adress"
 
-#: assets/js/builder.js:1752
+#: assets/js/builder.js:1774
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/builder.js:1766 assets/js/builder.js:1792
+#: assets/js/builder.js:1788 assets/js/builder.js:1814
 msgid "Use the theme style"
 msgstr "Använd temats stil"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1796
 msgid "Button style"
 msgstr "Knappstil"
 
-#: assets/js/builder.js:1775
+#: assets/js/builder.js:1797
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Som standard ser knapparna ut som temats knappar. Välj färger bara om du vill att de ska se annorlunda ut."
 
-#: assets/js/builder.js:1777
+#: assets/js/builder.js:1799
 msgid "Background"
 msgstr "Bakgrund"
 
-#: assets/js/builder.js:1778
+#: assets/js/builder.js:1800
 msgid "Background on hover"
 msgstr "Bakgrund vid hovring"
 
-#: assets/js/builder.js:1780
+#: assets/js/builder.js:1802
 msgid "Text on hover"
 msgstr "Text vid hovring"
 
-#: assets/js/builder.js:1783
+#: assets/js/builder.js:1805
 msgid "Preview"
 msgstr "Förhandsvisning"
 
-#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1839 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Allmänt"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 msgid "Form description"
 msgstr "Formulärbeskrivning"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Valfritt. Visas ovanför formuläret när ”Visa formulärets beskrivning” är på i blocket, eller med %s. HTML är tillåtet."
 
-#: assets/js/builder.js:1817
+#: assets/js/builder.js:1843
 msgid "Button text"
 msgstr "Knapptext"
 
-#: assets/js/builder.js:1820
+#: assets/js/builder.js:1846
 msgid "Message after sending"
 msgstr "Meddelande efter inskick"
 
-#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
+#: assets/js/builder.js:1846 assets/js/builder.js:1903 assets/js/builder.js:1931
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML är tillåtet, till exempel <strong>, <a href=\"...\"> eller <img src=\"...\">."
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Or go to this page after sending"
 msgstr "Eller gå till den här sidan efter inskick"
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Leave empty to show the message instead."
 msgstr "Lämna tomt för att visa meddelandet i stället."
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "Show the progress bar"
 msgstr "Visa förloppsindikatorn"
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "För formulär med sidbrytningar: ”Steg 1 av 3” ovanför formuläret."
 
-#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1858
+msgid "Only logged-in users can fill in this form"
+msgstr ""
+
+#: assets/js/builder.js:1866
+msgid "Form password"
+msgstr ""
+
+#: assets/js/builder.js:1867
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr ""
+
+#: assets/js/builder.js:1875 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Skydda formuläret med den CAPTCHA som är inställd under Inställningar."
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Ingen CAPTCHA är inställd ännu. Du kan lägga till en under SmokyForms > Inställningar. Fällfältet och tidskontrollen skyddar ändå alla formulär."
 
-#: assets/js/builder.js:1846
+#: assets/js/builder.js:1889
 msgid "Notification to you"
 msgstr "Avisering till dig"
 
-#: assets/js/builder.js:1847
+#: assets/js/builder.js:1890
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Gratisversionen av SmokyForms mejlar dig varje inskick och sparar det inte. SmokyForms Pro (kommer snart) sparar alla inskick i din adminpanel, med sökning och CSV-export. Om e-postmeddelandet misslyckas sparas inskicket under SmokyForms > Ej levererade."
 
-#: assets/js/builder.js:1848
+#: assets/js/builder.js:1891
 msgid "Send me an email for every entry"
 msgstr "Skicka e-post till mig för varje inskick"
 
-#: assets/js/builder.js:1854 includes/Mail.php:426
+#: assets/js/builder.js:1897 includes/Mail.php:426
 msgid "Send to"
 msgstr "Skicka till"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1897
 msgid "Separate several addresses with commas."
 msgstr "Skilj flera adresser åt med kommatecken."
 
-#: assets/js/builder.js:1857 assets/js/builder.js:1885
+#: assets/js/builder.js:1900 assets/js/builder.js:1928
 msgid "Subject"
 msgstr "Ämne"
 
-#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
+#: assets/js/builder.js:1903 assets/js/builder.js:1931 includes/Templates.php:92
 msgid "Message"
 msgstr "Meddelande"
 
-#: assets/js/builder.js:1867
+#: assets/js/builder.js:1910
 msgid "Confirmation to the visitor"
 msgstr "Bekräftelse till besökaren"
 
-#: assets/js/builder.js:1868
+#: assets/js/builder.js:1911
 msgid "Send the visitor a confirmation email"
 msgstr "Skicka ett bekräftelsemejl till besökaren"
 
-#: assets/js/builder.js:1875
+#: assets/js/builder.js:1918
 msgid "Address from the field"
 msgstr "Adress från fältet"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1927
 msgid "Add an Email field to the form first."
 msgstr "Lägg först till ett e-postfält i formuläret."
 
-#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1978 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Lägg till nytt formulär"
 
-#: assets/js/builder.js:1936
+#: assets/js/builder.js:1979
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Börja med ett färdigt formulär eller ett tomt. Alla mallar, även kalkylatorerna, är gratis."
 
-#: assets/js/builder.js:2028 includes/Importer.php:65
+#: assets/js/builder.js:2071 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Formuläret kunde inte sparas."
 
-#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2082 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Alla formulär"
 
-#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
+#: assets/js/builder.js:2083 assets/js/builder.js:2083 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Formulärets namn"
 
-#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2087 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Kortkod"
 
-#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2090 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Visa"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Saving…"
 msgstr "Sparar…"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Save form"
 msgstr "Spara formulär"
 
-#: assets/js/builder.js:2054
+#: assets/js/builder.js:2097
 msgid "Price tables"
 msgstr "Pristabeller"
 
-#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2097 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Inställningar"
 
-#: assets/js/builder.js:2176
+#: assets/js/builder.js:2219
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Lägg till det på en sida med SmokyForms-blocket eller kortkoden."
 
-#: assets/js/builder.js:2177
+#: assets/js/builder.js:2220
 msgid "You have unsaved changes."
 msgstr "Du har osparade ändringar."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Logga in för att fylla i det här formuläret."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Logga in"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Lösenordet är felaktigt."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Det här formuläret är skyddat. Ange lösenordet för att öppna det."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Öppna formuläret"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "Formuläret finns inte."
 
@@ -1067,19 +1119,19 @@ msgstr "Formuläret har sparats."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Redigera formulär &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Du har inte behörighet att göra detta."
 
-#: includes/Admin/Builder.php:220 includes/Forms.php:32
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "Redigera formulär"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "Loading the form builder…"
 msgstr "Formulärbyggaren laddas…"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "The form builder needs JavaScript."
 msgstr "Formulärbyggaren kräver JavaScript."
 
@@ -1202,34 +1254,58 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Formulär som skickas snabbare än så efter att sidan laddats räknas som skräppost. 0 stänger av kontrollen."
 
 #: includes/Admin/Settings.php:105
+msgid "Blocked words"
+msgstr ""
+
+#: includes/Admin/Settings.php:108
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr ""
+
+#: includes/Admin/Settings.php:112
+msgid "Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:114
+msgid "Check the text answers with Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "Install and set up the Akismet plugin to use this."
+msgstr ""
+
+#: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
 msgstr "Ej levererade aviseringar"
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:120
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Gratisversionen av SmokyForms mejlar dig varje inskick och sparar det inte. SmokyForms Pro (kommer snart) sparar alla inskick i din adminpanel, med sökning och CSV-export. Om ett aviseringsmejl inte kan skickas sparas inskicket så att det inte går förlorat, och du kan skicka det igen under SmokyForms > Ej levererade."
 
-#: includes/Admin/Settings.php:109
+#: includes/Admin/Settings.php:123
 msgid "Keep for"
 msgstr "Spara i"
 
-#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
 msgid "days"
 msgstr "dagar"
 
-#: includes/Admin/Settings.php:116
+#: includes/Admin/Settings.php:130
 msgid "Uploaded files"
 msgstr "Uppladdade filer"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:131
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Filer och signaturer som skickas med ett formulär sparas i mappen uploads/smokyforms med svårgissade länkar, och mejlet länkar till dem."
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:134
 msgid "Delete uploaded files after"
 msgstr "Radera uppladdade filer efter"
 
-#: includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:138
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 behåller filerna tills du raderar dem själv."
 
@@ -1293,7 +1369,7 @@ msgstr "Ta bort inskicket permanent?"
 msgid "Yes, delete"
 msgstr "Ja, ta bort"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:247
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formuläret kunde inte kontrolleras. Ladda om sidan och försök igen."
 
@@ -1386,15 +1462,19 @@ msgid "Signature"
 msgstr "Signatur"
 
 #: includes/Fields.php:50
+msgid "Review answers"
+msgstr ""
+
+#: includes/Fields.php:51
 msgid "Page break"
 msgstr "Sidbrytning"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
+#: includes/Fields.php:333 includes/Fields.php:354 includes/Renderer.php:732 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Fältet är obligatoriskt."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:330
+#: includes/Fields.php:336
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1402,66 +1482,66 @@ msgstr[0] "Fyll i minst %s rad."
 msgstr[1] "Fyll i minst %s rader."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:333
+#: includes/Fields.php:339
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Fyll i högst %s rad."
 msgstr[1] "Fyll i högst %s rader."
 
-#: includes/Fields.php:373 includes/Renderer.php:728
+#: includes/Fields.php:379 includes/Renderer.php:746
 msgid "Please answer every row."
 msgstr "Svara på varje rad."
 
-#: includes/Fields.php:405 includes/Renderer.php:729
+#: includes/Fields.php:411 includes/Renderer.php:747
 msgid "Please fill in the whole address."
 msgstr "Fyll i hela adressen."
 
-#: includes/Fields.php:418
+#: includes/Fields.php:424
 msgid "The signature could not be read. Please sign again."
 msgstr "Signaturen kunde inte läsas. Signera igen."
 
-#: includes/Fields.php:435 includes/Renderer.php:715
+#: includes/Fields.php:441 includes/Renderer.php:733
 msgid "Please enter a valid email address."
 msgstr "Ange en giltig e-postadress."
 
-#: includes/Fields.php:443 includes/Renderer.php:716
+#: includes/Fields.php:449 includes/Renderer.php:734
 msgid "Please enter a valid website address."
 msgstr "Ange en giltig webbadress."
 
-#: includes/Fields.php:449
+#: includes/Fields.php:455
 msgid "Please enter a valid phone number."
 msgstr "Ange ett giltigt telefonnummer."
 
-#: includes/Fields.php:455 includes/Renderer.php:717
+#: includes/Fields.php:461 includes/Renderer.php:735
 msgid "Please enter a number."
 msgstr "Ange ett tal."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:460
+#: includes/Fields.php:466
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Ange ett tal som är minst %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:464
+#: includes/Fields.php:470
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Ange ett tal som är högst %s."
 
-#: includes/Fields.php:471
+#: includes/Fields.php:477
 msgid "Please enter a valid date."
 msgstr "Ange ett giltigt datum."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
+#: includes/Fields.php:483 includes/Fields.php:488 includes/Fields.php:494 includes/Renderer.php:745
 msgid "Please choose one of the options."
 msgstr "Välj ett av alternativen."
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "Yes"
 msgstr "Ja"
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "No"
 msgstr "Nej"
 
@@ -1801,16 +1881,16 @@ msgstr "Webbplatsen kunde inte skicka e-postmeddelandet."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: formuläret finns inte."
 
-#: includes/Renderer.php:253
+#: includes/Renderer.php:266
 msgid "Leave this field empty"
 msgstr "Lämna fältet tomt"
 
-#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
+#: includes/Renderer.php:285 includes/Renderer.php:737 includes/Submission.php:181
 msgid "Please check the form and try again."
 msgstr "Kontrollera formuläret och försök igen."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:388
+#: includes/Renderer.php:404
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1818,75 +1898,75 @@ msgstr[0] "%s stjärna"
 msgstr[1] "%s stjärnor"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:446
 #, php-format
 msgid "Move up: %s"
 msgstr "Flytta upp: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:432
+#: includes/Renderer.php:448
 #, php-format
 msgid "Move down: %s"
 msgstr "Flytta ned: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:439
+#: includes/Renderer.php:455
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s ligger nu på plats %2$s av %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:466
+#: includes/Renderer.php:482
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Tillåtna filtyper: %1$s. Upp till %2$s MB per fil."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:468 includes/Uploads.php:207
+#: includes/Renderer.php:484 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Du kan ladda upp högst %s fil."
 msgstr[1] "Du kan ladda upp högst %s filer."
 
-#: includes/Renderer.php:484
+#: includes/Renderer.php:500
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "För att signera behövs JavaScript. Slå på det i webbläsaren."
 
-#: includes/Renderer.php:506
+#: includes/Renderer.php:522
 msgid "Choose…"
 msgstr "Välj…"
 
-#: includes/Renderer.php:592 includes/Renderer.php:592
+#: includes/Renderer.php:610 includes/Renderer.php:610
 msgid "Remove this row"
 msgstr "Ta bort den här raden"
 
-#: includes/Renderer.php:680
+#: includes/Renderer.php:698
 msgid "Security question"
 msgstr "Säkerhetsfråga"
 
-#: includes/Renderer.php:718
+#: includes/Renderer.php:736
 msgid "Sending…"
 msgstr "Skickar…"
 
-#: includes/Renderer.php:720
+#: includes/Renderer.php:738
 msgid "The form could not be sent. Please try again."
 msgstr "Formuläret kunde inte skickas. Försök igen."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:722
+#: includes/Renderer.php:740
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Steg %1$s av %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:724 includes/Uploads.php:220
+#: includes/Renderer.php:742 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s är större än %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:726 includes/Uploads.php:225
+#: includes/Renderer.php:744 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: den här filtypen är inte tillåten."
@@ -1895,11 +1975,19 @@ msgstr "%s: den här filtypen är inte tillåten."
 msgid "None"
 msgstr "Ingen"
 
-#: includes/Submission.php:249
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Ditt meddelande kunde inte skickas eftersom det innehåller ett ord som inte är tillåtet."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Ditt meddelande markerades som skräppost och kunde inte skickas."
+
+#: includes/Submission.php:250
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Det gick väldigt fort. Vänta en stund och skicka formuläret igen."
 
-#: includes/Submission.php:257
+#: includes/Submission.php:258
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "För många inskick. Vänta en minut och försök igen."
 

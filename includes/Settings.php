@@ -41,6 +41,8 @@ final class Settings {
 			'captcha_secret'   => '',
 			'math'             => false,
 			'min_seconds'      => 3,
+			'blocked_words'    => '',
+			'akismet'          => false,
 			'keep_undelivered' => 30,
 			'keep_files'       => 0,
 		);
@@ -83,6 +85,8 @@ final class Settings {
 		$out['math']             = ! empty( $input['math'] );
 		$out['captcha_secret']   = isset( $input['captcha_secret'] ) ? sanitize_text_field( $input['captcha_secret'] ) : '';
 		$out['min_seconds']      = isset( $input['min_seconds'] ) ? max( 0, min( 60, absint( $input['min_seconds'] ) ) ) : 3;
+		$out['blocked_words']    = isset( $input['blocked_words'] ) ? sanitize_textarea_field( $input['blocked_words'] ) : '';
+		$out['akismet']          = ! empty( $input['akismet'] );
 		$out['keep_undelivered'] = isset( $input['keep_undelivered'] ) ? max( 1, min( 365, absint( $input['keep_undelivered'] ) ) ) : 30;
 		$out['keep_files']       = isset( $input['keep_files'] ) ? min( 3650, absint( $input['keep_files'] ) ) : 0;
 

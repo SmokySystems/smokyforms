@@ -42,7 +42,7 @@ msgstr "Chọn biểu mẫu sẽ hiển thị ở đây."
 msgid "Basic fields"
 msgstr "Trường cơ bản"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1156
+#: assets/js/builder.js:24 assets/js/builder.js:1178
 msgid "Choices"
 msgstr "Lựa chọn"
 
@@ -70,7 +70,7 @@ msgstr "Làm tròn"
 msgid "round(value, decimals)"
 msgstr "round(giá trị, số chữ số thập phân)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1162
+#: assets/js/builder.js:32 assets/js/builder.js:1184
 msgid "Smallest"
 msgstr "Nhỏ nhất"
 
@@ -78,7 +78,7 @@ msgstr "Nhỏ nhất"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1162
+#: assets/js/builder.js:33 assets/js/builder.js:1184
 msgid "Largest"
 msgstr "Lớn nhất"
 
@@ -138,918 +138,970 @@ msgstr "Khối văn bản"
 msgid "Section heading"
 msgstr "Tiêu đề phần"
 
-#: assets/js/builder.js:115 includes/Templates.php:350
+#: assets/js/builder.js:112
+msgid "Please check your answers"
+msgstr "Hãy kiểm tra câu trả lời của bạn"
+
+#: assets/js/builder.js:118 includes/Templates.php:350
 msgid "Not at all likely"
 msgstr "Hoàn toàn không có khả năng"
 
-#: assets/js/builder.js:116 includes/Templates.php:350
+#: assets/js/builder.js:119 includes/Templates.php:350
 msgid "Extremely likely"
 msgstr "Rất có khả năng"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement one"
 msgstr "Phát biểu một"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement two"
 msgstr "Phát biểu hai"
 
-#: assets/js/builder.js:119
+#: assets/js/builder.js:122
 msgid "Statement three"
 msgstr "Phát biểu ba"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly disagree"
 msgstr "Hoàn toàn không đồng ý"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Disagree"
 msgstr "Không đồng ý"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Neutral"
 msgstr "Trung lập"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Agree"
 msgstr "Đồng ý"
 
-#: assets/js/builder.js:120 includes/Templates.php:373
+#: assets/js/builder.js:123 includes/Templates.php:373
 msgid "Strongly agree"
 msgstr "Hoàn toàn đồng ý"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "First item"
 msgstr "Mục thứ nhất"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Second item"
 msgstr "Mục thứ hai"
 
-#: assets/js/builder.js:123
+#: assets/js/builder.js:126
 msgid "Third item"
 msgstr "Mục thứ ba"
 
-#: assets/js/builder.js:140 includes/Fields.php:46
+#: assets/js/builder.js:143 includes/Fields.php:46
 msgid "Repeating group"
 msgstr "Nhóm lặp lại"
 
-#: assets/js/builder.js:173
+#: assets/js/builder.js:176
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: số hàng"
 
-#: assets/js/builder.js:176
+#: assets/js/builder.js:179
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: tổng %2$s"
 
-#: assets/js/builder.js:182
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: số tệp"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "and"
 msgstr "và"
 
-#: assets/js/builder.js:241
+#: assets/js/builder.js:244
 msgid "or"
 msgstr "hoặc"
 
-#: assets/js/builder.js:297
+#: assets/js/builder.js:303
 msgid "Empty text block"
 msgstr "Khối văn bản trống"
 
-#: assets/js/builder.js:313
+#: assets/js/builder.js:319
 msgid "No formula yet"
 msgstr "Chưa có công thức"
 
-#: assets/js/builder.js:321
+#: assets/js/builder.js:327
 msgid "Next page"
 msgstr "Trang tiếp theo"
 
-#: assets/js/builder.js:362 includes/Fields.php:252
+#: assets/js/builder.js:368 includes/Fields.php:258
 msgid "Street address"
 msgstr "Địa chỉ (số nhà, tên đường)"
 
-#: assets/js/builder.js:362 includes/Fields.php:253
+#: assets/js/builder.js:368 includes/Fields.php:259
 msgid "Apartment, suite, etc."
 msgstr "Căn hộ, tầng, v.v."
 
-#: assets/js/builder.js:362 includes/Fields.php:254
+#: assets/js/builder.js:368 includes/Fields.php:260
 msgid "City"
 msgstr "Thành phố"
 
-#: assets/js/builder.js:362 includes/Fields.php:255
+#: assets/js/builder.js:368 includes/Fields.php:261
 msgid "State / Province / Region"
 msgstr "Tỉnh / Bang / Vùng"
 
-#: assets/js/builder.js:362 includes/Fields.php:256
+#: assets/js/builder.js:368 includes/Fields.php:262
 msgid "ZIP / Postal code"
 msgstr "Mã bưu chính"
 
-#: assets/js/builder.js:362 includes/Fields.php:257
+#: assets/js/builder.js:368 includes/Fields.php:263
 msgid "Country"
 msgstr "Quốc gia"
 
-#: assets/js/builder.js:372
+#: assets/js/builder.js:378
 msgid "No fields yet"
 msgstr "Chưa có trường nào"
 
-#: assets/js/builder.js:391
+#: assets/js/builder.js:397
 msgid "No label"
 msgstr "Không có nhãn"
 
-#: assets/js/builder.js:398 assets/js/builder.js:912
+#: assets/js/builder.js:404 assets/js/builder.js:929
 msgid "Conditional logic"
 msgstr "Logic điều kiện"
 
-#: assets/js/builder.js:422
+#: assets/js/builder.js:428
 msgid "Click or drag fields from the list on the left."
 msgstr "Bấm hoặc kéo các trường từ danh sách bên trái."
 
-#: assets/js/builder.js:469
+#: assets/js/builder.js:475
 #, php-format
 msgid "Field: %s"
 msgstr "Trường: %s"
 
-#: assets/js/builder.js:477 assets/js/builder.js:582 assets/js/builder.js:1098
+#: assets/js/builder.js:483 assets/js/builder.js:599 assets/js/builder.js:1115
 msgid "Move up"
 msgstr "Chuyển lên"
 
-#: assets/js/builder.js:480 assets/js/builder.js:585
+#: assets/js/builder.js:486 assets/js/builder.js:602
 msgid "Move down"
 msgstr "Chuyển xuống"
 
-#: assets/js/builder.js:483 includes/Admin/Menu.php:191
+#: assets/js/builder.js:489 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Nhân bản"
 
-#: assets/js/builder.js:486 assets/js/builder.js:1103 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:492 assets/js/builder.js:1120 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Xóa"
 
-#: assets/js/builder.js:522 assets/js/builder.js:530
+#: assets/js/builder.js:528 assets/js/builder.js:547
 msgid "Choice"
 msgstr "Lựa chọn"
 
-#: assets/js/builder.js:523 assets/js/builder.js:533
+#: assets/js/builder.js:529 assets/js/builder.js:550
 msgid "Value in calculations"
 msgstr "Giá trị trong phép tính"
 
-#: assets/js/builder.js:524 assets/js/builder.js:536
+#: assets/js/builder.js:530 assets/js/builder.js:553
 msgid "Default"
 msgstr "Mặc định"
 
-#: assets/js/builder.js:544
+#: assets/js/builder.js:536 assets/js/builder.js:540
+msgid "Choose a picture"
+msgstr ""
+
+#: assets/js/builder.js:546
+msgid "Picture"
+msgstr ""
+
+#: assets/js/builder.js:561
 msgid "Remove choice"
 msgstr "Bỏ lựa chọn"
 
-#: assets/js/builder.js:552
+#: assets/js/builder.js:569
 #, php-format
 msgid "Choice %d"
 msgstr "Lựa chọn %d"
 
-#: assets/js/builder.js:553
+#: assets/js/builder.js:570
 msgid "Add choice"
 msgstr "Thêm lựa chọn"
 
-#: assets/js/builder.js:554
+#: assets/js/builder.js:571
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Giá trị là con số mà lựa chọn này mang trong phép tính, ví dụ giá của nó. Với hộp kiểm, giá trị của mọi lựa chọn được đánh dấu sẽ được cộng lại."
 
-#: assets/js/builder.js:678 assets/js/builder.js:994
+#: assets/js/builder.js:695 assets/js/builder.js:1011
 #, php-format
 msgid "Missing field: %s"
 msgstr "Thiếu trường: %s"
 
-#: assets/js/builder.js:686
+#: assets/js/builder.js:703
 msgid "Click fields and operators below to build the calculation."
 msgstr "Bấm vào các trường và toán tử bên dưới để tạo phép tính."
 
-#: assets/js/builder.js:698
+#: assets/js/builder.js:715
 msgid "Build by clicking"
 msgstr "Tạo bằng cách bấm"
 
-#: assets/js/builder.js:701
+#: assets/js/builder.js:718
 msgid "Write the formula"
 msgstr "Viết công thức"
 
-#: assets/js/builder.js:710
+#: assets/js/builder.js:727
 msgid "Undo"
 msgstr "Hoàn tác"
 
-#: assets/js/builder.js:713 includes/Renderer.php:482
+#: assets/js/builder.js:730 includes/Renderer.php:498
 msgid "Clear"
 msgstr "Xóa hết"
 
-#: assets/js/builder.js:715 assets/js/builder.js:1627 assets/js/builder.js:2054 includes/Admin/Menu.php:157
+#: assets/js/builder.js:732 assets/js/builder.js:1649 assets/js/builder.js:2097 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Trường"
 
-#: assets/js/builder.js:724
+#: assets/js/builder.js:741
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Hãy thêm trường số, lựa chọn hoặc ngày trước; chúng sẽ xuất hiện ở đây."
 
-#: assets/js/builder.js:725
+#: assets/js/builder.js:742
 msgid "Operators"
 msgstr "Toán tử"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Power"
 msgstr "Lũy thừa"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Remainder"
 msgstr "Số dư"
 
-#: assets/js/builder.js:730
+#: assets/js/builder.js:747
 msgid "Comma (between values of a function)"
 msgstr "Dấu phẩy (giữa các giá trị của một hàm)"
 
-#: assets/js/builder.js:735 assets/js/builder.js:746 includes/Fields.php:32
+#: assets/js/builder.js:752 assets/js/builder.js:763 includes/Fields.php:32
 msgid "Number"
 msgstr "Số"
 
-#: assets/js/builder.js:749
+#: assets/js/builder.js:766
 msgid "Add number"
 msgstr "Thêm số"
 
-#: assets/js/builder.js:751
+#: assets/js/builder.js:768
 msgid "Conditions"
 msgstr "Điều kiện"
 
-#: assets/js/builder.js:761
+#: assets/js/builder.js:778
 msgid "Functions"
 msgstr "Hàm"
 
-#: assets/js/builder.js:774 assets/js/builder.js:1494 includes/Templates.php:242
+#: assets/js/builder.js:791 assets/js/builder.js:1516 includes/Templates.php:242
 msgid "Price table"
 msgstr "Bảng giá"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:796
 msgid "Table"
 msgstr "Bảng"
 
-#: assets/js/builder.js:790
+#: assets/js/builder.js:807
 msgid "Row from the answer of"
 msgstr "Hàng theo câu trả lời của"
 
-#: assets/js/builder.js:801
+#: assets/js/builder.js:818
 msgid "Column from the answer of"
 msgstr "Cột theo câu trả lời của"
 
-#: assets/js/builder.js:803
+#: assets/js/builder.js:820
 msgid "Only one column"
 msgstr "Chỉ một cột"
 
-#: assets/js/builder.js:813
+#: assets/js/builder.js:830
 msgid "Insert price"
 msgstr "Chèn giá"
 
-#: assets/js/builder.js:817
+#: assets/js/builder.js:834
 msgid "Formula"
 msgstr "Công thức"
 
-#: assets/js/builder.js:818
+#: assets/js/builder.js:835
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Trường được viết là {field_id}. Ví dụ: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Công thức chưa hoàn chỉnh. Hãy kiểm tra dấu ngoặc, dấu phẩy và toán tử."
 
-#: assets/js/builder.js:828
+#: assets/js/builder.js:845
 msgid "The formula is valid."
 msgstr "Công thức hợp lệ."
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:850
 msgid "Try it"
 msgstr "Thử"
 
-#: assets/js/builder.js:882
+#: assets/js/builder.js:899
 msgid "Result:"
 msgstr "Kết quả:"
 
-#: assets/js/builder.js:890
+#: assets/js/builder.js:907
 msgid "is"
 msgstr "bằng"
 
-#: assets/js/builder.js:891
+#: assets/js/builder.js:908
 msgid "is not"
 msgstr "không bằng"
 
-#: assets/js/builder.js:892
+#: assets/js/builder.js:909
 msgid "is empty"
 msgstr "trống"
 
-#: assets/js/builder.js:893
+#: assets/js/builder.js:910
 msgid "is not empty"
 msgstr "không trống"
 
-#: assets/js/builder.js:894
+#: assets/js/builder.js:911
 msgid "is greater than"
 msgstr "lớn hơn"
 
-#: assets/js/builder.js:895
+#: assets/js/builder.js:912
 msgid "is less than"
 msgstr "nhỏ hơn"
 
-#: assets/js/builder.js:896
+#: assets/js/builder.js:913
 msgid "contains"
 msgstr "chứa"
 
-#: assets/js/builder.js:913
+#: assets/js/builder.js:930
 msgid "Show or hide this field depending on other answers."
 msgstr "Hiện hoặc ẩn trường này tùy theo các câu trả lời khác."
 
-#: assets/js/builder.js:932
+#: assets/js/builder.js:949
 msgid "Action"
 msgstr "Hành động"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Show this field"
 msgstr "Hiện trường này"
 
-#: assets/js/builder.js:935
+#: assets/js/builder.js:952
 msgid "Hide this field"
 msgstr "Ẩn trường này"
 
-#: assets/js/builder.js:942
+#: assets/js/builder.js:959
 msgid "Match"
 msgstr "Khớp"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if all rules match"
 msgstr "nếu mọi quy tắc khớp"
 
-#: assets/js/builder.js:945
+#: assets/js/builder.js:962
 msgid "if any rule matches"
 msgstr "nếu có quy tắc nào khớp"
 
-#: assets/js/builder.js:960 assets/js/builder.js:977 assets/js/builder.js:979 assets/js/builder.js:1442 assets/js/builder.js:1459
+#: assets/js/builder.js:977 assets/js/builder.js:994 assets/js/builder.js:996 assets/js/builder.js:1464 assets/js/builder.js:1481
 msgid "Value"
 msgstr "Giá trị"
 
-#: assets/js/builder.js:991
+#: assets/js/builder.js:1008
 msgid "Field"
 msgstr "Trường"
 
-#: assets/js/builder.js:1003
+#: assets/js/builder.js:1020
 msgid "Comparison"
 msgstr "So sánh"
 
-#: assets/js/builder.js:1015
+#: assets/js/builder.js:1032
 msgid "Remove rule"
 msgstr "Xóa quy tắc"
 
-#: assets/js/builder.js:1026
+#: assets/js/builder.js:1043
 msgid "Add rule"
 msgstr "Thêm quy tắc"
 
-#: assets/js/builder.js:1064 assets/js/builder.js:1130
+#: assets/js/builder.js:1081 assets/js/builder.js:1147
 msgid "Label"
 msgstr "Nhãn"
 
-#: assets/js/builder.js:1074
+#: assets/js/builder.js:1091
 msgid "Type"
 msgstr "Loại"
 
-#: assets/js/builder.js:1091 assets/js/builder.js:1141
+#: assets/js/builder.js:1108 assets/js/builder.js:1158
 msgid "Required"
 msgstr "Bắt buộc"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1306
+#: assets/js/builder.js:1111 assets/js/builder.js:1328
 msgid "Half width"
 msgstr "Nửa chiều rộng"
 
-#: assets/js/builder.js:1113
+#: assets/js/builder.js:1130
 msgid "Add field"
 msgstr "Thêm trường"
 
-#: assets/js/builder.js:1122
+#: assets/js/builder.js:1139
 msgid "Select a field to change its settings."
 msgstr "Chọn một trường để thay đổi cài đặt của nó."
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Heading"
 msgstr "Tiêu đề"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Title of the next page"
 msgstr "Tiêu đề trang tiếp theo"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1147
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Không bắt buộc. Mọi thứ bên dưới ngắt này, đến ngắt tiếp theo, là một trang của biểu mẫu."
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Text before a choice is made"
 msgstr "Văn bản trước khi chọn"
 
-#: assets/js/builder.js:1146
+#: assets/js/builder.js:1163
 msgid "Placeholder"
 msgstr "Văn bản gợi ý"
 
-#: assets/js/builder.js:1151
+#: assets/js/builder.js:1168
 msgid "Default value"
 msgstr "Giá trị mặc định"
 
-#: assets/js/builder.js:1162
+#: assets/js/builder.js:1174
+msgid "Show the choices as pictures"
+msgstr ""
+
+#: assets/js/builder.js:1174
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr ""
+
+#: assets/js/builder.js:1184
 msgid "Step"
 msgstr "Bước"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Text next to the checkbox"
 msgstr "Văn bản cạnh hộp kiểm"
 
-#: assets/js/builder.js:1172
+#: assets/js/builder.js:1194
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Có thể chèn liên kết, ví dụ đến chính sách quyền riêng tư của bạn."
 
-#: assets/js/builder.js:1177 assets/js/builder.js:1779
+#: assets/js/builder.js:1199 assets/js/builder.js:1801
 msgid "Text"
 msgstr "Văn bản"
 
-#: assets/js/builder.js:1177
+#: assets/js/builder.js:1199
 msgid "Basic HTML is allowed."
 msgstr "Cho phép HTML cơ bản."
 
-#: assets/js/builder.js:1184
+#: assets/js/builder.js:1206
 msgid "Number of stars"
 msgstr "Số sao"
 
-#: assets/js/builder.js:1199
+#: assets/js/builder.js:1221
 msgid "Text under 0"
 msgstr "Văn bản dưới số 0"
 
-#: assets/js/builder.js:1202
+#: assets/js/builder.js:1224
 msgid "Text under 10"
 msgstr "Văn bản dưới số 10"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statements (rows)"
 msgstr "Các phát biểu (hàng)"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Statement"
 msgstr "Phát biểu"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Remove statement"
 msgstr "Xóa phát biểu"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 msgid "Add statement"
 msgstr "Thêm phát biểu"
 
-#: assets/js/builder.js:1208
+#: assets/js/builder.js:1230
 #, php-format
 msgid "Statement %d"
 msgstr "Phát biểu %d"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answers (columns)"
 msgstr "Các câu trả lời (cột)"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Answer"
 msgstr "Câu trả lời"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Remove answer"
 msgstr "Xóa câu trả lời"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 msgid "Add answer"
 msgstr "Thêm câu trả lời"
 
-#: assets/js/builder.js:1211
+#: assets/js/builder.js:1233
 #, php-format
 msgid "Answer %d"
 msgstr "Câu trả lời %d"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Items to rank"
 msgstr "Các mục cần xếp hạng"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Item"
 msgstr "Mục"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Remove item"
 msgstr "Xóa mục"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 msgid "Add item"
 msgstr "Thêm mục"
 
-#: assets/js/builder.js:1216
+#: assets/js/builder.js:1238
 #, php-format
 msgid "Item %d"
 msgstr "Mục %d"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for an apartment or suite line"
 msgstr "Hỏi dòng căn hộ hoặc tầng"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for a state, province or region"
 msgstr "Hỏi tỉnh, bang hoặc vùng"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1243
 msgid "Ask for the country"
 msgstr "Hỏi quốc gia"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "Allowed file types"
 msgstr "Loại tệp được phép"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1252
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Phần mở rộng tệp, cách nhau bằng dấu phẩy. Chỉ dùng được các loại mà chính WordPress cho phép."
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 msgid "Largest file (MB)"
 msgstr "Tệp lớn nhất (MB)"
 
-#: assets/js/builder.js:1236
+#: assets/js/builder.js:1258
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Máy chủ của bạn cho phép tối đa %s MB."
 
-#: assets/js/builder.js:1239
+#: assets/js/builder.js:1261
 msgid "Number of files"
 msgstr "Số tệp"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "Attach to the notification email"
 msgstr "Đính kèm vào email thông báo"
 
-#: assets/js/builder.js:1245
+#: assets/js/builder.js:1267
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "Email luôn có liên kết đến tệp. Máy chủ thư có thể từ chối tệp đính kèm lớn."
 
-#: assets/js/builder.js:1250
+#: assets/js/builder.js:1272
 msgid "Fields of each row"
 msgstr "Các trường của mỗi hàng"
 
-#: assets/js/builder.js:1254
+#: assets/js/builder.js:1276
 msgid "Fewest rows"
 msgstr "Ít hàng nhất"
 
-#: assets/js/builder.js:1257
+#: assets/js/builder.js:1279
 msgid "Most rows"
 msgstr "Nhiều hàng nhất"
 
-#: assets/js/builder.js:1261
+#: assets/js/builder.js:1283
 msgid "Text of the add button"
 msgstr "Chữ trên nút thêm"
 
-#: assets/js/builder.js:1261 includes/Renderer.php:493
+#: assets/js/builder.js:1283 includes/Renderer.php:509
 msgid "Add another"
 msgstr "Thêm một mục nữa"
 
-#: assets/js/builder.js:1269
+#: assets/js/builder.js:1291
 msgid "Next button"
 msgstr "Nút Tiếp"
 
-#: assets/js/builder.js:1269 includes/Renderer.php:235
+#: assets/js/builder.js:1291 includes/Renderer.php:248
 msgid "Next"
 msgstr "Tiếp"
 
-#: assets/js/builder.js:1272
+#: assets/js/builder.js:1294
 msgid "Back button"
 msgstr "Nút Quay lại"
 
-#: assets/js/builder.js:1272 includes/Renderer.php:236
+#: assets/js/builder.js:1294 includes/Renderer.php:249
 msgid "Previous"
 msgstr "Trước"
 
-#: assets/js/builder.js:1278 assets/js/builder.js:1948 includes/Fields.php:47
+#: assets/js/builder.js:1300 assets/js/builder.js:1991 includes/Fields.php:47
 msgid "Calculation"
 msgstr "Phép tính"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "Before the result"
 msgstr "Trước kết quả"
 
-#: assets/js/builder.js:1282
+#: assets/js/builder.js:1304
 msgid "For example $"
 msgstr "Ví dụ $"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "After the result"
 msgstr "Sau kết quả"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1307
 msgid "For example € or kg"
 msgstr "Ví dụ ₫ hoặc kg"
 
-#: assets/js/builder.js:1288
+#: assets/js/builder.js:1310
 msgid "Decimals"
 msgstr "Số chữ số thập phân"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Show the result in the form"
 msgstr "Hiển thị kết quả trong biểu mẫu"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1314
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Tắt cho một bước trung gian chỉ dùng cho các phép tính khác. Kết quả vẫn có trong email."
 
-#: assets/js/builder.js:1297
+#: assets/js/builder.js:1319
 msgid "Help text"
 msgstr "Văn bản trợ giúp"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1326
 msgid "Width"
 msgstr "Chiều rộng"
 
-#: assets/js/builder.js:1306
+#: assets/js/builder.js:1328
 msgid "Full width"
 msgstr "Toàn chiều rộng"
 
-#: assets/js/builder.js:1321
+#: assets/js/builder.js:1343
 msgid "Field ID"
 msgstr "ID trường"
 
-#: assets/js/builder.js:1322
+#: assets/js/builder.js:1344
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Dùng trong công thức là {%1$s} và trong email là {field:%1$s}. Khi thay đổi, các công thức của biểu mẫu này sẽ được cập nhật."
 
-#: assets/js/builder.js:1371
+#: assets/js/builder.js:1393
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Bảng giá đưa ra một giá trị cho mỗi câu trả lời, hoặc cho mỗi tổ hợp hai câu trả lời (ví dụ khu vực và kích thước gói hàng). Dùng nó trong phép tính qua \"Bảng giá\". Tên hàng và cột phải viết giống hệt các lựa chọn của trường."
 
-#: assets/js/builder.js:1379 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1401 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Tên"
 
-#: assets/js/builder.js:1382
+#: assets/js/builder.js:1404
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1388
+#: assets/js/builder.js:1410
 msgid "Rows from the choices of"
 msgstr "Hàng lấy từ lựa chọn của"
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1428
 msgid "Columns from the choices of"
 msgstr "Cột lấy từ lựa chọn của"
 
-#: assets/js/builder.js:1438
+#: assets/js/builder.js:1460
 msgid "Column name"
 msgstr "Tên cột"
 
-#: assets/js/builder.js:1453
+#: assets/js/builder.js:1475
 msgid "Row name"
 msgstr "Tên hàng"
 
-#: assets/js/builder.js:1474
+#: assets/js/builder.js:1496
 #, php-format
 msgid "Row %d"
 msgstr "Hàng %d"
 
-#: assets/js/builder.js:1475
+#: assets/js/builder.js:1497
 msgid "Add row"
 msgstr "Thêm hàng"
 
-#: assets/js/builder.js:1477
+#: assets/js/builder.js:1499
 #, php-format
 msgid "Column %d"
 msgstr "Cột %d"
 
-#: assets/js/builder.js:1478
+#: assets/js/builder.js:1500
 msgid "Add column"
 msgstr "Thêm cột"
 
-#: assets/js/builder.js:1481
+#: assets/js/builder.js:1503
 msgid "Remove last row"
 msgstr "Bỏ hàng cuối"
 
-#: assets/js/builder.js:1484
+#: assets/js/builder.js:1506
 msgid "Remove last column"
 msgstr "Bỏ cột cuối"
 
-#: assets/js/builder.js:1489
+#: assets/js/builder.js:1511
 msgid "Delete table"
 msgstr "Xóa bảng"
 
-#: assets/js/builder.js:1494
+#: assets/js/builder.js:1516
 msgid "Row 1"
 msgstr "Hàng 1"
 
-#: assets/js/builder.js:1495
+#: assets/js/builder.js:1517
 msgid "Add price table"
 msgstr "Thêm bảng giá"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Hide smart tags"
 msgstr "Ẩn thẻ thông minh"
 
-#: assets/js/builder.js:1616
+#: assets/js/builder.js:1638
 msgid "Show smart tags"
 msgstr "Hiện thẻ thông minh"
 
-#: assets/js/builder.js:1622
+#: assets/js/builder.js:1644
 msgid "Smart tags"
 msgstr "Thẻ thông minh"
 
-#: assets/js/builder.js:1635
+#: assets/js/builder.js:1657
 msgid "Other"
 msgstr "Khác"
 
-#: assets/js/builder.js:1682
+#: assets/js/builder.js:1704
 msgid "Search pages or paste an address"
 msgstr "Tìm trang hoặc dán địa chỉ"
 
-#: assets/js/builder.js:1752
+#: assets/js/builder.js:1774
 msgid "Theme"
 msgstr "Giao diện"
 
-#: assets/js/builder.js:1766 assets/js/builder.js:1792
+#: assets/js/builder.js:1788 assets/js/builder.js:1814
 msgid "Use the theme style"
 msgstr "Dùng kiểu của giao diện"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1796
 msgid "Button style"
 msgstr "Kiểu nút"
 
-#: assets/js/builder.js:1775
+#: assets/js/builder.js:1797
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Mặc định các nút trông giống nút của giao diện. Chỉ chọn màu nếu bạn muốn chúng khác đi."
 
-#: assets/js/builder.js:1777
+#: assets/js/builder.js:1799
 msgid "Background"
 msgstr "Nền"
 
-#: assets/js/builder.js:1778
+#: assets/js/builder.js:1800
 msgid "Background on hover"
 msgstr "Nền khi rê chuột"
 
-#: assets/js/builder.js:1780
+#: assets/js/builder.js:1802
 msgid "Text on hover"
 msgstr "Chữ khi rê chuột"
 
-#: assets/js/builder.js:1783
+#: assets/js/builder.js:1805
 msgid "Preview"
 msgstr "Xem trước"
 
-#: assets/js/builder.js:1813 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1839 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Chung"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 msgid "Form description"
 msgstr "Mô tả biểu mẫu"
 
-#: assets/js/builder.js:1814
+#: assets/js/builder.js:1840
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Không bắt buộc. Hiện phía trên biểu mẫu khi bật \"Hiện mô tả biểu mẫu\" trong khối, hoặc với %s. Cho phép HTML."
 
-#: assets/js/builder.js:1817
+#: assets/js/builder.js:1843
 msgid "Button text"
 msgstr "Chữ trên nút"
 
-#: assets/js/builder.js:1820
+#: assets/js/builder.js:1846
 msgid "Message after sending"
 msgstr "Thông báo sau khi gửi"
 
-#: assets/js/builder.js:1820 assets/js/builder.js:1860 assets/js/builder.js:1888
+#: assets/js/builder.js:1846 assets/js/builder.js:1903 assets/js/builder.js:1931
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "Cho phép HTML, ví dụ <strong>, <a href=\"...\"> hoặc <img src=\"...\">."
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Or go to this page after sending"
 msgstr "Hoặc chuyển đến trang này sau khi gửi"
 
-#: assets/js/builder.js:1823
+#: assets/js/builder.js:1849
 msgid "Leave empty to show the message instead."
 msgstr "Để trống để hiển thị thông báo."
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "Show the progress bar"
 msgstr "Hiện thanh tiến trình"
 
-#: assets/js/builder.js:1828
+#: assets/js/builder.js:1854
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Cho biểu mẫu có ngắt trang: \"Bước 1/3\" phía trên biểu mẫu."
 
-#: assets/js/builder.js:1832 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1858
+msgid "Only logged-in users can fill in this form"
+msgstr ""
+
+#: assets/js/builder.js:1866
+msgid "Form password"
+msgstr ""
+
+#: assets/js/builder.js:1867
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr ""
+
+#: assets/js/builder.js:1875 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Bảo vệ biểu mẫu này bằng CAPTCHA đã thiết lập trong Cài đặt."
 
-#: assets/js/builder.js:1833
+#: assets/js/builder.js:1876
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Chưa thiết lập CAPTCHA. Bạn có thể thêm trong SmokyForms > Cài đặt. Trường bẫy và kiểm tra thời gian luôn bảo vệ mọi biểu mẫu."
 
-#: assets/js/builder.js:1846
+#: assets/js/builder.js:1889
 msgid "Notification to you"
 msgstr "Thông báo cho bạn"
 
-#: assets/js/builder.js:1847
+#: assets/js/builder.js:1890
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Phiên bản miễn phí của SmokyForms gửi mỗi lượt gửi cho bạn qua email và không lưu lại. SmokyForms Pro (sắp ra mắt) lưu mọi lượt gửi trong bảng tin, có tìm kiếm và xuất CSV. Nếu email gửi không được, bài gửi sẽ được giữ trong SmokyForms > Chưa gửi được."
 
-#: assets/js/builder.js:1848
+#: assets/js/builder.js:1891
 msgid "Send me an email for every entry"
 msgstr "Gửi email cho tôi mỗi khi có bài gửi"
 
-#: assets/js/builder.js:1854 includes/Mail.php:426
+#: assets/js/builder.js:1897 includes/Mail.php:426
 msgid "Send to"
 msgstr "Gửi đến"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1897
 msgid "Separate several addresses with commas."
 msgstr "Ngăn cách nhiều địa chỉ bằng dấu phẩy."
 
-#: assets/js/builder.js:1857 assets/js/builder.js:1885
+#: assets/js/builder.js:1900 assets/js/builder.js:1928
 msgid "Subject"
 msgstr "Tiêu đề"
 
-#: assets/js/builder.js:1860 assets/js/builder.js:1888 includes/Templates.php:92
+#: assets/js/builder.js:1903 assets/js/builder.js:1931 includes/Templates.php:92
 msgid "Message"
 msgstr "Nội dung"
 
-#: assets/js/builder.js:1867
+#: assets/js/builder.js:1910
 msgid "Confirmation to the visitor"
 msgstr "Xác nhận cho khách"
 
-#: assets/js/builder.js:1868
+#: assets/js/builder.js:1911
 msgid "Send the visitor a confirmation email"
 msgstr "Gửi email xác nhận cho khách"
 
-#: assets/js/builder.js:1875
+#: assets/js/builder.js:1918
 msgid "Address from the field"
 msgstr "Địa chỉ lấy từ trường"
 
-#: assets/js/builder.js:1884
+#: assets/js/builder.js:1927
 msgid "Add an Email field to the form first."
 msgstr "Hãy thêm trường email vào biểu mẫu trước."
 
-#: assets/js/builder.js:1935 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:1978 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Thêm biểu mẫu mới"
 
-#: assets/js/builder.js:1936
+#: assets/js/builder.js:1979
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Bắt đầu với biểu mẫu có sẵn hoặc biểu mẫu trống. Mọi mẫu, kể cả máy tính, đều miễn phí."
 
-#: assets/js/builder.js:2028 includes/Importer.php:65
+#: assets/js/builder.js:2071 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Không thể lưu biểu mẫu."
 
-#: assets/js/builder.js:2039 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2082 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Tất cả biểu mẫu"
 
-#: assets/js/builder.js:2040 assets/js/builder.js:2040 includes/Notifications.php:41
+#: assets/js/builder.js:2083 assets/js/builder.js:2083 includes/Notifications.php:41
 msgid "Form name"
 msgstr "Tên biểu mẫu"
 
-#: assets/js/builder.js:2044 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2087 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Mã ngắn"
 
-#: assets/js/builder.js:2047 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2090 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Xem"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Saving…"
 msgstr "Đang lưu…"
 
-#: assets/js/builder.js:2048
+#: assets/js/builder.js:2091
 msgid "Save form"
 msgstr "Lưu biểu mẫu"
 
-#: assets/js/builder.js:2054
+#: assets/js/builder.js:2097
 msgid "Price tables"
 msgstr "Bảng giá"
 
-#: assets/js/builder.js:2054 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2097 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: assets/js/builder.js:2176
+#: assets/js/builder.js:2219
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Thêm vào trang bằng khối SmokyForms hoặc mã ngắn."
 
-#: assets/js/builder.js:2177
+#: assets/js/builder.js:2220
 msgid "You have unsaved changes."
 msgstr "Bạn có thay đổi chưa lưu."
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:220 includes/Submission.php:109
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Hãy đăng nhập để điền biểu mẫu này."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Đăng nhập"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Mật khẩu không đúng."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Biểu mẫu này được bảo vệ. Hãy nhập mật khẩu để mở."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Mở biểu mẫu"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
 msgid "This form does not exist."
 msgstr "Biểu mẫu này không tồn tại."
 
@@ -1067,19 +1119,19 @@ msgstr "Đã lưu biểu mẫu."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Sửa biểu mẫu &lsaquo; %s"
 
-#: includes/Admin/Builder.php:216 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Bạn không có quyền làm việc này."
 
-#: includes/Admin/Builder.php:220 includes/Forms.php:32
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
 msgid "Edit Form"
 msgstr "Sửa biểu mẫu"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "Loading the form builder…"
 msgstr "Đang tải trình tạo biểu mẫu…"
 
-#: includes/Admin/Builder.php:223
+#: includes/Admin/Builder.php:225
 msgid "The form builder needs JavaScript."
 msgstr "Trình tạo biểu mẫu cần JavaScript."
 
@@ -1202,34 +1254,58 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Biểu mẫu được gửi nhanh hơn mức này sau khi tải trang sẽ bị coi là thư rác. 0 là tắt kiểm tra."
 
 #: includes/Admin/Settings.php:105
+msgid "Blocked words"
+msgstr ""
+
+#: includes/Admin/Settings.php:108
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr ""
+
+#: includes/Admin/Settings.php:112
+msgid "Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:114
+msgid "Check the text answers with Akismet"
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr ""
+
+#: includes/Admin/Settings.php:115
+msgid "Install and set up the Akismet plugin to use this."
+msgstr ""
+
+#: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
 msgstr "Thông báo chưa gửi được"
 
-#: includes/Admin/Settings.php:106
+#: includes/Admin/Settings.php:120
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Phiên bản miễn phí của SmokyForms gửi mỗi lượt gửi cho bạn qua email và không lưu lại. SmokyForms Pro (sắp ra mắt) lưu mọi lượt gửi trong bảng tin, có tìm kiếm và xuất CSV. Nếu email thông báo không gửi được, bài gửi được giữ lại để không bị mất, và bạn có thể gửi lại trong SmokyForms > Chưa gửi được."
 
-#: includes/Admin/Settings.php:109
+#: includes/Admin/Settings.php:123
 msgid "Keep for"
 msgstr "Giữ trong"
 
-#: includes/Admin/Settings.php:112 includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
 msgid "days"
 msgstr "ngày"
 
-#: includes/Admin/Settings.php:116
+#: includes/Admin/Settings.php:130
 msgid "Uploaded files"
 msgstr "Tệp đã tải lên"
 
-#: includes/Admin/Settings.php:117
+#: includes/Admin/Settings.php:131
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Tệp và chữ ký gửi kèm biểu mẫu được lưu trong thư mục uploads/smokyforms với liên kết khó đoán, và email có liên kết đến chúng."
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:134
 msgid "Delete uploaded files after"
 msgstr "Xóa tệp đã tải lên sau"
 
-#: includes/Admin/Settings.php:124
+#: includes/Admin/Settings.php:138
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 giữ tệp cho đến khi bạn tự xóa."
 
@@ -1292,7 +1368,7 @@ msgstr "Xóa vĩnh viễn bài gửi này?"
 msgid "Yes, delete"
 msgstr "Có, xóa"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:246
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:247
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Không kiểm tra được biểu mẫu. Vui lòng tải lại trang và thử lại."
 
@@ -1385,80 +1461,84 @@ msgid "Signature"
 msgstr "Chữ ký"
 
 #: includes/Fields.php:50
+msgid "Review answers"
+msgstr ""
+
+#: includes/Fields.php:51
 msgid "Page break"
 msgstr "Ngắt trang"
 
-#: includes/Fields.php:327 includes/Fields.php:348 includes/Renderer.php:714 includes/Uploads.php:203
+#: includes/Fields.php:333 includes/Fields.php:354 includes/Renderer.php:732 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Trường này là bắt buộc."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:330
+#: includes/Fields.php:336
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
 msgstr[0] "Vui lòng điền ít nhất %s hàng."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:333
+#: includes/Fields.php:339
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Vui lòng điền tối đa %s hàng."
 
-#: includes/Fields.php:373 includes/Renderer.php:728
+#: includes/Fields.php:379 includes/Renderer.php:746
 msgid "Please answer every row."
 msgstr "Vui lòng trả lời mọi hàng."
 
-#: includes/Fields.php:405 includes/Renderer.php:729
+#: includes/Fields.php:411 includes/Renderer.php:747
 msgid "Please fill in the whole address."
 msgstr "Vui lòng điền đầy đủ địa chỉ."
 
-#: includes/Fields.php:418
+#: includes/Fields.php:424
 msgid "The signature could not be read. Please sign again."
 msgstr "Không đọc được chữ ký. Vui lòng ký lại."
 
-#: includes/Fields.php:435 includes/Renderer.php:715
+#: includes/Fields.php:441 includes/Renderer.php:733
 msgid "Please enter a valid email address."
 msgstr "Vui lòng nhập địa chỉ email hợp lệ."
 
-#: includes/Fields.php:443 includes/Renderer.php:716
+#: includes/Fields.php:449 includes/Renderer.php:734
 msgid "Please enter a valid website address."
 msgstr "Vui lòng nhập địa chỉ trang web hợp lệ."
 
-#: includes/Fields.php:449
+#: includes/Fields.php:455
 msgid "Please enter a valid phone number."
 msgstr "Vui lòng nhập số điện thoại hợp lệ."
 
-#: includes/Fields.php:455 includes/Renderer.php:717
+#: includes/Fields.php:461 includes/Renderer.php:735
 msgid "Please enter a number."
 msgstr "Vui lòng nhập một số."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:460
+#: includes/Fields.php:466
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Vui lòng nhập số ít nhất là %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:464
+#: includes/Fields.php:470
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Vui lòng nhập số nhiều nhất là %s."
 
-#: includes/Fields.php:471
+#: includes/Fields.php:477
 msgid "Please enter a valid date."
 msgstr "Vui lòng nhập ngày hợp lệ."
 
-#: includes/Fields.php:477 includes/Fields.php:482 includes/Fields.php:488 includes/Renderer.php:727
+#: includes/Fields.php:483 includes/Fields.php:488 includes/Fields.php:494 includes/Renderer.php:745
 msgid "Please choose one of the options."
 msgstr "Vui lòng chọn một trong các lựa chọn."
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "Yes"
 msgstr "Có"
 
-#: includes/Fields.php:599 includes/Templates.php:335
+#: includes/Fields.php:605 includes/Templates.php:335
 msgid "No"
 msgstr "Không"
 
@@ -1798,90 +1878,90 @@ msgstr "Trang web không gửi được email."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: biểu mẫu này không tồn tại."
 
-#: includes/Renderer.php:253
+#: includes/Renderer.php:266
 msgid "Leave this field empty"
 msgstr "Để trống trường này"
 
-#: includes/Renderer.php:272 includes/Renderer.php:719 includes/Submission.php:180
+#: includes/Renderer.php:285 includes/Renderer.php:737 includes/Submission.php:181
 msgid "Please check the form and try again."
 msgstr "Vui lòng kiểm tra biểu mẫu và thử lại."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:388
+#: includes/Renderer.php:404
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s sao"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:430
+#: includes/Renderer.php:446
 #, php-format
 msgid "Move up: %s"
 msgstr "Di chuyển lên: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:432
+#: includes/Renderer.php:448
 #, php-format
 msgid "Move down: %s"
 msgstr "Di chuyển xuống: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:439
+#: includes/Renderer.php:455
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s hiện đứng thứ %2$s trong %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:466
+#: includes/Renderer.php:482
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Loại tệp được phép: %1$s. Tối đa %2$s MB mỗi tệp."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:468 includes/Uploads.php:207
+#: includes/Renderer.php:484 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Bạn có thể tải lên tối đa %s tệp."
 
-#: includes/Renderer.php:484
+#: includes/Renderer.php:500
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Cần JavaScript để ký. Vui lòng bật nó trong trình duyệt."
 
-#: includes/Renderer.php:506
+#: includes/Renderer.php:522
 msgid "Choose…"
 msgstr "Chọn…"
 
-#: includes/Renderer.php:592 includes/Renderer.php:592
+#: includes/Renderer.php:610 includes/Renderer.php:610
 msgid "Remove this row"
 msgstr "Xóa hàng này"
 
-#: includes/Renderer.php:680
+#: includes/Renderer.php:698
 msgid "Security question"
 msgstr "Câu hỏi bảo mật"
 
-#: includes/Renderer.php:718
+#: includes/Renderer.php:736
 msgid "Sending…"
 msgstr "Đang gửi…"
 
-#: includes/Renderer.php:720
+#: includes/Renderer.php:738
 msgid "The form could not be sent. Please try again."
 msgstr "Không gửi được biểu mẫu. Vui lòng thử lại."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:722
+#: includes/Renderer.php:740
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Bước %1$s/%2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:724 includes/Uploads.php:220
+#: includes/Renderer.php:742 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s lớn hơn %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:726 includes/Uploads.php:225
+#: includes/Renderer.php:744 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: loại tệp này không được phép."
@@ -1890,11 +1970,19 @@ msgstr "%s: loại tệp này không được phép."
 msgid "None"
 msgstr "Không có"
 
-#: includes/Submission.php:249
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Không thể gửi tin nhắn của bạn vì có chứa từ không được phép."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Tin nhắn của bạn bị đánh dấu là spam và không thể gửi."
+
+#: includes/Submission.php:250
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Gửi quá nhanh. Hãy chờ một chút rồi gửi lại biểu mẫu."
 
-#: includes/Submission.php:257
+#: includes/Submission.php:258
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Gửi quá nhiều lần. Hãy chờ một phút rồi thử lại."
 

@@ -72,6 +72,10 @@ final class Forms {
 				'message' => __( "Hello,\n\nthank you for contacting us. We received your message and will reply soon.\n\n{all_fields}", 'smokyforms' ),
 			),
 			'captcha'         => true,
+			'access'          => array(
+				'login'    => false,
+				'password' => '',
+			),
 			'progress'        => true,
 			'description'     => '',
 			'button'          => array(
@@ -181,6 +185,7 @@ final class Forms {
 				'message' => isset( $s['confirm']['message'] ) ? wp_kses_post( $s['confirm']['message'] ) : $defaults['confirm']['message'],
 			),
 			'captcha'         => isset( $s['captcha'] ) ? ! empty( $s['captcha'] ) : true,
+			'access'          => Access::sanitize( $s['access'] ?? array() ),
 			'progress'        => isset( $s['progress'] ) ? ! empty( $s['progress'] ) : true,
 			'description'     => isset( $s['description'] ) ? wp_kses_post( $s['description'] ) : '',
 			'button'          => array(),

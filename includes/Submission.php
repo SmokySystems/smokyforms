@@ -110,9 +110,10 @@ final class Submission {
 			);
 		}
 
+		$shown   = Translate::form( $form, isset( $post['smokyforms_lang'] ) ? sanitize_text_field( (string) $post['smokyforms_lang'] ) : '' );
 		$success = array(
 			'ok'       => true,
-			'message'  => wpautop( Notifications::replace( $form['settings']['success_message'], $form, array(), true ) ),
+			'message'  => wpautop( Notifications::replace( $shown['settings']['success_message'], $shown, array(), true ) ),
 			'redirect' => $form['settings']['redirect'],
 		);
 
@@ -226,7 +227,7 @@ final class Submission {
 
 		Notifications::send( $form, $values );
 
-		$success['message'] = wpautop( Notifications::replace( $form['settings']['success_message'], $form, $values, true ) );
+		$success['message'] = wpautop( Notifications::replace( $shown['settings']['success_message'], $form, $values, true ) );
 		$success            = apply_filters( 'smokyforms_success_response', $success, $entry, $form );
 		return $success;
 	}

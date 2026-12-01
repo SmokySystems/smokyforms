@@ -157,6 +157,8 @@ final class Builder {
 		wp_enqueue_style( 'wp-components' );
 		// Classic editor (Visual / Code tabs) for the messages that may contain HTML.
 		wp_enqueue_editor();
+		// Media library for the pictures of choices.
+		wp_enqueue_media();
 		wp_enqueue_style( 'smokyforms-builder', SMOKYFORMS_URL . 'assets/css/builder.css', array( 'wp-components' ), SMOKYFORMS_VERSION );
 		wp_enqueue_script( 'smokyforms-calc', SMOKYFORMS_URL . 'assets/js/calc.js', array(), SMOKYFORMS_VERSION, true );
 		wp_enqueue_script(

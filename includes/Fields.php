@@ -47,6 +47,7 @@ final class Fields {
 			'calculation' => array( 'label' => __( 'Calculation', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => true ),
 			'heading'     => array( 'label' => __( 'Section heading', 'smokyforms' ), 'group' => 'layout', 'input' => false, 'numeric' => false ),
 			'html'        => array( 'label' => __( 'Text block', 'smokyforms' ), 'group' => 'layout', 'input' => false, 'numeric' => false ),
+			'review'      => array( 'label' => __( 'Review answers', 'smokyforms' ), 'group' => 'layout', 'input' => false, 'numeric' => false ),
 			'page'        => array( 'label' => __( 'Page break', 'smokyforms' ), 'group' => 'layout', 'input' => false, 'numeric' => false ),
 		);
 		return apply_filters( 'smokyforms_field_types', $types );
@@ -130,8 +131,13 @@ final class Fields {
 					'label'    => $label,
 					'calc'     => ( isset( $o['calc'] ) && is_numeric( $o['calc'] ) ) ? (float) $o['calc'] : 0,
 					'selected' => ! empty( $o['selected'] ),
+					'image'    => isset( $o['image'] ) ? esc_url_raw( (string) $o['image'] ) : '',
 				);
 			}
+		}
+
+		if ( in_array( $type, array( 'radio', 'checkbox' ), true ) ) {
+			$out['images'] = ! empty( $f['images'] );
 		}
 
 		if ( 'number' === $type ) {

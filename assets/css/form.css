@@ -66,6 +66,38 @@
 	flex: none;
 	margin: 0;
 }
+.smokyforms-choices-images {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+	gap: 0.75em;
+}
+.smokyforms-choices-images legend {
+	grid-column: 1 / -1;
+}
+.smokyforms-choices-images .smokyforms-choice {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	align-items: center;
+	gap: 0.4em;
+	margin: 0;
+	padding: 0.5em;
+	border: 1px solid currentColor;
+	border-radius: 6px;
+	opacity: 0.85;
+}
+.smokyforms-choices-images .smokyforms-choice:has(input:checked) {
+	opacity: 1;
+	outline: 2px solid currentColor;
+	outline-offset: 1px;
+}
+.smokyforms-choice-image {
+	grid-column: 1 / -1;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+	border-radius: 4px;
+}
 .smokyforms-help {
 	margin: 0.35em 0 0;
 	font-size: 0.875em;
@@ -513,3 +545,15 @@
 
 /* Without JavaScript the fields hidden by logic are shown again. */
 @media (scripting:none){.smokyforms .smokyforms-field[data-logic][hidden]{display:block!important}}
+
+.smokyforms-review {
+	margin: 0.5em 0 0;
+}
+.smokyforms-review dt {
+	font-weight: 600;
+	margin-top: 0.5em;
+}
+.smokyforms-review dd {
+	margin: 0;
+	white-space: pre-wrap;
+}

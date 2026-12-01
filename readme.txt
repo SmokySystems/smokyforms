@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.9
+Stable tag: 0.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,8 +45,13 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 * Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application and event registration. All free.
 * **Export and import forms.** Download one form or several as a .json file and import it on the same site or another site. Fields, logic, calculations, price tables and settings come along.
 * **Import from other form plugins.** Move your forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms without paying for their export. Install SmokyForms on the same site, tick the forms and import; calculations, conditions, choices with values and email settings are converted where possible, and a report lists what could not be carried over. WPForms and Gravity Forms export files work too.
+* **Choices as pictures.** Show each choice of a multiple choice or checkbox field as a picture visitors tap.
+* **Review answers.** A field that lists what the visitor filled in, before the form is sent.
+* **Private forms.** Protect a form with a password, or let only logged-in users fill it in.
+* **Translate your forms.** With Polylang or WPML the labels, help texts, choices, button and messages of a form show up as strings you can translate.
 * **Preview a form.** Open any form on its own private page in your theme, from the Forms list or the form builder, before you put it on a page. Only you can see it, and search engines are told to stay away.
 * Add a form with the SmokyForms block or the shortcode `[smokyforms id="123"]`.
+* **Spam filter.** Blocked words, and Akismet if it is installed, stop unwanted messages before they are sent.
 * Works without JavaScript too.
 
 = Email =
@@ -141,6 +146,13 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.4.0 =
+* Choices as pictures: add a picture to each choice of a multiple choice or checkbox field.
+* Password-protected forms and forms only logged-in users can fill in.
+* Blocked words and Akismet check for text answers (Settings).
+* New "Review answers" field that lists the answers before the form is sent.
+* Form texts can be translated with Polylang or WPML (labels, help, choices, button and message).
 
 = 0.3.9 =
 * New screen SmokyForms > Import: move forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms and Ninja Forms, including calculations and conditions. A report shows what could not be converted.

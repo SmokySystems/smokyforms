@@ -271,6 +271,45 @@
 		}
 	}
 
+	// "Review answers" field: lists what the visitor has filled in so far.
+	function refreshReview( form ) {
+		var boxes = form.querySelectorAll( '.smokyforms-review' ), data, i, j, wraps, w, id, label, vals, lab, dl, dt, dd, inputs, k;
+		if ( ! boxes.length ) {
+			return;
+		}
+		data = new FormData( form );
+		wraps = form.querySelectorAll( '.smokyforms-field[data-field]' );
+		for ( i = 0; i < boxes.length; i++ ) {
+			dl = boxes[ i ];
+			while ( dl.firstChild ) {
+				dl.removeChild( dl.firstChild );
+			}
+			for ( j = 0; j < wraps.length; j++ ) {
+				w = wraps[ j ];
+				id = w.getAttribute( 'data-field' );
+				if ( w.hidden || w.closest( '[hidden]:not(.smokyforms-step)' ) || /smokyforms-type-(heading|html|review|hidden|calculation)/.test( w.className ) || id.indexOf( '.' ) !== -1 ) {
+					continue;
+				}
+				vals = data.getAll( 'smokyforms[' + id + ']' ).concat( data.getAll( 'smokyforms[' + id + '][]' ) ).filter( function ( v ) {
+					return typeof v === 'string' ? v !== '' : !! ( v && v.name );
+				} ).map( function ( v ) {
+					return typeof v === 'string' ? v : v.name;
+				} );
+				if ( ! vals.length ) {
+					continue;
+				}
+				lab = w.querySelector( '.smokyforms-label' );
+				label = lab ? lab.textContent.replace( /\s*\*\s*$/, '' ).trim() : id;
+				dt = document.createElement( 'dt' );
+				dt.textContent = label;
+				dd = document.createElement( 'dd' );
+				dd.textContent = vals.join( ', ' );
+				dl.appendChild( dt );
+				dl.appendChild( dd );
+			}
+		}
+	}
+
 	function applyLogic( form, depth ) {
 		var boxes = form.querySelectorAll( '.smokyforms-field[data-logic]' ), rules = [], hidden = {}, pass, i, j, changedAny = false, logic, any, hit, ok, r, hide, items;
 		if ( ! boxes.length ) {
@@ -386,6 +425,7 @@
 		function show( i, focus ) {
 			var j, before = find( i - 1, -1 ), after = find( i + 1, 1 ), list = [], pos;
 			current = i;
+			refreshReview( form );
 			for ( j = 0; j < steps.length; j++ ) {
 				steps[ j ].hidden = j !== i;
 				if ( usable( j ) ) {
@@ -660,6 +700,7 @@
 			method: 'POST',
 			body: data,
 			credentials: 'same-origin',
+			headers: form.getAttribute( 'data-nonce' ) ? { 'X-WP-Nonce': form.getAttribute( 'data-nonce' ) } : {},
 		} )
 			.then( function ( r ) {
 				return r.json().catch( function () {
@@ -741,6 +782,7 @@
 		form.addEventListener( 'change', function ( e ) {
 			var field = fieldOf( e.target );
 			applyLogic( form );
+			refreshReview( form );
 			// Clear an error as soon as the visitor fixes the field.
 			if ( field && field.classList.contains( 'smokyforms-has-error' ) ) {
 				showError( field, check( field ) );
@@ -749,6 +791,7 @@
 		form.addEventListener( 'input', function ( e ) {
 			var field = fieldOf( e.target );
 			applyLogic( form );
+			refreshReview( form );
 			if ( field && field.classList.contains( 'smokyforms-has-error' ) && ! check( field ) ) {
 				showError( field, '' );
 			}
