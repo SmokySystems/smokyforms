@@ -308,11 +308,11 @@ msgstr "기본값"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "이미지 선택"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "이미지"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "기본값"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "선택지를 이미지로 표시"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "각 선택지에 이미지를 고르세요. 방문자는 이미지를 탭해서 답합니다."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "미리 보기"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "답변에 따라 페이지로 이동"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "처음 일치하는 규칙이 적용됩니다. 일치하는 것이 없으면 위의 페이지 또는 메시지가 사용됩니다."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "페이지 주소"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "페이지 나누기가 있는 폼: 폼 위에 \"3단계 중 1단계\"를
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "로그인한 사용자만 이 양식을 작성할 수 있습니다"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "양식 비밀번호"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "선택 사항. 방문자는 양식을 보기 전에 입력해야 합니다. 비밀번호가 필요 없으면 비워 두세요."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "페이지가 열린 뒤 이보다 빨리 제출된 양식은 스팸으�
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "차단 단어"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "한 줄에 단어 또는 문구 하나. 텍스트 답변에 이 중 하나가 포함된 양식은 전송되지 않습니다."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Akismet으로 텍스트 답변 검사"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "검사를 위해 텍스트 답변과 방문자 주소가 Akismet으로 전송됩니다."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "이 기능을 사용하려면 Akismet 플러그인을 설치하고 설정하세요."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1434,7 +1434,7 @@ msgstr "체크박스"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "슬라이더"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1478,7 +1478,7 @@ msgstr "서명"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "답변 검토"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1604,13 +1604,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "그룹 \"%s\"의 조건 하나를 변환할 수 없었습니다."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "그룹 \"%s\"에 조건 집합이 여러 개 있어 첫 번째만 유지했습니다."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1852,7 +1852,7 @@ msgstr "페이지 작성자 ID"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "방문자의 국가(두 글자, 호스팅에서 알려 주는 경우)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

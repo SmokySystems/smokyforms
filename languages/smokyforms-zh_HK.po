@@ -308,11 +308,11 @@ msgstr "預設"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "選擇圖片"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "圖片"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "預設值"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "將選項顯示為圖片"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "為每個選項選擇一張圖片。訪客點擊圖片即可作答。"
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "預覽"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "依答案跳轉到頁面"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "符合的第一條規則生效。沒有符合時，使用上方的頁面或訊息。"
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "頁面網址"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "用於有分頁的表單：在表單上方顯示「第 1 步，共 3 步
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "只有已登入的使用者才能填寫此表單"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "表單密碼"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "選填。訪客必須先輸入密碼才能看到表單。留空表示不設密碼。"
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "頁面載入後在此時間內送出的表單會被視為垃圾訊息。
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "封鎖字詞"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "每行一個字詞或片語。文字答案包含其中任何一個的表單不會被送出。"
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "使用 Akismet 檢查文字答案"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "文字答案和訪客位址會傳送到 Akismet 進行檢查。"
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "請安裝並設定 Akismet 外掛以使用此功能。"
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1434,7 +1434,7 @@ msgstr "核取方塊"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "滑桿"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1478,7 +1478,7 @@ msgstr "簽名"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "檢視答案"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1604,13 +1604,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "無法轉換群組「%s」的一個條件。"
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "群組「%s」有多組條件，只保留了第一組。"
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1852,7 +1852,7 @@ msgstr "頁面作者的 ID"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "訪客所在國家/地區（兩個字母，由主機提供時）"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

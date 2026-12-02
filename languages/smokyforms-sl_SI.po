@@ -308,11 +308,11 @@ msgstr "Privzeto"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "Izberite sliko"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "Slika"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "Privzeta vrednost"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "Prikaži izbire kot slike"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "Izberite sliko za vsako izbiro. Obiskovalci odgovorijo s tapom na sliko."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "Predogled"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "Pojdi na stran glede na odgovor"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "Velja prvo ujemajoče se pravilo. Brez ujemanja se uporabi zgornja stran ali sporočilo."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "Naslov strani"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "Za obrazce s prelomi strani: »Korak 1 od 3« nad obrazcem."
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "Ta obrazec lahko izpolnijo samo prijavljeni uporabniki"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "Geslo obrazca"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "Neobvezno. Obiskovalci ga morajo vnesti, preden vidijo obrazec. Pustite prazno za brez gesla."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "Obrazci, poslani hitreje od tega po nalaganju strani, veljajo za nežele
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "Blokirane besede"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "Ena beseda ali fraza na vrstico. Obrazec, katerega besedilni odgovori vsebujejo katero od njih, se ne pošlje."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Preveri besedilne odgovore z Akismetom"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "Besedilni odgovori in naslov obiskovalca se pošljejo Akismetu v preverjanje."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "Za uporabo namestite in nastavite vtičnik Akismet."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1437,7 +1437,7 @@ msgstr "Potrditvena polja"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "Drsnik"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1481,7 +1481,7 @@ msgstr "Podpis"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "Pregled odgovorov"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1613,13 +1613,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "Pogoja skupine »%s« ni bilo mogoče pretvoriti."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "Skupina »%s« ima več sklopov pogojev; ohranjen je bil le prvi."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1861,7 +1861,7 @@ msgstr "ID avtorja strani"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "Država obiskovalca (dve črki, ko jo sporoči vaše gostovanje)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

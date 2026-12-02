@@ -308,11 +308,11 @@ msgstr "Mặc định"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "Chọn hình ảnh"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "Hình ảnh"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "Giá trị mặc định"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "Hiển thị các lựa chọn dưới dạng hình ảnh"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "Chọn một hình ảnh cho mỗi lựa chọn. Khách truy cập chạm vào hình ảnh để trả lời."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "Xem trước"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "Chuyển đến một trang tùy theo câu trả lời"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "Quy tắc khớp đầu tiên được áp dụng. Nếu không khớp, trang ở trên hoặc thông báo sẽ được dùng."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "Địa chỉ trang"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "Cho biểu mẫu có ngắt trang: \"Bước 1/3\" phía trên biểu m�
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "Chỉ người dùng đã đăng nhập mới có thể điền biểu mẫu này"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "Mật khẩu biểu mẫu"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "Tùy chọn. Khách truy cập phải nhập trước khi xem biểu mẫu. Để trống nếu không dùng mật khẩu."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "Biểu mẫu được gửi nhanh hơn mức này sau khi tải trang s�
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "Từ bị chặn"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "Mỗi dòng một từ hoặc cụm từ. Biểu mẫu có câu trả lời văn bản chứa một trong số đó sẽ không được gửi."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Kiểm tra câu trả lời văn bản bằng Akismet"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "Các câu trả lời văn bản và địa chỉ của khách truy cập được gửi đến Akismet để kiểm tra."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "Hãy cài đặt và thiết lập plugin Akismet để dùng tính năng này."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1434,7 +1434,7 @@ msgstr "Hộp kiểm"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "Thanh trượt"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1478,7 +1478,7 @@ msgstr "Chữ ký"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "Xem lại câu trả lời"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1604,13 +1604,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "Không thể chuyển đổi một điều kiện của nhóm \"%s\"."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "Nhóm \"%s\" có nhiều bộ điều kiện; chỉ bộ đầu tiên được giữ lại."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1852,7 +1852,7 @@ msgstr "ID tác giả trang"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "Quốc gia của khách truy cập (hai chữ cái, khi nhà cung cấp hosting cho biết)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

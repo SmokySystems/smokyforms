@@ -308,11 +308,11 @@ msgstr "Bawaan"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "Pilih gambar"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "Gambar"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "Nilai bawaan"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "Tampilkan pilihan sebagai gambar"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "Pilih gambar untuk setiap pilihan. Pengunjung mengetuk gambar untuk menjawab."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "Pratinjau"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "Buka halaman sesuai jawaban"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "Aturan pertama yang cocok berlaku. Jika tidak ada yang cocok, halaman di atas atau pesan digunakan."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "Alamat halaman"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "Untuk formulir dengan pemisah halaman: \"Langkah 1 dari 3\" di atas form
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "Hanya pengguna yang masuk yang dapat mengisi formulir ini"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "Kata sandi formulir"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "Opsional. Pengunjung harus memasukkannya sebelum melihat formulir. Kosongkan jika tanpa kata sandi."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "Formulir yang dikirim lebih cepat dari ini setelah halaman dimuat diangg
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "Kata terlarang"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "Satu kata atau frasa per baris. Formulir yang jawaban teksnya memuat salah satunya tidak dikirim."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Periksa jawaban teks dengan Akismet"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "Jawaban teks dan alamat pengunjung dikirim ke Akismet untuk diperiksa."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "Pasang dan atur plugin Akismet untuk menggunakan ini."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1434,7 +1434,7 @@ msgstr "Kotak centang"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "Penggeser"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1478,7 +1478,7 @@ msgstr "Tanda tangan"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "Tinjau jawaban"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1604,13 +1604,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "Satu kondisi grup \"%s\" tidak dapat dikonversi."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "Grup \"%s\" memiliki beberapa set kondisi; hanya yang pertama dipertahankan."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1852,7 +1852,7 @@ msgstr "ID penulis halaman"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "Negara pengunjung (dua huruf, jika hosting Anda memberitahunya)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

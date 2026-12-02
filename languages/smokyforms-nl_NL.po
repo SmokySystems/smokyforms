@@ -308,11 +308,11 @@ msgstr "Standaard"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "Kies een afbeelding"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "Afbeelding"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "Standaardwaarde"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "Toon de keuzes als afbeeldingen"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "Kies een afbeelding voor elke keuze. Bezoekers tikken op de afbeelding om te antwoorden."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "Voorbeeld"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "Ga naar een pagina afhankelijk van een antwoord"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "De eerste regel die past, wint. Zonder overeenkomst wordt de pagina hierboven of het bericht gebruikt."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "Pagina-adres"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "Voor formulieren met pagina-einden: 'Stap 1 van 3' boven het formulier."
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "Alleen ingelogde gebruikers kunnen dit formulier invullen"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "Formulierwachtwoord"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "Optioneel. Bezoekers moeten het invoeren voordat ze het formulier zien. Laat leeg voor geen wachtwoord."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "Formulieren die sneller dan dit na het laden van de pagina verstuurd wor
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "Geblokkeerde woorden"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "Eén woord of zin per regel. Een formulier waarvan de tekstantwoorden er een bevatten, wordt niet verzonden."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Controleer de tekstantwoorden met Akismet"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "De tekstantwoorden en het adres van de bezoeker worden ter controle naar Akismet gestuurd."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "Installeer en configureer de Akismet-plugin om dit te gebruiken."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1435,7 +1435,7 @@ msgstr "Selectievakjes"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "Schuifregelaar"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1479,7 +1479,7 @@ msgstr "Handtekening"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "Antwoorden controleren"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1607,13 +1607,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "Een voorwaarde van de groep \"%s\" kon niet worden omgezet."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "De groep \"%s\" heeft meerdere sets voorwaarden; alleen de eerste is behouden."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1855,7 +1855,7 @@ msgstr "ID van de pagina-auteur"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "Land van de bezoeker (twee letters, als je host het doorgeeft)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

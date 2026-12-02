@@ -308,11 +308,11 @@ msgstr "Типово"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "Виберіть зображення"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "Зображення"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "Типове значення"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "Показувати варіанти як зображення"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "Виберіть зображення для кожного варіанта. Відвідувачі відповідають, торкаючись зображення."
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "Попередній перегляд"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "Перейти на сторінку залежно від відповіді"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "Діє перше відповідне правило. Якщо жодне не підходить, використовується сторінка вище або повідомлення."
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "Адреса сторінки"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "Для форм із розривами сторінок: «Крок 1 �
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "Цю форму можуть заповнювати лише авторизовані користувачі"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "Пароль форми"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "Необов'язково. Відвідувачі мають ввести його, перш ніж побачать форму. Залиште порожнім, якщо пароль не потрібен."
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "Форми, надіслані швидше за цей час післ�
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "Заборонені слова"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "Одне слово або фраза в рядку. Форма, текстові відповіді якої містять будь-яке з них, не надсилається."
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "Перевіряти текстові відповіді через Akismet"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "Текстові відповіді та адреса відвідувача надсилаються до Akismet для перевірки."
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "Щоб це використовувати, встановіть і налаштуйте плагін Akismet."
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1436,7 +1436,7 @@ msgstr "Прапорці"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "Повзунок"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1480,7 +1480,7 @@ msgstr "Підпис"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "Перевірка відповідей"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1610,13 +1610,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "Умову групи «%s» не вдалося перетворити."
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "Група «%s» має кілька наборів умов; збережено лише перший."
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1858,7 +1858,7 @@ msgstr "ID автора сторінки"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "Країна відвідувача (дві літери, якщо її повідомляє ваш хостинг)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"

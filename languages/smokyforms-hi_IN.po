@@ -308,11 +308,11 @@ msgstr "डिफ़ॉल्ट"
 
 #: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
-msgstr ""
+msgstr "चित्र चुनें"
 
 #: assets/js/builder.js:559
 msgid "Picture"
-msgstr ""
+msgstr "चित्र"
 
 #: assets/js/builder.js:574
 msgid "Remove choice"
@@ -570,11 +570,11 @@ msgstr "डिफ़ॉल्ट मान"
 
 #: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
-msgstr ""
+msgstr "विकल्पों को चित्रों के रूप में दिखाएँ"
 
 #: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr ""
+msgstr "हर विकल्प के लिए एक चित्र चुनें। उत्तर देने के लिए विज़िटर चित्र पर टैप करते हैं।"
 
 #: assets/js/builder.js:1197
 msgid "Step"
@@ -922,15 +922,15 @@ msgstr "पूर्वावलोकन"
 
 #: assets/js/builder.js:1849
 msgid "Go to a page depending on an answer"
-msgstr ""
+msgstr "उत्तर के अनुसार किसी पेज पर जाएँ"
 
 #: assets/js/builder.js:1850
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr ""
+msgstr "जो पहला नियम मेल खाता है वही लागू होता है। मेल न खाने पर ऊपर दिया पेज या संदेश इस्तेमाल होता है।"
 
 #: assets/js/builder.js:1903
 msgid "Page address"
-msgstr ""
+msgstr "पेज का पता"
 
 #: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
@@ -975,15 +975,15 @@ msgstr "पेज ब्रेक वाले फ़ॉर्म के लि�
 
 #: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
-msgstr ""
+msgstr "केवल लॉग इन किए हुए उपयोगकर्ता यह फ़ॉर्म भर सकते हैं"
 
 #: assets/js/builder.js:1975
 msgid "Form password"
-msgstr ""
+msgstr "फ़ॉर्म पासवर्ड"
 
 #: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
-msgstr ""
+msgstr "वैकल्पिक। फ़ॉर्म देखने से पहले विज़िटर को इसे दर्ज करना होगा। पासवर्ड न चाहिए तो खाली छोड़ें।"
 
 #: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
@@ -1267,27 +1267,27 @@ msgstr "पेज लोड होने के बाद इससे जल्
 
 #: includes/Admin/Settings.php:105
 msgid "Blocked words"
-msgstr ""
+msgstr "प्रतिबंधित शब्द"
 
 #: includes/Admin/Settings.php:108
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr ""
+msgstr "हर पंक्ति में एक शब्द या वाक्यांश। जिस फ़ॉर्म के टेक्स्ट उत्तरों में इनमें से कोई हो, वह भेजा नहीं जाता।"
 
 #: includes/Admin/Settings.php:112
 msgid "Akismet"
-msgstr ""
+msgstr "Akismet"
 
 #: includes/Admin/Settings.php:114
 msgid "Check the text answers with Akismet"
-msgstr ""
+msgstr "टेक्स्ट उत्तरों को Akismet से जाँचें"
 
 #: includes/Admin/Settings.php:115
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr ""
+msgstr "जाँच के लिए टेक्स्ट उत्तर और विज़िटर का पता Akismet को भेजे जाते हैं।"
 
 #: includes/Admin/Settings.php:115
 msgid "Install and set up the Akismet plugin to use this."
-msgstr ""
+msgstr "इसका उपयोग करने के लिए Akismet प्लगइन इंस्टॉल करें और सेट अप करें।"
 
 #: includes/Admin/Settings.php:119
 msgid "Undelivered notifications"
@@ -1435,7 +1435,7 @@ msgstr "चेकबॉक्स"
 
 #: includes/Fields.php:36
 msgid "Slider"
-msgstr ""
+msgstr "स्लाइडर"
 
 #: includes/Fields.php:37
 msgid "Rating"
@@ -1479,7 +1479,7 @@ msgstr "हस्ताक्षर"
 
 #: includes/Fields.php:51
 msgid "Review answers"
-msgstr ""
+msgstr "उत्तरों की समीक्षा"
 
 #: includes/Fields.php:52
 msgid "Page break"
@@ -1607,13 +1607,13 @@ msgstr ""
 #: includes/Import/Cf7.php:117
 #, php-format
 msgid "A condition of the group \"%s\" could not be converted."
-msgstr ""
+msgstr "समूह \"%s\" की एक शर्त को बदला नहीं जा सका।"
 
 #. translators: %s: group name
 #: includes/Import/Cf7.php:133
 #, php-format
 msgid "The group \"%s\" has several sets of conditions; only the first was kept."
-msgstr ""
+msgstr "समूह \"%s\" में शर्तों के कई सेट हैं; केवल पहला रखा गया।"
 
 #. translators: %s: tag type of the other plugin
 #: includes/Import/Cf7.php:212
@@ -1855,7 +1855,7 @@ msgstr "पेज लेखक का ID"
 
 #: includes/Notifications.php:56
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr ""
+msgstr "विज़िटर का देश (दो अक्षर, जब आपका होस्ट बताता है)"
 
 #: includes/Notifications.php:57
 msgid "Visitor IP address"
