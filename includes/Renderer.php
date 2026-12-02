@@ -128,7 +128,7 @@ final class Renderer {
 			wp_enqueue_style( 'smokyforms' );
 			return '<div class="smokyforms-message smokyforms-closed" data-state="error" role="status">' . wp_kses_post( $closed ) . '</div>';
 		}
-		$form = Translate::form( $form );
+		$form = apply_filters( 'smokyforms_render_form', Translate::form( $form ) );
 		self::$count++;
 		$uid   = 'smokyforms-' . $form['id'] . '-' . self::$count;
 		$types = wp_list_pluck( $form['fields'], 'type' );
@@ -396,6 +396,11 @@ final class Renderer {
 
 			case 'page':
 				return '';
+
+			case 'range':
+				$num   = '' === (string) $value ? (float) $f['min'] : (float) $value;
+				$inner = $label . '<span class="smokyforms-range"><input type="range" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '" min="' . esc_attr( Fields::number_text( $f['min'] ) ) . '" max="' . esc_attr( Fields::number_text( $f['max'] ) ) . '" step="' . esc_attr( Fields::number_text( $f['step'] ) ) . '" value="' . esc_attr( Fields::number_text( $num ) ) . '"' . $aria . '><output class="smokyforms-range-value" for="' . esc_attr( $id ) . '">' . esc_html( Fields::number_text( $num ) ) . '</output></span>';
+				break;
 
 			case 'rating':
 				$items = '';

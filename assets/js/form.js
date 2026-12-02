@@ -251,7 +251,7 @@
 				if ( ! list.length || w === '' || ! isFinite( Number( w ) ) ) {
 					return false;
 				}
-				if ( [ 'number', 'calculation', 'rating', 'nps', 'text' ].indexOf( type ) !== -1 || ! type ) {
+				if ( [ 'number', 'range', 'calculation', 'rating', 'nps', 'text' ].indexOf( type ) !== -1 || ! type ) {
 					n = parseFloat( String( list[ 0 ] ).replace( ',', '.' ) ) || 0;
 				} else if ( type === 'date' ) {
 					d = /^(\d{4})-(\d{2})-(\d{2})$/.exec( list[ 0 ] );
@@ -307,6 +307,14 @@
 				dl.appendChild( dt );
 				dl.appendChild( dd );
 			}
+		}
+	}
+
+	// Slider: show the chosen number beside it.
+	function showRange( input ) {
+		var out = input.parentNode && input.parentNode.querySelector( '.smokyforms-range-value' );
+		if ( out ) {
+			out.textContent = input.value;
 		}
 	}
 
@@ -790,6 +798,9 @@
 		} );
 		form.addEventListener( 'input', function ( e ) {
 			var field = fieldOf( e.target );
+			if ( e.target.type === 'range' ) {
+				showRange( e.target );
+			}
 			applyLogic( form );
 			refreshReview( form );
 			if ( field && field.classList.contains( 'smokyforms-has-error' ) && ! check( field ) ) {

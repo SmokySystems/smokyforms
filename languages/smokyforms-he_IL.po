@@ -42,7 +42,7 @@ msgstr "יש לבחור את הטופס שיוצג כאן."
 msgid "Basic fields"
 msgstr "שדות בסיסיים"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1178
+#: assets/js/builder.js:24 assets/js/builder.js:1191
 msgid "Choices"
 msgstr "אפשרויות"
 
@@ -70,7 +70,7 @@ msgstr "עיגול"
 msgid "round(value, decimals)"
 msgstr "round(ערך, ספרות אחרי הנקודה)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1184
+#: assets/js/builder.js:32 assets/js/builder.js:1197
 msgid "Smallest"
 msgstr "הקטן ביותר"
 
@@ -78,7 +78,7 @@ msgstr "הקטן ביותר"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1184
+#: assets/js/builder.js:33 assets/js/builder.js:1197
 msgid "Largest"
 msgstr "הגדול ביותר"
 
@@ -122,962 +122,974 @@ msgstr "אפשרות שנייה"
 msgid "Third choice"
 msgstr "אפשרות שלישית"
 
-#: assets/js/builder.js:100
+#: assets/js/builder.js:105
 msgid "Consent"
 msgstr "הסכמה"
 
-#: assets/js/builder.js:101
+#: assets/js/builder.js:106
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "אני מסכים/ה שהאתר הזה ישמור ויעבד את הנתונים שלי."
 
-#: assets/js/builder.js:105 includes/Fields.php:49
+#: assets/js/builder.js:110 includes/Fields.php:50
 msgid "Text block"
 msgstr "בלוק טקסט"
 
-#: assets/js/builder.js:109 includes/Fields.php:48
+#: assets/js/builder.js:114 includes/Fields.php:49
 msgid "Section heading"
 msgstr "כותרת מקטע"
 
-#: assets/js/builder.js:112
+#: assets/js/builder.js:117
 msgid "Please check your answers"
 msgstr "בדקו את התשובות שלכם"
 
-#: assets/js/builder.js:118 includes/Templates.php:350
+#: assets/js/builder.js:123 includes/Templates.php:350
 msgid "Not at all likely"
 msgstr "בכלל לא סביר"
 
-#: assets/js/builder.js:119 includes/Templates.php:350
+#: assets/js/builder.js:124 includes/Templates.php:350
 msgid "Extremely likely"
 msgstr "סביר ביותר"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement one"
 msgstr "הכרזה ראשונה"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement two"
 msgstr "הכרזה שנייה"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement three"
 msgstr "הכרזה שלישית"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Strongly disagree"
 msgstr "לא מסכים בהחלט"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Disagree"
 msgstr "לא מסכים"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Neutral"
 msgstr "ניטרלי"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Agree"
 msgstr "מסכים"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Strongly agree"
 msgstr "מסכים בהחלט"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "First item"
 msgstr "פריט ראשון"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "Second item"
 msgstr "פריט שני"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "Third item"
 msgstr "פריט שלישי"
 
-#: assets/js/builder.js:143 includes/Fields.php:46
+#: assets/js/builder.js:148 includes/Fields.php:47
 msgid "Repeating group"
 msgstr "קבוצה חוזרת"
 
-#: assets/js/builder.js:176
+#: assets/js/builder.js:181
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: מספר השורות"
 
-#: assets/js/builder.js:179
+#: assets/js/builder.js:184
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: סך הכול של %2$s"
 
-#: assets/js/builder.js:185
+#: assets/js/builder.js:190
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: מספר הקבצים"
 
-#: assets/js/builder.js:244
+#: assets/js/builder.js:249
 msgid "and"
 msgstr "וגם"
 
-#: assets/js/builder.js:244
+#: assets/js/builder.js:249
 msgid "or"
 msgstr "או"
 
-#: assets/js/builder.js:303
+#: assets/js/builder.js:308
 msgid "Empty text block"
 msgstr "בלוק טקסט ריק"
 
-#: assets/js/builder.js:319
+#: assets/js/builder.js:324
 msgid "No formula yet"
 msgstr "עדיין אין נוסחה"
 
-#: assets/js/builder.js:327
+#: assets/js/builder.js:332
 msgid "Next page"
 msgstr "העמוד הבא"
 
-#: assets/js/builder.js:368 includes/Fields.php:258
+#: assets/js/builder.js:381 includes/Fields.php:264
 msgid "Street address"
 msgstr "רחוב ומספר בית"
 
-#: assets/js/builder.js:368 includes/Fields.php:259
+#: assets/js/builder.js:381 includes/Fields.php:265
 msgid "Apartment, suite, etc."
 msgstr "דירה, קומה וכו'"
 
-#: assets/js/builder.js:368 includes/Fields.php:260
+#: assets/js/builder.js:381 includes/Fields.php:266
 msgid "City"
 msgstr "עיר"
 
-#: assets/js/builder.js:368 includes/Fields.php:261
+#: assets/js/builder.js:381 includes/Fields.php:267
 msgid "State / Province / Region"
 msgstr "מדינה / מחוז / אזור"
 
-#: assets/js/builder.js:368 includes/Fields.php:262
+#: assets/js/builder.js:381 includes/Fields.php:268
 msgid "ZIP / Postal code"
 msgstr "מיקוד"
 
-#: assets/js/builder.js:368 includes/Fields.php:263
+#: assets/js/builder.js:381 includes/Fields.php:269
 msgid "Country"
 msgstr "מדינה"
 
-#: assets/js/builder.js:378
+#: assets/js/builder.js:391
 msgid "No fields yet"
 msgstr "אין עדיין שדות"
 
-#: assets/js/builder.js:397
+#: assets/js/builder.js:410
 msgid "No label"
 msgstr "ללא תווית"
 
-#: assets/js/builder.js:404 assets/js/builder.js:929
+#: assets/js/builder.js:417 assets/js/builder.js:942
 msgid "Conditional logic"
 msgstr "לוגיקה מותנית"
 
-#: assets/js/builder.js:428
+#: assets/js/builder.js:441
 msgid "Click or drag fields from the list on the left."
 msgstr "אפשר ללחוץ על שדות מהרשימה שמשמאל או לגרור אותם."
 
-#: assets/js/builder.js:475
+#: assets/js/builder.js:488
 #, php-format
 msgid "Field: %s"
 msgstr "שדה: %s"
 
-#: assets/js/builder.js:483 assets/js/builder.js:599 assets/js/builder.js:1115
+#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
 msgid "Move up"
 msgstr "הזזה למעלה"
 
-#: assets/js/builder.js:486 assets/js/builder.js:602
+#: assets/js/builder.js:499 assets/js/builder.js:615
 msgid "Move down"
 msgstr "הזזה למטה"
 
-#: assets/js/builder.js:489 includes/Admin/Menu.php:191
+#: assets/js/builder.js:502 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "שכפול"
 
-#: assets/js/builder.js:492 assets/js/builder.js:1120 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "מחיקה"
 
-#: assets/js/builder.js:528 assets/js/builder.js:547
+#: assets/js/builder.js:541 assets/js/builder.js:560
 msgid "Choice"
 msgstr "אפשרות"
 
-#: assets/js/builder.js:529 assets/js/builder.js:550
+#: assets/js/builder.js:542 assets/js/builder.js:563
 msgid "Value in calculations"
 msgstr "ערך בחישובים"
 
-#: assets/js/builder.js:530 assets/js/builder.js:553
+#: assets/js/builder.js:543 assets/js/builder.js:566
 msgid "Default"
 msgstr "ברירת מחדל"
 
-#: assets/js/builder.js:536 assets/js/builder.js:540
+#: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
 msgstr ""
 
-#: assets/js/builder.js:546
+#: assets/js/builder.js:559
 msgid "Picture"
 msgstr ""
 
-#: assets/js/builder.js:561
+#: assets/js/builder.js:574
 msgid "Remove choice"
 msgstr "הסרת אפשרות"
 
-#: assets/js/builder.js:569
+#: assets/js/builder.js:582
 #, php-format
 msgid "Choice %d"
 msgstr "אפשרות %d"
 
-#: assets/js/builder.js:570
+#: assets/js/builder.js:583
 msgid "Add choice"
 msgstr "הוספת אפשרות"
 
-#: assets/js/builder.js:571
+#: assets/js/builder.js:584
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "הערך הוא מה שהאפשרות שווה בחישוב, למשל המחיר שלה. בתיבות סימון מחברים את הערכים של כל האפשרויות המסומנות."
 
-#: assets/js/builder.js:695 assets/js/builder.js:1011
+#: assets/js/builder.js:708 assets/js/builder.js:1024
 #, php-format
 msgid "Missing field: %s"
 msgstr "שדה חסר: %s"
 
-#: assets/js/builder.js:703
+#: assets/js/builder.js:716
 msgid "Click fields and operators below to build the calculation."
 msgstr "יש ללחוץ על השדות והפעולות למטה כדי לבנות את החישוב."
 
-#: assets/js/builder.js:715
+#: assets/js/builder.js:728
 msgid "Build by clicking"
 msgstr "בנייה בלחיצות"
 
-#: assets/js/builder.js:718
+#: assets/js/builder.js:731
 msgid "Write the formula"
 msgstr "כתיבת הנוסחה"
 
-#: assets/js/builder.js:727
+#: assets/js/builder.js:740
 msgid "Undo"
 msgstr "ביטול"
 
-#: assets/js/builder.js:730 includes/Renderer.php:498
+#: assets/js/builder.js:743 includes/Renderer.php:503
 msgid "Clear"
 msgstr "ניקוי"
 
-#: assets/js/builder.js:732 assets/js/builder.js:1649 assets/js/builder.js:2097 includes/Admin/Menu.php:157
+#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "שדות"
 
-#: assets/js/builder.js:741
+#: assets/js/builder.js:754
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "יש להוסיף קודם שדות מספר, אפשרויות או תאריך; הם יופיעו כאן."
 
-#: assets/js/builder.js:742
+#: assets/js/builder.js:755
 msgid "Operators"
 msgstr "פעולות"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Power"
 msgstr "חזקה"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Remainder"
 msgstr "שארית"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Comma (between values of a function)"
 msgstr "פסיק (בין ערכי פונקציה)"
 
-#: assets/js/builder.js:752 assets/js/builder.js:763 includes/Fields.php:32
+#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
 msgid "Number"
 msgstr "מספר"
 
-#: assets/js/builder.js:766
+#: assets/js/builder.js:779
 msgid "Add number"
 msgstr "הוספת מספר"
 
-#: assets/js/builder.js:768
+#: assets/js/builder.js:781
 msgid "Conditions"
 msgstr "תנאים"
 
-#: assets/js/builder.js:778
+#: assets/js/builder.js:791
 msgid "Functions"
 msgstr "פונקציות"
 
-#: assets/js/builder.js:791 assets/js/builder.js:1516 includes/Templates.php:242
+#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
 msgid "Price table"
 msgstr "טבלת מחירים"
 
-#: assets/js/builder.js:796
+#: assets/js/builder.js:809
 msgid "Table"
 msgstr "טבלה"
 
-#: assets/js/builder.js:807
+#: assets/js/builder.js:820
 msgid "Row from the answer of"
 msgstr "שורה לפי התשובה של"
 
-#: assets/js/builder.js:818
+#: assets/js/builder.js:831
 msgid "Column from the answer of"
 msgstr "עמודה לפי התשובה של"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:833
 msgid "Only one column"
 msgstr "עמודה אחת בלבד"
 
-#: assets/js/builder.js:830
+#: assets/js/builder.js:843
 msgid "Insert price"
 msgstr "הוספת מחיר"
 
-#: assets/js/builder.js:834
+#: assets/js/builder.js:847
 msgid "Formula"
 msgstr "נוסחה"
 
-#: assets/js/builder.js:835
+#: assets/js/builder.js:848
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "שדות נכתבים כ-{field_id}. דוגמה: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:845
+#: assets/js/builder.js:858
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "הנוסחה עדיין לא שלמה. יש לבדוק סוגריים, פסיקים ופעולות."
 
-#: assets/js/builder.js:845
+#: assets/js/builder.js:858
 msgid "The formula is valid."
 msgstr "הנוסחה תקינה."
 
-#: assets/js/builder.js:850
+#: assets/js/builder.js:863
 msgid "Try it"
 msgstr "ניסיון"
 
-#: assets/js/builder.js:899
+#: assets/js/builder.js:912
 msgid "Result:"
 msgstr "תוצאה:"
 
-#: assets/js/builder.js:907
+#: assets/js/builder.js:920
 msgid "is"
 msgstr "שווה"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:921
 msgid "is not"
 msgstr "אינו שווה"
 
-#: assets/js/builder.js:909
+#: assets/js/builder.js:922
 msgid "is empty"
 msgstr "ריק"
 
-#: assets/js/builder.js:910
+#: assets/js/builder.js:923
 msgid "is not empty"
 msgstr "אינו ריק"
 
-#: assets/js/builder.js:911
+#: assets/js/builder.js:924
 msgid "is greater than"
 msgstr "גדול מ־"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:925
 msgid "is less than"
 msgstr "קטן מ־"
 
-#: assets/js/builder.js:913
+#: assets/js/builder.js:926
 msgid "contains"
 msgstr "מכיל"
 
-#: assets/js/builder.js:930
+#: assets/js/builder.js:943
 msgid "Show or hide this field depending on other answers."
 msgstr "הצגה או הסתרה של השדה לפי תשובות אחרות."
 
-#: assets/js/builder.js:949
+#: assets/js/builder.js:962
 msgid "Action"
 msgstr "פעולה"
 
-#: assets/js/builder.js:952
+#: assets/js/builder.js:965
 msgid "Show this field"
 msgstr "להציג את השדה"
 
-#: assets/js/builder.js:952
+#: assets/js/builder.js:965
 msgid "Hide this field"
 msgstr "להסתיר את השדה"
 
-#: assets/js/builder.js:959
+#: assets/js/builder.js:972
 msgid "Match"
 msgstr "התאמה"
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:975
 msgid "if all rules match"
 msgstr "אם כל הכללים מתקיימים"
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:975
 msgid "if any rule matches"
 msgstr "אם כלל כלשהו מתקיים"
 
-#: assets/js/builder.js:977 assets/js/builder.js:994 assets/js/builder.js:996 assets/js/builder.js:1464 assets/js/builder.js:1481
+#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
 msgid "Value"
 msgstr "ערך"
 
-#: assets/js/builder.js:1008
+#: assets/js/builder.js:1021 assets/js/builder.js:1859
 msgid "Field"
 msgstr "שדה"
 
-#: assets/js/builder.js:1020
+#: assets/js/builder.js:1033 assets/js/builder.js:1871
 msgid "Comparison"
 msgstr "השוואה"
 
-#: assets/js/builder.js:1032
+#: assets/js/builder.js:1045 assets/js/builder.js:1911
 msgid "Remove rule"
 msgstr "הסרת כלל"
 
-#: assets/js/builder.js:1043
+#: assets/js/builder.js:1056 assets/js/builder.js:1920
 msgid "Add rule"
 msgstr "הוספת כלל"
 
-#: assets/js/builder.js:1081 assets/js/builder.js:1147
+#: assets/js/builder.js:1094 assets/js/builder.js:1160
 msgid "Label"
 msgstr "תווית"
 
-#: assets/js/builder.js:1091
+#: assets/js/builder.js:1104
 msgid "Type"
 msgstr "סוג"
 
-#: assets/js/builder.js:1108 assets/js/builder.js:1158
+#: assets/js/builder.js:1121 assets/js/builder.js:1171
 msgid "Required"
 msgstr "חובה"
 
-#: assets/js/builder.js:1111 assets/js/builder.js:1328
+#: assets/js/builder.js:1124 assets/js/builder.js:1341
 msgid "Half width"
 msgstr "חצי רוחב"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1143
 msgid "Add field"
 msgstr "הוספת שדה"
 
-#: assets/js/builder.js:1139
+#: assets/js/builder.js:1152
 msgid "Select a field to change its settings."
 msgstr "יש לבחור שדה כדי לשנות את ההגדרות שלו."
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Heading"
 msgstr "כותרת"
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Title of the next page"
 msgstr "כותרת העמוד הבא"
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "לא חובה. כל מה שמתחת למעבר הזה, עד המעבר הבא, הוא עמוד אחד של הטופס."
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1176
 msgid "Text before a choice is made"
 msgstr "טקסט לפני בחירה"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1176
 msgid "Placeholder"
 msgstr "טקסט מציין מקום"
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1181
 msgid "Default value"
 msgstr "ערך ברירת מחדל"
 
-#: assets/js/builder.js:1174
+#: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
 msgstr ""
 
-#: assets/js/builder.js:1174
+#: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr ""
 
-#: assets/js/builder.js:1184
+#: assets/js/builder.js:1197
 msgid "Step"
 msgstr "צעד"
 
-#: assets/js/builder.js:1194
+#: assets/js/builder.js:1207
 msgid "Text next to the checkbox"
 msgstr "טקסט ליד תיבת הסימון"
 
-#: assets/js/builder.js:1194
+#: assets/js/builder.js:1207
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "אפשר להוסיף קישורים, למשל למדיניות הפרטיות שלך."
 
-#: assets/js/builder.js:1199 assets/js/builder.js:1801
+#: assets/js/builder.js:1212 assets/js/builder.js:1814
 msgid "Text"
 msgstr "טקסט"
 
-#: assets/js/builder.js:1199
+#: assets/js/builder.js:1212
 msgid "Basic HTML is allowed."
 msgstr "מותר HTML בסיסי."
 
-#: assets/js/builder.js:1206
+#: assets/js/builder.js:1219
 msgid "Number of stars"
 msgstr "מספר כוכבים"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1234
 msgid "Text under 0"
 msgstr "טקסט מתחת ל-0"
 
-#: assets/js/builder.js:1224
+#: assets/js/builder.js:1237
 msgid "Text under 10"
 msgstr "טקסט מתחת ל-10"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Statements (rows)"
 msgstr "הצהרות (שורות)"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Statement"
 msgstr "הצהרה"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Remove statement"
 msgstr "הסרת הצהרה"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Add statement"
 msgstr "הוספת הצהרה"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 #, php-format
 msgid "Statement %d"
 msgstr "הצהרה %d"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Answers (columns)"
 msgstr "תשובות (עמודות)"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Answer"
 msgstr "תשובה"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Remove answer"
 msgstr "הסרת תשובה"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Add answer"
 msgstr "הוספת תשובה"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 #, php-format
 msgid "Answer %d"
 msgstr "תשובה %d"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Items to rank"
 msgstr "פריטים לדירוג"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Item"
 msgstr "פריט"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Remove item"
 msgstr "הסרת פריט"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Add item"
 msgstr "הוספת פריט"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 #, php-format
 msgid "Item %d"
 msgstr "פריט %d"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for an apartment or suite line"
 msgstr "בקשת שורה לדירה או לקומה"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for a state, province or region"
 msgstr "בקשת מדינה, מחוז או אזור"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for the country"
 msgstr "בקשת המדינה"
 
-#: assets/js/builder.js:1252
+#: assets/js/builder.js:1265
 msgid "Allowed file types"
 msgstr "סוגי קבצים מותרים"
 
-#: assets/js/builder.js:1252
+#: assets/js/builder.js:1265
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "סיומות קבצים מופרדות בפסיקים. אפשר להשתמש רק בסוגים ש־WordPress עצמו מתיר."
 
-#: assets/js/builder.js:1258
+#: assets/js/builder.js:1271
 msgid "Largest file (MB)"
 msgstr "הקובץ הגדול ביותר (MB)"
 
-#: assets/js/builder.js:1258
+#: assets/js/builder.js:1271
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "השרת שלך מתיר עד %s MB."
 
-#: assets/js/builder.js:1261
+#: assets/js/builder.js:1274
 msgid "Number of files"
 msgstr "מספר קבצים"
 
-#: assets/js/builder.js:1267
+#: assets/js/builder.js:1280
 msgid "Attach to the notification email"
 msgstr "לצרף לאימייל ההתראה"
 
-#: assets/js/builder.js:1267
+#: assets/js/builder.js:1280
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "האימייל תמיד מכיל קישור לקובץ. שרתי דואר עלולים לדחות קבצים מצורפים גדולים."
 
-#: assets/js/builder.js:1272
+#: assets/js/builder.js:1285
 msgid "Fields of each row"
 msgstr "השדות של כל שורה"
 
-#: assets/js/builder.js:1276
+#: assets/js/builder.js:1289
 msgid "Fewest rows"
 msgstr "מספר שורות מינימלי"
 
-#: assets/js/builder.js:1279
+#: assets/js/builder.js:1292
 msgid "Most rows"
 msgstr "מספר שורות מרבי"
 
-#: assets/js/builder.js:1283
+#: assets/js/builder.js:1296
 msgid "Text of the add button"
 msgstr "טקסט כפתור ההוספה"
 
-#: assets/js/builder.js:1283 includes/Renderer.php:509
+#: assets/js/builder.js:1296 includes/Renderer.php:514
 msgid "Add another"
 msgstr "הוספת עוד אחד"
 
-#: assets/js/builder.js:1291
+#: assets/js/builder.js:1304
 msgid "Next button"
 msgstr "כפתור הבא"
 
-#: assets/js/builder.js:1291 includes/Renderer.php:248
+#: assets/js/builder.js:1304 includes/Renderer.php:248
 msgid "Next"
 msgstr "הבא"
 
-#: assets/js/builder.js:1294
+#: assets/js/builder.js:1307
 msgid "Back button"
 msgstr "כפתור חזרה"
 
-#: assets/js/builder.js:1294 includes/Renderer.php:249
+#: assets/js/builder.js:1307 includes/Renderer.php:249
 msgid "Previous"
 msgstr "הקודם"
 
-#: assets/js/builder.js:1300 assets/js/builder.js:1991 includes/Fields.php:47
+#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
 msgid "Calculation"
 msgstr "חישוב"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1317
 msgid "Before the result"
 msgstr "לפני התוצאה"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1317
 msgid "For example $"
 msgstr "לדוגמה ₪"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1320
 msgid "After the result"
 msgstr "אחרי התוצאה"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1320
 msgid "For example € or kg"
 msgstr "לדוגמה € או ק\"ג"
 
-#: assets/js/builder.js:1310
+#: assets/js/builder.js:1323
 msgid "Decimals"
 msgstr "ספרות אחרי הנקודה"
 
-#: assets/js/builder.js:1314
+#: assets/js/builder.js:1327
 msgid "Show the result in the form"
 msgstr "הצגת התוצאה בטופס"
 
-#: assets/js/builder.js:1314
+#: assets/js/builder.js:1327
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "יש לכבות עבור שלב ביניים שרק חישובים אחרים משתמשים בו. התוצאה עדיין תופיע בדוא\"ל."
 
-#: assets/js/builder.js:1319
+#: assets/js/builder.js:1332
 msgid "Help text"
 msgstr "טקסט עזרה"
 
-#: assets/js/builder.js:1326
+#: assets/js/builder.js:1339
 msgid "Width"
 msgstr "רוחב"
 
-#: assets/js/builder.js:1328
+#: assets/js/builder.js:1341
 msgid "Full width"
 msgstr "רוחב מלא"
 
-#: assets/js/builder.js:1343
+#: assets/js/builder.js:1356
 msgid "Field ID"
 msgstr "מזהה השדה"
 
-#: assets/js/builder.js:1344
+#: assets/js/builder.js:1357
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "משמש בנוסחאות כ-{%1$s} ובהודעות דוא\"ל כ-{field:%1$s}. שינוי שלו מעדכן את הנוסחאות של הטופס הזה."
 
-#: assets/js/builder.js:1393
+#: assets/js/builder.js:1406
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "טבלת מחירים נותנת ערך לכל תשובה, או לכל צירוף של שתי תשובות (למשל אזור וגודל חבילה). אפשר להשתמש בה בחישוב דרך \"טבלת מחירים\". שמות השורות והעמודות חייבים להיות כתובים בדיוק כמו האפשרויות של השדות."
 
-#: assets/js/builder.js:1401 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "שם"
 
-#: assets/js/builder.js:1404
+#: assets/js/builder.js:1417
 #, php-format
 msgid "ID: %s"
 msgstr "מזהה: %s"
 
-#: assets/js/builder.js:1410
+#: assets/js/builder.js:1423
 msgid "Rows from the choices of"
 msgstr "שורות מהאפשרויות של"
 
-#: assets/js/builder.js:1428
+#: assets/js/builder.js:1441
 msgid "Columns from the choices of"
 msgstr "עמודות מהאפשרויות של"
 
-#: assets/js/builder.js:1460
+#: assets/js/builder.js:1473
 msgid "Column name"
 msgstr "שם העמודה"
 
-#: assets/js/builder.js:1475
+#: assets/js/builder.js:1488
 msgid "Row name"
 msgstr "שם השורה"
 
-#: assets/js/builder.js:1496
+#: assets/js/builder.js:1509
 #, php-format
 msgid "Row %d"
 msgstr "שורה %d"
 
-#: assets/js/builder.js:1497
+#: assets/js/builder.js:1510
 msgid "Add row"
 msgstr "הוספת שורה"
 
-#: assets/js/builder.js:1499
+#: assets/js/builder.js:1512
 #, php-format
 msgid "Column %d"
 msgstr "עמודה %d"
 
-#: assets/js/builder.js:1500
+#: assets/js/builder.js:1513
 msgid "Add column"
 msgstr "הוספת עמודה"
 
-#: assets/js/builder.js:1503
+#: assets/js/builder.js:1516
 msgid "Remove last row"
 msgstr "הסרת השורה האחרונה"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1519
 msgid "Remove last column"
 msgstr "הסרת העמודה האחרונה"
 
-#: assets/js/builder.js:1511
+#: assets/js/builder.js:1524
 msgid "Delete table"
 msgstr "מחיקת הטבלה"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1529
 msgid "Row 1"
 msgstr "שורה 1"
 
-#: assets/js/builder.js:1517
+#: assets/js/builder.js:1530
 msgid "Add price table"
 msgstr "הוספת טבלת מחירים"
 
-#: assets/js/builder.js:1638
+#: assets/js/builder.js:1651
 msgid "Hide smart tags"
 msgstr "הסתרת תגיות חכמות"
 
-#: assets/js/builder.js:1638
+#: assets/js/builder.js:1651
 msgid "Show smart tags"
 msgstr "הצגת תגיות חכמות"
 
-#: assets/js/builder.js:1644
+#: assets/js/builder.js:1657
 msgid "Smart tags"
 msgstr "תגיות חכמות"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1670
 msgid "Other"
 msgstr "אחר"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1717
 msgid "Search pages or paste an address"
 msgstr "חיפוש עמודים או הדבקת כתובת"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1787
 msgid "Theme"
 msgstr "תבנית"
 
-#: assets/js/builder.js:1788 assets/js/builder.js:1814
+#: assets/js/builder.js:1801 assets/js/builder.js:1827
 msgid "Use the theme style"
 msgstr "שימוש בסגנון התבנית"
 
-#: assets/js/builder.js:1796
+#: assets/js/builder.js:1809
 msgid "Button style"
 msgstr "סגנון הכפתור"
 
-#: assets/js/builder.js:1797
+#: assets/js/builder.js:1810
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "כברירת מחדל הכפתורים נראים כמו הכפתורים של התבנית שלך. כדאי לבחור צבעים רק אם רוצים שייראו אחרת."
 
-#: assets/js/builder.js:1799
+#: assets/js/builder.js:1812
 msgid "Background"
 msgstr "רקע"
 
-#: assets/js/builder.js:1800
+#: assets/js/builder.js:1813
 msgid "Background on hover"
 msgstr "רקע במעבר עכבר"
 
-#: assets/js/builder.js:1802
+#: assets/js/builder.js:1815
 msgid "Text on hover"
 msgstr "טקסט במעבר עכבר"
 
-#: assets/js/builder.js:1805
+#: assets/js/builder.js:1818
 msgid "Preview"
 msgstr "תצוגה מקדימה"
 
-#: assets/js/builder.js:1839 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1849
+msgid "Go to a page depending on an answer"
+msgstr ""
+
+#: assets/js/builder.js:1850
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr ""
+
+#: assets/js/builder.js:1903
+msgid "Page address"
+msgstr ""
+
+#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "כללי"
 
-#: assets/js/builder.js:1840
+#: assets/js/builder.js:1946
 msgid "Form description"
 msgstr "תיאור הטופס"
 
-#: assets/js/builder.js:1840
+#: assets/js/builder.js:1946
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "לא חובה. מוצג מעל הטופס כאשר „הצגת תיאור הטופס” מופעל בבלוק, או עם %s. מותר להשתמש ב־HTML."
 
-#: assets/js/builder.js:1843
+#: assets/js/builder.js:1949
 msgid "Button text"
 msgstr "טקסט הכפתור"
 
-#: assets/js/builder.js:1846
+#: assets/js/builder.js:1952
 msgid "Message after sending"
 msgstr "הודעה אחרי השליחה"
 
-#: assets/js/builder.js:1846 assets/js/builder.js:1903 assets/js/builder.js:1931
+#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "מותר להשתמש ב־HTML, למשל <strong>‏, <a href=\"...\"> או <img src=\"...\">."
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1955
 msgid "Or go to this page after sending"
 msgstr "או מעבר לעמוד הזה אחרי השליחה"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1955
 msgid "Leave empty to show the message instead."
 msgstr "אפשר להשאיר ריק כדי להציג את ההודעה במקום."
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1963
 msgid "Show the progress bar"
 msgstr "להציג את סרגל ההתקדמות"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1963
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "לטפסים עם מעברי עמוד: „שלב 1 מתוך 3” מעל הטופס."
 
-#: assets/js/builder.js:1858
+#: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
 msgstr ""
 
-#: assets/js/builder.js:1866
+#: assets/js/builder.js:1975
 msgid "Form password"
 msgstr ""
 
-#: assets/js/builder.js:1867
+#: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr ""
 
-#: assets/js/builder.js:1875 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1876
+#: assets/js/builder.js:1985
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "הגנה על הטופס הזה באמצעות ה-CAPTCHA שהוגדר בהגדרות."
 
-#: assets/js/builder.js:1876
+#: assets/js/builder.js:1985
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "עדיין לא הוגדר CAPTCHA. אפשר להוסיף ב-SmokyForms > הגדרות. שדה המלכודת ובדיקת הזמן מגינים על כל טופס בכל מקרה."
 
-#: assets/js/builder.js:1889
+#: assets/js/builder.js:1998
 msgid "Notification to you"
 msgstr "התראה אליך"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1999
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "הגרסה החינמית של SmokyForms שולחת לך כל פנייה באימייל ואינה שומרת אותה. SmokyForms Pro (בקרוב) שומר את כל הפניות בלוח הבקרה, עם חיפוש וייצוא ל־CSV. אם הדוא\"ל נכשל, השליחה נשמרת ב-SmokyForms > לא נמסרו."
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2000
 msgid "Send me an email for every entry"
 msgstr "לשלוח לי דוא\"ל על כל שליחה"
 
-#: assets/js/builder.js:1897 includes/Mail.php:426
+#: assets/js/builder.js:2006 includes/Mail.php:426
 msgid "Send to"
 msgstr "שליחה אל"
 
-#: assets/js/builder.js:1897
+#: assets/js/builder.js:2006
 msgid "Separate several addresses with commas."
 msgstr "יש להפריד בין כתובות בפסיקים."
 
-#: assets/js/builder.js:1900 assets/js/builder.js:1928
+#: assets/js/builder.js:2009 assets/js/builder.js:2037
 msgid "Subject"
 msgstr "נושא"
 
-#: assets/js/builder.js:1903 assets/js/builder.js:1931 includes/Templates.php:92
+#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
 msgid "Message"
 msgstr "הודעה"
 
-#: assets/js/builder.js:1910
+#: assets/js/builder.js:2019
 msgid "Confirmation to the visitor"
 msgstr "אישור למבקר"
 
-#: assets/js/builder.js:1911
+#: assets/js/builder.js:2020
 msgid "Send the visitor a confirmation email"
 msgstr "שליחת דוא\"ל אישור למבקר"
 
-#: assets/js/builder.js:1918
+#: assets/js/builder.js:2027
 msgid "Address from the field"
 msgstr "כתובת מהשדה"
 
-#: assets/js/builder.js:1927
+#: assets/js/builder.js:2036
 msgid "Add an Email field to the form first."
 msgstr "יש להוסיף קודם שדה דוא\"ל לטופס."
 
-#: assets/js/builder.js:1978 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "הוספת טופס חדש"
 
-#: assets/js/builder.js:1979
+#: assets/js/builder.js:2088
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "אפשר להתחיל מטופס מוכן או מטופס ריק. כל התבניות, כולל המחשבונים, בחינם."
 
-#: assets/js/builder.js:2071 includes/Importer.php:65
+#: assets/js/builder.js:2180 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "לא ניתן היה לשמור את הטופס."
 
-#: assets/js/builder.js:2082 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "כל הטפסים"
 
-#: assets/js/builder.js:2083 assets/js/builder.js:2083 includes/Notifications.php:41
+#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
 msgid "Form name"
 msgstr "שם הטופס"
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "קוד מקוצר"
 
-#: assets/js/builder.js:2090 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "הצגה"
 
-#: assets/js/builder.js:2091
+#: assets/js/builder.js:2200
 msgid "Saving…"
 msgstr "שומר…"
 
-#: assets/js/builder.js:2091
+#: assets/js/builder.js:2200
 msgid "Save form"
 msgstr "שמירת הטופס"
 
-#: assets/js/builder.js:2097
+#: assets/js/builder.js:2206
 msgid "Price tables"
 msgstr "טבלאות מחירים"
 
-#: assets/js/builder.js:2097 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "הגדרות"
 
-#: assets/js/builder.js:2219
+#: assets/js/builder.js:2328
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "אפשר להוסיף אותו לעמוד עם הבלוק SmokyForms או הקוד המקוצר."
 
-#: assets/js/builder.js:2220
+#: assets/js/builder.js:2329
 msgid "You have unsaved changes."
 msgstr "יש שינויים שלא נשמרו."
 
@@ -1369,7 +1381,7 @@ msgstr "למחוק את השליחה הזו לצמיתות?"
 msgid "Yes, delete"
 msgstr "כן, למחוק"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:247
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "לא ניתן היה לבדוק את הטופס. יש לטעון מחדש את העמוד ולנסות שוב."
 
@@ -1422,59 +1434,63 @@ msgid "Checkboxes"
 msgstr "תיבות סימון"
 
 #: includes/Fields.php:36
+msgid "Slider"
+msgstr ""
+
+#: includes/Fields.php:37
 msgid "Rating"
 msgstr "דירוג"
 
-#: includes/Fields.php:37
+#: includes/Fields.php:38
 msgid "Net Promoter Score"
 msgstr "Net Promoter Score"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:39
 msgid "Likert scale"
 msgstr "סקאלת ליקרט"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:40
 msgid "Ranking"
 msgstr "דירוג"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:41
 msgid "Date"
 msgstr "תאריך"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42
 msgid "Address"
 msgstr "כתובת"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43
 msgid "Hidden field"
 msgstr "שדה נסתר"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Consent checkbox"
 msgstr "תיבת הסכמה"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "File upload"
 msgstr "העלאת קובץ"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "Signature"
 msgstr "חתימה"
 
-#: includes/Fields.php:50
+#: includes/Fields.php:51
 msgid "Review answers"
 msgstr ""
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Page break"
 msgstr "מעבר עמוד"
 
-#: includes/Fields.php:333 includes/Fields.php:354 includes/Renderer.php:732 includes/Uploads.php:203
+#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "זהו שדה חובה."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:336
+#: includes/Fields.php:342
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1482,66 +1498,66 @@ msgstr[0] "יש למלא לפחות שורה %s."
 msgstr[1] "יש למלא לפחות %s שורות."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:339
+#: includes/Fields.php:345
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "יש למלא לכל היותר שורה %s."
 msgstr[1] "יש למלא לכל היותר %s שורות."
 
-#: includes/Fields.php:379 includes/Renderer.php:746
+#: includes/Fields.php:385 includes/Renderer.php:751
 msgid "Please answer every row."
 msgstr "נא להשיב בכל שורה."
 
-#: includes/Fields.php:411 includes/Renderer.php:747
+#: includes/Fields.php:417 includes/Renderer.php:752
 msgid "Please fill in the whole address."
 msgstr "נא למלא את הכתובת המלאה."
 
-#: includes/Fields.php:424
+#: includes/Fields.php:430
 msgid "The signature could not be read. Please sign again."
 msgstr "לא ניתן היה לקרוא את החתימה. יש לחתום שוב."
 
-#: includes/Fields.php:441 includes/Renderer.php:733
+#: includes/Fields.php:447 includes/Renderer.php:738
 msgid "Please enter a valid email address."
 msgstr "יש להזין כתובת דוא\"ל תקינה."
 
-#: includes/Fields.php:449 includes/Renderer.php:734
+#: includes/Fields.php:455 includes/Renderer.php:739
 msgid "Please enter a valid website address."
 msgstr "יש להזין כתובת אתר תקינה."
 
-#: includes/Fields.php:455
+#: includes/Fields.php:461
 msgid "Please enter a valid phone number."
 msgstr "יש להזין מספר טלפון תקין."
 
-#: includes/Fields.php:461 includes/Renderer.php:735
+#: includes/Fields.php:468 includes/Renderer.php:740
 msgid "Please enter a number."
 msgstr "יש להזין מספר."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:466
+#: includes/Fields.php:473
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "יש להזין מספר של %s לפחות."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:470
+#: includes/Fields.php:477
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "יש להזין מספר של %s לכל היותר."
 
-#: includes/Fields.php:477
+#: includes/Fields.php:484
 msgid "Please enter a valid date."
 msgstr "יש להזין תאריך תקין."
 
-#: includes/Fields.php:483 includes/Fields.php:488 includes/Fields.php:494 includes/Renderer.php:745
+#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
 msgid "Please choose one of the options."
 msgstr "יש לבחור אחת מהאפשרויות."
 
-#: includes/Fields.php:605 includes/Templates.php:335
+#: includes/Fields.php:612 includes/Templates.php:335
 msgid "Yes"
 msgstr "כן"
 
-#: includes/Fields.php:605 includes/Templates.php:335
+#: includes/Fields.php:612 includes/Templates.php:335
 msgid "No"
 msgstr "לא"
 
@@ -1557,23 +1573,23 @@ msgstr "עדיין אין טפסים."
 msgid "No forms in the Trash."
 msgstr "אין טפסים בפח."
 
-#: includes/Forms.php:59
+#: includes/Forms.php:92
 msgid "Submit"
 msgstr "שליחה"
 
-#: includes/Forms.php:60
+#: includes/Forms.php:93
 msgid "Thank you! Your message has been sent."
 msgstr "תודה! ההודעה שלך נשלחה."
 
-#: includes/Forms.php:65
+#: includes/Forms.php:99
 msgid "New entry: {form_title}"
 msgstr "שליחה חדשה: {form_title}"
 
-#: includes/Forms.php:71 includes/Templates.php:97
+#: includes/Forms.php:105 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "תודה על ההודעה"
 
-#: includes/Forms.php:72 includes/Templates.php:98
+#: includes/Forms.php:106 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1587,8 +1603,20 @@ msgstr ""
 "\n"
 "{all_fields}"
 
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr ""
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr ""
+
 #. translators: %s: tag type of the other plugin
-#: includes/Import/Cf7.php:121
+#: includes/Import/Cf7.php:212
 #, php-format
 msgid "The tag \"%s\" has no equivalent and was left out."
 msgstr "לתגית \"%s\" אין מקבילה והיא דולגה."
@@ -1826,54 +1854,58 @@ msgid "ID of the page author"
 msgstr "מזהה כותב העמוד"
 
 #: includes/Notifications.php:56
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr ""
+
+#: includes/Notifications.php:57
 msgid "Visitor IP address"
 msgstr "כתובת ה־IP של המבקר"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:58
 msgid "Logged-in user: ID"
 msgstr "משתמש מחובר: מזהה"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:59
 msgid "Logged-in user: display name"
 msgstr "משתמש מחובר: שם תצוגה"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:60
 msgid "Logged-in user: full name"
 msgstr "משתמש מחובר: שם מלא"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:61
 msgid "Logged-in user: first name"
 msgstr "משתמש מחובר: שם פרטי"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:62
 msgid "Logged-in user: last name"
 msgstr "משתמש מחובר: שם משפחה"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:63
 msgid "Logged-in user: email"
 msgstr "משתמש מחובר: אימייל"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:64
 msgid "Logged-in user: profile field"
 msgstr "משתמש מחובר: שדה בפרופיל"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:65
 msgid "Login address"
 msgstr "כתובת התחברות"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:66
 msgid "Logout address"
 msgstr "כתובת התנתקות"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:67
 msgid "Registration address"
 msgstr "כתובת הרשמה"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:68
 msgid "Lost password address"
 msgstr "כתובת שחזור סיסמה"
 
-#: includes/Notifications.php:153
+#: includes/Notifications.php:173
 msgid "The site could not send the email."
 msgstr "האתר לא הצליח לשלוח את הדוא\"ל."
 
@@ -1885,12 +1917,12 @@ msgstr "SmokyForms: הטופס הזה לא קיים."
 msgid "Leave this field empty"
 msgstr "יש להשאיר את השדה הזה ריק"
 
-#: includes/Renderer.php:285 includes/Renderer.php:737 includes/Submission.php:181
+#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "יש לבדוק את הטופס ולנסות שוב."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:404
+#: includes/Renderer.php:409
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1898,75 +1930,75 @@ msgstr[0] "כוכב %s"
 msgstr[1] "%s כוכבים"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:446
+#: includes/Renderer.php:451
 #, php-format
 msgid "Move up: %s"
 msgstr "הזזה למעלה: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:448
+#: includes/Renderer.php:453
 #, php-format
 msgid "Move down: %s"
 msgstr "הזזה למטה: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:455
+#: includes/Renderer.php:460
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s נמצא עכשיו במקום %2$s מתוך %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:482
+#: includes/Renderer.php:487
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "סוגי קבצים מותרים: %1$s. עד %2$s MB לקובץ."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:484 includes/Uploads.php:207
+#: includes/Renderer.php:489 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "אפשר להעלות לכל היותר קובץ %s."
 msgstr[1] "אפשר להעלות לכל היותר %s קבצים."
 
-#: includes/Renderer.php:500
+#: includes/Renderer.php:505
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "לחתימה נדרש JavaScript. יש להפעיל אותו בדפדפן."
 
-#: includes/Renderer.php:522
+#: includes/Renderer.php:527
 msgid "Choose…"
 msgstr "בחירה…"
 
-#: includes/Renderer.php:610 includes/Renderer.php:610
+#: includes/Renderer.php:615 includes/Renderer.php:615
 msgid "Remove this row"
 msgstr "הסרת השורה"
 
-#: includes/Renderer.php:698
+#: includes/Renderer.php:703
 msgid "Security question"
 msgstr "שאלת אבטחה"
 
-#: includes/Renderer.php:736
+#: includes/Renderer.php:741
 msgid "Sending…"
 msgstr "שולח…"
 
-#: includes/Renderer.php:738
+#: includes/Renderer.php:743
 msgid "The form could not be sent. Please try again."
 msgstr "לא ניתן היה לשלוח את הטופס. יש לנסות שוב."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:740
+#: includes/Renderer.php:745
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "שלב %1$s מתוך %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:742 includes/Uploads.php:220
+#: includes/Renderer.php:747 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s גדול מ־%2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:744 includes/Uploads.php:225
+#: includes/Renderer.php:749 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: סוג הקובץ הזה אינו מותר."
@@ -1983,11 +2015,11 @@ msgstr "לא ניתן היה לשלוח את ההודעה שלכם כי היא �
 msgid "Your message was marked as spam and could not be sent."
 msgstr "ההודעה שלכם סומנה כספאם ולא ניתן היה לשלוח אותה."
 
-#: includes/Submission.php:250
+#: includes/Submission.php:263
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "זה היה מהיר מאוד. יש להמתין רגע ולשלוח את הטופס שוב."
 
-#: includes/Submission.php:258
+#: includes/Submission.php:271
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "יותר מדי שליחות. יש להמתין דקה ולנסות שוב."
 

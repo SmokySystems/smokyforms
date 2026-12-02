@@ -42,7 +42,7 @@ msgstr "ここに表示するフォームを選択してください。"
 msgid "Basic fields"
 msgstr "基本フィールド"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1178
+#: assets/js/builder.js:24 assets/js/builder.js:1191
 msgid "Choices"
 msgstr "選択肢"
 
@@ -70,7 +70,7 @@ msgstr "四捨五入"
 msgid "round(value, decimals)"
 msgstr "round(値, 小数点以下の桁数)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1184
+#: assets/js/builder.js:32 assets/js/builder.js:1197
 msgid "Smallest"
 msgstr "最小値"
 
@@ -78,7 +78,7 @@ msgstr "最小値"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1184
+#: assets/js/builder.js:33 assets/js/builder.js:1197
 msgid "Largest"
 msgstr "最大値"
 
@@ -122,962 +122,974 @@ msgstr "選択肢 2"
 msgid "Third choice"
 msgstr "選択肢 3"
 
-#: assets/js/builder.js:100
+#: assets/js/builder.js:105
 msgid "Consent"
 msgstr "同意"
 
-#: assets/js/builder.js:101
+#: assets/js/builder.js:106
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "このサイトが私のデータを保存・処理することに同意します。"
 
-#: assets/js/builder.js:105 includes/Fields.php:49
+#: assets/js/builder.js:110 includes/Fields.php:50
 msgid "Text block"
 msgstr "テキストブロック"
 
-#: assets/js/builder.js:109 includes/Fields.php:48
+#: assets/js/builder.js:114 includes/Fields.php:49
 msgid "Section heading"
 msgstr "セクション見出し"
 
-#: assets/js/builder.js:112
+#: assets/js/builder.js:117
 msgid "Please check your answers"
 msgstr "回答を確認してください"
 
-#: assets/js/builder.js:118 includes/Templates.php:350
+#: assets/js/builder.js:123 includes/Templates.php:350
 msgid "Not at all likely"
 msgstr "まったく可能性がない"
 
-#: assets/js/builder.js:119 includes/Templates.php:350
+#: assets/js/builder.js:124 includes/Templates.php:350
 msgid "Extremely likely"
 msgstr "非常に可能性が高い"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement one"
 msgstr "記述1"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement two"
 msgstr "記述2"
 
-#: assets/js/builder.js:122
+#: assets/js/builder.js:127
 msgid "Statement three"
 msgstr "記述3"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Strongly disagree"
 msgstr "まったくそう思わない"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Disagree"
 msgstr "そう思わない"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Neutral"
 msgstr "どちらでもない"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Agree"
 msgstr "そう思う"
 
-#: assets/js/builder.js:123 includes/Templates.php:373
+#: assets/js/builder.js:128 includes/Templates.php:373
 msgid "Strongly agree"
 msgstr "非常にそう思う"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "First item"
 msgstr "1番目の項目"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "Second item"
 msgstr "2番目の項目"
 
-#: assets/js/builder.js:126
+#: assets/js/builder.js:131
 msgid "Third item"
 msgstr "3番目の項目"
 
-#: assets/js/builder.js:143 includes/Fields.php:46
+#: assets/js/builder.js:148 includes/Fields.php:47
 msgid "Repeating group"
 msgstr "繰り返しグループ"
 
-#: assets/js/builder.js:176
+#: assets/js/builder.js:181
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: 行数"
 
-#: assets/js/builder.js:179
+#: assets/js/builder.js:184
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: %2$s の合計"
 
-#: assets/js/builder.js:185
+#: assets/js/builder.js:190
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: ファイル数"
 
-#: assets/js/builder.js:244
+#: assets/js/builder.js:249
 msgid "and"
 msgstr "かつ"
 
-#: assets/js/builder.js:244
+#: assets/js/builder.js:249
 msgid "or"
 msgstr "または"
 
-#: assets/js/builder.js:303
+#: assets/js/builder.js:308
 msgid "Empty text block"
 msgstr "空のテキストブロック"
 
-#: assets/js/builder.js:319
+#: assets/js/builder.js:324
 msgid "No formula yet"
 msgstr "数式はまだありません"
 
-#: assets/js/builder.js:327
+#: assets/js/builder.js:332
 msgid "Next page"
 msgstr "次のページ"
 
-#: assets/js/builder.js:368 includes/Fields.php:258
+#: assets/js/builder.js:381 includes/Fields.php:264
 msgid "Street address"
 msgstr "町名・番地"
 
-#: assets/js/builder.js:368 includes/Fields.php:259
+#: assets/js/builder.js:381 includes/Fields.php:265
 msgid "Apartment, suite, etc."
 msgstr "アパート・マンション名・部屋番号など"
 
-#: assets/js/builder.js:368 includes/Fields.php:260
+#: assets/js/builder.js:381 includes/Fields.php:266
 msgid "City"
 msgstr "市区町村"
 
-#: assets/js/builder.js:368 includes/Fields.php:261
+#: assets/js/builder.js:381 includes/Fields.php:267
 msgid "State / Province / Region"
 msgstr "都道府県・州・地域"
 
-#: assets/js/builder.js:368 includes/Fields.php:262
+#: assets/js/builder.js:381 includes/Fields.php:268
 msgid "ZIP / Postal code"
 msgstr "郵便番号"
 
-#: assets/js/builder.js:368 includes/Fields.php:263
+#: assets/js/builder.js:381 includes/Fields.php:269
 msgid "Country"
 msgstr "国"
 
-#: assets/js/builder.js:378
+#: assets/js/builder.js:391
 msgid "No fields yet"
 msgstr "まだ項目がありません"
 
-#: assets/js/builder.js:397
+#: assets/js/builder.js:410
 msgid "No label"
 msgstr "ラベルなし"
 
-#: assets/js/builder.js:404 assets/js/builder.js:929
+#: assets/js/builder.js:417 assets/js/builder.js:942
 msgid "Conditional logic"
 msgstr "条件ロジック"
 
-#: assets/js/builder.js:428
+#: assets/js/builder.js:441
 msgid "Click or drag fields from the list on the left."
 msgstr "左のリストのフィールドをクリックするか、ドラッグしてください。"
 
-#: assets/js/builder.js:475
+#: assets/js/builder.js:488
 #, php-format
 msgid "Field: %s"
 msgstr "フィールド: %s"
 
-#: assets/js/builder.js:483 assets/js/builder.js:599 assets/js/builder.js:1115
+#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
 msgid "Move up"
 msgstr "上へ移動"
 
-#: assets/js/builder.js:486 assets/js/builder.js:602
+#: assets/js/builder.js:499 assets/js/builder.js:615
 msgid "Move down"
 msgstr "下へ移動"
 
-#: assets/js/builder.js:489 includes/Admin/Menu.php:191
+#: assets/js/builder.js:502 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "複製"
 
-#: assets/js/builder.js:492 assets/js/builder.js:1120 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "削除"
 
-#: assets/js/builder.js:528 assets/js/builder.js:547
+#: assets/js/builder.js:541 assets/js/builder.js:560
 msgid "Choice"
 msgstr "選択肢"
 
-#: assets/js/builder.js:529 assets/js/builder.js:550
+#: assets/js/builder.js:542 assets/js/builder.js:563
 msgid "Value in calculations"
 msgstr "計算での値"
 
-#: assets/js/builder.js:530 assets/js/builder.js:553
+#: assets/js/builder.js:543 assets/js/builder.js:566
 msgid "Default"
 msgstr "初期値"
 
-#: assets/js/builder.js:536 assets/js/builder.js:540
+#: assets/js/builder.js:549 assets/js/builder.js:553
 msgid "Choose a picture"
 msgstr ""
 
-#: assets/js/builder.js:546
+#: assets/js/builder.js:559
 msgid "Picture"
 msgstr ""
 
-#: assets/js/builder.js:561
+#: assets/js/builder.js:574
 msgid "Remove choice"
 msgstr "選択肢を削除"
 
-#: assets/js/builder.js:569
+#: assets/js/builder.js:582
 #, php-format
 msgid "Choice %d"
 msgstr "選択肢 %d"
 
-#: assets/js/builder.js:570
+#: assets/js/builder.js:583
 msgid "Add choice"
 msgstr "選択肢を追加"
 
-#: assets/js/builder.js:571
+#: assets/js/builder.js:584
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "値は、この選択肢が計算でいくつとして扱われるか（例: 価格）です。チェックボックスでは、チェックされたすべての選択肢の値が合計されます。"
 
-#: assets/js/builder.js:695 assets/js/builder.js:1011
+#: assets/js/builder.js:708 assets/js/builder.js:1024
 #, php-format
 msgid "Missing field: %s"
 msgstr "見つからないフィールド: %s"
 
-#: assets/js/builder.js:703
+#: assets/js/builder.js:716
 msgid "Click fields and operators below to build the calculation."
 msgstr "下のフィールドと演算子をクリックして計算を組み立てます。"
 
-#: assets/js/builder.js:715
+#: assets/js/builder.js:728
 msgid "Build by clicking"
 msgstr "クリックで作成"
 
-#: assets/js/builder.js:718
+#: assets/js/builder.js:731
 msgid "Write the formula"
 msgstr "数式を書く"
 
-#: assets/js/builder.js:727
+#: assets/js/builder.js:740
 msgid "Undo"
 msgstr "元に戻す"
 
-#: assets/js/builder.js:730 includes/Renderer.php:498
+#: assets/js/builder.js:743 includes/Renderer.php:503
 msgid "Clear"
 msgstr "クリア"
 
-#: assets/js/builder.js:732 assets/js/builder.js:1649 assets/js/builder.js:2097 includes/Admin/Menu.php:157
+#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "フィールド"
 
-#: assets/js/builder.js:741
+#: assets/js/builder.js:754
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "先に数値・選択肢・日付のフィールドを追加してください。ここに表示されます。"
 
-#: assets/js/builder.js:742
+#: assets/js/builder.js:755
 msgid "Operators"
 msgstr "演算子"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Power"
 msgstr "べき乗"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Remainder"
 msgstr "余り"
 
-#: assets/js/builder.js:747
+#: assets/js/builder.js:760
 msgid "Comma (between values of a function)"
 msgstr "カンマ（関数の値の区切り）"
 
-#: assets/js/builder.js:752 assets/js/builder.js:763 includes/Fields.php:32
+#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
 msgid "Number"
 msgstr "数値"
 
-#: assets/js/builder.js:766
+#: assets/js/builder.js:779
 msgid "Add number"
 msgstr "数値を追加"
 
-#: assets/js/builder.js:768
+#: assets/js/builder.js:781
 msgid "Conditions"
 msgstr "条件"
 
-#: assets/js/builder.js:778
+#: assets/js/builder.js:791
 msgid "Functions"
 msgstr "関数"
 
-#: assets/js/builder.js:791 assets/js/builder.js:1516 includes/Templates.php:242
+#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
 msgid "Price table"
 msgstr "価格表"
 
-#: assets/js/builder.js:796
+#: assets/js/builder.js:809
 msgid "Table"
 msgstr "表"
 
-#: assets/js/builder.js:807
+#: assets/js/builder.js:820
 msgid "Row from the answer of"
 msgstr "行を決める回答"
 
-#: assets/js/builder.js:818
+#: assets/js/builder.js:831
 msgid "Column from the answer of"
 msgstr "列を決める回答"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:833
 msgid "Only one column"
 msgstr "1 列のみ"
 
-#: assets/js/builder.js:830
+#: assets/js/builder.js:843
 msgid "Insert price"
 msgstr "価格を挿入"
 
-#: assets/js/builder.js:834
+#: assets/js/builder.js:847
 msgid "Formula"
 msgstr "数式"
 
-#: assets/js/builder.js:835
+#: assets/js/builder.js:848
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "フィールドは {field_id} と書きます。例: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:845
+#: assets/js/builder.js:858
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "数式がまだ完成していません。括弧、カンマ、演算子を確認してください。"
 
-#: assets/js/builder.js:845
+#: assets/js/builder.js:858
 msgid "The formula is valid."
 msgstr "数式は有効です。"
 
-#: assets/js/builder.js:850
+#: assets/js/builder.js:863
 msgid "Try it"
 msgstr "試してみる"
 
-#: assets/js/builder.js:899
+#: assets/js/builder.js:912
 msgid "Result:"
 msgstr "結果:"
 
-#: assets/js/builder.js:907
+#: assets/js/builder.js:920
 msgid "is"
 msgstr "が次と等しい"
 
-#: assets/js/builder.js:908
+#: assets/js/builder.js:921
 msgid "is not"
 msgstr "が次と等しくない"
 
-#: assets/js/builder.js:909
+#: assets/js/builder.js:922
 msgid "is empty"
 msgstr "が空"
 
-#: assets/js/builder.js:910
+#: assets/js/builder.js:923
 msgid "is not empty"
 msgstr "が空でない"
 
-#: assets/js/builder.js:911
+#: assets/js/builder.js:924
 msgid "is greater than"
 msgstr "が次より大きい"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:925
 msgid "is less than"
 msgstr "が次より小さい"
 
-#: assets/js/builder.js:913
+#: assets/js/builder.js:926
 msgid "contains"
 msgstr "が次を含む"
 
-#: assets/js/builder.js:930
+#: assets/js/builder.js:943
 msgid "Show or hide this field depending on other answers."
 msgstr "ほかの回答に応じてこの項目を表示または非表示にします。"
 
-#: assets/js/builder.js:949
+#: assets/js/builder.js:962
 msgid "Action"
 msgstr "動作"
 
-#: assets/js/builder.js:952
+#: assets/js/builder.js:965
 msgid "Show this field"
 msgstr "この項目を表示"
 
-#: assets/js/builder.js:952
+#: assets/js/builder.js:965
 msgid "Hide this field"
 msgstr "この項目を非表示"
 
-#: assets/js/builder.js:959
+#: assets/js/builder.js:972
 msgid "Match"
 msgstr "一致条件"
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:975
 msgid "if all rules match"
 msgstr "すべてのルールに一致したら"
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:975
 msgid "if any rule matches"
 msgstr "いずれかのルールに一致したら"
 
-#: assets/js/builder.js:977 assets/js/builder.js:994 assets/js/builder.js:996 assets/js/builder.js:1464 assets/js/builder.js:1481
+#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
 msgid "Value"
 msgstr "値"
 
-#: assets/js/builder.js:1008
+#: assets/js/builder.js:1021 assets/js/builder.js:1859
 msgid "Field"
 msgstr "項目"
 
-#: assets/js/builder.js:1020
+#: assets/js/builder.js:1033 assets/js/builder.js:1871
 msgid "Comparison"
 msgstr "比較"
 
-#: assets/js/builder.js:1032
+#: assets/js/builder.js:1045 assets/js/builder.js:1911
 msgid "Remove rule"
 msgstr "ルールを削除"
 
-#: assets/js/builder.js:1043
+#: assets/js/builder.js:1056 assets/js/builder.js:1920
 msgid "Add rule"
 msgstr "ルールを追加"
 
-#: assets/js/builder.js:1081 assets/js/builder.js:1147
+#: assets/js/builder.js:1094 assets/js/builder.js:1160
 msgid "Label"
 msgstr "ラベル"
 
-#: assets/js/builder.js:1091
+#: assets/js/builder.js:1104
 msgid "Type"
 msgstr "種類"
 
-#: assets/js/builder.js:1108 assets/js/builder.js:1158
+#: assets/js/builder.js:1121 assets/js/builder.js:1171
 msgid "Required"
 msgstr "必須"
 
-#: assets/js/builder.js:1111 assets/js/builder.js:1328
+#: assets/js/builder.js:1124 assets/js/builder.js:1341
 msgid "Half width"
 msgstr "半分の幅"
 
-#: assets/js/builder.js:1130
+#: assets/js/builder.js:1143
 msgid "Add field"
 msgstr "項目を追加"
 
-#: assets/js/builder.js:1139
+#: assets/js/builder.js:1152
 msgid "Select a field to change its settings."
 msgstr "設定を変更するフィールドを選択してください。"
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Heading"
 msgstr "見出し"
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Title of the next page"
 msgstr "次のページのタイトル"
 
-#: assets/js/builder.js:1147
+#: assets/js/builder.js:1160
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "任意。この区切りから次の区切りまでがフォームの 1 ページになります。"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1176
 msgid "Text before a choice is made"
 msgstr "選択前に表示するテキスト"
 
-#: assets/js/builder.js:1163
+#: assets/js/builder.js:1176
 msgid "Placeholder"
 msgstr "プレースホルダー"
 
-#: assets/js/builder.js:1168
+#: assets/js/builder.js:1181
 msgid "Default value"
 msgstr "初期値"
 
-#: assets/js/builder.js:1174
+#: assets/js/builder.js:1187
 msgid "Show the choices as pictures"
 msgstr ""
 
-#: assets/js/builder.js:1174
+#: assets/js/builder.js:1187
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr ""
 
-#: assets/js/builder.js:1184
+#: assets/js/builder.js:1197
 msgid "Step"
 msgstr "刻み"
 
-#: assets/js/builder.js:1194
+#: assets/js/builder.js:1207
 msgid "Text next to the checkbox"
 msgstr "チェックボックスの横のテキスト"
 
-#: assets/js/builder.js:1194
+#: assets/js/builder.js:1207
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "リンクを使えます（例: プライバシーポリシーへのリンク）。"
 
-#: assets/js/builder.js:1199 assets/js/builder.js:1801
+#: assets/js/builder.js:1212 assets/js/builder.js:1814
 msgid "Text"
 msgstr "テキスト"
 
-#: assets/js/builder.js:1199
+#: assets/js/builder.js:1212
 msgid "Basic HTML is allowed."
 msgstr "基本的な HTML を使えます。"
 
-#: assets/js/builder.js:1206
+#: assets/js/builder.js:1219
 msgid "Number of stars"
 msgstr "星の数"
 
-#: assets/js/builder.js:1221
+#: assets/js/builder.js:1234
 msgid "Text under 0"
 msgstr "0の下のテキスト"
 
-#: assets/js/builder.js:1224
+#: assets/js/builder.js:1237
 msgid "Text under 10"
 msgstr "10の下のテキスト"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Statements (rows)"
 msgstr "記述（行）"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Statement"
 msgstr "記述"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Remove statement"
 msgstr "記述を削除"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 msgid "Add statement"
 msgstr "記述を追加"
 
-#: assets/js/builder.js:1230
+#: assets/js/builder.js:1243
 #, php-format
 msgid "Statement %d"
 msgstr "記述 %d"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Answers (columns)"
 msgstr "回答（列）"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Answer"
 msgstr "回答"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Remove answer"
 msgstr "回答を削除"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 msgid "Add answer"
 msgstr "回答を追加"
 
-#: assets/js/builder.js:1233
+#: assets/js/builder.js:1246
 #, php-format
 msgid "Answer %d"
 msgstr "回答 %d"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Items to rank"
 msgstr "並べ替える項目"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Item"
 msgstr "項目"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Remove item"
 msgstr "項目を削除"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 msgid "Add item"
 msgstr "項目を追加"
 
-#: assets/js/builder.js:1238
+#: assets/js/builder.js:1251
 #, php-format
 msgid "Item %d"
 msgstr "項目 %d"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for an apartment or suite line"
 msgstr "アパート・部屋番号の欄を表示する"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for a state, province or region"
 msgstr "都道府県・州・地域の欄を表示する"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1256
 msgid "Ask for the country"
 msgstr "国の欄を表示する"
 
-#: assets/js/builder.js:1252
+#: assets/js/builder.js:1265
 msgid "Allowed file types"
 msgstr "許可するファイル形式"
 
-#: assets/js/builder.js:1252
+#: assets/js/builder.js:1265
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "カンマ区切りの拡張子。WordPress 自体が許可している形式のみ使えます。"
 
-#: assets/js/builder.js:1258
+#: assets/js/builder.js:1271
 msgid "Largest file (MB)"
 msgstr "最大ファイルサイズ (MB)"
 
-#: assets/js/builder.js:1258
+#: assets/js/builder.js:1271
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "お使いのサーバーでは最大 %s MB まで可能です。"
 
-#: assets/js/builder.js:1261
+#: assets/js/builder.js:1274
 msgid "Number of files"
 msgstr "ファイル数"
 
-#: assets/js/builder.js:1267
+#: assets/js/builder.js:1280
 msgid "Attach to the notification email"
 msgstr "通知メールに添付"
 
-#: assets/js/builder.js:1267
+#: assets/js/builder.js:1280
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "メールには常にファイルへのリンクが入ります。大きな添付ファイルはメールサーバーに拒否されることがあります。"
 
-#: assets/js/builder.js:1272
+#: assets/js/builder.js:1285
 msgid "Fields of each row"
 msgstr "各行の項目"
 
-#: assets/js/builder.js:1276
+#: assets/js/builder.js:1289
 msgid "Fewest rows"
 msgstr "最小行数"
 
-#: assets/js/builder.js:1279
+#: assets/js/builder.js:1292
 msgid "Most rows"
 msgstr "最大行数"
 
-#: assets/js/builder.js:1283
+#: assets/js/builder.js:1296
 msgid "Text of the add button"
 msgstr "追加ボタンのテキスト"
 
-#: assets/js/builder.js:1283 includes/Renderer.php:509
+#: assets/js/builder.js:1296 includes/Renderer.php:514
 msgid "Add another"
 msgstr "もう 1 つ追加"
 
-#: assets/js/builder.js:1291
+#: assets/js/builder.js:1304
 msgid "Next button"
 msgstr "次へボタン"
 
-#: assets/js/builder.js:1291 includes/Renderer.php:248
+#: assets/js/builder.js:1304 includes/Renderer.php:248
 msgid "Next"
 msgstr "次へ"
 
-#: assets/js/builder.js:1294
+#: assets/js/builder.js:1307
 msgid "Back button"
 msgstr "戻るボタン"
 
-#: assets/js/builder.js:1294 includes/Renderer.php:249
+#: assets/js/builder.js:1307 includes/Renderer.php:249
 msgid "Previous"
 msgstr "前へ"
 
-#: assets/js/builder.js:1300 assets/js/builder.js:1991 includes/Fields.php:47
+#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
 msgid "Calculation"
 msgstr "計算"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1317
 msgid "Before the result"
 msgstr "結果の前"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1317
 msgid "For example $"
 msgstr "例: $"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1320
 msgid "After the result"
 msgstr "結果の後"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1320
 msgid "For example € or kg"
 msgstr "例: 円、kg"
 
-#: assets/js/builder.js:1310
+#: assets/js/builder.js:1323
 msgid "Decimals"
 msgstr "小数点以下の桁数"
 
-#: assets/js/builder.js:1314
+#: assets/js/builder.js:1327
 msgid "Show the result in the form"
 msgstr "結果をフォームに表示"
 
-#: assets/js/builder.js:1314
+#: assets/js/builder.js:1327
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "他の計算だけが使う中間ステップの場合はオフにします。結果はメールには含まれます。"
 
-#: assets/js/builder.js:1319
+#: assets/js/builder.js:1332
 msgid "Help text"
 msgstr "ヘルプテキスト"
 
-#: assets/js/builder.js:1326
+#: assets/js/builder.js:1339
 msgid "Width"
 msgstr "幅"
 
-#: assets/js/builder.js:1328
+#: assets/js/builder.js:1341
 msgid "Full width"
 msgstr "全幅"
 
-#: assets/js/builder.js:1343
+#: assets/js/builder.js:1356
 msgid "Field ID"
 msgstr "フィールド ID"
 
-#: assets/js/builder.js:1344
+#: assets/js/builder.js:1357
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "数式では {%1$s}、メールでは {field:%1$s} として使います。変更するとこのフォームの数式も更新されます。"
 
-#: assets/js/builder.js:1393
+#: assets/js/builder.js:1406
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "価格表は、回答ごと、または 2 つの回答の組み合わせごと（例: 地域と荷物のサイズ）に値を返します。計算で「価格表」から使用します。行と列の名前は、フィールドの選択肢と完全に同じに書く必要があります。"
 
-#: assets/js/builder.js:1401 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "名前"
 
-#: assets/js/builder.js:1404
+#: assets/js/builder.js:1417
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1410
+#: assets/js/builder.js:1423
 msgid "Rows from the choices of"
 msgstr "行をフィールドの選択肢から取得"
 
-#: assets/js/builder.js:1428
+#: assets/js/builder.js:1441
 msgid "Columns from the choices of"
 msgstr "列をフィールドの選択肢から取得"
 
-#: assets/js/builder.js:1460
+#: assets/js/builder.js:1473
 msgid "Column name"
 msgstr "列名"
 
-#: assets/js/builder.js:1475
+#: assets/js/builder.js:1488
 msgid "Row name"
 msgstr "行名"
 
-#: assets/js/builder.js:1496
+#: assets/js/builder.js:1509
 #, php-format
 msgid "Row %d"
 msgstr "行 %d"
 
-#: assets/js/builder.js:1497
+#: assets/js/builder.js:1510
 msgid "Add row"
 msgstr "行を追加"
 
-#: assets/js/builder.js:1499
+#: assets/js/builder.js:1512
 #, php-format
 msgid "Column %d"
 msgstr "列 %d"
 
-#: assets/js/builder.js:1500
+#: assets/js/builder.js:1513
 msgid "Add column"
 msgstr "列を追加"
 
-#: assets/js/builder.js:1503
+#: assets/js/builder.js:1516
 msgid "Remove last row"
 msgstr "最後の行を削除"
 
-#: assets/js/builder.js:1506
+#: assets/js/builder.js:1519
 msgid "Remove last column"
 msgstr "最後の列を削除"
 
-#: assets/js/builder.js:1511
+#: assets/js/builder.js:1524
 msgid "Delete table"
 msgstr "表を削除"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1529
 msgid "Row 1"
 msgstr "行 1"
 
-#: assets/js/builder.js:1517
+#: assets/js/builder.js:1530
 msgid "Add price table"
 msgstr "価格表を追加"
 
-#: assets/js/builder.js:1638
+#: assets/js/builder.js:1651
 msgid "Hide smart tags"
 msgstr "スマートタグを隠す"
 
-#: assets/js/builder.js:1638
+#: assets/js/builder.js:1651
 msgid "Show smart tags"
 msgstr "スマートタグを表示"
 
-#: assets/js/builder.js:1644
+#: assets/js/builder.js:1657
 msgid "Smart tags"
 msgstr "スマートタグ"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1670
 msgid "Other"
 msgstr "その他"
 
-#: assets/js/builder.js:1704
+#: assets/js/builder.js:1717
 msgid "Search pages or paste an address"
 msgstr "ページを検索するかアドレスを貼り付け"
 
-#: assets/js/builder.js:1774
+#: assets/js/builder.js:1787
 msgid "Theme"
 msgstr "テーマ"
 
-#: assets/js/builder.js:1788 assets/js/builder.js:1814
+#: assets/js/builder.js:1801 assets/js/builder.js:1827
 msgid "Use the theme style"
 msgstr "テーマのスタイルを使う"
 
-#: assets/js/builder.js:1796
+#: assets/js/builder.js:1809
 msgid "Button style"
 msgstr "ボタンのスタイル"
 
-#: assets/js/builder.js:1797
+#: assets/js/builder.js:1810
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "ボタンは通常、テーマのボタンと同じ見た目になります。変えたい場合だけ色を選んでください。"
 
-#: assets/js/builder.js:1799
+#: assets/js/builder.js:1812
 msgid "Background"
 msgstr "背景"
 
-#: assets/js/builder.js:1800
+#: assets/js/builder.js:1813
 msgid "Background on hover"
 msgstr "ホバー時の背景"
 
-#: assets/js/builder.js:1802
+#: assets/js/builder.js:1815
 msgid "Text on hover"
 msgstr "ホバー時の文字"
 
-#: assets/js/builder.js:1805
+#: assets/js/builder.js:1818
 msgid "Preview"
 msgstr "プレビュー"
 
-#: assets/js/builder.js:1839 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1849
+msgid "Go to a page depending on an answer"
+msgstr ""
+
+#: assets/js/builder.js:1850
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr ""
+
+#: assets/js/builder.js:1903
+msgid "Page address"
+msgstr ""
+
+#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "一般"
 
-#: assets/js/builder.js:1840
+#: assets/js/builder.js:1946
 msgid "Form description"
 msgstr "フォームの説明"
 
-#: assets/js/builder.js:1840
+#: assets/js/builder.js:1946
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "任意。ブロックで「フォームの説明を表示」がオンのとき、または %s でフォームの上に表示されます。HTML を使えます。"
 
-#: assets/js/builder.js:1843
+#: assets/js/builder.js:1949
 msgid "Button text"
 msgstr "ボタンのテキスト"
 
-#: assets/js/builder.js:1846
+#: assets/js/builder.js:1952
 msgid "Message after sending"
 msgstr "送信後のメッセージ"
 
-#: assets/js/builder.js:1846 assets/js/builder.js:1903 assets/js/builder.js:1931
+#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML を使えます。例: <strong>、<a href=\"...\">、<img src=\"...\">。"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1955
 msgid "Or go to this page after sending"
 msgstr "または送信後にこのページへ移動"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1955
 msgid "Leave empty to show the message instead."
 msgstr "空欄にするとメッセージを表示します。"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1963
 msgid "Show the progress bar"
 msgstr "進行状況バーを表示"
 
-#: assets/js/builder.js:1854
+#: assets/js/builder.js:1963
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "ページ区切りのあるフォーム用: フォームの上に「ステップ 1 / 3」を表示します。"
 
-#: assets/js/builder.js:1858
+#: assets/js/builder.js:1967
 msgid "Only logged-in users can fill in this form"
 msgstr ""
 
-#: assets/js/builder.js:1866
+#: assets/js/builder.js:1975
 msgid "Form password"
 msgstr ""
 
-#: assets/js/builder.js:1867
+#: assets/js/builder.js:1976
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr ""
 
-#: assets/js/builder.js:1875 includes/Admin/Settings.php:70
+#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1876
+#: assets/js/builder.js:1985
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "設定で構成した CAPTCHA でこのフォームを保護します。"
 
-#: assets/js/builder.js:1876
+#: assets/js/builder.js:1985
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "CAPTCHA はまだ設定されていません。SmokyForms > 設定 で追加できます。トラップ用フィールドと時間チェックはどのフォームでも常に有効です。"
 
-#: assets/js/builder.js:1889
+#: assets/js/builder.js:1998
 msgid "Notification to you"
 msgstr "あなたへの通知"
 
-#: assets/js/builder.js:1890
+#: assets/js/builder.js:1999
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "SmokyForms の無料版は送信内容をすべてメールでお届けし、保存はしません。SmokyForms Pro（近日公開）では、すべての送信内容を管理画面に保存し、検索や CSV 書き出しもできます。メール送信に失敗した場合は SmokyForms > 未配信 に保管されます。"
 
-#: assets/js/builder.js:1891
+#: assets/js/builder.js:2000
 msgid "Send me an email for every entry"
 msgstr "送信があるたびにメールで知らせる"
 
-#: assets/js/builder.js:1897 includes/Mail.php:426
+#: assets/js/builder.js:2006 includes/Mail.php:426
 msgid "Send to"
 msgstr "送信先"
 
-#: assets/js/builder.js:1897
+#: assets/js/builder.js:2006
 msgid "Separate several addresses with commas."
 msgstr "複数のアドレスはカンマで区切ります。"
 
-#: assets/js/builder.js:1900 assets/js/builder.js:1928
+#: assets/js/builder.js:2009 assets/js/builder.js:2037
 msgid "Subject"
 msgstr "件名"
 
-#: assets/js/builder.js:1903 assets/js/builder.js:1931 includes/Templates.php:92
+#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
 msgid "Message"
 msgstr "本文"
 
-#: assets/js/builder.js:1910
+#: assets/js/builder.js:2019
 msgid "Confirmation to the visitor"
 msgstr "訪問者への確認"
 
-#: assets/js/builder.js:1911
+#: assets/js/builder.js:2020
 msgid "Send the visitor a confirmation email"
 msgstr "訪問者に確認メールを送る"
 
-#: assets/js/builder.js:1918
+#: assets/js/builder.js:2027
 msgid "Address from the field"
 msgstr "アドレスを取得するフィールド"
 
-#: assets/js/builder.js:1927
+#: assets/js/builder.js:2036
 msgid "Add an Email field to the form first."
 msgstr "先にフォームにメールフィールドを追加してください。"
 
-#: assets/js/builder.js:1978 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "新規フォームを追加"
 
-#: assets/js/builder.js:1979
+#: assets/js/builder.js:2088
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "既製のフォームか空のフォームから始めましょう。計算機を含むすべてのテンプレートが無料です。"
 
-#: assets/js/builder.js:2071 includes/Importer.php:65
+#: assets/js/builder.js:2180 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "フォームを保存できませんでした。"
 
-#: assets/js/builder.js:2082 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "すべてのフォーム"
 
-#: assets/js/builder.js:2083 assets/js/builder.js:2083 includes/Notifications.php:41
+#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
 msgid "Form name"
 msgstr "フォーム名"
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "ショートコード"
 
-#: assets/js/builder.js:2090 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "表示"
 
-#: assets/js/builder.js:2091
+#: assets/js/builder.js:2200
 msgid "Saving…"
 msgstr "保存中…"
 
-#: assets/js/builder.js:2091
+#: assets/js/builder.js:2200
 msgid "Save form"
 msgstr "フォームを保存"
 
-#: assets/js/builder.js:2097
+#: assets/js/builder.js:2206
 msgid "Price tables"
 msgstr "価格表"
 
-#: assets/js/builder.js:2097 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "設定"
 
-#: assets/js/builder.js:2219
+#: assets/js/builder.js:2328
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "SmokyForms ブロックまたはショートコードでページに追加してください。"
 
-#: assets/js/builder.js:2220
+#: assets/js/builder.js:2329
 msgid "You have unsaved changes."
 msgstr "保存していない変更があります。"
 
@@ -1368,7 +1380,7 @@ msgstr "この送信内容を完全に削除しますか？"
 msgid "Yes, delete"
 msgstr "はい、削除します"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:247
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "フォームを確認できませんでした。ページを再読み込みして、もう一度お試しください。"
 
@@ -1421,124 +1433,128 @@ msgid "Checkboxes"
 msgstr "チェックボックス"
 
 #: includes/Fields.php:36
+msgid "Slider"
+msgstr ""
+
+#: includes/Fields.php:37
 msgid "Rating"
 msgstr "評価"
 
-#: includes/Fields.php:37
+#: includes/Fields.php:38
 msgid "Net Promoter Score"
 msgstr "Net Promoter Score"
 
-#: includes/Fields.php:38
+#: includes/Fields.php:39
 msgid "Likert scale"
 msgstr "リッカート尺度"
 
-#: includes/Fields.php:39
+#: includes/Fields.php:40
 msgid "Ranking"
 msgstr "ランキング"
 
-#: includes/Fields.php:40
+#: includes/Fields.php:41
 msgid "Date"
 msgstr "日付"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42
 msgid "Address"
 msgstr "住所"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43
 msgid "Hidden field"
 msgstr "隠しフィールド"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Consent checkbox"
 msgstr "同意チェックボックス"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "File upload"
 msgstr "ファイルアップロード"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "Signature"
 msgstr "署名"
 
-#: includes/Fields.php:50
+#: includes/Fields.php:51
 msgid "Review answers"
 msgstr ""
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Page break"
 msgstr "ページ区切り"
 
-#: includes/Fields.php:333 includes/Fields.php:354 includes/Renderer.php:732 includes/Uploads.php:203
+#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "この項目は必須です。"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:336
+#: includes/Fields.php:342
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
 msgstr[0] "%s 行以上入力してください。"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:339
+#: includes/Fields.php:345
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "%s 行以内で入力してください。"
 
-#: includes/Fields.php:379 includes/Renderer.php:746
+#: includes/Fields.php:385 includes/Renderer.php:751
 msgid "Please answer every row."
 msgstr "すべての行に回答してください。"
 
-#: includes/Fields.php:411 includes/Renderer.php:747
+#: includes/Fields.php:417 includes/Renderer.php:752
 msgid "Please fill in the whole address."
 msgstr "住所をすべて入力してください。"
 
-#: includes/Fields.php:424
+#: includes/Fields.php:430
 msgid "The signature could not be read. Please sign again."
 msgstr "署名を読み取れませんでした。もう一度署名してください。"
 
-#: includes/Fields.php:441 includes/Renderer.php:733
+#: includes/Fields.php:447 includes/Renderer.php:738
 msgid "Please enter a valid email address."
 msgstr "有効なメールアドレスを入力してください。"
 
-#: includes/Fields.php:449 includes/Renderer.php:734
+#: includes/Fields.php:455 includes/Renderer.php:739
 msgid "Please enter a valid website address."
 msgstr "有効なウェブサイトのアドレスを入力してください。"
 
-#: includes/Fields.php:455
+#: includes/Fields.php:461
 msgid "Please enter a valid phone number."
 msgstr "有効な電話番号を入力してください。"
 
-#: includes/Fields.php:461 includes/Renderer.php:735
+#: includes/Fields.php:468 includes/Renderer.php:740
 msgid "Please enter a number."
 msgstr "数値を入力してください。"
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:466
+#: includes/Fields.php:473
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "%s 以上の数値を入力してください。"
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:470
+#: includes/Fields.php:477
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "%s 以下の数値を入力してください。"
 
-#: includes/Fields.php:477
+#: includes/Fields.php:484
 msgid "Please enter a valid date."
 msgstr "有効な日付を入力してください。"
 
-#: includes/Fields.php:483 includes/Fields.php:488 includes/Fields.php:494 includes/Renderer.php:745
+#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
 msgid "Please choose one of the options."
 msgstr "選択肢から 1 つ選んでください。"
 
-#: includes/Fields.php:605 includes/Templates.php:335
+#: includes/Fields.php:612 includes/Templates.php:335
 msgid "Yes"
 msgstr "はい"
 
-#: includes/Fields.php:605 includes/Templates.php:335
+#: includes/Fields.php:612 includes/Templates.php:335
 msgid "No"
 msgstr "いいえ"
 
@@ -1554,23 +1570,23 @@ msgstr "フォームはまだありません。"
 msgid "No forms in the Trash."
 msgstr "ゴミ箱にフォームはありません。"
 
-#: includes/Forms.php:59
+#: includes/Forms.php:92
 msgid "Submit"
 msgstr "送信"
 
-#: includes/Forms.php:60
+#: includes/Forms.php:93
 msgid "Thank you! Your message has been sent."
 msgstr "ありがとうございます。メッセージを送信しました。"
 
-#: includes/Forms.php:65
+#: includes/Forms.php:99
 msgid "New entry: {form_title}"
 msgstr "新しい送信: {form_title}"
 
-#: includes/Forms.php:71 includes/Templates.php:97
+#: includes/Forms.php:105 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "お問い合わせありがとうございます"
 
-#: includes/Forms.php:72 includes/Templates.php:98
+#: includes/Forms.php:106 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1584,8 +1600,20 @@ msgstr ""
 "\n"
 "{all_fields}"
 
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr ""
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr ""
+
 #. translators: %s: tag type of the other plugin
-#: includes/Import/Cf7.php:121
+#: includes/Import/Cf7.php:212
 #, php-format
 msgid "The tag \"%s\" has no equivalent and was left out."
 msgstr "タグ「%s」には対応するものがないため、除外しました。"
@@ -1823,54 +1851,58 @@ msgid "ID of the page author"
 msgstr "ページ作成者の ID"
 
 #: includes/Notifications.php:56
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr ""
+
+#: includes/Notifications.php:57
 msgid "Visitor IP address"
 msgstr "訪問者の IP アドレス"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:58
 msgid "Logged-in user: ID"
 msgstr "ログインユーザー: ID"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:59
 msgid "Logged-in user: display name"
 msgstr "ログインユーザー: 表示名"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:60
 msgid "Logged-in user: full name"
 msgstr "ログインユーザー: 氏名"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:61
 msgid "Logged-in user: first name"
 msgstr "ログインユーザー: 名"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:62
 msgid "Logged-in user: last name"
 msgstr "ログインユーザー: 姓"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:63
 msgid "Logged-in user: email"
 msgstr "ログインユーザー: メールアドレス"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:64
 msgid "Logged-in user: profile field"
 msgstr "ログインユーザー: プロフィール項目"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:65
 msgid "Login address"
 msgstr "ログインのアドレス"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:66
 msgid "Logout address"
 msgstr "ログアウトのアドレス"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:67
 msgid "Registration address"
 msgstr "登録のアドレス"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:68
 msgid "Lost password address"
 msgstr "パスワード再設定のアドレス"
 
-#: includes/Notifications.php:153
+#: includes/Notifications.php:173
 msgid "The site could not send the email."
 msgstr "サイトからメールを送信できませんでした。"
 
@@ -1882,86 +1914,86 @@ msgstr "SmokyForms: このフォームは存在しません。"
 msgid "Leave this field empty"
 msgstr "この項目は空欄のままにしてください"
 
-#: includes/Renderer.php:285 includes/Renderer.php:737 includes/Submission.php:181
+#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "フォームを確認して、もう一度お試しください。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:404
+#: includes/Renderer.php:409
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "星 %s 個"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:446
+#: includes/Renderer.php:451
 #, php-format
 msgid "Move up: %s"
 msgstr "上へ移動: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:448
+#: includes/Renderer.php:453
 #, php-format
 msgid "Move down: %s"
 msgstr "下へ移動: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:455
+#: includes/Renderer.php:460
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "「%1$s」は現在%3$s件中%2$s位です。"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:482
+#: includes/Renderer.php:487
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "許可するファイル形式: %1$s。1 ファイルあたり最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:484 includes/Uploads.php:207
+#: includes/Renderer.php:489 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "アップロードできるファイルは最大 %s 個です。"
 
-#: includes/Renderer.php:500
+#: includes/Renderer.php:505
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "署名には JavaScript が必要です。ブラウザーで有効にしてください。"
 
-#: includes/Renderer.php:522
+#: includes/Renderer.php:527
 msgid "Choose…"
 msgstr "選択してください…"
 
-#: includes/Renderer.php:610 includes/Renderer.php:610
+#: includes/Renderer.php:615 includes/Renderer.php:615
 msgid "Remove this row"
 msgstr "この行を削除"
 
-#: includes/Renderer.php:698
+#: includes/Renderer.php:703
 msgid "Security question"
 msgstr "セキュリティ質問"
 
-#: includes/Renderer.php:736
+#: includes/Renderer.php:741
 msgid "Sending…"
 msgstr "送信中…"
 
-#: includes/Renderer.php:738
+#: includes/Renderer.php:743
 msgid "The form could not be sent. Please try again."
 msgstr "フォームを送信できませんでした。もう一度お試しください。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:740
+#: includes/Renderer.php:745
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "ステップ %1$s / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:742 includes/Uploads.php:220
+#: includes/Renderer.php:747 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s は %2$s MB を超えています。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:744 includes/Uploads.php:225
+#: includes/Renderer.php:749 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: このファイル形式は許可されていません。"
@@ -1978,11 +2010,11 @@ msgstr "許可されていない単語が含まれているため、メッセー
 msgid "Your message was marked as spam and could not be sent."
 msgstr "メッセージがスパムと判定されたため、送信できませんでした。"
 
-#: includes/Submission.php:250
+#: includes/Submission.php:263
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "送信が速すぎます。少し待ってからもう一度送信してください。"
 
-#: includes/Submission.php:258
+#: includes/Submission.php:271
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "送信回数が多すぎます。1 分待ってからもう一度お試しください。"
 

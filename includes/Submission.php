@@ -110,6 +110,7 @@ final class Submission {
 			);
 		}
 
+		$form    = apply_filters( 'smokyforms_submission_form', $form, $post );
 		$shown   = Translate::form( $form, isset( $post['smokyforms_lang'] ) ? sanitize_text_field( (string) $post['smokyforms_lang'] ) : '' );
 		$success = array(
 			'ok'       => true,
@@ -227,6 +228,18 @@ final class Submission {
 
 		Notifications::send( $form, $values );
 
+		foreach ( (array) ( $form['settings']['redirect_rules'] ?? array() ) as $rule ) {
+			$target = null;
+			foreach ( $form['fields'] as $f ) {
+				if ( $f['id'] === $rule['field'] ) {
+					$target = $f;
+				}
+			}
+			if ( $target && Logic::test( $target, $values[ $rule['field'] ] ?? '', $rule['op'], $rule['value'] ) ) {
+				$success['redirect'] = $rule['url'];
+				break;
+			}
+		}
 		$success['message'] = wpautop( Notifications::replace( $shown['settings']['success_message'], $form, $values, true ) );
 		$success            = apply_filters( 'smokyforms_success_response', $success, $entry, $form );
 		return $success;

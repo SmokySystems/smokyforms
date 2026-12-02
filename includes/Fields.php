@@ -33,6 +33,7 @@ final class Fields {
 			'select'      => array( 'label' => __( 'Dropdown', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'radio'       => array( 'label' => __( 'Multiple choice', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'checkbox'    => array( 'label' => __( 'Checkboxes', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
+			'range'       => array( 'label' => __( 'Slider', 'smokyforms' ), 'group' => 'basic', 'input' => true, 'numeric' => true ),
 			'rating'      => array( 'label' => __( 'Rating', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'nps'         => array( 'label' => __( 'Net Promoter Score', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'likert'      => array( 'label' => __( 'Likert scale', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
@@ -140,9 +141,14 @@ final class Fields {
 			$out['images'] = ! empty( $f['images'] );
 		}
 
-		if ( 'number' === $type ) {
+		if ( 'number' === $type || 'range' === $type ) {
 			foreach ( array( 'min', 'max', 'step' ) as $k ) {
 				$out[ $k ] = ( isset( $f[ $k ] ) && is_numeric( $f[ $k ] ) ) ? (float) $f[ $k ] : '';
+			}
+			if ( 'range' === $type ) {
+				$out['min']  = '' === $out['min'] ? 0 : $out['min'];
+				$out['max']  = '' === $out['max'] || $out['max'] <= $out['min'] ? $out['min'] + 100 : $out['max'];
+				$out['step'] = '' === $out['step'] || $out['step'] <= 0 ? 1 : $out['step'];
 			}
 		}
 
@@ -456,6 +462,7 @@ final class Fields {
 				}
 				break;
 			case 'number':
+			case 'range':
 				$num = str_replace( ',', '.', $value );
 				if ( ! is_numeric( $num ) ) {
 					return array( $value, __( 'Please enter a number.', 'smokyforms' ) );

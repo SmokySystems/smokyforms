@@ -557,3 +557,18 @@
 	margin: 0;
 	white-space: pre-wrap;
 }
+
+.smokyforms-range {
+	display: flex;
+	align-items: center;
+	gap: 0.75em;
+}
+.smokyforms-range input[type="range"] {
+	flex: 1;
+	min-width: 0;
+}
+.smokyforms-range-value {
+	min-width: 3em;
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}

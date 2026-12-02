@@ -152,7 +152,7 @@ final class Logic {
 				if ( ! is_numeric( $want ) ) {
 					return false;
 				}
-				$n = in_array( $field['type'], array( 'number', 'calculation', 'rating', 'nps', 'text', 'hidden' ), true ) ? (float) str_replace( ',', '.', $list[0] ) : Fields::numeric( $field, $value );
+				$n = in_array( $field['type'], array( 'number', 'range', 'calculation', 'rating', 'nps', 'text', 'hidden' ), true ) ? (float) str_replace( ',', '.', $list[0] ) : Fields::numeric( $field, $value );
 				return 'gt' === $op ? $n > (float) $want : $n < (float) $want;
 			case 'contains':
 				return '' !== $want && false !== mb_stripos( implode( ' ', $list ), $want );

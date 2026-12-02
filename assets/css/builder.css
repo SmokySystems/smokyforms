@@ -346,3 +346,11 @@
 .smokyforms-option.has-image { grid-template-columns: 40px minmax(0, 1fr) 90px 52px 32px; }
 .smokyforms-option-image { width: 40px; height: 40px; padding: 0; justify-content: center; border: 1px dashed #8c8f94; font-size: 10px; }
 .smokyforms-option-image img { object-fit: cover; border-radius: 2px; }
+
+.smokyforms-preview-range {
+	display: block;
+	height: 6px;
+	margin-top: 10px;
+	background: #c3c4c7;
+	border-radius: 3px;
+}

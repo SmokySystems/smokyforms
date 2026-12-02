@@ -54,11 +54,45 @@ final class Forms {
 	 *
 	 * @return array
 	 */
+	/**
+	 * Rules that send the visitor to another page depending on an answer.
+	 *
+	 * @param mixed $rules Raw rules: field, op, value, url.
+	 * @return array
+	 */
+	public static function clean_redirect_rules( $rules ) {
+		$out = array();
+		foreach ( is_array( $rules ) ? array_slice( $rules, 0, 10 ) : array() as $r ) {
+			if ( ! is_array( $r ) ) {
+				continue;
+			}
+			$url = isset( $r['url'] ) ? esc_url_raw( trim( (string) $r['url'] ) ) : '';
+			$op  = isset( $r['op'] ) && in_array( $r['op'], array( 'is', 'is_not', 'contains', 'gt', 'lt', 'empty', 'not_empty' ), true ) ? $r['op'] : 'is';
+			$fld = isset( $r['field'] ) ? sanitize_key( (string) $r['field'] ) : '';
+			if ( '' === $url || '' === $fld ) {
+				continue;
+			}
+			$out[] = array(
+				'field' => $fld,
+				'op'    => $op,
+				'value' => isset( $r['value'] ) ? substr( sanitize_text_field( (string) $r['value'] ), 0, 200 ) : '',
+				'url'   => $url,
+			);
+		}
+		return $out;
+	}
+
+	/**
+	 * Default form settings.
+	 *
+	 * @return array
+	 */
 	public static function default_settings() {
 		return array(
 			'submit_label'    => __( 'Submit', 'smokyforms' ),
 			'success_message' => __( 'Thank you! Your message has been sent.', 'smokyforms' ),
 			'redirect'        => '',
+			'redirect_rules'  => array(),
 			'notify'          => array(
 				'enabled' => true,
 				'to'      => '{admin_email}',
@@ -172,6 +206,7 @@ final class Forms {
 			'submit_label'    => isset( $s['submit_label'] ) && '' !== trim( $s['submit_label'] ) ? sanitize_text_field( $s['submit_label'] ) : $defaults['submit_label'],
 			'success_message' => isset( $s['success_message'] ) ? wp_kses_post( $s['success_message'] ) : $defaults['success_message'],
 			'redirect'        => isset( $s['redirect'] ) ? esc_url_raw( $s['redirect'] ) : '',
+			'redirect_rules'  => self::clean_redirect_rules( $s['redirect_rules'] ?? array() ),
 			'notify'          => array(
 				'enabled' => isset( $s['notify']['enabled'] ) ? ! empty( $s['notify']['enabled'] ) : true,
 				'to'      => isset( $s['notify']['to'] ) ? sanitize_text_field( $s['notify']['to'] ) : $defaults['notify']['to'],

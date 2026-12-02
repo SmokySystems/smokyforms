@@ -25,7 +25,8 @@ final class Cf7 extends Source {
 		'url'        => 'url',
 		'tel'        => 'phone',
 		'number'     => 'number',
-		'range'      => 'number',
+		'range'      => 'range',
+		'star'       => 'rating',
 		'date'       => 'date',
 		'textarea'   => 'textarea',
 		'select'     => 'select',
@@ -76,6 +77,90 @@ final class Cf7 extends Source {
 	}
 
 	/**
+	 * Groups of the Conditional Fields plugin: name => start, end offsets and the logic that shows it.
+	 *
+	 * @param string $markup Form markup.
+	 * @param array  $rules  Meta wpcf7cf_options.
+	 * @return array<string,array{start:int,end:int,logic:array|null}>
+	 */
+	private function group_logic( $markup, $rules ) {
+		$spans = array();
+		$stack = array();
+		if ( preg_match_all( '/\[(\/?)group(?:\s+([A-Za-z0-9_\-]+))?[^\]]*\]/i', $markup, $m, PREG_SET_ORDER | PREG_OFFSET_CAPTURE ) ) {
+			foreach ( $m as $x ) {
+				if ( '' === $x[1][0] && isset( $x[2][0] ) ) {
+					$stack[] = array( $x[2][0], $x[0][1] );
+				} elseif ( '/' === $x[1][0] && $stack ) {
+					$open     = array_pop( $stack );
+					$spans[]  = array( 'name' => $open[0], 'start' => $open[1], 'end' => $x[0][1] );
+				}
+			}
+		}
+		$ops = array(
+			'equals'     => 'is',
+			'not equals' => 'is_not',
+			'is empty'   => 'empty',
+			'not empty'  => 'not_empty',
+			'>'          => 'gt',
+			'<'          => 'lt',
+		);
+		foreach ( $spans as $n => $span ) {
+			$blocks = array();
+			foreach ( $rules as $entry ) {
+				if ( ! is_array( $entry ) || ( $entry['then_field'] ?? '' ) !== $span['name'] ) {
+					continue;
+				}
+				$list = array();
+				foreach ( (array) ( $entry['and_rules'] ?? array() ) as $r ) {
+					$op = $ops[ $r['operator'] ?? '' ] ?? '';
+					if ( '' === $op || empty( $r['if_field'] ) ) {
+						$this->note( sprintf( /* translators: %s: group name */ __( 'A condition of the group "%s" could not be converted.', 'smokyforms' ), $span['name'] ) );
+						continue;
+					}
+					$list[] = array( 'field' => $this->clean_id( $r['if_field'] ), 'op' => $op, 'value' => (string) ( $r['if_value'] ?? '' ) );
+				}
+				if ( $list ) {
+					$blocks[] = $list;
+				}
+			}
+			$logic = null;
+			if ( 1 === count( $blocks ) ) {
+				$logic = array( 'enabled' => true, 'action' => 'show', 'match' => 'all', 'rules' => $blocks[0] );
+			} elseif ( count( $blocks ) > 1 ) {
+				$flat = array();
+				foreach ( $blocks as $b ) {
+					if ( 1 !== count( $b ) ) {
+						$this->note( sprintf( /* translators: %s: group name */ __( 'The group "%s" has several sets of conditions; only the first was kept.', 'smokyforms' ), $span['name'] ) );
+						$flat = $blocks[0];
+						break;
+					}
+					$flat[] = $b[0];
+				}
+				$logic = array( 'enabled' => true, 'action' => 'show', 'match' => count( $flat ) === count( $blocks ) ? 'any' : 'all', 'rules' => $flat );
+			}
+			$spans[ $n ]['logic'] = $logic;
+		}
+		return $spans;
+	}
+
+	/**
+	 * Logic of the innermost group that holds an offset.
+	 *
+	 * @param array $groups Groups from group_logic().
+	 * @param int   $at     Offset of the tag.
+	 * @return array|null
+	 */
+	private function logic_at( $groups, $at ) {
+		$best = null;
+		foreach ( $groups as $g ) {
+			if ( $at > $g['start'] && $at < $g['end'] && ( null === $best || $g['start'] > $best['start'] ) && ! empty( $g['logic'] ) ) {
+				$best = $g;
+			}
+		}
+		return $best ? $best['logic'] : null;
+	}
+
+	/**
 	 * Converts a form.
 	 *
 	 * @param int $id Id.
@@ -99,6 +184,8 @@ final class Cf7 extends Source {
 			}
 		}
 
+		$groups = $this->group_logic( $markup, (array) get_post_meta( $id, 'wpcf7cf_options', true ) );
+		$cursor = 0;
 		$fields = array();
 		$names  = array();
 		$submit = '';
@@ -106,6 +193,10 @@ final class Cf7 extends Source {
 			foreach ( $tags as $t ) {
 				$kind = strtolower( $t[1] );
 				$req  = '*' === $t[2];
+				$at   = strpos( $markup, $t[0], $cursor );
+				if ( false !== $at ) {
+					$cursor = $at + 1;
+				}
 				preg_match_all( '/"([^"]*)"|\'([^\']*)\'|([^\s]+)/', trim( $t[3] ), $parts, PREG_SET_ORDER );
 				$args = array();
 				foreach ( $parts as $p ) {
@@ -116,7 +207,7 @@ final class Cf7 extends Source {
 					continue;
 				}
 				if ( ! isset( self::TYPES[ $kind ] ) ) {
-					if ( ! in_array( $kind, array( 'captchac', 'captchar', 'quiz', 'honeypot' ), true ) ) {
+					if ( ! in_array( $kind, array( 'captchac', 'captchar', 'quiz', 'honeypot', 'group' ), true ) ) {
 						/* translators: %s: tag type of the other plugin */
 						$this->note( sprintf( __( 'The tag "%s" has no equivalent and was left out.', 'smokyforms' ), $kind ) );
 					}
@@ -157,6 +248,10 @@ final class Cf7 extends Source {
 				}
 				$id             = $this->clean_id( $name );
 				$names[ $name ] = $id;
+				$logic          = false !== $at ? $this->logic_at( $groups, $at ) : null;
+				if ( $logic ) {
+					$extra['logic'] = $logic;
+				}
 				$fields[]       = $this->field( $id, $to, 'consent' === $to ? $text : $text, $extra );
 			}
 		}

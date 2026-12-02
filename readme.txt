@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -146,6 +146,12 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.5.0 =
+* Go to a different page after sending, depending on an answer (form settings).
+* New "Slider" field.
+* New smart tag {visitor_country} (when your host or CDN tells the country).
+* The Contact Form 7 importer now converts Conditional Fields, star ratings and sliders.
 
 = 0.4.0 =
 * Choices as pictures: add a picture to each choice of a multiple choice or checkbox field.

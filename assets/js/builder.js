@@ -89,6 +89,11 @@
 			f.max = '';
 			f.step = '';
 		}
+		if ( type === 'range' ) {
+			f.min = 0;
+			f.max = 100;
+			f.step = 1;
+		}
 		if ( type === 'calculation' ) {
 			f.formula = '';
 			f.decimals = 2;
@@ -326,6 +331,14 @@
 					el( 'span', { className: 'smokyforms-preview-type' }, t.label ),
 					el( 'span', { className: 'smokyforms-preview-label' }, f.label || __( 'Next page', 'smokyforms' ) )
 				);
+			case 'range':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-range', 'aria-hidden': true } )
+				);
+				break;
 			case 'rating':
 				body = el(
 					Fragment,
@@ -1177,7 +1190,7 @@
 			}
 			controls.push( el( 'div', { key: 'options', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Choices', 'smokyforms' ) ), el( OptionsEditor, { field: f, onChange: set } ) ) );
 		}
-		if ( f.type === 'number' ) {
+		if ( f.type === 'number' || f.type === 'range' ) {
 			controls.push( el(
 				'div',
 				{ key: 'range', className: 'smokyforms-row' },
@@ -1815,6 +1828,99 @@
 		);
 	}
 
+	/* Go to another page depending on an answer */
+
+	function RedirectRules( props ) {
+		var rules = props.rules || [], candidates = props.fields.filter( function ( x ) {
+			return TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address', 'file', 'signature', 'repeater' ].indexOf( x.type ) === -1;
+		} );
+		function change( i, patch ) {
+			var next = rules.map( function ( r, k ) {
+				return k === i ? Object.assign( {}, r, patch ) : r;
+			} );
+			props.onChange( next );
+		}
+		if ( ! candidates.length ) {
+			return null;
+		}
+		return el(
+			'div',
+			{ className: 'components-base-control' },
+			el( 'span', { className: 'smokyforms-control-label' }, __( 'Go to a page depending on an answer', 'smokyforms' ) ),
+			el( 'p', { className: 'description' }, __( 'The first rule that matches wins. Without a match, the page above or the message is used.', 'smokyforms' ) ),
+			rules.map( function ( r, i ) {
+				var target = candidates.filter( function ( x ) {
+					return x.id === r.field;
+				} )[ 0 ];
+				return el(
+					'div',
+					{ key: i, className: 'smokyforms-logic-rule' },
+					el( c.SelectControl, {
+						label: __( 'Field', 'smokyforms' ),
+						hideLabelFromVision: true,
+						value: r.field,
+						options: candidates.map( function ( x ) {
+							return { value: x.id, label: x.label || x.id };
+						} ),
+						onChange: function ( v ) {
+							change( i, { field: v, value: '' } );
+						},
+						__nextHasNoMarginBottom: true,
+					} ),
+					el( c.SelectControl, {
+						label: __( 'Comparison', 'smokyforms' ),
+						hideLabelFromVision: true,
+						value: r.op,
+						options: LOGIC_OPS.map( function ( o ) {
+							return { value: o[ 0 ], label: o[ 1 ] };
+						} ),
+						onChange: function ( v ) {
+							change( i, { op: v } );
+						},
+						__nextHasNoMarginBottom: true,
+					} ),
+					r.op === 'empty' || r.op === 'not_empty' ? null : ( target && target.options && ( r.op === 'is' || r.op === 'is_not' ) ? el( c.SelectControl, {
+						label: __( 'Value', 'smokyforms' ),
+						hideLabelFromVision: true,
+						value: r.value,
+						options: [ { value: '', label: '–' } ].concat( target.options.map( function ( o ) {
+							return { value: o.label, label: o.label };
+						} ) ),
+						onChange: function ( v ) {
+							change( i, { value: v } );
+						},
+						__nextHasNoMarginBottom: true,
+					} ) : el( c.TextControl, {
+						label: __( 'Value', 'smokyforms' ),
+						hideLabelFromVision: true,
+						value: r.value,
+						onChange: function ( v ) {
+							change( i, { value: v } );
+						},
+						__nextHasNoMarginBottom: true,
+					} ) ),
+					el( c.TextControl, {
+						label: __( 'Page address', 'smokyforms' ),
+						placeholder: 'https://',
+						value: r.url,
+						onChange: function ( v ) {
+							change( i, { url: v } );
+						},
+						__nextHasNoMarginBottom: true,
+					} ),
+					el( c.Button, { icon: 'no-alt', size: 'small', label: __( 'Remove rule', 'smokyforms' ), onClick: function () {
+						props.onChange( rules.filter( function ( x, k ) {
+							return k !== i;
+						} ) );
+					} } )
+				);
+			} ),
+			rules.length < 10 ? el( c.Button, { variant: 'secondary', size: 'compact', onClick: function () {
+				props.onChange( rules.concat( [ { field: candidates[ 0 ].id, op: 'is', value: '', url: '' } ] ) );
+			} }, __( 'Add rule', 'smokyforms' ) ) : null
+		);
+	}
+
 	function SettingsTab( props ) {
 		var s = props.settings, emailFields = props.fields.filter( function ( x ) {
 			return x.type === 'email';
@@ -1848,6 +1954,9 @@
 				} } ),
 				el( PagePicker, { label: __( 'Or go to this page after sending', 'smokyforms' ), help: __( 'Leave empty to show the message instead.', 'smokyforms' ), value: s.redirect, onChange: function ( v ) {
 					set( 'redirect', v );
+				} } ),
+				el( RedirectRules, { rules: s.redirect_rules, fields: props.fields, onChange: function ( v ) {
+					set( 'redirect_rules', v );
 				} } ),
 				props.fields.some( function ( x ) {
 					return x.type === 'page';

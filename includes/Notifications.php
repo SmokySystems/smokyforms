@@ -53,6 +53,7 @@ final class Notifications {
 			'{author_display}'       => __( 'Author of the form page', 'smokyforms' ),
 			'{author_email}'         => __( 'Email of the page author', 'smokyforms' ),
 			'{author_id}'            => __( 'ID of the page author', 'smokyforms' ),
+			'{visitor_country}'      => __( 'Country of the visitor (two letters, when your host tells it)', 'smokyforms' ),
 			'{user_ip}'              => __( 'Visitor IP address', 'smokyforms' ),
 			'{user_id}'              => __( 'Logged-in user: ID', 'smokyforms' ),
 			'{user_display}'         => __( 'Logged-in user: display name', 'smokyforms' ),
@@ -69,6 +70,24 @@ final class Notifications {
 	}
 
 	/**
+	 * Country of the visitor (two letters) from the headers a CDN or host adds, such as
+	 * Cloudflare's CF-IPCountry. Empty when the host does not tell. No outside service is called.
+	 *
+	 * @return string
+	 */
+	public static function country() {
+		foreach ( array( 'HTTP_CF_IPCOUNTRY', 'HTTP_CLOUDFRONT_VIEWER_COUNTRY', 'HTTP_X_COUNTRY_CODE', 'HTTP_X_VERCEL_IP_COUNTRY', 'HTTP_X_APPENGINE_COUNTRY' ) as $key ) {
+			if ( ! empty( $_SERVER[ $key ] ) ) {
+				$code = strtoupper( sanitize_text_field( wp_unslash( (string) $_SERVER[ $key ] ) ) );
+				if ( preg_match( '/^[A-Z]{2}$/', $code ) && ! in_array( $code, array( 'XX', 'T1' ), true ) ) {
+					return $code;
+				}
+			}
+		}
+		return (string) apply_filters( 'smokyforms_visitor_country', '' );
+	}
+
+	/**
 	 * Details of one submission that smart tags use, kept with the values (key "_meta")
 	 * so that a resend from Undelivered shows the same reference number, page and visitor.
 	 *
@@ -82,6 +101,7 @@ final class Notifications {
 			'page'     => $page ? esc_url_raw( $page ) : '',
 			'referrer' => $referrer ? esc_url_raw( $referrer ) : '',
 			'ip'       => self::ip(),
+			'country'  => self::country(),
 			'user'     => get_current_user_id(),
 			'time'     => time(),
 		);
@@ -232,6 +252,7 @@ final class Notifications {
 			'{author_email}'      => $auth ? $auth->user_email : '',
 			'{author_id}'         => $auth ? (string) $auth->ID : '',
 			'{user_ip}'           => (string) ( $meta['ip'] ?? '' ),
+			'{visitor_country}'   => (string) ( $meta['country'] ?? '' ),
 			'{user_id}'           => $user ? (string) $user->ID : '',
 			'{user_display}'      => $user ? $user->display_name : '',
 			'{user_full_name}'    => $user ? trim( $user->first_name . ' ' . $user->last_name ) : '',
