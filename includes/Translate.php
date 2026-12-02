@@ -44,7 +44,7 @@ final class Translate {
 			return (string) pll_current_language();
 		}
 		if ( has_filter( 'wpml_current_language' ) ) {
-			return (string) apply_filters( 'wpml_current_language', null );
+			return (string) apply_filters( 'wpml_current_language', null ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own hook.
 		}
 		return '';
 	}
@@ -93,7 +93,7 @@ final class Translate {
 			if ( function_exists( 'pll_register_string' ) ) {
 				pll_register_string( $name, $text, self::CONTEXT, false !== strpos( $text, "\n" ) || strlen( $text ) > 80 );
 			}
-			do_action( 'wpml_register_single_string', self::CONTEXT, $name, $text );
+			do_action( 'wpml_register_single_string', self::CONTEXT, $name, $text ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own hook.
 		}
 	}
 
@@ -146,7 +146,7 @@ final class Translate {
 		if ( function_exists( 'pll_translate_string' ) ) {
 			return (string) pll_translate_string( $text, $lang );
 		}
-		return (string) apply_filters( 'wpml_translate_single_string', $text, self::CONTEXT, $name, $lang );
+		return (string) apply_filters( 'wpml_translate_single_string', $text, self::CONTEXT, $name, $lang ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own hook.
 	}
 
 	/**

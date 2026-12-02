@@ -89,7 +89,7 @@ final class Ninja extends Source {
 	private function meta( $table, $parent ) {
 		global $wpdb;
 		$out = array();
-		foreach ( (array) $wpdb->get_results( $wpdb->prepare( 'SELECT `key`, `value` FROM ' . $wpdb->prefix . $table . ' WHERE parent_id = %d', $parent ), ARRAY_A ) as $m ) { // phpcs:ignore WordPress.DB
+		foreach ( (array) $wpdb->get_results( $wpdb->prepare( 'SELECT `key`, `value` FROM %i WHERE parent_id = %d', $wpdb->prefix . $table, $parent ), ARRAY_A ) as $m ) { // phpcs:ignore WordPress.DB
 			$out[ $m['key'] ] = maybe_unserialize( $m['value'] );
 		}
 		return $out;
