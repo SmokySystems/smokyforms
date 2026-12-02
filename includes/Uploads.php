@@ -10,7 +10,7 @@ namespace SmokySystems\SmokyForms;
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Files are saved under uploads/smokyforms/<year>/<month>/<random>/ only after the whole
+ * Files are saved under uploads/smokyforms/<random>/ only after the whole
  * submission is valid. Direct access to the folder is denied; the e-mail and the entries
  * link to signed addresses that this class serves. The e-mail can attach the files too. They
  * can be deleted automatically after a number of days (Settings).
@@ -282,9 +282,11 @@ final class Uploads {
 		$open   = static function () use ( &$folder, &$dir ) {
 			if ( '' === $folder ) {
 				$base   = self::protect_base();
-				$folder = gmdate( 'Y/m' ) . '/' . wp_generate_password( 24, false );
+				$folder = wp_generate_password( 24, false );
 				$dir    = $base . '/' . $folder;
 				wp_mkdir_p( $dir );
+				// An empty index file, so the folder cannot be listed even when the server ignores the .htaccess file.
+				file_put_contents( $dir . '/index.php', "<?php\n// Silence is golden.\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
 			}
 			return $dir;
 		};

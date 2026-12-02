@@ -43,11 +43,11 @@ class Preview {
 			auth_redirect();
 		}
 		if ( ! current_user_can( Admin\Menu::cap() ) ) {
-			wp_die( esc_html__( 'Sorry, you are not allowed to access this page.' ), '', array( 'response' => 403 ) ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain
+			wp_die( esc_html__( 'Sorry, you are not allowed to access this page.', 'smokyforms' ), '', array( 'response' => 403 ) );
 		}
 		$form = Forms::get( $id );
 		if ( ! $form ) {
-			wp_die( esc_html__( 'Not found' ), '', array( 'response' => 404 ) ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain
+			wp_die( esc_html__( 'Not found', 'smokyforms' ), '', array( 'response' => 404 ) );
 		}
 		status_header( 200 );
 		nocache_headers();
