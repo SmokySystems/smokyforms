@@ -38,6 +38,11 @@ final class Notifications {
 		return array(
 			'{all_fields}'           => __( 'All answers', 'smokyforms' ),
 			'{unique_value}'         => __( 'Unique value (a reference number for each entry)', 'smokyforms' ),
+			'{quiz_score}'           => __( 'Quiz: points scored', 'smokyforms' ),
+			'{quiz_total}'           => __( 'Quiz: points possible', 'smokyforms' ),
+			'{quiz_percent}'         => __( 'Quiz: percentage', 'smokyforms' ),
+			'{quiz_grade}'           => __( 'Quiz: letter grade (A to F)', 'smokyforms' ),
+			'{quiz_result}'          => __( 'Quiz: pass or fail message', 'smokyforms' ),
 			'{form_title}'           => __( 'Form name', 'smokyforms' ),
 			'{form_id}'              => __( 'Form ID', 'smokyforms' ),
 			'{date}'                 => __( 'Date and time', 'smokyforms' ),
@@ -264,6 +269,7 @@ final class Notifications {
 			'{url_register}'      => wp_registration_url(),
 			'{url_lost_password}' => wp_lostpassword_url(),
 		);
+		$map  = array_merge( $map, Quiz::tags( $meta['quiz'] ?? null ) );
 		// Tags with a value of their own: {date:FORMAT}, {query_var:NAME}, {user_meta:KEY}.
 		$args = array();
 		parse_str( (string) wp_parse_url( $page, PHP_URL_QUERY ), $args );

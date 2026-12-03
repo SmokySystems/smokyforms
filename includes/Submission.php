@@ -211,6 +211,10 @@ final class Submission {
 
 		$page              = isset( $post['_wp_http_referer'] ) ? esc_url_raw( wp_unslash( $post['_wp_http_referer'] ) ) : (string) wp_get_raw_referer();
 		$values['_meta']   = Notifications::context( $page, isset( $post['smokyforms_referrer'] ) && is_string( $post['smokyforms_referrer'] ) ? wp_unslash( $post['smokyforms_referrer'] ) : '' );
+		$quiz              = Quiz::grade( $form, $values );
+		if ( $quiz ) {
+			$values['_meta']['quiz'] = $quiz;
+		}
 		$entry             = array(
 			'form_id' => $form['id'],
 			'values'  => $values,
@@ -241,6 +245,14 @@ final class Submission {
 			}
 		}
 		$success['message'] = wpautop( Notifications::replace( $shown['settings']['success_message'], $form, $values, true ) );
+		if ( $quiz ) {
+			$success['quiz'] = array(
+				'score'   => $quiz['score'],
+				'total'   => $quiz['total'],
+				'percent' => $quiz['percent'],
+				'passed'  => $quiz['passed'],
+			);
+		}
 		$success            = apply_filters( 'smokyforms_success_response', $success, $entry, $form );
 		return $success;
 	}

@@ -42,7 +42,7 @@ msgstr "Izberite obrazec, ki bo prikazan tukaj."
 msgid "Basic fields"
 msgstr "Osnovna polja"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "Izbire"
 
@@ -70,7 +70,7 @@ msgstr "Zaokroži"
 msgid "round(value, decimals)"
 msgstr "round(vrednost, decimalna mesta)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "Najmanjša"
 
@@ -78,7 +78,7 @@ msgstr "Najmanjša"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "Največja"
 
@@ -122,7 +122,7 @@ msgstr "Druga izbira"
 msgid "Third choice"
 msgstr "Tretja izbira"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "Privolitev"
 
@@ -130,11 +130,11 @@ msgstr "Privolitev"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Strinjam se, da to spletno mesto shranjuje in obdeluje moje podatke."
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "Blok besedila"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "Naslov razdelka"
 
@@ -182,914 +182,980 @@ msgstr "Strinjam se"
 msgid "Strongly agree"
 msgstr "Popolnoma se strinjam"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Država"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Mesto"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "Prva postavka"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "Druga postavka"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "Tretja postavka"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "Ponavljajoča se skupina"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: število vrstic"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: skupaj %2$s"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: število datotek"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "in"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "ali"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "Prazen blok besedila"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "Še ni formule"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "Naslednja stran"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "Ulica in hišna številka"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "Stanovanje, nadstropje ipd."
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "Mesto"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "Regija / Zvezna država / Območje"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "Poštna številka"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "Država"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "Še ni polj"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "Brez oznake"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "Pogojna logika"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "Kliknite ali povlecite polja s seznama na levi."
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "Polje: %s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "Premakni gor"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "Premakni dol"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Podvoji"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Izbriši"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "Izbira"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "Vrednost v izračunih"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "Privzeto"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Pravilni odgovor"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "Izberite sliko"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "Slika"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "Odstrani izbiro"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "Izbira %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "Dodaj izbiro"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Vrednost je to, kar ta izbira šteje v izračunu, na primer njena cena. Pri potrditvenih poljih se vrednosti vseh označenih izbir seštejejo."
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "Manjka polje: %s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "Kliknite polja in operatorje spodaj, da sestavite izračun."
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "Sestavi s klikanjem"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "Napiši formulo"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "Razveljavi"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "Počisti"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Polja"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Najprej dodajte številska polja, polja z izbirami ali datume; pojavila se bodo tukaj."
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "Operatorji"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "Potenca"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "Ostanek"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "Vejica (med vrednostmi funkcije)"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "Število"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "Dodaj število"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "Pogoji"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "Funkcije"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "Cenik"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "Tabela"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "Vrstica glede na odgovor v"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "Stolpec glede na odgovor v"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "Samo en stolpec"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "Vstavi ceno"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "Formula"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Polja se pišejo kot {field_id}. Primer: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Formula še ni popolna. Preverite oklepaje, vejice in operatorje."
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "Formula je veljavna."
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "Preizkusi"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "Rezultat:"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "je"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "ni"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "je prazno"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "ni prazno"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "je večje od"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "je manjše od"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "vsebuje"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "Prikažite ali skrijte to polje glede na druge odgovore."
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "Dejanje"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "Prikaži to polje"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "Skrij to polje"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "Ujemanje"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "če veljajo vsa pravila"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "če velja katero koli pravilo"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "Vrednost"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "Polje"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "Primerjava"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "Odstrani pravilo"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "Dodaj pravilo"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "Oznaka"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "Vrsta"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "Obvezno"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "Polovična širina"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "Dodaj polje"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "Izberite polje, da spremenite njegove nastavitve."
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "Naslov"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "Naslov naslednje strani"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Neobvezno. Vse pod tem prelomom, do naslednjega, je ena stran obrazca."
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "Besedilo pred izbiro"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "Nadomestno besedilo"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "Privzeta vrednost"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "Prikaži izbire kot slike"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "Izberite sliko za vsako izbiro. Obiskovalci odgovorijo s tapom na sliko."
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Točke za pravilni odgovor"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Zgoraj označite pravilne izbire. Polje brez pravilne izbire se ne točkuje."
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "Korak"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "Besedilo ob potrditvenem polju"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Povezave so dovoljene, na primer do vašega pravilnika o zasebnosti."
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "Besedilo"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "Dovoljen je osnovni HTML."
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "Število zvezdic"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "Besedilo pod 0"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "Besedilo pod 10"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "Trditve (vrstice)"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "Trditev"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "Odstrani trditev"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "Dodaj trditev"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "Trditev %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "Odgovori (stolpci)"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "Odgovor"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "Odstrani odgovor"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "Dodaj odgovor"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "Odgovor %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "Postavke za razvrstitev"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Oznake spustnih seznamov"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "Postavka"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "Odstrani postavko"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Dodaj spustni seznam"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "Raven %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Ena pot na vrstico, deli ločeni z >, na primer: Nemčija > Berlin. Od dva do štiri dele."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Postavke za razvrstitev"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Postavka"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "Dodaj postavko"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "Postavka %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "Vprašaj za vrstico za stanovanje ali nadstropje"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "Vprašaj za regijo, zvezno državo ali območje"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "Vprašaj za državo"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "Dovoljene vrste datotek"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Končnice datotek, ločene z vejicami. Uporabiti je mogoče le vrste, ki jih dovoli sam WordPress."
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "Največja datoteka (MB)"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Vaš strežnik dovoli do %s MB."
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "Število datotek"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "Priloži e-poštnemu obvestilu"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "E-pošta vedno vsebuje povezavo do datoteke. Poštni strežniki lahko velike priponke zavrnejo."
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "Polja vsake vrstice"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "Najmanj vrstic"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "Največ vrstic"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "Besedilo gumba za dodajanje"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "Dodaj še enega"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "Gumb Naprej"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "Naprej"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "Gumb Nazaj"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "Nazaj"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "Izračun"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "Pred rezultatom"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "Na primer $"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "Za rezultatom"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "Na primer € ali kg"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "Decimalna mesta"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "Prikaži rezultat v obrazcu"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Izklopite za vmesni korak, ki ga uporabljajo samo drugi izračuni. Rezultat je vseeno v e-pošti."
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "Besedilo pomoči"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "Širina"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "Polna širina"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Ena tretjina"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Dve tretjini"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Ena četrtina"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Tri četrtine"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "ID polja"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Uporablja se v formulah kot {%1$s} in v e-pošti kot {field:%1$s}. Sprememba posodobi formule tega obrazca."
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Cenik da vrednost za vsak odgovor ali za vsako kombinacijo dveh odgovorov (na primer cona in velikost paketa). Uporabite ga v izračunu z gumbom »Cenik«. Imena vrstic in stolpcev morajo biti napisana natanko kot izbire polj."
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Ime"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "Vrstice iz izbir polja"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "Stolpci iz izbir polja"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "Ime stolpca"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "Ime vrstice"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "Vrstica %d"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "Dodaj vrstico"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "Stolpec %d"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "Dodaj stolpec"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "Odstrani zadnjo vrstico"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "Odstrani zadnji stolpec"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "Izbriši tabelo"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "Vrstica 1"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "Dodaj cenik"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "Skrij pametne oznake"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "Prikaži pametne oznake"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "Pametne oznake"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "Drugo"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "Poiščite strani ali prilepite naslov"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "Uporabi slog teme"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "Slog gumba"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Privzeto so gumbi videti kot gumbi vaše teme. Barve izberite le, če želite, da so drugačni."
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "Ozadje"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "Ozadje ob prehodu z miško"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "Besedilo ob prehodu z miško"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "Predogled"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "Pojdi na stran glede na odgovor"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "Velja prvo ujemajoče se pravilo. Brez ujemanja se uporabi zgornja stran ali sporočilo."
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "Naslov strani"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Splošno"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "Opis obrazca"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Neobvezno. Prikaže se nad obrazcem, ko je v bloku vklopljeno »Prikaži opis obrazca«, ali s %s. HTML je dovoljen."
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "Besedilo gumba"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "Sporočilo po pošiljanju"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML je dovoljen, na primer <strong>, <a href=\"...\"> ali <img src=\"...\">."
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Način kviza"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Označite pravilne odgovore pri poljih z enojno izbiro, spustnih seznamih in potrditvenih poljih. Obiskovalec dobi rezultat, ki ga lahko prikažete z {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} in {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Meja za uspešno opravljeno (odstotek)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Sporočilo ob uspehu"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Sporočilo ob neuspehu"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "Ali po pošiljanju pojdi na to stran"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "Pustite prazno, da se namesto tega prikaže sporočilo."
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "Prikaži vrstico napredka"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Za obrazce s prelomi strani: »Korak 1 od 3« nad obrazcem."
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "Ta obrazec lahko izpolnijo samo prijavljeni uporabniki"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "Geslo obrazca"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "Neobvezno. Obiskovalci ga morajo vnesti, preden vidijo obrazec. Pustite prazno za brez gesla."
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Zaščiti ta obrazec s CAPTCHA, nastavljeno v Nastavitvah."
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "CAPTCHA še ni nastavljena. Dodate jo lahko v SmokyForms > Nastavitve. Polje-past in preverjanje časa tako ali tako ščitita vsak obrazec."
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "Obvestilo za vas"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Brezplačna različica SmokyForms vam vsako oddajo pošlje po e-pošti in je ne shrani. SmokyForms Pro (kmalu) shrani vse oddaje na nadzorni plošči, z iskanjem in izvozom CSV. Če e-pošta ne uspe, se vnos ohrani v SmokyForms > Nedostavljeno."
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "Pošlji mi e-pošto za vsak vnos"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "Pošlji na"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "Več naslovov ločite z vejicami."
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "Zadeva"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "Sporočilo"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "Potrditev obiskovalcu"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "Pošlji obiskovalcu potrditveno e-pošto"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "Naslov iz polja"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "Najprej v obrazec dodajte polje za e-pošto."
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Dodaj nov obrazec"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Začnite z že pripravljenim ali praznim obrazcem. Vse predloge, vključno s kalkulatorji, so brezplačne."
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Obrazca ni bilo mogoče shraniti."
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Vsi obrazci"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "Ime obrazca"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Kratka koda"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Poglej"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "Shranjevanje…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "Shrani obrazec"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "Ceniki"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Nastavitve"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Dodajte ga na stran z blokom SmokyForms ali kratko kodo."
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "Imate neshranjene spremembe."
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Obrazci, poslani hitreje od tega po nalaganju strani, veljajo za neželeno pošto. 0 izklopi preverjanje."
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Dogodki Analytics"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Pošiljaj dogodke obrazca v Google Analytics in Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Dogodki smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit in smokyforms_error se pošljejo vaši analitični oznaki, če jo stran ima (gtag ali dataLayer). Nič se ne naloži in podatki ne gredo nikamor drugam."
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "Blokirane besede"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "Ena beseda ali fraza na vrstico. Obrazec, katerega besedilni odgovori vsebujejo katero od njih, se ne pošlje."
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "Preveri besedilne odgovore z Akismetom"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "Besedilni odgovori in naslov obiskovalca se pošljejo Akismetu v preverjanje."
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "Za uporabo namestite in nastavite vtičnik Akismet."
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "Nedostavljena obvestila"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Brezplačna različica SmokyForms vam vsako oddajo pošlje po e-pošti in je ne shrani. SmokyForms Pro (kmalu) shrani vse oddaje na nadzorni plošči, z iskanjem in izvozom CSV. Če obvestila ni mogoče poslati, se vnos ohrani, da se ne izgubi, in ga lahko znova pošljete v SmokyForms > Nedostavljeno."
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "Hrani"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "dni"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "Naložene datoteke"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Datoteke in podpisi, poslani z obrazcem, se shranijo v mapo uploads/smokyforms s povezavami, ki jih je težko uganiti, e-pošta pa vsebuje povezave do njih."
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "Izbriši naložene datoteke po"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 ohrani datoteke, dokler jih sami ne izbrišete."
 
@@ -1383,7 +1461,7 @@ msgstr "Trajno izbrisati ta vnos?"
 msgid "Yes, delete"
 msgstr "Da, izbriši"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Obrazca ni bilo mogoče preveriti. Znova naložite stran in poskusite znova."
 
@@ -1419,7 +1497,7 @@ msgstr "E-pošta"
 msgid "Phone"
 msgstr "Telefon"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "Spletno mesto"
 
@@ -1452,47 +1530,51 @@ msgid "Likert scale"
 msgstr "Likertova lestvica"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Povezani spustni seznami"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "Razvrstitev"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "Datum"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "Naslov"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "Skrito polje"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "Polje privolitve"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "Nalaganje datotek"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "Podpis"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "Pregled odgovorov"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "Prelom strani"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "To polje je obvezno."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1502,7 +1584,7 @@ msgstr[2] "Izpolnite vsaj %s vrstice."
 msgstr[3] "Izpolnite vsaj %s vrstic."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
@@ -1511,59 +1593,63 @@ msgstr[1] "Izpolnite največ %s vrstici."
 msgstr[2] "Izpolnite največ %s vrstice."
 msgstr[3] "Izpolnite največ %s vrstic."
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "Odgovorite na vsako vrstico."
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "Izberite vse možnosti."
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "Izpolnite celoten naslov."
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "Podpisa ni bilo mogoče prebrati. Podpišite se znova."
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "Vnesite veljaven e-poštni naslov."
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "Vnesite veljaven spletni naslov."
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "Vnesite veljavno telefonsko številko."
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "Vnesite število."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Vnesite število, ki je vsaj %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Vnesite število, ki je največ %s."
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "Vnesite veljaven datum."
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "Izberite eno od možnosti."
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "Da"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "Ne"
 
@@ -1587,15 +1673,15 @@ msgstr "Pošlji"
 msgid "Thank you! Your message has been sent."
 msgstr "Hvala! Vaše sporočilo je bilo poslano."
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "Nov vnos: {form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "Hvala za vaše sporočilo"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1803,115 +1889,135 @@ msgstr "Vsi odgovori"
 msgid "Unique value (a reference number for each entry)"
 msgstr "Enolična vrednost (referenčna številka za vsako oddajo)"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Kviz: doseženo število točk"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Kviz: možno število točk"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Kviz: odstotek"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Kviz: ocena (od A do F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Kviz: sporočilo o uspehu ali neuspehu"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "ID obrazca"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "Datum in čas"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "Datum v vaši obliki"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "Ime spletnega mesta"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "Naslov spletnega mesta"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "E-pošta skrbnika spletnega mesta"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "Stran obrazca"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "Naslov strani z obrazcem"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "ID strani z obrazcem"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "Parameter v naslovu strani"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "Stran, s katere je prišel obiskovalec"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "Avtor strani z obrazcem"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "E-pošta avtorja strani"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "ID avtorja strani"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "Država obiskovalca (dve črki, ko jo sporoči vaše gostovanje)"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "IP-naslov obiskovalca"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "Prijavljeni uporabnik: ID"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "Prijavljeni uporabnik: prikazno ime"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "Prijavljeni uporabnik: ime in priimek"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "Prijavljeni uporabnik: ime"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "Prijavljeni uporabnik: priimek"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "Prijavljeni uporabnik: e-pošta"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "Prijavljeni uporabnik: polje profila"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "Naslov za prijavo"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "Naslov za odjavo"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "Naslov za registracijo"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "Naslov za pozabljeno geslo"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "Spletno mesto ni moglo poslati e-pošte."
 
@@ -1923,20 +2029,28 @@ msgstr "Oprostite, nimate dovoljenja za dostop do te strani."
 msgid "Not found"
 msgstr "Ni najdeno"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Odlično, uspešno ste opravili!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Tokrat vam ni uspelo."
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ta obrazec ne obstaja."
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "To polje pustite prazno"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "Preverite obrazec in poskusite znova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1945,32 +2059,36 @@ msgstr[1] "%s zvezdici"
 msgstr[2] "%s zvezdice"
 msgstr[3] "%s zvezdic"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "Izberite…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "Premakni navzgor: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "Premakni navzdol: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Postavka %1$s je zdaj na mestu %2$s od %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Dovoljene vrste datotek: %1$s. Do %2$s MB na datoteko."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1979,44 +2097,40 @@ msgstr[1] "Naložite lahko največ %s datoteki."
 msgstr[2] "Naložite lahko največ %s datoteke."
 msgstr[3] "Naložite lahko največ %s datotek."
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Za podpis je potreben JavaScript. Vklopite ga v brskalniku."
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "Izberite…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "Odstrani to vrstico"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "Varnostno vprašanje"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "Pošiljanje…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "Obrazca ni bilo mogoče poslati. Poskusite znova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Korak %1$s od %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je večja od %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ta vrsta datoteke ni dovoljena."
@@ -2033,11 +2147,11 @@ msgstr "Sporočila ni bilo mogoče poslati, ker vsebuje nedovoljeno besedo."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Vaše sporočilo je bilo označeno kot neželena pošta in ga ni bilo mogoče poslati."
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To je bilo zelo hitro. Počakajte trenutek in obrazec pošljite znova."
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Preveč pošiljanj. Počakajte minuto in poskusite znova."
 
@@ -2142,7 +2256,7 @@ msgstr "Vmesni seštevek"
 msgid "Discount (10% over 100)"
 msgstr "Popust (10 % nad 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "Skupaj"
 
@@ -2399,7 +2513,7 @@ msgstr "Vaš življenjepis"
 msgid "Cover letter"
 msgstr "Spremno pismo"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "Hvala! Prejeli smo vašo prijavo."
 
@@ -2434,6 +2548,443 @@ msgstr "Odrasli – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Otrok – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Donacija"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Fiksen ali poljuben znesek, enkratno ali ponavljajoče."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Znesek donacije"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Drug znesek"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Kako pogosto?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Enkrat"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Mesečno"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Letno"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Hvala za vašo radodarno podporo!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Prijava na novice"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Zbirajte e-poštne naslove s potrditvenim poljem za privolitev."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Ime"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "O čem želite prejemati obvestila?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Novice"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Ponudbe"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Dogodki"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Strinjam se s prejemanjem e-pošte in se lahko kadar koli odjavim."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Prijavljeni ste. Hvala!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Vloga za članstvo"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Kontaktni podatki, naslov in vrsta članstva."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Vrsta članstva"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Posamično"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Družinsko"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Študentsko"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Zakaj se želite pridružiti?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Obrazec za privolitev"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Besedilo za branje, potrditveno polje, podpis in datum."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Tu napišite besedilo, ki ga morajo ljudje prebrati."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Prebral(a) sem zgornjo izjavo in se z njo strinjam."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Hvala. Vaša privolitev je zabeležena."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Priporočilo"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Ocena in nekaj besed vaših strank."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Kako bi nas ocenili?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Vaše priporočilo"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Moje priporočilo lahko objavite na svoji spletni strani."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Hvala za vaše priporočilo!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Prijava na nagradni natečaj"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Prijave s sprejetjem pravil natečaja."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Vaš prispevek"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Sprejemam pravila natečaja."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Vaša prijava je prejeta. Veliko sreče!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Naročilo darilnega bona"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Znesek, prejemnik in osebno sporočilo."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Znesek"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Ime prejemnika"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "E-pošta prejemnika"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Osebno sporočilo"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Prijava na spletni seminar"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Ime, e-pošta, podjetje in vprašanje za predavatelja."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Podjetje"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Kako ste izvedeli za nas?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Iskalnik"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Družbena omrežja"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Prijatelj ali sodelavec"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Vprašanje za predavatelja"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Prijavljeni ste. Podrobnosti vam bomo poslali po e-pošti."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Prošnja za podporo"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Tema, prioriteta, opis in posnetek zaslona."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Tema"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Obračun"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Tehnična težava"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Račun"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Prioriteta"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Nizka"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Običajna"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Visoka"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Posnetek zaslona"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Hvala! Vašo prošnjo smo prejeli in bomo kmalu odgovorili."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Prijava na tečaj"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Izberite tečaj in želeni čas."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Tečaj"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Tečaj za začetnike"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Tečaj za srednje napredne"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Tečaj za napredne"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Želeni čas"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Med tednom"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Zvečer"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Ob koncih tedna"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Ali je kaj, kar bi morali vedeti?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Hvala! Vašo prijavo smo prejeli."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Povpraševanje za projekt"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Vrsta projekta, proračun, datum začetka in podrobnosti."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Vrsta projekta"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Nova spletna stran"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Prenova"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Spletna trgovina"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Želeni datum začetka"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Proračun"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Podrobnosti projekta"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Navodila (neobvezno)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Hvala! Preučili bomo vaš projekt in se oglasili."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Prošnja za sponzorstvo"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Za organizacije, ki vas želijo sponzorirati."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organizacija"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Paket"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Bron"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Srebro"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Zlato"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Povejte nam o svoji organizaciji"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Hvala! Glede sponzorstva vas bomo kontaktirali."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Kviz"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Pravilni odgovori, točke in meja za uspeh. Obiskovalec vidi rezultat."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Katero je glavno mesto Francije?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Katera od teh števil so praštevila?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Koliko dni ima teden?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Dosegli ste {quiz_score} od {quiz_total} točk ({quiz_percent} %). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Kraj dostave"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Povezani spustni seznami: seznam mest je odvisen od države."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Kam naj dostavimo?"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

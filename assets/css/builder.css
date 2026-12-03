@@ -47,6 +47,10 @@
 	border-radius: 4px; cursor: pointer; background: #fff;
 }
 .smokyforms-card.is-half { flex: 1 1 calc(50% - 5px); }
+.smokyforms-card.is-third { flex: 1 1 calc(33.333% - 7px); }
+.smokyforms-card.is-two-thirds { flex: 1 1 calc(66.666% - 3px); }
+.smokyforms-card.is-quarter { flex: 1 1 calc(25% - 8px); }
+.smokyforms-card.is-three-quarters { flex: 1 1 calc(75% - 3px); }
 .smokyforms-card:hover { border-color: #8c8f94; }
 .smokyforms-card.is-selected { border-color: var(--sf-accent); box-shadow: 0 0 0 1px var(--sf-accent); }
 .smokyforms-card:focus-visible { outline: 2px solid var(--sf-accent); outline-offset: 1px; }

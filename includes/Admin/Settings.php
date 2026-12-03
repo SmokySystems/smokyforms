@@ -102,6 +102,16 @@ final class Settings {
 						</td>
 					</tr>
 					<tr>
+						<th scope="row"><?php esc_html_e( 'Analytics events', 'smokyforms' ); ?></th>
+						<td>
+							<label for="smokyforms-analytics">
+								<input type="checkbox" id="smokyforms-analytics" name="<?php echo esc_attr( $name ); ?>[analytics]" value="1" <?php checked( ! empty( $s['analytics'] ) ); ?>>
+								<?php esc_html_e( 'Send form events to Google Analytics and Google Tag Manager', 'smokyforms' ); ?>
+							</label>
+							<p class="description"><?php esc_html_e( 'The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else.', 'smokyforms' ); ?></p>
+						</td>
+					</tr>
+					<tr>
 						<th scope="row"><label for="smokyforms-blocked"><?php esc_html_e( 'Blocked words', 'smokyforms' ); ?></label></th>
 						<td>
 							<textarea id="smokyforms-blocked" class="large-text code" rows="3" name="<?php echo esc_attr( $name ); ?>[blocked_words]"><?php echo esc_textarea( (string) $s['blocked_words'] ); ?></textarea>

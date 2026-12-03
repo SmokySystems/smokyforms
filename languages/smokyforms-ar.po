@@ -42,7 +42,7 @@ msgstr "اختر النموذج الذي سيُعرض هنا."
 msgid "Basic fields"
 msgstr "الحقول الأساسية"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "الخيارات"
 
@@ -70,7 +70,7 @@ msgstr "تقريب"
 msgid "round(value, decimals)"
 msgstr "round(القيمة، المنازل العشرية)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "الأصغر"
 
@@ -78,7 +78,7 @@ msgstr "الأصغر"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "الأكبر"
 
@@ -122,7 +122,7 @@ msgstr "الخيار الثاني"
 msgid "Third choice"
 msgstr "الخيار الثالث"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "الموافقة"
 
@@ -130,11 +130,11 @@ msgstr "الموافقة"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "أوافق على أن يحفظ هذا الموقع بياناتي ويعالجها."
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "مربع نص"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "عنوان قسم"
 
@@ -182,914 +182,980 @@ msgstr "أوافق"
 msgid "Strongly agree"
 msgstr "أوافق بشدة"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "الدولة"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "المدينة"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "العنصر الأول"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "العنصر الثاني"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "العنصر الثالث"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "مجموعة متكررة"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: عدد الصفوف"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: مجموع %2$s"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: عدد الملفات"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "و"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "أو"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "مربع نص فارغ"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "لا توجد معادلة بعد"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "الصفحة التالية"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "عنوان الشارع"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "الشقة، الطابق، إلخ."
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "المدينة"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "الولاية / المقاطعة / المنطقة"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "الرمز البريدي"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "الدولة"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "لا توجد حقول بعد"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "بلا تسمية"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "المنطق الشرطي"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "انقر على الحقول في القائمة على اليسار أو اسحبها."
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "الحقل: %s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "تحريك لأعلى"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "تحريك لأسفل"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "تكرار"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "حذف"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "خيار"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "القيمة في الحسابات"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "افتراضي"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "الإجابة الصحيحة"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "اختر صورة"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "صورة"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "إزالة الخيار"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "الخيار %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "إضافة خيار"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "القيمة هي ما يُحسب به هذا الخيار في العملية الحسابية، مثل سعره. في مربعات الاختيار تُجمع قيم كل الخيارات المحددة."
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "حقل مفقود: %s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "انقر على الحقول والعوامل أدناه لبناء العملية الحسابية."
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "البناء بالنقر"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "كتابة المعادلة"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "تراجع"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "مسح"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "الحقول"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "أضف أولًا حقول أرقام أو خيارات أو تواريخ؛ ستظهر هنا."
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "العوامل"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "الأس"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "باقي القسمة"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "فاصلة (بين قيم الدالة)"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "رقم"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "إضافة رقم"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "الشروط"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "الدوال"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "جدول الأسعار"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "الجدول"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "الصف حسب إجابة"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "العمود حسب إجابة"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "عمود واحد فقط"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "إدراج السعر"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "المعادلة"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "تُكتب الحقول بالشكل {field_id}. مثال: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "المعادلة غير مكتملة بعد. تحقق من الأقواس والفواصل والعوامل."
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "المعادلة صحيحة."
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "جرّبها"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "النتيجة:"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "يساوي"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "لا يساوي"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "فارغ"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "غير فارغ"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "أكبر من"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "أصغر من"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "يحتوي على"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "أظهِر هذا الحقل أو أخفِه حسب الإجابات الأخرى."
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "الإجراء"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "إظهار هذا الحقل"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "إخفاء هذا الحقل"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "المطابقة"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "إذا تحققت كل القواعد"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "إذا تحققت أي قاعدة"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "القيمة"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "الحقل"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "المقارنة"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "إزالة القاعدة"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "إضافة قاعدة"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "التسمية"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "النوع"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "مطلوب"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "نصف العرض"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "إضافة حقل"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "اختر حقلًا لتغيير إعداداته."
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "العنوان"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "عنوان الصفحة التالية"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "اختياري. كل ما تحت هذا الفاصل حتى الفاصل التالي صفحة واحدة من النموذج."
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "النص قبل الاختيار"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "نص توضيحي"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "القيمة الافتراضية"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "عرض الخيارات كصور"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "اختر صورة لكل خيار. ينقر الزوار على الصورة للإجابة."
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "نقاط الإجابة الصحيحة"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "حدّد الخيارات الصحيحة أعلاه. الحقل الذي لا يحتوي على خيار صحيح لا يُحتسب له نقاط."
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "الخطوة"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "النص بجانب مربع الاختيار"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "يُسمح بالروابط، مثل رابط سياسة الخصوصية."
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "النص"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "يُسمح بـ HTML بسيط."
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "عدد النجوم"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "النص تحت 0"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "النص تحت 10"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "العبارات (الصفوف)"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "العبارة"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "إزالة العبارة"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "إضافة عبارة"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "العبارة %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "الإجابات (الأعمدة)"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "الإجابة"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "إزالة الإجابة"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "إضافة إجابة"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "الإجابة %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "العناصر المراد ترتيبها"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "تسميات القوائم المنسدلة"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "العنصر"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "إزالة العنصر"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "إضافة قائمة منسدلة"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "المستوى %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "مسار واحد في كل سطر، والأجزاء مفصولة بـ >، مثال: ألمانيا > برلين. من جزأين إلى أربعة أجزاء لكل مسار."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "العناصر المراد ترتيبها"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "العنصر"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "إضافة عنصر"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "العنصر %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "طلب سطر للشقة أو الطابق"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "طلب الولاية أو المقاطعة أو المنطقة"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "طلب الدولة"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "أنواع الملفات المسموح بها"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "امتدادات الملفات مفصولة بفواصل. لا يمكن استخدام إلا الأنواع التي يسمح بها ووردبريس نفسه."
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "أكبر ملف (ميغابايت)"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "يسمح خادمك بحد أقصى %s ميغابايت."
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "عدد الملفات"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "إرفاق بالبريد الإلكتروني للإشعار"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "يحتوي البريد دائمًا على رابط للملف. قد ترفض خوادم البريد المرفقات الكبيرة."
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "حقول كل صف"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "أقل عدد من الصفوف"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "أكبر عدد من الصفوف"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "نص زر الإضافة"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "إضافة واحد آخر"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "زر التالي"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "التالي"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "زر الرجوع"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "السابق"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "عملية حسابية"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "قبل النتيجة"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "مثل $"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "بعد النتيجة"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "مثل € أو كغ"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "المنازل العشرية"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "عرض النتيجة في النموذج"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "أوقفه لخطوة وسيطة تستخدمها عمليات حسابية أخرى فقط. ستظل النتيجة في البريد الإلكتروني."
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "نص المساعدة"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "العرض"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "العرض الكامل"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "ثلث"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "ثلثان"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "ربع"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "ثلاثة أرباع"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "معرّف الحقل"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "يُستخدم في المعادلات بالشكل {%1$s} وفي الرسائل بالشكل {field:%1$s}. عند تغييره تُحدَّث معادلات هذا النموذج."
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "يعطي جدول الأسعار قيمة لكل إجابة، أو لكل تركيبة من إجابتين (مثل المنطقة وحجم الطرد). استخدمه في عملية حسابية عبر \"جدول الأسعار\". يجب كتابة أسماء الصفوف والأعمدة مطابقة تمامًا لخيارات الحقول."
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "الاسم"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "المعرّف: %s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "الصفوف من خيارات"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "الأعمدة من خيارات"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "اسم العمود"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "اسم الصف"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "الصف %d"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "إضافة صف"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "العمود %d"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "إضافة عمود"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "إزالة آخر صف"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "إزالة آخر عمود"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "حذف الجدول"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "الصف 1"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "إضافة جدول أسعار"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "إخفاء الوسوم الذكية"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "إظهار الوسوم الذكية"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "الوسوم الذكية"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "أخرى"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "ابحث عن صفحات أو الصق عنوانًا"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "القالب"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "استخدام نمط القالب"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "نمط الزر"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "تبدو الأزرار افتراضيًا مثل أزرار قالبك. اختر الألوان فقط إذا أردتها مختلفة."
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "الخلفية"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "الخلفية عند التمرير"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "النص عند التمرير"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "معاينة"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "الانتقال إلى صفحة بحسب الإجابة"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "تُطبَّق أول قاعدة مطابقة. وإن لم تتطابق أي قاعدة، تُستخدم الصفحة أعلاه أو الرسالة."
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "عنوان الصفحة"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "عام"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "وصف النموذج"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "اختياري. يظهر فوق النموذج عند تفعيل «إظهار وصف النموذج» في المكوّن، أو باستخدام %s. يُسمح باستخدام HTML."
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "نص الزر"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "الرسالة بعد الإرسال"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "يُسمح باستخدام HTML، مثل <strong> و<a href=\"...\"> و<img src=\"...\">."
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "وضع الاختبار"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "حدّد الإجابات الصحيحة في حقول الاختيار الفردي والقوائم المنسدلة ومربعات الاختيار. يحصل الزائر على درجة يمكنك عرضها باستخدام {quiz_score} و{quiz_total} و{quiz_percent} و{quiz_grade} و{quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "حد النجاح (بالنسبة المئوية)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "الرسالة عند النجاح"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "الرسالة عند عدم النجاح"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "أو الانتقال إلى هذه الصفحة بعد الإرسال"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "اتركه فارغًا لعرض الرسالة بدلًا من ذلك."
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "إظهار شريط التقدم"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "للنماذج ذات فواصل الصفحات: «الخطوة 1 من 3» فوق النموذج."
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "يمكن للمستخدمين المسجّلين فقط تعبئة هذا النموذج"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "كلمة مرور النموذج"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "اختياري. يجب على الزوار إدخالها قبل رؤية النموذج. اتركها فارغة لعدم استخدام كلمة مرور."
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "احمِ هذا النموذج باستخدام CAPTCHA المضبوط في الإعدادات."
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "لم يُضبط أي CAPTCHA بعد. يمكنك إضافته من SmokyForms > الإعدادات. حقل المصيدة وفحص الوقت يحميان كل نموذج على أي حال."
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "إشعار لك"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "ترسل النسخة المجانية من SmokyForms كل إرسال إليك بالبريد ولا تحفظه. يحفظ SmokyForms Pro (قريبًا) كل الإرسالات في لوحة التحكم، مع البحث والتصدير إلى CSV. إذا فشل البريد تُحفظ الإرسالية في SmokyForms > غير المُسلَّمة."
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "أرسل لي بريدًا عند كل إرسالية"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "إرسال إلى"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "افصل بين العناوين بفواصل."
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "الموضوع"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "الرسالة"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "تأكيد للزائر"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "إرسال بريد تأكيد إلى الزائر"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "العنوان من الحقل"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "أضف أولًا حقل بريد إلكتروني إلى النموذج."
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "إضافة نموذج جديد"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "ابدأ بنموذج جاهز أو بنموذج فارغ. كل القوالب، بما فيها الحاسبات، مجانية."
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "تعذّر حفظ النموذج."
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "كل النماذج"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "اسم النموذج"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "الرمز القصير"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "عرض"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "جارٍ الحفظ…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "حفظ النموذج"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "جداول الأسعار"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "أضفه إلى صفحة باستخدام مكوّن SmokyForms أو الرمز القصير."
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "لديك تغييرات غير محفوظة."
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "النماذج المرسلة أسرع من هذا بعد تحميل الصفحة تُعدّ رسائل مزعجة. القيمة 0 توقف الفحص."
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "أحداث Analytics"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "إرسال أحداث النموذج إلى Google Analytics وGoogle Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "تُرسل الأحداث smokyforms_view وsmokyforms_start وsmokyforms_step وsmokyforms_submit وsmokyforms_error إلى وسم التحليلات لديك إذا كان في الصفحة وسم (gtag أو dataLayer). لا يتم تحميل أي شيء ولا تذهب أي بيانات إلى مكان آخر."
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "كلمات محظورة"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "كلمة أو عبارة في كل سطر. لا يُرسل النموذج إذا احتوت إجاباته النصية على إحداها."
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "فحص الإجابات النصية باستخدام Akismet"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "تُرسل الإجابات النصية وعنوان الزائر إلى Akismet لفحصها."
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "ثبّت إضافة Akismet وأعدّها لاستخدام هذه الميزة."
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "الإشعارات غير المُسلَّمة"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "ترسل النسخة المجانية من SmokyForms كل إرسال إليك بالبريد ولا تحفظه. يحفظ SmokyForms Pro (قريبًا) كل الإرسالات في لوحة التحكم، مع البحث والتصدير إلى CSV. إذا تعذّر إرسال بريد الإشعار تُحفظ الإرسالية حتى لا تضيع، ويمكنك إعادة إرسالها من SmokyForms > غير المُسلَّمة."
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "الاحتفاظ لمدة"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "أيام"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "الملفات المرفوعة"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "تُحفظ الملفات والتواقيع المرسلة مع النموذج في المجلد uploads/smokyforms بروابط يصعب تخمينها، ويحتوي البريد على روابط إليها."
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "حذف الملفات المرفوعة بعد"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "القيمة 0 تحتفظ بالملفات حتى تحذفها بنفسك."
 
@@ -1385,7 +1463,7 @@ msgstr "حذف هذه الإرسالية نهائيًا؟"
 msgid "Yes, delete"
 msgstr "نعم، احذف"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "تعذّر التحقق من النموذج. يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى."
 
@@ -1421,7 +1499,7 @@ msgstr "البريد الإلكتروني"
 msgid "Phone"
 msgstr "الهاتف"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "الموقع الإلكتروني"
 
@@ -1454,47 +1532,51 @@ msgid "Likert scale"
 msgstr "مقياس ليكرت"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "قوائم منسدلة مرتبطة"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "الترتيب"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "التاريخ"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "العنوان"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "حقل مخفي"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "مربع الموافقة"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "رفع ملف"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "التوقيع"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "مراجعة الإجابات"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "فاصل صفحة"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "هذا الحقل مطلوب."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1506,7 +1588,7 @@ msgstr[4] "يرجى ملء %s صفًا على الأقل."
 msgstr[5] "يرجى ملء %s صف على الأقل."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
@@ -1517,59 +1599,63 @@ msgstr[3] "يرجى ملء %s صفوف على الأكثر."
 msgstr[4] "يرجى ملء %s صفًا على الأكثر."
 msgstr[5] "يرجى ملء %s صف على الأكثر."
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "يُرجى الإجابة عن كل صف."
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "يُرجى اختيار جميع الخيارات."
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "يُرجى تعبئة العنوان بالكامل."
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "تعذّرت قراءة التوقيع. يرجى التوقيع مرة أخرى."
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "يرجى إدخال بريد إلكتروني صحيح."
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "يرجى إدخال عنوان موقع صحيح."
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "يرجى إدخال رقم هاتف صحيح."
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "يرجى إدخال رقم."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "يرجى إدخال رقم لا يقل عن %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "يرجى إدخال رقم لا يزيد عن %s."
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "يرجى إدخال تاريخ صحيح."
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "يرجى اختيار أحد الخيارات."
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "نعم"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "لا"
 
@@ -1593,15 +1679,15 @@ msgstr "إرسال"
 msgid "Thank you! Your message has been sent."
 msgstr "شكرًا لك! تم إرسال رسالتك."
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "إرسالية جديدة: {form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "شكرًا على رسالتك"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1809,115 +1895,135 @@ msgstr "كل الإجابات"
 msgid "Unique value (a reference number for each entry)"
 msgstr "قيمة فريدة (رقم مرجعي لكل إرسال)"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "الاختبار: النقاط المحققة"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "الاختبار: النقاط الممكنة"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "الاختبار: النسبة المئوية"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "الاختبار: الدرجة (من A إلى F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "الاختبار: رسالة النجاح أو الرسوب"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "معرّف النموذج"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "التاريخ والوقت"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "التاريخ بتنسيقك الخاص"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "اسم الموقع"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "عنوان الموقع"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "بريد مدير الموقع"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "صفحة النموذج"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "عنوان صفحة النموذج"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "معرّف صفحة النموذج"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "معامل في عنوان الصفحة"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "الصفحة التي جاء منها الزائر"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "كاتب صفحة النموذج"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "بريد كاتب الصفحة"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "معرّف كاتب الصفحة"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "بلد الزائر (حرفان، عندما يخبر به المستضيف)"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "عنوان IP للزائر"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "المستخدم المسجّل: المعرّف"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "المستخدم المسجّل: الاسم المعروض"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "المستخدم المسجّل: الاسم الكامل"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "المستخدم المسجّل: الاسم الأول"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "المستخدم المسجّل: اسم العائلة"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "المستخدم المسجّل: البريد"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "المستخدم المسجّل: حقل في الملف الشخصي"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "عنوان تسجيل الدخول"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "عنوان تسجيل الخروج"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "عنوان التسجيل"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "عنوان استعادة كلمة المرور"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "تعذّر على الموقع إرسال البريد."
 
@@ -1929,20 +2035,28 @@ msgstr "عذرًا، لا يُسمح لك بالوصول إلى هذه الصف�
 msgid "Not found"
 msgstr "غير موجود"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "أحسنت، لقد نجحت!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "لم تنجح هذه المرة."
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: هذا النموذج غير موجود."
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "اترك هذا الحقل فارغًا"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "يرجى مراجعة النموذج والمحاولة مرة أخرى."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1953,32 +2067,36 @@ msgstr[3] "%s نجوم"
 msgstr[4] "%s نجمة"
 msgstr[5] "%s نجمة"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "اختر…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "نقل لأعلى: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "نقل لأسفل: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "أصبح «%1$s» الآن في المرتبة %2$s من %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "أنواع الملفات المسموح بها: %1$s. حتى %2$s ميغابايت لكل ملف."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1989,44 +2107,40 @@ msgstr[3] "يمكنك رفع %s ملفات كحد أقصى."
 msgstr[4] "يمكنك رفع %s ملفًا كحد أقصى."
 msgstr[5] "يمكنك رفع %s ملف كحد أقصى."
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "يحتاج التوقيع إلى JavaScript. يرجى تفعيله في المتصفح."
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "اختر…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "إزالة هذا الصف"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "سؤال أمني"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "جارٍ الإرسال…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "الخطوة %1$s من %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s أكبر من %2$s ميغابايت."
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: نوع الملف هذا غير مسموح به."
@@ -2043,11 +2157,11 @@ msgstr "تعذّر إرسال رسالتك لأنها تحتوي على كلمة
 msgid "Your message was marked as spam and could not be sent."
 msgstr "تم تصنيف رسالتك كرسائل مزعجة وتعذّر إرسالها."
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "كان ذلك سريعًا جدًا. انتظر لحظة وأرسل النموذج مرة أخرى."
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "إرساليات كثيرة جدًا. انتظر دقيقة وحاول مرة أخرى."
 
@@ -2152,7 +2266,7 @@ msgstr "المجموع الفرعي"
 msgid "Discount (10% over 100)"
 msgstr "خصم (10% فوق 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "الإجمالي"
 
@@ -2409,7 +2523,7 @@ msgstr "سيرتك الذاتية"
 msgid "Cover letter"
 msgstr "خطاب التقديم"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "شكرًا! استلمنا طلبك."
 
@@ -2444,6 +2558,443 @@ msgstr "بالغ – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "طفل – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "تبرّع"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "مبلغ ثابت أو حر، مرة واحدة أو بشكل متكرر."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "مبلغ التبرع"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "مبلغ آخر"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "كم مرة؟"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "مرة واحدة"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "شهريًا"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "سنويًا"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "شكرًا لدعمك السخي!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "الاشتراك في النشرة البريدية"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "اجمع عناوين البريد الإلكتروني بمربع موافقة."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "الاسم الأول"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "ما الذي ترغب في معرفة أخباره؟"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "الأخبار"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "العروض"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "الفعاليات"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "أوافق على تلقي رسائل البريد الإلكتروني ويمكنني إلغاء الاشتراك في أي وقت."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "تم اشتراكك. شكرًا لك!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "طلب عضوية"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "بيانات الاتصال والعنوان ونوع العضوية."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "نوع العضوية"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "فردية"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "عائلية"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "طالب"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "لماذا ترغب في الانضمام؟"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "نموذج موافقة"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "نص للقراءة ومربع اختيار وتوقيع وتاريخ."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "اكتب هنا النص الذي يجب على الأشخاص قراءته."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "قرأت الإقرار أعلاه وأوافق عليه."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "شكرًا لك. تم تسجيل موافقتك."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "شهادة عميل"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "تقييم وبضع كلمات من عملائك."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "كيف تقيّمنا؟"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "شهادتك"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "يمكنكم نشر شهادتي على موقعكم."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "شكرًا لك على شهادتك!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "المشاركة في المسابقة"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "مشاركات مع الموافقة على قواعد المسابقة."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "مشاركتك"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "أوافق على قواعد المسابقة."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "تم استلام مشاركتك. حظًا موفقًا!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "طلب بطاقة هدية"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "المبلغ والمستلم ورسالة شخصية."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "المبلغ"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "اسم المستلم"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "البريد الإلكتروني للمستلم"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "رسالة شخصية"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "التسجيل في ندوة عبر الإنترنت"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "الاسم والبريد الإلكتروني والشركة وسؤال للمتحدث."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "الشركة"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "كيف عرفت عنا؟"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "محرك بحث"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "وسائل التواصل الاجتماعي"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "صديق أو زميل"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "سؤال للمتحدث"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "تم تسجيلك. سنرسل لك التفاصيل بالبريد الإلكتروني."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "طلب دعم"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "الموضوع والأولوية ووصف ولقطة شاشة."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "الموضوع"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "الفواتير"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "مشكلة تقنية"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "الحساب"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "الأولوية"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "منخفضة"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "عادية"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "عالية"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "لقطة شاشة"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "شكرًا لك! استلمنا طلبك وسنرد قريبًا."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "التسجيل في دورة"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "اختر دورة والوقت المفضل لديك."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "الدورة"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "دورة للمبتدئين"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "دورة للمستوى المتوسط"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "دورة متقدمة"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "الوقت المفضل"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "أيام الأسبوع"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "المساء"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "عطلات نهاية الأسبوع"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "هل هناك شيء يجب أن نعرفه؟"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "شكرًا لك! استلمنا تسجيلك."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "استفسار عن مشروع"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "نوع المشروع والميزانية وتاريخ البدء والتفاصيل."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "نوع المشروع"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "موقع جديد"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "إعادة تصميم"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "متجر إلكتروني"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "تاريخ البدء المطلوب"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "الميزانية"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "تفاصيل المشروع"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "ملخص المتطلبات (اختياري)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "شكرًا لك! سندرس مشروعك ونعود إليك."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "طلب رعاية"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "للمؤسسات التي ترغب في رعايتك."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "المؤسسة"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "الباقة"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "برونزية"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "فضية"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "ذهبية"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "حدّثنا عن مؤسستك"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "شكرًا لك! سنتواصل معك بشأن الرعاية."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "اختبار"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "إجابات صحيحة ونقاط وحد للنجاح. يرى الزائر الدرجة."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "ما عاصمة فرنسا؟"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "أي من هذه الأعداد أولي؟"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "كم عدد الأيام في الأسبوع؟"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "حصلت على {quiz_score} من {quiz_total} نقطة ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "مكان التسليم"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "قوائم منسدلة مرتبطة: تتغير قائمة المدن حسب الدولة."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "أين يجب أن نسلّم؟"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

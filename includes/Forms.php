@@ -93,6 +93,7 @@ final class Forms {
 			'success_message' => __( 'Thank you! Your message has been sent.', 'smokyforms' ),
 			'redirect'        => '',
 			'redirect_rules'  => array(),
+			'quiz'            => Quiz::defaults(),
 			'notify'          => array(
 				'enabled' => true,
 				'to'      => '{admin_email}',
@@ -207,6 +208,7 @@ final class Forms {
 			'success_message' => isset( $s['success_message'] ) ? wp_kses_post( $s['success_message'] ) : $defaults['success_message'],
 			'redirect'        => isset( $s['redirect'] ) ? esc_url_raw( $s['redirect'] ) : '',
 			'redirect_rules'  => self::clean_redirect_rules( $s['redirect_rules'] ?? array() ),
+			'quiz'            => Quiz::sanitize( $s['quiz'] ?? array() ),
 			'notify'          => array(
 				'enabled' => isset( $s['notify']['enabled'] ) ? ! empty( $s['notify']['enabled'] ) : true,
 				'to'      => isset( $s['notify']['to'] ) ? sanitize_text_field( $s['notify']['to'] ) : $defaults['notify']['to'],

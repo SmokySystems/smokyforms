@@ -42,7 +42,7 @@ msgstr "Izvēlieties veidlapu, kas tiks rādīta šeit."
 msgid "Basic fields"
 msgstr "Pamata lauki"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "Izvēles"
 
@@ -70,7 +70,7 @@ msgstr "Noapaļot"
 msgid "round(value, decimals)"
 msgstr "round(vērtība, cipari aiz komata)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "Mazākā"
 
@@ -78,7 +78,7 @@ msgstr "Mazākā"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "Lielākā"
 
@@ -122,7 +122,7 @@ msgstr "Otrā izvēle"
 msgid "Third choice"
 msgstr "Trešā izvēle"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "Piekrišana"
 
@@ -130,11 +130,11 @@ msgstr "Piekrišana"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Es piekrītu, ka šī vietne glabā un apstrādā manus datus."
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "Teksta bloks"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "Sadaļas virsraksts"
 
@@ -182,914 +182,980 @@ msgstr "Piekrītu"
 msgid "Strongly agree"
 msgstr "Pilnīgi piekrītu"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Valsts"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Pilsēta"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "Pirmais punkts"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "Otrais punkts"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "Trešais punkts"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "Atkārtojama grupa"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: rindu skaits"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: %2$s kopā"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: failu skaits"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "un"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "vai"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "Tukšs teksta bloks"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "Formulas vēl nav"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "Nākamā lapa"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "Iela un mājas numurs"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "Dzīvoklis, stāvs utt."
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "Pilsēta"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "Novads / Štats / Reģions"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "Pasta indekss"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "Valsts"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "Lauku vēl nav"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "Bez etiķetes"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "Nosacījumu loģika"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "Noklikšķiniet uz laukiem sarakstā pa kreisi vai velciet tos."
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "Lauks: %s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "Pārvietot uz augšu"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "Pārvietot uz leju"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Dublēt"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Dzēst"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "Izvēle"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "Vērtība aprēķinos"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "Noklusējuma"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Pareizā atbilde"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "Izvēlieties attēlu"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "Attēls"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "Noņemt izvēli"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "Izvēle %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "Pievienot izvēli"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Vērtība ir tas, cik šī izvēle nozīmē aprēķinā, piemēram, tās cena. Izvēles rūtiņām visu atzīmēto izvēļu vērtības tiek saskaitītas."
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "Trūkst lauka: %s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "Noklikšķiniet uz zemāk esošajiem laukiem un operatoriem, lai izveidotu aprēķinu."
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "Veidot ar klikšķiem"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "Rakstīt formulu"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "Atsaukt"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "Notīrīt"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Lauki"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Vispirms pievienojiet skaitļu, izvēļu vai datuma laukus; tie parādīsies šeit."
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "Operatori"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "Pakāpe"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "Atlikums"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "Komats (starp funkcijas vērtībām)"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "Skaitlis"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "Pievienot skaitli"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "Nosacījumi"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "Funkcijas"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "Cenu tabula"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "Tabula"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "Rinda pēc atbildes laukā"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "Kolonna pēc atbildes laukā"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "Tikai viena kolonna"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "Ievietot cenu"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "Formula"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Lauki tiek rakstīti kā {field_id}. Piemērs: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Formula vēl nav pabeigta. Pārbaudiet iekavas, komatus un operatorus."
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "Formula ir derīga."
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "Izmēģināt"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "Rezultāts:"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "ir"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "nav"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "ir tukšs"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "nav tukšs"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "ir lielāks par"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "ir mazāks par"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "satur"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "Rādiet vai paslēpiet šo lauku atkarībā no citām atbildēm."
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "Darbība"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "Rādīt šo lauku"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "Paslēpt šo lauku"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "Atbilstība"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "ja atbilst visi noteikumi"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "ja atbilst jebkurš noteikums"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "Vērtība"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "Lauks"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "Salīdzinājums"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "Noņemt noteikumu"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "Pievienot noteikumu"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "Etiķete"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "Veids"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "Obligāts"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "Puse platuma"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "Pievienot lauku"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "Izvēlieties lauku, lai mainītu tā iestatījumus."
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "Virsraksts"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "Nākamās lapas virsraksts"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Neobligāti. Viss zem šī lapas pārtraukuma līdz nākamajam ir viena formas lapa."
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "Teksts pirms izvēles"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "Vietturis"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "Noklusējuma vērtība"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "Rādīt izvēles kā attēlus"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "Izvēlieties attēlu katrai izvēlei. Apmeklētāji atbild, pieskaroties attēlam."
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Punkti par pareizo atbildi"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Augstāk atzīmējiet pareizās izvēles. Lauks bez pareizās izvēles netiek vērtēts."
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "Solis"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "Teksts blakus izvēles rūtiņai"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Saites ir atļautas, piemēram, uz jūsu privātuma politiku."
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "Teksts"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "Ir atļauts vienkāršs HTML."
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "Zvaigžņu skaits"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "Teksts zem 0"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "Teksts zem 10"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "Apgalvojumi (rindas)"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "Apgalvojums"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "Noņemt apgalvojumu"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "Pievienot apgalvojumu"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "Apgalvojums %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "Atbildes (kolonnas)"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "Atbilde"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "Noņemt atbildi"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "Pievienot atbildi"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "Atbilde %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "Punkti sarindošanai"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Nolaižamo sarakstu etiķetes"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "Punkts"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "Noņemt punktu"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Pievienot nolaižamo sarakstu"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "%d. līmenis"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Viens ceļš katrā rindā, daļas atdalītas ar >, piemēram: Vācija > Berlīne. Katrā ceļā no divām līdz četrām daļām."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Punkti sarindošanai"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Punkts"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "Pievienot punktu"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "Punkts %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "Pieprasīt rindu dzīvoklim vai stāvam"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "Pieprasīt novadu, štatu vai reģionu"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "Pieprasīt valsti"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "Atļautie failu veidi"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Failu paplašinājumi, atdalīti ar komatiem. Var izmantot tikai tos veidus, ko atļauj pats WordPress."
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "Lielākais fails (MB)"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Jūsu serveris atļauj līdz %s MB."
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "Failu skaits"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "Pievienot paziņojuma e-pastam"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "E-pastā vienmēr ir saite uz failu. Pasta serveri var noraidīt lielus pielikumus."
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "Katras rindas lauki"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "Mazākais rindu skaits"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "Lielākais rindu skaits"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "Pievienošanas pogas teksts"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "Pievienot vēl vienu"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "Poga “Tālāk”"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "Tālāk"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "Poga “Atpakaļ”"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "Atpakaļ"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "Aprēķins"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "Pirms rezultāta"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "Piemēram, $"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "Pēc rezultāta"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "Piemēram, € vai kg"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "Cipari aiz komata"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "Rādīt rezultātu veidlapā"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Izslēdziet starpposmam, ko izmanto tikai citi aprēķini. Rezultāts tik un tā būs e-pastā."
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "Palīdzības teksts"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "Platums"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "Pilns platums"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Viena trešdaļa"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Divas trešdaļas"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Viena ceturtdaļa"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Trīs ceturtdaļas"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "Lauka ID"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Formulās izmanto kā {%1$s}, e-pastos kā {field:%1$s}. Mainot tiek atjauninātas šīs veidlapas formulas."
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Cenu tabula dod vērtību katrai atbildei vai katrai divu atbilžu kombinācijai (piemēram, zona un paciņas izmērs). Izmantojiet to aprēķinā ar pogu “Cenu tabula”. Rindu un kolonnu nosaukumiem jābūt uzrakstītiem tieši tāpat kā lauku izvēlēm."
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Nosaukums"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "Rindas no lauka izvēlēm"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "Kolonnas no lauka izvēlēm"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "Kolonnas nosaukums"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "Rindas nosaukums"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "Rinda %d"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "Pievienot rindu"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "Kolonna %d"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "Pievienot kolonnu"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "Noņemt pēdējo rindu"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "Noņemt pēdējo kolonnu"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "Dzēst tabulu"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "Rinda 1"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "Pievienot cenu tabulu"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "Paslēpt viedos tagus"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "Rādīt viedos tagus"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "Viedie tagi"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "Citi"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "Meklējiet lapas vai ielīmējiet adresi"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "Tēma"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "Izmantot tēmas stilu"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "Pogas stils"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Pēc noklusējuma pogas izskatās kā jūsu tēmas pogas. Izvēlieties krāsas tikai tad, ja vēlaties, lai tās atšķirtos."
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "Fons"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "Fons, novietojot kursoru"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "Teksts, novietojot kursoru"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "Priekšskatījums"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "Pāriet uz lapu atkarībā no atbildes"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "Spēkā ir pirmais atbilstošais noteikums. Ja neviens neatbilst, tiek izmantota augstāk norādītā lapa vai ziņojums."
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "Lapas adrese"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Vispārīgi"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "Formas apraksts"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Neobligāti. Tiek rādīts virs formas, ja blokā ir ieslēgts “Rādīt formas aprakstu”, vai ar %s. Var izmantot HTML."
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "Pogas teksts"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "Ziņojums pēc nosūtīšanas"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "Var izmantot HTML, piemēram, <strong>, <a href=\"...\"> vai <img src=\"...\">."
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Viktorīnas režīms"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Atzīmējiet pareizās atbildes vienas izvēles laukos, nolaižamajos sarakstos un izvēles rūtiņās. Apmeklētājs saņem rezultātu, ko varat parādīt ar {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} un {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Nokārtošanas robeža (procenti)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Ziņojums, ja nokārtots"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Ziņojums, ja nenokārtots"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "Vai pēc nosūtīšanas doties uz šo lapu"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "Atstājiet tukšu, lai tā vietā rādītu ziņojumu."
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "Rādīt progresa joslu"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Formām ar lapu pārtraukumiem: “1. solis no 3” virs formas."
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "Šo veidlapu var aizpildīt tikai pieteikušies lietotāji"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "Veidlapas parole"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "Pēc izvēles. Apmeklētājiem tā jāievada, pirms viņi redz veidlapu. Atstājiet tukšu, ja paroles nav."
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Aizsargāt šo veidlapu ar CAPTCHA, kas iestatīta sadaļā Iestatījumi."
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "CAPTCHA vēl nav iestatīta. To var pievienot sadaļā SmokyForms > Iestatījumi. Lamatu lauks un laika pārbaude tik un tā aizsargā katru veidlapu."
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "Paziņojums jums"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "SmokyForms bezmaksas versija katru iesniegumu nosūta jums pa e-pastu un to nesaglabā. SmokyForms Pro (drīzumā) saglabā visus iesniegumus vadības panelī, ar meklēšanu un CSV eksportu. Ja e-pastu neizdodas nosūtīt, iesniegums tiek saglabāts sadaļā SmokyForms > Nepiegādātie."
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "Sūtīt man e-pastu par katru iesniegumu"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "Sūtīt uz"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "Vairākas adreses atdaliet ar komatiem."
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "Temats"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "Ziņojums"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "Apstiprinājums apmeklētājam"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "Nosūtīt apmeklētājam apstiprinājuma e-pastu"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "Adrese no lauka"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "Vispirms veidlapai pievienojiet e-pasta lauku."
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Pievienot jaunu veidlapu"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Sāciet ar gatavu vai tukšu veidlapu. Visas veidnes, arī kalkulatori, ir bezmaksas."
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Veidlapu neizdevās saglabāt."
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Visas veidlapas"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "Veidlapas nosaukums"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Īskods"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Skatīt"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "Saglabā…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "Saglabāt veidlapu"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "Cenu tabulas"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Pievienojiet to lapai ar SmokyForms bloku vai īskodu."
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "Jums ir nesaglabātas izmaiņas."
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Veidlapas, kas nosūtītas ātrāk par šo laiku pēc lapas ielādes, tiek uzskatītas par surogātpastu. 0 izslēdz pārbaudi."
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Analytics notikumi"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Sūtīt veidlapas notikumus uz Google Analytics un Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Notikumi smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit un smokyforms_error tiek nosūtīti uz jūsu analītikas atzīmi, ja lapā tāda ir (gtag vai dataLayer). Nekas netiek ielādēts, un dati nekur citur netiek sūtīti."
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "Aizliegtie vārdi"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "Viens vārds vai frāze rindā. Veidlapa, kuras teksta atbildēs ir kāds no tiem, netiek nosūtīta."
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "Pārbaudīt teksta atbildes ar Akismet"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "Teksta atbildes un apmeklētāja adrese tiek nosūtītas Akismet pārbaudei."
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "Lai to izmantotu, instalējiet un iestatiet Akismet spraudni."
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "Nepiegādātie paziņojumi"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "SmokyForms bezmaksas versija katru iesniegumu nosūta jums pa e-pastu un to nesaglabā. SmokyForms Pro (drīzumā) saglabā visus iesniegumus vadības panelī, ar meklēšanu un CSV eksportu. Ja paziņojuma e-pastu nevar nosūtīt, iesniegums tiek saglabāts, lai tas nepazustu, un to var nosūtīt vēlreiz sadaļā SmokyForms > Nepiegādātie."
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "Glabāt"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "dienas"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "Augšupielādētie faili"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Ar formu nosūtītie faili un paraksti tiek saglabāti mapē uploads/smokyforms ar grūti uzminamām saitēm, un e-pastā ir saites uz tiem."
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "Dzēst augšupielādētos failus pēc"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 saglabā failus, līdz jūs tos izdzēšat paši."
 
@@ -1382,7 +1460,7 @@ msgstr "Dzēst šo iesniegumu neatgriezeniski?"
 msgid "Yes, delete"
 msgstr "Jā, dzēst"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Veidlapu neizdevās pārbaudīt. Pārlādējiet lapu un mēģiniet vēlreiz."
 
@@ -1418,7 +1496,7 @@ msgstr "E-pasts"
 msgid "Phone"
 msgstr "Tālrunis"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "Vietne"
 
@@ -1451,47 +1529,51 @@ msgid "Likert scale"
 msgstr "Likerta skala"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Saistītie nolaižamie saraksti"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "Sarindojums"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "Datums"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "Adrese"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "Slēpts lauks"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "Piekrišanas rūtiņa"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "Faila augšupielāde"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "Paraksts"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "Pārskatīt atbildes"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "Lapas pārtraukums"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Šis lauks ir obligāts."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1500,7 +1582,7 @@ msgstr[1] "Lūdzu, aizpildiet vismaz %s rindas."
 msgstr[2] "Lūdzu, aizpildiet vismaz %s rindu."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
@@ -1508,59 +1590,63 @@ msgstr[0] "Lūdzu, aizpildiet ne vairāk kā %s rindu."
 msgstr[1] "Lūdzu, aizpildiet ne vairāk kā %s rindas."
 msgstr[2] "Lūdzu, aizpildiet ne vairāk kā %s rindu."
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "Atbildiet uz katru rindu."
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "Lūdzu, izvēlieties visas opcijas."
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "Aizpildiet visu adresi."
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "Parakstu neizdevās nolasīt. Lūdzu, parakstieties vēlreiz."
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "Ievadiet derīgu e-pasta adresi."
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "Ievadiet derīgu vietnes adresi."
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "Ievadiet derīgu tālruņa numuru."
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "Ievadiet skaitli."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Ievadiet skaitli, kas nav mazāks par %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Ievadiet skaitli, kas nav lielāks par %s."
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "Ievadiet derīgu datumu."
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "Izvēlieties vienu no iespējām."
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "Jā"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "Nē"
 
@@ -1584,15 +1670,15 @@ msgstr "Nosūtīt"
 msgid "Thank you! Your message has been sent."
 msgstr "Paldies! Jūsu ziņojums ir nosūtīts."
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "Jauns iesniegums: {form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "Paldies par ziņojumu"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1800,115 +1886,135 @@ msgstr "Visas atbildes"
 msgid "Unique value (a reference number for each entry)"
 msgstr "Unikāla vērtība (atsauces numurs katram iesniegumam)"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Viktorīna: iegūtie punkti"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Viktorīna: iespējamie punkti"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Viktorīna: procenti"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Viktorīna: atzīme (no A līdz F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Viktorīna: ziņojums par nokārtošanu vai nenokārtošanu"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "Formas ID"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "Datums un laiks"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "Datums jūsu formātā"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "Vietnes nosaukums"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "Vietnes adrese"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "Vietnes administratora e-pasts"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "Veidlapas lapa"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "Formas lapas virsraksts"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "Formas lapas ID"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "Parametrs lapas adresē"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "Lapa, no kuras atnāca apmeklētājs"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "Formas lapas autors"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "Lapas autora e-pasts"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "Lapas autora ID"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "Apmeklētāja valsts (divi burti, ja jūsu mitinātājs to paziņo)"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "Apmeklētāja IP adrese"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "Pieteicies lietotājs: ID"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "Pieteicies lietotājs: attēlojamais vārds"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "Pieteicies lietotājs: vārds un uzvārds"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "Pieteicies lietotājs: vārds"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "Pieteicies lietotājs: uzvārds"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "Pieteicies lietotājs: e-pasts"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "Pieteicies lietotājs: profila lauks"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "Pieteikšanās adrese"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "Atteikšanās adrese"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "Reģistrācijas adrese"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "Aizmirstas paroles adrese"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "Vietne nevarēja nosūtīt e-pastu."
 
@@ -1920,20 +2026,28 @@ msgstr "Atvainojiet, jums nav atļaujas piekļūt šai lapai."
 msgid "Not found"
 msgstr "Nav atrasts"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Lieliski, jūs nokārtojāt!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Šoreiz nenokārtojāt."
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: šī veidlapa neeksistē."
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "Atstājiet šo lauku tukšu"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "Pārbaudiet veidlapu un mēģiniet vēlreiz."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1941,32 +2055,36 @@ msgstr[0] "%s zvaigzne"
 msgstr[1] "%s zvaigznes"
 msgstr[2] "%s zvaigžņu"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "Izvēlieties…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "Pārvietot uz augšu: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "Pārvietot uz leju: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s tagad ir %2$s. vietā no %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Atļautie failu veidi: %1$s. Līdz %2$s MB vienam failam."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1974,44 +2092,40 @@ msgstr[0] "Varat augšupielādēt ne vairāk kā %s failu."
 msgstr[1] "Varat augšupielādēt ne vairāk kā %s failus."
 msgstr[2] "Varat augšupielādēt ne vairāk kā %s failu."
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Parakstīšanai nepieciešams JavaScript. Lūdzu, ieslēdziet to pārlūkā."
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "Izvēlieties…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "Noņemt šo rindu"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "Drošības jautājums"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "Sūta…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "Veidlapu neizdevās nosūtīt. Mēģiniet vēlreiz."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "%1$s. solis no %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s ir lielāks par %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: šis faila veids nav atļauts."
@@ -2028,11 +2142,11 @@ msgstr "Jūsu ziņu neizdevās nosūtīt, jo tajā ir aizliegts vārds."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Jūsu ziņa tika atzīmēta kā surogātpasts, un to neizdevās nosūtīt."
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Tas bija ļoti ātri. Mazliet uzgaidiet un nosūtiet veidlapu vēlreiz."
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Pārāk daudz iesniegumu. Uzgaidiet minūti un mēģiniet vēlreiz."
 
@@ -2137,7 +2251,7 @@ msgstr "Starpsumma"
 msgid "Discount (10% over 100)"
 msgstr "Atlaide (10% virs 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "Kopā"
 
@@ -2394,7 +2508,7 @@ msgstr "Jūsu CV"
 msgid "Cover letter"
 msgstr "Motivācijas vēstule"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "Paldies! Mēs saņēmām jūsu pieteikumu."
 
@@ -2429,6 +2543,443 @@ msgstr "Pieaugušais – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Bērns – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Ziedojums"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Fiksēta vai brīvi izvēlēta summa, vienreizēji vai regulāri."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Ziedojuma summa"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Cita summa"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Cik bieži?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Vienreiz"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Katru mēnesi"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Katru gadu"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Paldies par jūsu devīgo atbalstu!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Pieteikšanās jaunumu vēstulei"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Vāciet e-pasta adreses ar piekrišanas rūtiņu."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Vārds"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "Par ko vēlaties saņemt informāciju?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Jaunumi"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Piedāvājumi"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Pasākumi"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Piekrītu saņemt e-pastus un jebkurā laikā varu atteikties."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Jūs esat pierakstījies. Paldies!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Pieteikums dalībai"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Kontaktinformācija, adrese un dalības veids."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Dalības veids"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Individuāla"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Ģimenes"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Studenta"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Kāpēc vēlaties pievienoties?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Piekrišanas veidlapa"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Lasāms teksts, izvēles rūtiņa, paraksts un datums."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Uzrakstiet šeit tekstu, kas cilvēkiem jāizlasa."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Esmu izlasījis(-usi) iepriekš minēto paziņojumu un tam piekrītu."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Paldies. Jūsu piekrišana ir reģistrēta."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Atsauksme"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Vērtējums un daži vārdi no jūsu klientiem."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Kā jūs mūs novērtētu?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Jūsu atsauksme"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Varat publicēt manu atsauksmi savā vietnē."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Paldies par jūsu atsauksmi!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Dalība konkursā"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Pieteikumi ar piekrišanu konkursa noteikumiem."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Jūsu darbs"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Piekrītu konkursa noteikumiem."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Jūsu pieteikums ir saņemts. Veiksmi!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Dāvanu kartes pasūtījums"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Summa, saņēmējs un personisks ziņojums."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Summa"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Saņēmēja vārds"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "Saņēmēja e-pasts"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Personisks ziņojums"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Reģistrācija vebinārā"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Vārds, e-pasts, uzņēmums un jautājums lektoram."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Uzņēmums"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Kā jūs uzzinājāt par mums?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Meklētājprogramma"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Sociālie tīkli"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Draugs vai kolēģis"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Jautājums lektoram"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Jūs esat reģistrējies. Detalizētu informāciju nosūtīsim pa e-pastu."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Atbalsta pieprasījums"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Tēma, prioritāte, apraksts un ekrānuzņēmums."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Tēma"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Norēķini"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Tehniska problēma"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Konts"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Prioritāte"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Zema"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Parasta"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Augsta"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Ekrānuzņēmums"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Paldies! Mēs saņēmām jūsu pieprasījumu un drīz atbildēsim."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Reģistrācija kursam"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Izvēlieties kursu un vēlamo laiku."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Kurss"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Kurss iesācējiem"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Vidējā līmeņa kurss"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Kurss pieredzējušiem"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Vēlamais laiks"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Darbdienās"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Vakaros"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Nedēļas nogalēs"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Vai ir kaut kas, kas mums jāzina?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Paldies! Mēs saņēmām jūsu reģistrāciju."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Projekta pieprasījums"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Projekta veids, budžets, sākuma datums un sīkāka informācija."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Projekta veids"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Jauna vietne"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Pārveidošana"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Interneta veikals"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Vēlamais sākuma datums"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Budžets"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Projekta informācija"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Uzdevums (pēc izvēles)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Paldies! Mēs izpētīsim jūsu projektu un sazināsimies ar jums."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Sponsorēšanas pieprasījums"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Organizācijām, kas vēlas jūs sponsorēt."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organizācija"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Pakete"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Bronza"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Sudrabs"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Zelts"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Pastāstiet par savu organizāciju"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Paldies! Mēs sazināsimies ar jums par sponsorēšanu."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Viktorīna"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Pareizās atbildes, punkti un nokārtošanas robeža. Apmeklētājs redz rezultātu."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Kāda ir Francijas galvaspilsēta?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Kuri no šiem skaitļiem ir pirmskaitļi?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Cik dienu ir nedēļā?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Jūs ieguvāt {quiz_score} no {quiz_total} punktiem ({quiz_percent} %). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Piegādes vieta"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Saistītie nolaižamie saraksti: pilsētu saraksts atkarīgs no valsts."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Kur mums piegādāt?"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

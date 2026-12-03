@@ -42,7 +42,7 @@ msgstr "選擇要在這裡顯示的表單。"
 msgid "Basic fields"
 msgstr "基本欄位"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "選項欄位"
 
@@ -70,7 +70,7 @@ msgstr "四捨五入"
 msgid "round(value, decimals)"
 msgstr "round(值, 小數位數)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "最小值"
 
@@ -78,7 +78,7 @@ msgstr "最小值"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "最大值"
 
@@ -122,7 +122,7 @@ msgstr "選項二"
 msgid "Third choice"
 msgstr "選項三"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "同意"
 
@@ -130,11 +130,11 @@ msgstr "同意"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "我同意本網站儲存及處理我的資料。"
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "文字區塊"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "段落標題"
 
@@ -182,914 +182,980 @@ msgstr "同意"
 msgid "Strongly agree"
 msgstr "非常同意"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "國家/地區"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "城市"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "第一項"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "第二項"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "第三項"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "重複群組"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s：列數"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s：%2$s 合計"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s：檔案數"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "且"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "或"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "空白文字區塊"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "尚未設定公式"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "下一頁"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "街道地址"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "公寓、樓層等"
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "城市"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "縣市 / 州 / 地區"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "郵遞區號"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "國家/地區"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "尚無欄位"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "無標籤"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "條件邏輯"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "點選或拖曳左側清單中的欄位。"
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "欄位：%s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "上移"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "下移"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "複製"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "刪除"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "選項"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "計算中的值"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "預設"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "正確答案"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "選擇圖片"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "圖片"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "移除選項"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "選項 %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "新增選項"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "值是此選項在計算中代表的數值，例如價格。核取方塊會將所有已勾選選項的值相加。"
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "缺少欄位：%s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "點選下方的欄位和運算子來建立計算。"
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "點選建立"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "撰寫公式"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "復原"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "清除"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "欄位"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "請先新增數字、選項或日期欄位，它們會顯示在這裡。"
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "運算子"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "次方"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "餘數"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "逗號（分隔函式的各個值）"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "數字"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "新增數字"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "條件"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "函式"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "價格表"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "表格"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "依此欄位的回答選擇列"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "依此欄位的回答選擇欄"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "只有一欄"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "插入價格"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "公式"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "欄位寫成 {field_id}。範例：{price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "公式尚未完成。請檢查括號、逗號和運算子。"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "公式有效。"
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "試試看"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "結果："
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "等於"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "不等於"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "為空"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "不為空"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "大於"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "小於"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "包含"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "依其他回答顯示或隱藏此欄位。"
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "動作"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "顯示此欄位"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "隱藏此欄位"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "符合"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "所有規則都符合時"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "任一規則符合時"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "值"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "欄位"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "比較"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "移除規則"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "新增規則"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "標籤"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "類型"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "必填"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "半寬"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "新增欄位"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "選擇欄位以變更其設定。"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "標題"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "下一頁的標題"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "選填。從此分頁到下一個分頁之間的內容為表單的一頁。"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "選擇前顯示的文字"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "預留位置文字"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "預設值"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "將選項顯示為圖片"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "為每個選項選擇一張圖片。訪客點擊圖片即可作答。"
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "正確答案的分數"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "請在上方勾選正確的選項。沒有正確選項的欄位不計分。"
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "間隔"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "核取方塊旁的文字"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "可以加入連結，例如連到你的隱私權政策。"
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "文字"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "可使用基本 HTML。"
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "星星數量"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "0 下方的文字"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "10 下方的文字"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "陳述（列）"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "陳述"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "刪除陳述"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "新增陳述"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "陳述 %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "答案（欄）"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "答案"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "刪除答案"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "新增答案"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "答案 %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "需要排序的項目"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "下拉選單標籤"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "項目"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "刪除項目"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "新增下拉選單"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "層級 %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "每行一條路徑，各部分以 > 分隔，例如：德國 > 柏林。每條路徑包含兩到四個部分。"
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "需要排序的項目"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "項目"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "新增項目"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "項目 %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "詢問公寓或樓層一行"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "詢問縣市、州或地區"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "詢問國家/地區"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "允許的檔案類型"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "以逗號分隔的副檔名。只能使用 WordPress 本身允許的類型。"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "最大檔案（MB）"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "您的伺服器最多允許 %s MB。"
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "檔案數量"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "附加到通知電子郵件"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "電子郵件中一律會有檔案連結。郵件伺服器可能會拒絕較大的附件。"
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "每列的欄位"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "最少列數"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "最多列數"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "新增按鈕的文字"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "再新增一項"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "下一步按鈕"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "下一步"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "返回按鈕"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "上一步"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "計算"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "結果前"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "例如 $"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "結果後"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "例如 元 或 kg"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "小數位數"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "在表單中顯示結果"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "若這是只供其他計算使用的中間步驟，請關閉。結果仍會出現在電子郵件中。"
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "說明文字"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "寬度"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "全寬"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "三分之一"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "三分之二"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "四分之一"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "四分之三"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "欄位 ID"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "在公式中寫成 {%1$s}，在電子郵件中寫成 {field:%1$s}。變更後，此表單的公式也會同步更新。"
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "價格表會為每個回答，或兩個回答的每種組合（例如區域和包裹尺寸）提供一個值。在計算中透過「價格表」使用。列名和欄名必須與欄位的選項完全相同。"
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "名稱"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "ID：%s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "從此欄位的選項建立列"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "從此欄位的選項建立欄"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "欄名"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "列名"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "第 %d 列"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "新增列"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "第 %d 欄"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "新增欄"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "移除最後一列"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "移除最後一欄"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "刪除表格"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "第 1 列"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "新增價格表"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "隱藏智慧標籤"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "顯示智慧標籤"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "智慧標籤"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "其他"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "搜尋頁面或貼上網址"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "佈景主題"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "使用佈景主題樣式"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "按鈕樣式"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "預設情況下按鈕與佈景主題的按鈕外觀相同。只有想要不同外觀時才需要選擇顏色。"
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "背景"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "滑過時背景"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "滑過時文字"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "預覽"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "依答案跳轉到頁面"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "符合的第一條規則生效。沒有符合時，使用上方的頁面或訊息。"
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "頁面網址"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "一般"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "表單描述"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "選填。在區塊中開啟「顯示表單描述」或使用 %s 時顯示在表單上方。可以使用 HTML。"
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "按鈕文字"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "送出後的訊息"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "可以使用 HTML，例如 <strong>、<a href=\"...\"> 或 <img src=\"...\">。"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "測驗模式"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "在單選、下拉選單和核取方塊欄位中勾選正確答案。訪客會得到一個分數，您可以用 {quiz_score}、{quiz_total}、{quiz_percent}、{quiz_grade} 和 {quiz_result} 顯示。"
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "及格線（百分比）"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "通過時的訊息"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "未通過時的訊息"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "或送出後前往此頁面"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "留白則顯示訊息。"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "顯示進度列"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "用於有分頁的表單：在表單上方顯示「第 1 步，共 3 步」。"
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "只有已登入的使用者才能填寫此表單"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "表單密碼"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "選填。訪客必須先輸入密碼才能看到表單。留空表示不設密碼。"
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "使用設定中的 CAPTCHA 保護此表單。"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "尚未設定 CAPTCHA。你可以在 SmokyForms > 設定 中新增。陷阱欄位和時間檢查一律會保護每個表單。"
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "寄給你的通知"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "SmokyForms 免費版會把每筆提交以電子郵件寄給您，但不會儲存。SmokyForms Pro（即將推出）會把所有提交儲存在控制台，並支援搜尋和 CSV 匯出。若郵件寄送失敗，送出內容會保留在 SmokyForms > 未送達 中。"
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "每次有人送出時寄電子郵件給我"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "寄送至"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "多個地址請以逗號分隔。"
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "主旨"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "內容"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "寄給訪客的確認"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "寄送確認郵件給訪客"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "地址取自欄位"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "請先在表單中新增電子郵件欄位。"
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "新增表單"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "從現成的表單或空白表單開始。所有範本（包括計算機）都是免費的。"
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "無法儲存表單。"
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "所有表單"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "表單名稱"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "短代碼"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "檢視"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "儲存中…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "儲存表單"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "價格表"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "設定"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "使用 SmokyForms 區塊或短代碼將它加入頁面。"
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "你有尚未儲存的變更。"
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "頁面載入後在此時間內送出的表單會被視為垃圾訊息。設為 0 即關閉檢查。"
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Analytics 事件"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "將表單事件傳送到 Google Analytics 和 Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "如果頁面上有分析標籤（gtag 或 dataLayer），事件 smokyforms_view、smokyforms_start、smokyforms_step、smokyforms_submit 和 smokyforms_error 會傳送給它。不會載入任何內容，資料也不會傳往別處。"
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "封鎖字詞"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "每行一個字詞或片語。文字答案包含其中任何一個的表單不會被送出。"
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "使用 Akismet 檢查文字答案"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "文字答案和訪客位址會傳送到 Akismet 進行檢查。"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "請安裝並設定 Akismet 外掛以使用此功能。"
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "未送達的通知"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "SmokyForms 免費版會把每筆提交以電子郵件寄給您，但不會儲存。SmokyForms Pro（即將推出）會把所有提交儲存在控制台，並支援搜尋和 CSV 匯出。若通知郵件無法寄出，送出內容會被保留以免遺失，你可以在 SmokyForms > 未送達 中重新寄送。"
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "保留"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "天"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "上傳的檔案"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "隨表單送出的檔案和簽名會以難以猜測的連結儲存在 uploads/smokyforms 資料夾中，電子郵件會附上連結。"
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "在此天數後刪除上傳的檔案"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 表示保留檔案，直到您自行刪除。"
 
@@ -1380,7 +1458,7 @@ msgstr "要永久刪除這筆送出內容嗎？"
 msgid "Yes, delete"
 msgstr "是，刪除"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "無法驗證表單。請重新載入頁面後再試一次。"
 
@@ -1416,7 +1494,7 @@ msgstr "電子郵件"
 msgid "Phone"
 msgstr "電話"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "網站"
 
@@ -1449,112 +1527,120 @@ msgid "Likert scale"
 msgstr "李克特量表"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "連動下拉選單"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "排序"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "日期"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "地址"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "隱藏欄位"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "同意核取方塊"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "檔案上傳"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "簽名"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "檢視答案"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "分頁"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "此欄位為必填。"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
 msgstr[0] "請至少填寫 %s 列。"
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "請最多填寫 %s 列。"
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "請回答每一列。"
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "請選擇所有選項。"
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "請填寫完整地址。"
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "無法讀取簽名。請重新簽名。"
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "請輸入有效的電子郵件地址。"
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "請輸入有效的網址。"
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "請輸入有效的電話號碼。"
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "請輸入數字。"
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "請輸入不小於 %s 的數字。"
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "請輸入不大於 %s 的數字。"
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "請輸入有效的日期。"
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "請從選項中擇一。"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "是"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "否"
 
@@ -1578,15 +1664,15 @@ msgstr "送出"
 msgid "Thank you! Your message has been sent."
 msgstr "謝謝！你的訊息已送出。"
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "新的送出內容：{form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "感謝你的來信"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1794,115 +1880,135 @@ msgstr "所有回答"
 msgid "Unique value (a reference number for each entry)"
 msgstr "唯一值（每筆提交的參考編號）"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "測驗：獲得的分數"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "測驗：滿分"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "測驗：百分比"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "測驗：等級（A 到 F）"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "測驗：通過或未通過的訊息"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "表單 ID"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "日期和時間"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "自訂格式的日期"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "網站名稱"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "網站位址"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "網站管理員電子郵件"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "表單所在頁面"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "表單所在頁面的標題"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "表單所在頁面的 ID"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "頁面網址中的參數"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "訪客來源頁面"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "表單所在頁面的作者"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "頁面作者的電子郵件"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "頁面作者的 ID"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "訪客所在國家/地區（兩個字母，由主機提供時）"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "訪客 IP 位址"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "已登入使用者：ID"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "已登入使用者：顯示名稱"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "已登入使用者：全名"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "已登入使用者：名字"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "已登入使用者：姓氏"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "已登入使用者：電子郵件"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "已登入使用者：個人資料欄位"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "登入網址"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "登出網址"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "註冊網址"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "忘記密碼網址"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "網站無法寄出電子郵件。"
 
@@ -1914,94 +2020,102 @@ msgstr "抱歉，您無權存取此頁面。"
 msgid "Not found"
 msgstr "找不到"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "做得好，您通過了！"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "這次沒有通過。"
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms：此表單不存在。"
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "請將此欄位留白"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "請檢查表單後再試一次。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s 顆星"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "請選擇…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "上移：%s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "下移：%s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "「%1$s」現在排在第 %2$s 位，共 %3$s 項。"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "允許的檔案類型：%1$s。每個檔案最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "最多可以上傳 %s 個檔案。"
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "簽名需要 JavaScript。請在瀏覽器中啟用。"
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "請選擇…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "移除此列"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "安全問題"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "傳送中…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "無法送出表單。請再試一次。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "第 %1$s 步，共 %2$s 步"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 超過 %2$s MB。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s：不允許此檔案類型。"
@@ -2018,11 +2132,11 @@ msgstr "您的訊息包含不允許的字詞，無法傳送。"
 msgid "Your message was marked as spam and could not be sent."
 msgstr "您的訊息被標記為垃圾訊息，無法傳送。"
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "送出得太快了。請稍候片刻後再送出一次。"
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "送出次數過多。請等待一分鐘後再試一次。"
 
@@ -2127,7 +2241,7 @@ msgstr "小計"
 msgid "Discount (10% over 100)"
 msgstr "折扣（超過 100 打九折）"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "總計"
 
@@ -2384,7 +2498,7 @@ msgstr "您的履歷"
 msgid "Cover letter"
 msgstr "求職信"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "謝謝！我們已收到您的申請。"
 
@@ -2419,6 +2533,443 @@ msgstr "成人 – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "兒童 – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "捐款"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "固定或自訂金額，單次或定期。"
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "捐款金額"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "其他金額"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "多久一次？"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "一次"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "每月"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "每年"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "感謝您的慷慨支持！"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "訂閱電子報"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "透過同意核取方塊收集電子郵件地址。"
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "名字"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "您想了解哪些內容？"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "新聞"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "優惠"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "活動"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "我同意接收電子郵件，並可隨時取消訂閱。"
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "您已訂閱。謝謝！"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "會員申請"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "聯絡方式、地址和會員類型。"
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "會員類型"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "個人"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "家庭"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "學生"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "您為什麼想加入？"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "同意書"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "一段待閱讀的文字、一個核取方塊、簽名和日期。"
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "請在此寫下人們必須閱讀的聲明。"
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "我已閱讀並同意上述聲明。"
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "謝謝。您的同意已記錄。"
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "客戶評價"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "客戶的評分和幾句話。"
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "您如何評價我們？"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "您的評價"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "您可以在網站上發布我的評價。"
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "感謝您的評價！"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "競賽報名"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "同意競賽規則的參賽作品。"
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "您的參賽作品"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "我接受競賽規則。"
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "已收到您的參賽作品。祝您好運！"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "禮品卡訂單"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "金額、收件人和個人留言。"
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "金額"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "收件人姓名"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "收件人電子郵件"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "個人留言"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "網路研討會報名"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "姓名、電子郵件、公司和向講者提的問題。"
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "公司"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "您是如何得知我們的？"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "搜尋引擎"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "社群媒體"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "朋友或同事"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "向講者提的問題"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "您已報名。我們會透過電子郵件寄送詳細資訊。"
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "支援請求"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "主題、優先順序、說明和螢幕截圖。"
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "主題"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "帳單"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "技術問題"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "帳戶"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "優先順序"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "低"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "普通"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "高"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "螢幕截圖"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "謝謝！我們已收到您的請求，會盡快回覆。"
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "課程報名"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "選擇課程和偏好的時間。"
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "課程"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "初級課程"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "中級課程"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "高級課程"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "偏好的時間"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "平日"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "晚上"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "週末"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "有什麼我們需要了解的嗎？"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "謝謝！我們已收到您的報名。"
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "專案諮詢"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "專案類型、預算、開始日期和詳情。"
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "專案類型"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "新網站"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "改版"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "網路商店"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "期望開始日期"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "預算"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "專案詳情"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "需求說明（選填）"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "謝謝！我們會研究您的專案並與您聯繫。"
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "贊助申請"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "適用於希望贊助您的組織。"
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "組織"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "方案"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "銅牌"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "銀牌"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "金牌"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "請介紹一下您的組織"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "謝謝！我們會就贊助事宜與您聯繫。"
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "測驗"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "正確答案、分數和及格線。訪客可以看到得分。"
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "法國的首都是哪裡？"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "下列數字中哪些是質數？"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "一週有多少天？"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "您在 {quiz_total} 分中得了 {quiz_score} 分（{quiz_percent}%）。{quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "送貨地點"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "連動下拉選單：城市清單會隨國家變化。"
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "我們應該送到哪裡？"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

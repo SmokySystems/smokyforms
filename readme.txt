@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.5.2
+Stable tag: 0.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,7 +33,7 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 = Forms =
 
 * Drag and drop builder with field settings beside the form.
-* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, Net Promoter Score (0 to 10), Likert scale, ranking, date, address, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
+* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, Net Promoter Score (0 to 10), Likert scale, ranking, linked dropdowns, date, address, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
 * **Conditional logic.** Show or hide any field depending on other answers, calculation results included.
 * **Multi-page forms.** Split a long form into steps with a progress bar; each step is checked before the next one opens.
 * **File uploads.** Choose the file types, size and number of files. Files are linked in the email and can be attached.
@@ -42,7 +42,7 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 * Full width or half width fields.
 * Smart tags and HTML in emails and in the message after sending.
 * Buttons follow your theme, or pick your own colours.
-* Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application and event registration. All free.
+* Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application, event registration, donation, newsletter signup, membership, consent form, testimonial, contest entry, gift certificate order, webinar registration, support request, course registration, project inquiry, sponsorship request, quiz and delivery location. All free.
 * **Export and import forms.** Download one form or several as a .json file and import it on the same site or another site. Fields, logic, calculations, price tables and settings come along.
 * **Import from other form plugins.** Move your forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms without paying for their export. Install SmokyForms on the same site, tick the forms and import; calculations, conditions, choices with values and email settings are converted where possible, and a report lists what could not be carried over. WPForms and Gravity Forms export files work too.
 * **Choices as pictures.** Show each choice of a multiple choice or checkbox field as a picture visitors tap.
@@ -146,6 +146,13 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.0 =
+* Columns: fields can now be one half, one third, two thirds, one quarter or three quarters wide, so forms can have up to four columns.
+* New field "Linked dropdowns": each dropdown shows only the choices that belong to the one before (for example country, then city). You write the choices as lines like "Germany > Berlin".
+* Quiz mode: mark the right choices, give points, set a pass mark and show the score, the percentage, a letter grade and a pass or fail message with the new smart tags {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}.
+* Google Analytics and Google Tag Manager events (smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit, smokyforms_error). Nothing is loaded and no data goes anywhere else; the events go to the gtag or dataLayer that your page already has. Can be switched off in the settings.
+* 14 new templates: donation, newsletter signup, membership application, consent form, testimonial, contest entry, gift certificate order, webinar registration, support request, course registration, project inquiry, sponsorship request, quiz and delivery location.
 
 = 0.5.2 =
 * Plugin Check warnings fixed (prepared table name in the Ninja Forms importer).

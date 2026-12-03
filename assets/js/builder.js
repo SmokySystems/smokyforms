@@ -127,6 +127,10 @@
 			f.rows = [ __( 'Statement one', 'smokyforms' ), __( 'Statement two', 'smokyforms' ), __( 'Statement three', 'smokyforms' ) ];
 			f.columns = [ __( 'Strongly disagree', 'smokyforms' ), __( 'Disagree', 'smokyforms' ), __( 'Neutral', 'smokyforms' ), __( 'Agree', 'smokyforms' ), __( 'Strongly agree', 'smokyforms' ) ];
 		}
+		if ( type === 'chained' ) {
+			f.levels = [ __( 'Country', 'smokyforms' ), __( 'City', 'smokyforms' ) ];
+			f.paths = [ 'Germany > Berlin', 'Germany > Munich', 'France > Paris', 'France > Lyon' ];
+		}
 		if ( type === 'ranking' ) {
 			f.items = [ __( 'First item', 'smokyforms' ), __( 'Second item', 'smokyforms' ), __( 'Third item', 'smokyforms' ) ];
 		}
@@ -363,6 +367,14 @@
 					el( 'span', { className: 'smokyforms-preview-options' }, ( f.rows || [] ).join( ' · ' ) + ' → ' + ( f.columns || [] ).join( ' · ' ) )
 				);
 				break;
+			case 'chained':
+				body = el(
+					Fragment,
+					null,
+					el( 'span', { className: 'smokyforms-preview-label' }, f.label, f.required ? el( 'span', { className: 'smokyforms-preview-required' }, ' *' ) : null ),
+					el( 'span', { className: 'smokyforms-preview-options' }, ( f.levels || [] ).join( ' → ' ) )
+				);
+				break;
 			case 'ranking':
 				body = el(
 					Fragment,
@@ -452,7 +464,7 @@
 					'div',
 					{
 						key: f.id,
-						className: 'smokyforms-card' + ( selected ? ' is-selected' : '' ) + ( f.width === 'half' ? ' is-half' : '' ),
+						className: 'smokyforms-card' + ( selected ? ' is-selected' : '' ) + ( f.width && f.width !== 'full' ? ' is-' + f.width : '' ),
 						draggable: true,
 						onDragStart: function ( e ) {
 							drag.current = i;
@@ -540,7 +552,8 @@
 				{ className: 'smokyforms-options-head' },
 				el( 'span', null, __( 'Choice', 'smokyforms' ) ),
 				el( 'span', null, __( 'Value in calculations', 'smokyforms' ) ),
-				el( 'span', null, __( 'Default', 'smokyforms' ) )
+				el( 'span', null, __( 'Default', 'smokyforms' ) ),
+				props.quiz ? el( 'span', null, __( 'Right answer', 'smokyforms' ) ) : null
 			),
 			opts.map( function ( o, i ) {
 				return el(
@@ -571,6 +584,9 @@
 							e.preventDefault();
 						}
 					} } ),
+					props.quiz ? el( 'input', { type: 'checkbox', checked: !! o.correct, 'aria-label': __( 'Right answer', 'smokyforms' ), onChange: function ( e ) {
+						update( i, { correct: e.target.checked } );
+					} } ) : null,
 					el( c.Button, { icon: 'no-alt', size: 'small', label: __( 'Remove choice', 'smokyforms' ), onClick: function () {
 						var list = clone( opts );
 						list.splice( i, 1 );
@@ -928,7 +944,7 @@
 
 	function LogicEditor( props ) {
 		var f = props.field, logic = f.logic, candidates = props.fields.filter( function ( x ) {
-			return x.id !== f.id && TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address' ].indexOf( x.type ) === -1;
+			return x.id !== f.id && TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address', 'chained' ].indexOf( x.type ) === -1;
 		} );
 		function set( next ) {
 			props.onChange( { logic: next } );
@@ -1188,7 +1204,12 @@
 					set( { images: v } );
 				}, __nextHasNoMarginBottom: true } ) );
 			}
-			controls.push( el( 'div', { key: 'options', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Choices', 'smokyforms' ) ), el( OptionsEditor, { field: f, onChange: set } ) ) );
+			controls.push( el( 'div', { key: 'options', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Choices', 'smokyforms' ) ), el( OptionsEditor, { field: f, quiz: props.quiz, onChange: set } ) ) );
+			if ( props.quiz ) {
+				controls.push( el( c.TextControl, { key: 'points', type: 'number', min: 0, step: 'any', label: __( 'Points for the right answer', 'smokyforms' ), help: __( 'Tick the right choices above. A field without a right choice is not graded.', 'smokyforms' ), value: f.points === undefined ? 1 : f.points, onChange: function ( v ) {
+					set( { points: v === '' ? 1 : parseFloat( v ) } );
+				}, __nextHasNoMarginBottom: true } ) );
+			}
 		}
 		if ( f.type === 'number' || f.type === 'range' ) {
 			controls.push( el(
@@ -1246,6 +1267,14 @@
 			controls.push( el( 'div', { key: 'columns', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Answers (columns)', 'smokyforms' ) ), el( ListEditor, { items: f.columns, itemLabel: __( 'Answer', 'smokyforms' ), removeLabel: __( 'Remove answer', 'smokyforms' ), addLabel: __( 'Add answer', 'smokyforms' ), newText: __( 'Answer %d', 'smokyforms' ), onChange: function ( v ) {
 				set( { columns: v } );
 			} } ) ) );
+		}
+		if ( f.type === 'chained' ) {
+			controls.push( el( 'div', { key: 'levels', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Dropdown labels', 'smokyforms' ) ), el( ListEditor, { items: f.levels, itemLabel: __( 'Label', 'smokyforms' ), removeLabel: __( 'Remove item', 'smokyforms' ), addLabel: __( 'Add dropdown', 'smokyforms' ), newText: __( 'Level %d', 'smokyforms' ), onChange: function ( v ) {
+				set( { levels: v.slice( 0, 4 ) } );
+			} } ) ) );
+			controls.push( el( c.TextareaControl, { key: 'paths', label: __( 'Choices', 'smokyforms' ), help: __( 'One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each.', 'smokyforms' ), rows: 8, value: ( f.paths || [] ).join( '\n' ), onChange: function ( v ) {
+				set( { paths: v.split( '\n' ) } );
+			}, __nextHasNoMarginBottom: true } ) );
 		}
 		if ( f.type === 'ranking' ) {
 			controls.push( el( 'div', { key: 'items', className: 'components-base-control' }, el( 'span', { className: 'smokyforms-control-label' }, __( 'Items to rank', 'smokyforms' ) ), el( ListEditor, { items: f.items, itemLabel: __( 'Item', 'smokyforms' ), removeLabel: __( 'Remove item', 'smokyforms' ), addLabel: __( 'Add item', 'smokyforms' ), newText: __( 'Item %d', 'smokyforms' ), onChange: function ( v ) {
@@ -1338,7 +1367,14 @@
 				key: 'width',
 				label: __( 'Width', 'smokyforms' ),
 				value: f.width,
-				options: [ { value: 'full', label: __( 'Full width', 'smokyforms' ) }, { value: 'half', label: __( 'Half width', 'smokyforms' ) } ],
+				options: [
+					{ value: 'full', label: __( 'Full width', 'smokyforms' ) },
+					{ value: 'half', label: __( 'Half width', 'smokyforms' ) },
+					{ value: 'third', label: __( 'One third', 'smokyforms' ) },
+					{ value: 'two-thirds', label: __( 'Two thirds', 'smokyforms' ) },
+					{ value: 'quarter', label: __( 'One quarter', 'smokyforms' ) },
+					{ value: 'three-quarters', label: __( 'Three quarters', 'smokyforms' ) },
+				],
 				onChange: function ( v ) {
 					set( { width: v } );
 				},
@@ -1832,7 +1868,7 @@
 
 	function RedirectRules( props ) {
 		var rules = props.rules || [], candidates = props.fields.filter( function ( x ) {
-			return TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address', 'file', 'signature', 'repeater' ].indexOf( x.type ) === -1;
+			return TYPES[ x.type ] && TYPES[ x.type ].input && [ 'likert', 'ranking', 'address', 'chained', 'file', 'signature', 'repeater' ].indexOf( x.type ) === -1;
 		} );
 		function change( i, patch ) {
 			var next = rules.map( function ( r, k ) {
@@ -1952,6 +1988,20 @@
 				el( TagInput, { name: 'success', html: true, multiline: true, rows: 4, allFields: true, fields: props.fields, label: __( 'Message after sending', 'smokyforms' ), help: __( 'HTML is allowed, for example <strong>, <a href="..."> or <img src="...">.', 'smokyforms' ), value: s.success_message, onChange: function ( v ) {
 					set( 'success_message', v );
 				} } ),
+				el( c.ToggleControl, { label: __( 'Quiz mode', 'smokyforms' ), help: __( 'Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}.', 'smokyforms' ), checked: !! ( s.quiz && s.quiz.enabled ), onChange: function ( v ) {
+					set( 'quiz.enabled', v );
+				}, __nextHasNoMarginBottom: true } ),
+				s.quiz && s.quiz.enabled ? el( Fragment, null,
+					el( c.TextControl, { label: __( 'Pass mark (percent)', 'smokyforms' ), type: 'number', min: 0, max: 100, value: s.quiz.pass === undefined ? 50 : s.quiz.pass, onChange: function ( v ) {
+						set( 'quiz.pass', v === '' ? 50 : parseFloat( v ) );
+					}, __nextHasNoMarginBottom: true } ),
+					el( c.TextControl, { label: __( 'Message when passed', 'smokyforms' ), value: s.quiz.pass_message || '', onChange: function ( v ) {
+						set( 'quiz.pass_message', v );
+					}, __nextHasNoMarginBottom: true } ),
+					el( c.TextControl, { label: __( 'Message when not passed', 'smokyforms' ), value: s.quiz.fail_message || '', onChange: function ( v ) {
+						set( 'quiz.fail_message', v );
+					}, __nextHasNoMarginBottom: true } )
+				) : null,
 				el( PagePicker, { label: __( 'Or go to this page after sending', 'smokyforms' ), help: __( 'Leave empty to show the message instead.', 'smokyforms' ), value: s.redirect, onChange: function ( v ) {
 					set( 'redirect', v );
 				} } ),
@@ -2066,7 +2116,7 @@
 			box = 'smokyforms-tp-box';
 			if ( f.type === 'textarea' ) {
 				box += ' is-tall';
-			} else if ( [ 'radio', 'checkbox', 'rating', 'nps', 'likert', 'ranking' ].indexOf( f.type ) !== -1 ) {
+			} else if ( [ 'radio', 'checkbox', 'rating', 'nps', 'likert', 'ranking', 'chained' ].indexOf( f.type ) !== -1 ) {
 				box += ' is-choice';
 			} else if ( f.type === 'file' || f.type === 'signature' ) {
 				box += ' is-tall';
@@ -2264,6 +2314,7 @@
 						field: current,
 						fields: list,
 						tables: tables[ 0 ],
+						quiz: !! ( settings[ 0 ].quiz && settings[ 0 ].quiz.enabled ),
 						onChange: function ( patch ) {
 							setFields( list.map( function ( f ) {
 								return f.id === current.id ? Object.assign( {}, f, patch ) : f;

@@ -42,7 +42,7 @@ msgstr "Vyberte formulár, ktorý sa tu zobrazí."
 msgid "Basic fields"
 msgstr "Základné polia"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "Voľby"
 
@@ -70,7 +70,7 @@ msgstr "Zaokrúhliť"
 msgid "round(value, decimals)"
 msgstr "round(hodnota, desatinné miesta)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "Najmenšia"
 
@@ -78,7 +78,7 @@ msgstr "Najmenšia"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "Najväčšia"
 
@@ -122,7 +122,7 @@ msgstr "Druhá voľba"
 msgid "Third choice"
 msgstr "Tretia voľba"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "Súhlas"
 
@@ -130,11 +130,11 @@ msgstr "Súhlas"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Súhlasím s uložením a spracovaním mojich údajov touto webovou stránkou."
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "Textový blok"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "Nadpis sekcie"
 
@@ -182,914 +182,980 @@ msgstr "Súhlasím"
 msgid "Strongly agree"
 msgstr "Rozhodne súhlasím"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Krajina"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Mesto"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "Prvá položka"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "Druhá položka"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "Tretia položka"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "Opakovaná skupina"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: počet riadkov"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: súčet %2$s"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: počet súborov"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "a"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "alebo"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "Prázdny textový blok"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "Zatiaľ bez vzorca"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "Ďalšia stránka"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "Ulica a číslo domu"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "Byt, poschodie atď."
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "Mesto"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "Kraj / Štát / Oblasť"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "PSČ"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "Krajina"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "Zatiaľ žiadne polia"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "Bez popisu"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "Podmienená logika"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "Kliknite na polia v zozname vľavo alebo ich presuňte."
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "Pole: %s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "Posunúť nahor"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "Posunúť nadol"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Duplikovať"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Odstrániť"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "Voľba"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "Hodnota vo výpočtoch"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "Predvolená"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Správna odpoveď"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "Vyberte obrázok"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "Obrázok"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "Odobrať voľbu"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "Voľba %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "Pridať voľbu"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Hodnota je to, koľko táto voľba znamená vo výpočte, napríklad jej cena. Pri zaškrtávacích poliach sa hodnoty všetkých zaškrtnutých volieb sčítajú."
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "Chýbajúce pole: %s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "Klikajte na polia a operátory nižšie a zostavte výpočet."
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "Zostaviť klikaním"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "Napísať vzorec"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "Späť"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "Vymazať"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Polia"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Najprv pridajte číselné polia, polia s voľbami alebo dátumy; zobrazia sa tu."
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "Operátory"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "Mocnina"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "Zvyšok"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "Čiarka (medzi hodnotami funkcie)"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "Číslo"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "Pridať číslo"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "Podmienky"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "Funkcie"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "Cenník"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "Tabuľka"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "Riadok podľa odpovede z"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "Stĺpec podľa odpovede z"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "Len jeden stĺpec"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "Vložiť cenu"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "Vzorec"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Polia sa zapisujú ako {field_id}. Príklad: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Vzorec ešte nie je úplný. Skontrolujte zátvorky, čiarky a operátory."
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "Vzorec je platný."
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "Vyskúšať"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "Výsledok:"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "je"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "nie je"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "je prázdne"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "nie je prázdne"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "je väčšie ako"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "je menšie ako"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "obsahuje"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "Zobrazte alebo skryte toto pole podľa iných odpovedí."
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "Akcia"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "Zobraziť toto pole"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "Skryť toto pole"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "Zhoda"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "ak platia všetky pravidlá"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "ak platí niektoré pravidlo"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "Hodnota"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "Pole"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "Porovnanie"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "Odstrániť pravidlo"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "Pridať pravidlo"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "Popis"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "Typ"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "Povinné"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "Polovičná šírka"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "Pridať pole"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "Vyberte pole a zmeňte jeho nastavenia."
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "Nadpis"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "Názov ďalšej stránky"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Voliteľné. Všetko pod týmto zalomením až po ďalšie je jedna stránka formulára."
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "Text pred výberom"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "Zástupný text"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "Predvolená hodnota"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "Zobraziť možnosti ako obrázky"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "Vyberte obrázok pre každú možnosť. Návštevníci odpovedajú ťuknutím na obrázok."
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Body za správnu odpoveď"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Vyššie zaškrtnite správne možnosti. Pole bez správnej možnosti sa nehodnotí."
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "Krok"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "Text vedľa zaškrtávacieho poľa"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Odkazy sú povolené, napríklad na vaše zásady ochrany osobných údajov."
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "Text"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "Je povolené základné HTML."
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "Počet hviezdičiek"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "Text pod 0"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "Text pod 10"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "Tvrdenia (riadky)"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "Tvrdenie"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "Odstrániť tvrdenie"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "Pridať tvrdenie"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "Tvrdenie %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "Odpovede (stĺpce)"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "Odpoveď"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "Odstrániť odpoveď"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "Pridať odpoveď"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "Odpoveď %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "Položky na zoradenie"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Popisy rozbaľovacích zoznamov"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "Položka"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "Odstrániť položku"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Pridať rozbaľovací zoznam"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "Úroveň %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Jedna cesta na riadok, časti oddelené znakom >, napríklad: Nemecko > Berlín. Dve až štyri časti."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Položky na zoradenie"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Položka"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "Pridať položku"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "Položka %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "Pýtať sa na riadok pre byt alebo poschodie"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "Pýtať sa na kraj, štát alebo oblasť"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "Pýtať sa na krajinu"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "Povolené typy súborov"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Prípony súborov oddelené čiarkami. Možno použiť len typy, ktoré povoľuje samotný WordPress."
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "Najväčší súbor (MB)"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Váš server povoľuje až %s MB."
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "Počet súborov"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "Priložiť k oznamovaciemu e-mailu"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "E-mail vždy obsahuje odkaz na súbor. Poštové servery môžu veľké prílohy odmietnuť."
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "Polia každého riadku"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "Najmenej riadkov"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "Najviac riadkov"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "Text tlačidla na pridanie"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "Pridať ďalší"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "Tlačidlo Ďalej"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "Ďalej"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "Tlačidlo Späť"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "Predchádzajúce"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "Výpočet"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "Pred výsledkom"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "Napríklad $"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "Za výsledkom"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "Napríklad € alebo kg"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "Desatinné miesta"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "Zobraziť výsledok vo formulári"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Vypnite pre medzikrok, ktorý používajú len iné výpočty. Výsledok je aj tak v e-maile."
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "Pomocný text"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "Šírka"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "Plná šírka"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Jedna tretina"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Dve tretiny"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Jedna štvrtina"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Tri štvrtiny"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "ID poľa"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Používa sa vo vzorcoch ako {%1$s} a v e-mailoch ako {field:%1$s}. Zmena aktualizuje vzorce tohto formulára."
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Cenník dáva hodnotu pre každú odpoveď alebo pre každú kombináciu dvoch odpovedí (napríklad zóna a veľkosť balíka). Použite ho vo výpočte cez „Cenník“. Názvy riadkov a stĺpcov musia byť napísané presne ako voľby polí."
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Názov"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "Riadky z volieb poľa"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "Stĺpce z volieb poľa"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "Názov stĺpca"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "Názov riadka"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "Riadok %d"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "Pridať riadok"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "Stĺpec %d"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "Pridať stĺpec"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "Odobrať posledný riadok"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "Odobrať posledný stĺpec"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "Odstrániť tabuľku"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "Riadok 1"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "Pridať cenník"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "Skryť inteligentné značky"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "Zobraziť inteligentné značky"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "Inteligentné značky"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "Ostatné"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "Hľadajte stránky alebo vložte adresu"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "Téma"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "Použiť štýl témy"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "Štýl tlačidla"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Predvolene vyzerajú tlačidlá ako tlačidlá vašej témy. Farby vyberte, len ak ich chcete iné."
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "Pozadie"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "Pozadie pri prejdení myšou"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "Text pri prejdení myšou"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "Ukážka"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "Prejsť na stránku podľa odpovede"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "Platí prvé zodpovedajúce pravidlo. Ak žiadne nezodpovedá, použije sa stránka vyššie alebo správa."
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "Adresa stránky"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Všeobecné"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "Popis formulára"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Voliteľné. Zobrazí sa nad formulárom, keď je v bloku zapnuté „Zobraziť popis formulára“, alebo s %s. HTML je povolené."
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "Text tlačidla"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "Správa po odoslaní"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML je povolené, napríklad <strong>, <a href=\"...\"> alebo <img src=\"...\">."
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Režim kvízu"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Pri poliach s jednou voľbou, rozbaľovacích zoznamoch a zaškrtávacích poliach označte správne odpovede. Návštevník dostane skóre, ktoré môžete zobraziť pomocou {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} a {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Hranica úspešnosti (percentá)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Správa pri úspešnom absolvovaní"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Správa pri neúspešnom absolvovaní"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "Alebo po odoslaní prejsť na túto stránku"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "Nechajte prázdne, aby sa namiesto toho zobrazila správa."
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "Zobraziť ukazovateľ priebehu"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Pre formuláre so zalomením stránok: „Krok 1 z 3“ nad formulárom."
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "Tento formulár môžu vyplniť len prihlásení používatelia"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "Heslo formulára"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "Voliteľné. Návštevníci ho musia zadať, kým formulár uvidia. Nechajte prázdne, ak heslo nechcete."
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Chrániť tento formulár pomocou CAPTCHA nastavenej v Nastaveniach."
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Zatiaľ nie je nastavená žiadna CAPTCHA. Môžete ju pridať v SmokyForms > Nastavenia. Pole-pasca a kontrola času chránia každý formulár aj tak."
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "Upozornenie pre vás"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Bezplatná verzia SmokyForms vám každý záznam pošle e-mailom a neukladá ho. SmokyForms Pro (čoskoro) ukladá všetky záznamy do nástenky, s vyhľadávaním a exportom do CSV. Ak sa e-mail nepodarí odoslať, záznam sa uchová v SmokyForms > Nedoručené."
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "Posielať mi e-mail o každom zázname"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "Komu"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "Viac adries oddeľte čiarkami."
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "Predmet"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "Správa"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "Potvrdenie návštevníkovi"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "Poslať návštevníkovi potvrdzovací e-mail"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "Adresa z poľa"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "Najprv do formulára pridajte pole E-mail."
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Pridať nový formulár"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Začnite hotovým formulárom alebo prázdnym. Všetky šablóny vrátane kalkulačiek sú zadarmo."
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Formulár sa nepodarilo uložiť."
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Všetky formuláre"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "Názov formulára"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Zobraziť"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "Ukladá sa…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "Uložiť formulár"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "Cenníky"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Nastavenia"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Pridajte ho na stránku blokom SmokyForms alebo shortcodom."
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "Máte neuložené zmeny."
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Formuláre odoslané rýchlejšie, ako je tento čas od načítania stránky, sa považujú za spam. 0 kontrolu vypne."
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Udalosti Analytics"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Odosielať udalosti formulára do Google Analytics a Google Tag Managera"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Udalosti smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit a smokyforms_error sa odosielajú do vášho analytického tagu, ak ho stránka má (gtag alebo dataLayer). Nič sa nenačítava a žiadne údaje nejdú inam."
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "Zakázané slová"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "Jedno slovo alebo fráza na riadok. Formulár, ktorého textové odpovede niektoré z nich obsahujú, sa neodošle."
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "Skontrolovať textové odpovede pomocou Akismet"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "Textové odpovede a adresa návštevníka sa odošlú do Akismet na kontrolu."
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "Ak to chcete použiť, nainštalujte a nastavte plugin Akismet."
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "Nedoručené upozornenia"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Bezplatná verzia SmokyForms vám každý záznam pošle e-mailom a neukladá ho. SmokyForms Pro (čoskoro) ukladá všetky záznamy do nástenky, s vyhľadávaním a exportom do CSV. Ak upozornenie nemožno odoslať, záznam sa uchová, aby sa nestratil, a môžete ho znova odoslať v SmokyForms > Nedoručené."
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "Uchovať"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "dní"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "Nahrané súbory"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "Súbory a podpisy odoslané formulárom sa ukladajú do priečinka uploads/smokyforms s ťažko uhádnuteľnými odkazmi a e-mail na ne odkazuje."
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "Vymazať nahrané súbory po"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 ponechá súbory, kým ich sami nevymažete."
 
@@ -1382,7 +1460,7 @@ msgstr "Odstrániť tento záznam natrvalo?"
 msgid "Yes, delete"
 msgstr "Áno, odstrániť"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formulár sa nepodarilo overiť. Obnovte stránku a skúste to znova."
 
@@ -1418,7 +1496,7 @@ msgstr "E-mail"
 msgid "Phone"
 msgstr "Telefón"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "Webová stránka"
 
@@ -1451,47 +1529,51 @@ msgid "Likert scale"
 msgstr "Likertova škála"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Prepojené rozbaľovacie zoznamy"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "Poradie"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "Dátum"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "Adresa"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "Skryté pole"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "Pole súhlasu"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "Nahranie súboru"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "Podpis"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "Kontrola odpovedí"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "Zalomenie stránky"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Toto pole je povinné."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
@@ -1500,7 +1582,7 @@ msgstr[1] "Vyplňte aspoň %s riadky."
 msgstr[2] "Vyplňte aspoň %s riadkov."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
@@ -1508,59 +1590,63 @@ msgstr[0] "Vyplňte najviac %s riadok."
 msgstr[1] "Vyplňte najviac %s riadky."
 msgstr[2] "Vyplňte najviac %s riadkov."
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "Odpovedzte, prosím, na každý riadok."
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "Vyberte všetky možnosti."
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "Vyplňte, prosím, celú adresu."
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "Podpis sa nepodarilo prečítať. Podpíšte sa znova."
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "Zadajte platnú e-mailovú adresu."
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "Zadajte platnú adresu webovej stránky."
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "Zadajte platné telefónne číslo."
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "Zadajte číslo."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Zadajte číslo aspoň %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Zadajte číslo najviac %s."
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "Zadajte platný dátum."
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "Vyberte jednu z možností."
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "Áno"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "Nie"
 
@@ -1584,15 +1670,15 @@ msgstr "Odoslať"
 msgid "Thank you! Your message has been sent."
 msgstr "Ďakujeme! Vaša správa bola odoslaná."
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "Nový záznam: {form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "Ďakujeme za vašu správu"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1800,115 +1886,135 @@ msgstr "Všetky odpovede"
 msgid "Unique value (a reference number for each entry)"
 msgstr "Jedinečná hodnota (referenčné číslo každého záznamu)"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Kvíz: získané body"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Kvíz: možné body"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Kvíz: percentá"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Kvíz: známka (A až F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Kvíz: správa o úspechu alebo neúspechu"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "ID formulára"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "Dátum a čas"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "Dátum vo vlastnom formáte"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "Názov webu"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "Adresa webu"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "E-mail správcu webu"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "Stránka formulára"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "Názov stránky s formulárom"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "ID stránky s formulárom"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "Parameter v adrese stránky"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "Stránka, z ktorej návštevník prišiel"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "Autor stránky s formulárom"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "E-mail autora stránky"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "ID autora stránky"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "Krajina návštevníka (dve písmená, ak ju hosting oznámi)"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "IP adresa návštevníka"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "Prihlásený používateľ: ID"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "Prihlásený používateľ: zobrazované meno"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "Prihlásený používateľ: celé meno"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "Prihlásený používateľ: meno"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "Prihlásený používateľ: priezvisko"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "Prihlásený používateľ: e-mail"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "Prihlásený používateľ: pole profilu"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "Adresa prihlásenia"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "Adresa odhlásenia"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "Adresa registrácie"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "Adresa pre zabudnuté heslo"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "Web nemohol e-mail odoslať."
 
@@ -1920,20 +2026,28 @@ msgstr "Ľutujeme, nemáte oprávnenie na prístup na túto stránku."
 msgid "Not found"
 msgstr "Nenájdené"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Skvelé, uspeli ste!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Tentoraz ste neuspeli."
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: tento formulár neexistuje."
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "Toto pole nechajte prázdne"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "Skontrolujte formulár a skúste to znova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -1941,32 +2055,36 @@ msgstr[0] "%s hviezdička"
 msgstr[1] "%s hviezdičky"
 msgstr[2] "%s hviezdičiek"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "Vyberte…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "Posunúť nahor: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "Posunúť nadol: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Položka %1$s je teraz na mieste %2$s z %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Povolené typy súborov: %1$s. Až %2$s MB na súbor."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -1974,44 +2092,40 @@ msgstr[0] "Môžete nahrať najviac %s súbor."
 msgstr[1] "Môžete nahrať najviac %s súbory."
 msgstr[2] "Môžete nahrať najviac %s súborov."
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Na podpis je potrebný JavaScript. Zapnite ho v prehliadači."
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "Vyberte…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "Odstrániť tento riadok"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "Bezpečnostná otázka"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "Odosiela sa…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "Formulár sa nepodarilo odoslať. Skúste to znova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Krok %1$s z %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je väčší ako %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: tento typ súboru nie je povolený."
@@ -2028,11 +2142,11 @@ msgstr "Správu sa nepodarilo odoslať, pretože obsahuje nepovolené slovo."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Vaša správa bola označená ako spam a nepodarilo sa ju odoslať."
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To bolo veľmi rýchle. Chvíľu počkajte a odošlite formulár znova."
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Príliš veľa odoslaní. Počkajte minútu a skúste to znova."
 
@@ -2137,7 +2251,7 @@ msgstr "Medzisúčet"
 msgid "Discount (10% over 100)"
 msgstr "Zľava (10 % nad 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "Spolu"
 
@@ -2394,7 +2508,7 @@ msgstr "Váš životopis"
 msgid "Cover letter"
 msgstr "Motivačný list"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "Ďakujeme! Vašu žiadosť sme dostali."
 
@@ -2429,6 +2543,443 @@ msgstr "Dospelý – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Dieťa – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Dar"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Pevná alebo ľubovoľná suma, jednorazovo alebo opakovane."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Výška daru"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Iná suma"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Ako často?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Jednorazovo"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Mesačne"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Ročne"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Ďakujeme za vašu štedrú podporu!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Prihlásenie na odber noviniek"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Zbierajte e-mailové adresy so zaškrtávacím poľom súhlasu."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Meno"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "O čom chcete dostávať informácie?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Novinky"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Ponuky"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Podujatia"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Súhlasím so zasielaním e-mailov a môžem sa kedykoľvek odhlásiť."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Ste prihlásení. Ďakujeme!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Žiadosť o členstvo"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Kontaktné údaje, adresa a druh členstva."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Druh členstva"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Individuálne"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Rodinné"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Študentské"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Prečo sa chcete pripojiť?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Formulár súhlasu"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Text na prečítanie, zaškrtávacie pole, podpis a dátum."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Napíšte sem text, ktorý si ľudia musia prečítať."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Prečítal(a) som vyššie uvedené vyhlásenie a súhlasím s ním."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Ďakujeme. Váš súhlas bol zaznamenaný."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Referencia"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Hodnotenie a pár slov od vašich zákazníkov."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Ako by ste nás ohodnotili?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Vaša referencia"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Moju referenciu môžete zverejniť na svojom webe."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Ďakujeme za vašu referenciu!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Prihláška do súťaže"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Prihlášky so súhlasom s pravidlami súťaže."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Váš príspevok"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Prijímam pravidlá súťaže."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Váš príspevok bol prijatý. Veľa šťastia!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Objednávka darčekovej poukážky"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Suma, príjemca a osobná správa."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Suma"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Meno príjemcu"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "E-mail príjemcu"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Osobná správa"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Registrácia na webinár"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Meno, e-mail, firma a otázka pre rečníka."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Firma"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Ako ste sa o nás dozvedeli?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Vyhľadávač"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Sociálne siete"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Priateľ alebo kolega"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Otázka pre rečníka"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Ste zaregistrovaní. Podrobnosti vám pošleme e-mailom."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Žiadosť o podporu"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Téma, priorita, popis a snímka obrazovky."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Téma"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Fakturácia"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Technický problém"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Účet"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Priorita"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Nízka"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Normálna"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Vysoká"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Snímka obrazovky"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Ďakujeme! Dostali sme vašu požiadavku a čoskoro odpovieme."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Prihláška na kurz"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Vyberte kurz a preferovaný čas."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Kurz"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Kurz pre začiatočníkov"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Kurz pre mierne pokročilých"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Kurz pre pokročilých"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Preferovaný čas"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Pracovné dni"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Večery"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Víkendy"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Je niečo, čo by sme mali vedieť?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Ďakujeme! Dostali sme vašu prihlášku."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Dopyt na projekt"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Druh projektu, rozpočet, dátum začiatku a podrobnosti."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Druh projektu"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Nový web"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Redizajn"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "E-shop"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Požadovaný dátum začiatku"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Rozpočet"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Podrobnosti projektu"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Zadanie (nepovinné)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Ďakujeme! Váš projekt preštudujeme a ozveme sa vám."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Žiadosť o sponzoring"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Pre organizácie, ktoré vás chcú sponzorovať."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organizácia"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Balík"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Bronz"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Striebro"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Zlato"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Povedzte nám o svojej organizácii"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Ďakujeme! Ohľadom sponzoringu vás budeme kontaktovať."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Kvíz"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Správne odpovede, body a hranica úspešnosti. Návštevník uvidí skóre."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Ktoré je hlavné mesto Francúzska?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Ktoré z týchto čísel sú prvočísla?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Koľko dní má týždeň?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Získali ste {quiz_score} z {quiz_total} bodov ({quiz_percent} %). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Miesto doručenia"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Prepojené rozbaľovacie zoznamy: zoznam miest sa riadi krajinou."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Kam máme doručiť?"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

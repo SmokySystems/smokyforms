@@ -200,6 +200,9 @@ final class Renderer {
 		<form id="<?php echo esc_attr( $uid ); ?>" class="smokyforms" method="post" novalidate
 			action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"
 			data-endpoint="<?php echo esc_url( rest_url( 'smokyforms/v1/submit/' . $form['id'] ) ); ?>"
+			<?php if ( Settings::get( 'analytics' ) ) : ?>
+			data-analytics="1" data-form-id="<?php echo esc_attr( (string) $form['id'] ); ?>" data-form-title="<?php echo esc_attr( (string) $form['title'] ); ?>"
+			<?php endif; ?>
 			<?php if ( ! empty( $form['settings']['access']['login'] ) ) : ?>
 			data-nonce="<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ); ?>"
 			<?php endif; ?>
@@ -348,7 +351,7 @@ final class Renderer {
 					}
 				}
 				$values[ $f['id'] ] = 'checkbox' === $f['type'] ? $chosen : (string) reset( $chosen );
-			} elseif ( in_array( $f['type'], array( 'file', 'repeater', 'likert', 'ranking', 'address' ), true ) ) {
+			} elseif ( in_array( $f['type'], array( 'file', 'repeater', 'likert', 'ranking', 'address', 'chained' ), true ) ) {
 				$values[ $f['id'] ] = array();
 			} else {
 				$values[ $f['id'] ] = (string) $f['default'];
@@ -423,6 +426,21 @@ final class Renderer {
 				}
 				$ends  = ( '' !== $f['low_label'] || '' !== $f['high_label'] ) ? '<span class="smokyforms-nps-ends"><span>' . esc_html( $f['low_label'] ) . '</span><span>' . esc_html( $f['high_label'] ) . '</span></span>' : '';
 				$inner = '<fieldset class="smokyforms-choices smokyforms-nps" id="' . esc_attr( $id ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend><span class="smokyforms-nps-scale">' . $items . '</span>' . $ends . '</fieldset>';
+				break;
+
+			case 'chained':
+				$depth = Fields::chained_depth( $f );
+				$cols  = '';
+				for ( $i = 0; $i < $depth; $i++ ) {
+					/* translators: %d: position of the dropdown */
+					$lab  = $f['levels'][ $i ] ?? sprintf( __( 'Level %d', 'smokyforms' ), $i + 1 );
+					$opts = '<option value="">' . esc_html__( 'Choose…', 'smokyforms' ) . '</option>';
+					foreach ( Fields::chained_options( $f, $i ) as $o ) {
+						$opts .= '<option value="' . esc_attr( $o ) . '">' . esc_html( $o ) . '</option>';
+					}
+					$cols .= '<span class="smokyforms-chained-item"><label class="smokyforms-chained-label" for="' . esc_attr( $id . '-' . $i ) . '">' . esc_html( $lab ) . '</label><select id="' . esc_attr( $id . '-' . $i ) . '" name="' . esc_attr( $name ) . '[]">' . $opts . '</select></span>';
+				}
+				$inner = '<fieldset class="smokyforms-choices smokyforms-chained" id="' . esc_attr( $id ) . '" data-tree="' . esc_attr( wp_json_encode( Fields::chained_tree( $f ) ) ) . '"' . $aria . '><legend class="smokyforms-label">' . esc_html( $f['label'] ) . $star . '</legend><span class="smokyforms-chained-row">' . $cols . '</span></fieldset>';
 				break;
 
 			case 'likert':
@@ -749,6 +767,7 @@ final class Renderer {
 				'badType'  => __( '%s: this file type is not allowed.', 'smokyforms' ),
 				'rating'   => __( 'Please choose one of the options.', 'smokyforms' ),
 				'likert'   => __( 'Please answer every row.', 'smokyforms' ),
+				'chained'  => __( 'Please choose every option.', 'smokyforms' ),
 				'address'  => __( 'Please fill in the whole address.', 'smokyforms' ),
 			)
 		);

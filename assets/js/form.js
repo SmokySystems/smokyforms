@@ -24,6 +24,25 @@
 		return !! el.closest( '[data-logic][hidden]' );
 	}
 
+	/* Form events for Google Analytics (gtag) or Google Tag Manager (dataLayer). Nothing is loaded or sent anywhere else. */
+	function track( form, name, extra ) {
+		var params = { smokyforms_form_id: form.getAttribute( 'data-form-id' ) || '', smokyforms_form_title: form.getAttribute( 'data-form-title' ) || '' }, key;
+		if ( form.getAttribute( 'data-analytics' ) !== '1' ) {
+			return;
+		}
+		for ( key in extra || {} ) {
+			if ( Object.prototype.hasOwnProperty.call( extra, key ) ) {
+				params[ key ] = extra[ key ];
+			}
+		}
+		if ( typeof window.gtag === 'function' ) {
+			window.gtag( 'event', 'smokyforms_' + name, params );
+		} else if ( window.dataLayer && typeof window.dataLayer.push === 'function' ) {
+			params.event = 'smokyforms_' + name;
+			window.dataLayer.push( params );
+		}
+	}
+
 	function typeOf( field ) {
 		var m = field && /smokyforms-type-([a-z_]+)/.exec( field.className );
 		return m ? m[ 1 ] : '';
@@ -122,6 +141,19 @@
 		}
 		if ( type === 'ranking' ) {
 			return '';
+		}
+		if ( type === 'chained' ) {
+			boxes = field.querySelectorAll( 'select' );
+			filled = 0;
+			for ( i = 0; i < boxes.length; i++ ) {
+				if ( boxes[ i ].value ) {
+					filled++;
+				}
+			}
+			if ( ! filled ) {
+				return required ? text.required : '';
+			}
+			return filled < boxes.length ? text.chained : '';
 		}
 		if ( type === 'address' ) {
 			boxes = field.querySelectorAll( 'input[type="text"]' );
@@ -455,6 +487,7 @@
 				progress.querySelector( '.smokyforms-progress-bar span' ).style.width = ( list.length ? ( pos / list.length ) * 100 : 0 ) + '%';
 			}
 			if ( focus ) {
+				track( form, 'step', { smokyforms_step: list.indexOf( i ) + 1, smokyforms_steps: list.length } );
 				var target = steps[ i ].querySelector( '.smokyforms-step-title' ) || steps[ i ].querySelector( 'input:not([type="hidden"]), select, textarea' );
 				if ( form.getBoundingClientRect().top < 0 ) {
 					form.scrollIntoView( { behavior: 'smooth', block: 'start' } );
@@ -690,6 +723,7 @@
 			}
 		}
 		if ( first ) {
+			track( form, 'error', { smokyforms_reason: 'validation' } );
 			setMessage( form, 'error', '<p>' + escapeHtml( text.check ) + '</p>' );
 			focusField( form, first );
 			return;
@@ -718,6 +752,7 @@
 			.then( function ( res ) {
 				var key, field, focus = null, box;
 				if ( res && res.ok ) {
+					track( form, 'submit', res.quiz ? { smokyforms_quiz_percent: res.quiz.percent, smokyforms_quiz_passed: res.quiz.passed ? 1 : 0 } : {} );
 					if ( res.redirect ) {
 						window.location.href = res.redirect;
 						return;
@@ -744,6 +779,7 @@
 						}
 					}
 				}
+				track( form, 'error', { smokyforms_reason: 'server' } );
 				setMessage( form, 'error', '<p>' + escapeHtml( ( res && res.message ) || text.failed ) + '</p>' );
 				if ( res && ! focus && ! ( res.errors && Object.keys( res.errors ).length ) ) {
 					// Not a field problem (for example a wrong answer): ask a new question.
@@ -766,6 +802,68 @@
 			} );
 	}
 
+	function setupChained( form, box ) {
+		var tree = [], selects = box.querySelectorAll( 'select' ), k;
+		try {
+			tree = JSON.parse( box.getAttribute( 'data-tree' ) || '[]' );
+		} catch ( e ) {
+			tree = [];
+		}
+		function choices( level ) {
+			var list = tree, i, j, found;
+			for ( i = 0; i < level; i++ ) {
+				found = null;
+				for ( j = 0; j < list.length; j++ ) {
+					if ( list[ j ].v === selects[ i ].value ) {
+						found = list[ j ];
+						break;
+					}
+				}
+				if ( ! found ) {
+					return [];
+				}
+				list = found.c;
+			}
+			return list;
+		}
+		function fill( level, keep ) {
+			var sel = selects[ level ], list = choices( level ), current = keep ? sel.value : '', j, o, ok = false;
+			while ( sel.options.length > 1 ) {
+				sel.remove( 1 );
+			}
+			for ( j = 0; j < list.length; j++ ) {
+				o = document.createElement( 'option' );
+				o.value = list[ j ].v;
+				o.textContent = list[ j ].v;
+				sel.appendChild( o );
+				if ( list[ j ].v === current ) {
+					ok = true;
+				}
+			}
+			sel.value = ok ? current : '';
+			sel.disabled = level > 0 && ! list.length;
+		}
+		function refresh( from, keep ) {
+			var i;
+			for ( i = from; i < selects.length; i++ ) {
+				fill( i, keep );
+			}
+		}
+		refresh( 0, true );
+		box.addEventListener( 'change', function ( e ) {
+			for ( k = 0; k < selects.length; k++ ) {
+				if ( selects[ k ] === e.target ) {
+					refresh( k + 1, false );
+				}
+			}
+		} );
+		form.addEventListener( 'reset', function () {
+			setTimeout( function () {
+				refresh( 0, false );
+			}, 0 );
+		} );
+	}
+
 	function setup( form ) {
 		var groups = form.querySelectorAll( '.smokyforms-repeater' ), i, ref = form.querySelector( '[name="smokyforms_referrer"]' );
 		if ( ref ) {
@@ -778,6 +876,15 @@
 		for ( i = 0; i < groups.length; i++ ) {
 			setupRanking( groups[ i ] );
 		}
+		groups = form.querySelectorAll( '.smokyforms-chained' );
+		for ( i = 0; i < groups.length; i++ ) {
+			setupChained( form, groups[ i ] );
+		}
+		track( form, 'view' );
+		form.addEventListener( 'change', function once() {
+			track( form, 'start' );
+			form.removeEventListener( 'change', once );
+		} );
 		// Lets add-ons check one field the way the form does and show its error.
 		form.smokyformsCheck = function ( field ) {
 			var msg = check( field );

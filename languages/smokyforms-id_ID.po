@@ -42,7 +42,7 @@ msgstr "Pilih formulir yang akan ditampilkan di sini."
 msgid "Basic fields"
 msgstr "Kolom dasar"
 
-#: assets/js/builder.js:24 assets/js/builder.js:1191
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
 msgid "Choices"
 msgstr "Pilihan"
 
@@ -70,7 +70,7 @@ msgstr "Bulatkan"
 msgid "round(value, decimals)"
 msgstr "round(nilai, desimal)"
 
-#: assets/js/builder.js:32 assets/js/builder.js:1197
+#: assets/js/builder.js:32 assets/js/builder.js:1218
 msgid "Smallest"
 msgstr "Terkecil"
 
@@ -78,7 +78,7 @@ msgstr "Terkecil"
 msgid "min(a, b, …)"
 msgstr "min(a, b, …)"
 
-#: assets/js/builder.js:33 assets/js/builder.js:1197
+#: assets/js/builder.js:33 assets/js/builder.js:1218
 msgid "Largest"
 msgstr "Terbesar"
 
@@ -122,7 +122,7 @@ msgstr "Pilihan kedua"
 msgid "Third choice"
 msgstr "Pilihan ketiga"
 
-#: assets/js/builder.js:105
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
 msgid "Consent"
 msgstr "Persetujuan"
 
@@ -130,11 +130,11 @@ msgstr "Persetujuan"
 msgid "I agree to the storage and handling of my data by this website."
 msgstr "Saya setuju data saya disimpan dan diolah oleh situs ini."
 
-#: assets/js/builder.js:110 includes/Fields.php:50
+#: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
 msgstr "Blok teks"
 
-#: assets/js/builder.js:114 includes/Fields.php:49
+#: assets/js/builder.js:114 includes/Fields.php:50
 msgid "Section heading"
 msgstr "Judul bagian"
 
@@ -182,914 +182,980 @@ msgstr "Setuju"
 msgid "Strongly agree"
 msgstr "Sangat setuju"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Negara"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Kota"
+
+#: assets/js/builder.js:135
 msgid "First item"
 msgstr "Butir pertama"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Second item"
 msgstr "Butir kedua"
 
-#: assets/js/builder.js:131
+#: assets/js/builder.js:135
 msgid "Third item"
 msgstr "Butir ketiga"
 
-#: assets/js/builder.js:148 includes/Fields.php:47
+#: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
 msgstr "Grup berulang"
 
-#: assets/js/builder.js:181
+#: assets/js/builder.js:185
 #, php-format
 msgid "%s: number of rows"
 msgstr "%s: jumlah baris"
 
-#: assets/js/builder.js:184
+#: assets/js/builder.js:188
 #, php-format
 msgid "%1$s: total of %2$s"
 msgstr "%1$s: total %2$s"
 
-#: assets/js/builder.js:190
+#: assets/js/builder.js:194
 #, php-format
 msgid "%s: number of files"
 msgstr "%s: jumlah file"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "and"
 msgstr "dan"
 
-#: assets/js/builder.js:249
+#: assets/js/builder.js:253
 msgid "or"
 msgstr "atau"
 
-#: assets/js/builder.js:308
+#: assets/js/builder.js:312
 msgid "Empty text block"
 msgstr "Blok teks kosong"
 
-#: assets/js/builder.js:324
+#: assets/js/builder.js:328
 msgid "No formula yet"
 msgstr "Belum ada rumus"
 
-#: assets/js/builder.js:332
+#: assets/js/builder.js:336
 msgid "Next page"
 msgstr "Halaman berikutnya"
 
-#: assets/js/builder.js:381 includes/Fields.php:264
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
 msgid "Street address"
 msgstr "Alamat jalan"
 
-#: assets/js/builder.js:381 includes/Fields.php:265
+#: assets/js/builder.js:393 includes/Fields.php:381
 msgid "Apartment, suite, etc."
 msgstr "Apartemen, lantai, dll."
 
-#: assets/js/builder.js:381 includes/Fields.php:266
-msgid "City"
-msgstr "Kota"
-
-#: assets/js/builder.js:381 includes/Fields.php:267
+#: assets/js/builder.js:393 includes/Fields.php:383
 msgid "State / Province / Region"
 msgstr "Provinsi / Negara bagian / Wilayah"
 
-#: assets/js/builder.js:381 includes/Fields.php:268
+#: assets/js/builder.js:393 includes/Fields.php:384
 msgid "ZIP / Postal code"
 msgstr "Kode pos"
 
-#: assets/js/builder.js:381 includes/Fields.php:269
-msgid "Country"
-msgstr "Negara"
-
-#: assets/js/builder.js:391
+#: assets/js/builder.js:403
 msgid "No fields yet"
 msgstr "Belum ada kolom"
 
-#: assets/js/builder.js:410
+#: assets/js/builder.js:422
 msgid "No label"
 msgstr "Tanpa label"
 
-#: assets/js/builder.js:417 assets/js/builder.js:942
+#: assets/js/builder.js:429 assets/js/builder.js:958
 msgid "Conditional logic"
 msgstr "Logika bersyarat"
 
-#: assets/js/builder.js:441
+#: assets/js/builder.js:453
 msgid "Click or drag fields from the list on the left."
 msgstr "Klik atau seret kolom dari daftar di sebelah kiri."
 
-#: assets/js/builder.js:488
+#: assets/js/builder.js:500
 #, php-format
 msgid "Field: %s"
 msgstr "Kolom: %s"
 
-#: assets/js/builder.js:496 assets/js/builder.js:612 assets/js/builder.js:1128
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
 msgid "Move up"
 msgstr "Pindah ke atas"
 
-#: assets/js/builder.js:499 assets/js/builder.js:615
+#: assets/js/builder.js:511 assets/js/builder.js:631
 msgid "Move down"
 msgstr "Pindah ke bawah"
 
-#: assets/js/builder.js:502 includes/Admin/Menu.php:191
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
 msgid "Duplicate"
 msgstr "Duplikat"
 
-#: assets/js/builder.js:505 assets/js/builder.js:1133 includes/Admin/UndeliveredPage.php:136
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
 msgid "Delete"
 msgstr "Hapus"
 
-#: assets/js/builder.js:541 assets/js/builder.js:560
+#: assets/js/builder.js:553 assets/js/builder.js:573
 msgid "Choice"
 msgstr "Pilihan"
 
-#: assets/js/builder.js:542 assets/js/builder.js:563
+#: assets/js/builder.js:554 assets/js/builder.js:576
 msgid "Value in calculations"
 msgstr "Nilai dalam perhitungan"
 
-#: assets/js/builder.js:543 assets/js/builder.js:566
+#: assets/js/builder.js:555 assets/js/builder.js:579
 msgid "Default"
 msgstr "Bawaan"
 
-#: assets/js/builder.js:549 assets/js/builder.js:553
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Jawaban benar"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
 msgstr "Pilih gambar"
 
-#: assets/js/builder.js:559
+#: assets/js/builder.js:572
 msgid "Picture"
 msgstr "Gambar"
 
-#: assets/js/builder.js:574
+#: assets/js/builder.js:590
 msgid "Remove choice"
 msgstr "Hapus pilihan"
 
-#: assets/js/builder.js:582
+#: assets/js/builder.js:598
 #, php-format
 msgid "Choice %d"
 msgstr "Pilihan %d"
 
-#: assets/js/builder.js:583
+#: assets/js/builder.js:599
 msgid "Add choice"
 msgstr "Tambah pilihan"
 
-#: assets/js/builder.js:584
+#: assets/js/builder.js:600
 msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
 msgstr "Nilai adalah angka yang dihitung untuk pilihan ini, misalnya harganya. Untuk kotak centang, nilai semua pilihan yang dicentang dijumlahkan."
 
-#: assets/js/builder.js:708 assets/js/builder.js:1024
+#: assets/js/builder.js:724 assets/js/builder.js:1040
 #, php-format
 msgid "Missing field: %s"
 msgstr "Kolom tidak ada: %s"
 
-#: assets/js/builder.js:716
+#: assets/js/builder.js:732
 msgid "Click fields and operators below to build the calculation."
 msgstr "Klik kolom dan operator di bawah untuk menyusun perhitungan."
 
-#: assets/js/builder.js:728
+#: assets/js/builder.js:744
 msgid "Build by clicking"
 msgstr "Susun dengan klik"
 
-#: assets/js/builder.js:731
+#: assets/js/builder.js:747
 msgid "Write the formula"
 msgstr "Tulis rumus"
 
-#: assets/js/builder.js:740
+#: assets/js/builder.js:756
 msgid "Undo"
 msgstr "Urungkan"
 
-#: assets/js/builder.js:743 includes/Renderer.php:503
+#: assets/js/builder.js:759 includes/Renderer.php:521
 msgid "Clear"
 msgstr "Kosongkan"
 
-#: assets/js/builder.js:745 assets/js/builder.js:1662 assets/js/builder.js:2206 includes/Admin/Menu.php:157
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
 msgid "Fields"
 msgstr "Kolom"
 
-#: assets/js/builder.js:754
+#: assets/js/builder.js:770
 msgid "Add number, choice or date fields first; they appear here."
 msgstr "Tambahkan dulu kolom angka, pilihan, atau tanggal; kolom itu akan muncul di sini."
 
-#: assets/js/builder.js:755
+#: assets/js/builder.js:771
 msgid "Operators"
 msgstr "Operator"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Power"
 msgstr "Pangkat"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Remainder"
 msgstr "Sisa bagi"
 
-#: assets/js/builder.js:760
+#: assets/js/builder.js:776
 msgid "Comma (between values of a function)"
 msgstr "Koma (di antara nilai sebuah fungsi)"
 
-#: assets/js/builder.js:765 assets/js/builder.js:776 includes/Fields.php:32
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
 msgid "Number"
 msgstr "Angka"
 
-#: assets/js/builder.js:779
+#: assets/js/builder.js:795
 msgid "Add number"
 msgstr "Tambah angka"
 
-#: assets/js/builder.js:781
+#: assets/js/builder.js:797
 msgid "Conditions"
 msgstr "Syarat"
 
-#: assets/js/builder.js:791
+#: assets/js/builder.js:807
 msgid "Functions"
 msgstr "Fungsi"
 
-#: assets/js/builder.js:804 assets/js/builder.js:1529 includes/Templates.php:242
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
 msgid "Price table"
 msgstr "Tabel harga"
 
-#: assets/js/builder.js:809
+#: assets/js/builder.js:825
 msgid "Table"
 msgstr "Tabel"
 
-#: assets/js/builder.js:820
+#: assets/js/builder.js:836
 msgid "Row from the answer of"
 msgstr "Baris dari jawaban kolom"
 
-#: assets/js/builder.js:831
+#: assets/js/builder.js:847
 msgid "Column from the answer of"
 msgstr "Kolom tabel dari jawaban kolom"
 
-#: assets/js/builder.js:833
+#: assets/js/builder.js:849
 msgid "Only one column"
 msgstr "Hanya satu kolom"
 
-#: assets/js/builder.js:843
+#: assets/js/builder.js:859
 msgid "Insert price"
 msgstr "Sisipkan harga"
 
-#: assets/js/builder.js:847
+#: assets/js/builder.js:863
 msgid "Formula"
 msgstr "Rumus"
 
-#: assets/js/builder.js:848
+#: assets/js/builder.js:864
 msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
 msgstr "Kolom ditulis sebagai {field_id}. Contoh: {price} * {quantity} + 5"
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is not complete yet. Check brackets, commas and operators."
 msgstr "Rumus belum lengkap. Periksa tanda kurung, koma, dan operator."
 
-#: assets/js/builder.js:858
+#: assets/js/builder.js:874
 msgid "The formula is valid."
 msgstr "Rumus sudah benar."
 
-#: assets/js/builder.js:863
+#: assets/js/builder.js:879
 msgid "Try it"
 msgstr "Coba"
 
-#: assets/js/builder.js:912
+#: assets/js/builder.js:928
 msgid "Result:"
 msgstr "Hasil:"
 
-#: assets/js/builder.js:920
+#: assets/js/builder.js:936
 msgid "is"
 msgstr "sama dengan"
 
-#: assets/js/builder.js:921
+#: assets/js/builder.js:937
 msgid "is not"
 msgstr "tidak sama dengan"
 
-#: assets/js/builder.js:922
+#: assets/js/builder.js:938
 msgid "is empty"
 msgstr "kosong"
 
-#: assets/js/builder.js:923
+#: assets/js/builder.js:939
 msgid "is not empty"
 msgstr "tidak kosong"
 
-#: assets/js/builder.js:924
+#: assets/js/builder.js:940
 msgid "is greater than"
 msgstr "lebih besar dari"
 
-#: assets/js/builder.js:925
+#: assets/js/builder.js:941
 msgid "is less than"
 msgstr "lebih kecil dari"
 
-#: assets/js/builder.js:926
+#: assets/js/builder.js:942
 msgid "contains"
 msgstr "berisi"
 
-#: assets/js/builder.js:943
+#: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
 msgstr "Tampilkan atau sembunyikan kolom ini tergantung jawaban lain."
 
-#: assets/js/builder.js:962
+#: assets/js/builder.js:978
 msgid "Action"
 msgstr "Tindakan"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Show this field"
 msgstr "Tampilkan kolom ini"
 
-#: assets/js/builder.js:965
+#: assets/js/builder.js:981
 msgid "Hide this field"
 msgstr "Sembunyikan kolom ini"
 
-#: assets/js/builder.js:972
+#: assets/js/builder.js:988
 msgid "Match"
 msgstr "Kecocokan"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if all rules match"
 msgstr "jika semua aturan cocok"
 
-#: assets/js/builder.js:975
+#: assets/js/builder.js:991
 msgid "if any rule matches"
 msgstr "jika salah satu aturan cocok"
 
-#: assets/js/builder.js:990 assets/js/builder.js:1007 assets/js/builder.js:1009 assets/js/builder.js:1477 assets/js/builder.js:1494 assets/js/builder.js:1883 assets/js/builder.js:1894
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
 msgid "Value"
 msgstr "Nilai"
 
-#: assets/js/builder.js:1021 assets/js/builder.js:1859
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
 msgid "Field"
 msgstr "Kolom"
 
-#: assets/js/builder.js:1033 assets/js/builder.js:1871
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
 msgid "Comparison"
 msgstr "Perbandingan"
 
-#: assets/js/builder.js:1045 assets/js/builder.js:1911
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
 msgid "Remove rule"
 msgstr "Hapus aturan"
 
-#: assets/js/builder.js:1056 assets/js/builder.js:1920
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
 msgid "Add rule"
 msgstr "Tambah aturan"
 
-#: assets/js/builder.js:1094 assets/js/builder.js:1160
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
 msgid "Label"
 msgstr "Label"
 
-#: assets/js/builder.js:1104
+#: assets/js/builder.js:1120
 msgid "Type"
 msgstr "Jenis"
 
-#: assets/js/builder.js:1121 assets/js/builder.js:1171
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
 msgstr "Wajib"
 
-#: assets/js/builder.js:1124 assets/js/builder.js:1341
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
 msgstr "Setengah lebar"
 
-#: assets/js/builder.js:1143
+#: assets/js/builder.js:1159
 msgid "Add field"
 msgstr "Tambah kolom"
 
-#: assets/js/builder.js:1152
+#: assets/js/builder.js:1168
 msgid "Select a field to change its settings."
 msgstr "Pilih kolom untuk mengubah pengaturannya."
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Heading"
 msgstr "Judul"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Title of the next page"
 msgstr "Judul halaman berikutnya"
 
-#: assets/js/builder.js:1160
+#: assets/js/builder.js:1176
 msgid "Optional. Everything below this break, up to the next one, is one page of the form."
 msgstr "Opsional. Semua yang ada di bawah pemisah ini, sampai pemisah berikutnya, adalah satu halaman formulir."
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Text before a choice is made"
 msgstr "Teks sebelum memilih"
 
-#: assets/js/builder.js:1176
+#: assets/js/builder.js:1192
 msgid "Placeholder"
 msgstr "Teks contoh"
 
-#: assets/js/builder.js:1181
+#: assets/js/builder.js:1197
 msgid "Default value"
 msgstr "Nilai bawaan"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Show the choices as pictures"
 msgstr "Tampilkan pilihan sebagai gambar"
 
-#: assets/js/builder.js:1187
+#: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
 msgstr "Pilih gambar untuk setiap pilihan. Pengunjung mengetuk gambar untuk menjawab."
 
-#: assets/js/builder.js:1197
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Poin untuk jawaban benar"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Centang pilihan yang benar di atas. Kolom tanpa pilihan benar tidak dinilai."
+
+#: assets/js/builder.js:1218
 msgid "Step"
 msgstr "Langkah"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Text next to the checkbox"
 msgstr "Teks di samping kotak centang"
 
-#: assets/js/builder.js:1207
+#: assets/js/builder.js:1228
 msgid "Links are allowed, for example to your privacy policy."
 msgstr "Tautan boleh dipakai, misalnya ke kebijakan privasi Anda."
 
-#: assets/js/builder.js:1212 assets/js/builder.js:1814
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
 msgid "Text"
 msgstr "Teks"
 
-#: assets/js/builder.js:1212
+#: assets/js/builder.js:1233
 msgid "Basic HTML is allowed."
 msgstr "HTML dasar boleh dipakai."
 
-#: assets/js/builder.js:1219
+#: assets/js/builder.js:1240
 msgid "Number of stars"
 msgstr "Jumlah bintang"
 
-#: assets/js/builder.js:1234
+#: assets/js/builder.js:1255
 msgid "Text under 0"
 msgstr "Teks di bawah 0"
 
-#: assets/js/builder.js:1237
+#: assets/js/builder.js:1258
 msgid "Text under 10"
 msgstr "Teks di bawah 10"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Statements (rows)"
 msgstr "Pernyataan (baris)"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264 includes/Templates.php:480
 msgid "Statement"
 msgstr "Pernyataan"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Remove statement"
 msgstr "Hapus pernyataan"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 msgid "Add statement"
 msgstr "Tambah pernyataan"
 
-#: assets/js/builder.js:1243
+#: assets/js/builder.js:1264
 #, php-format
 msgid "Statement %d"
 msgstr "Pernyataan %d"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answers (columns)"
 msgstr "Jawaban (kolom)"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Answer"
 msgstr "Jawaban"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Remove answer"
 msgstr "Hapus jawaban"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 msgid "Add answer"
 msgstr "Tambah jawaban"
 
-#: assets/js/builder.js:1246
+#: assets/js/builder.js:1267
 #, php-format
 msgid "Answer %d"
 msgstr "Jawaban %d"
 
-#: assets/js/builder.js:1251
-msgid "Items to rank"
-msgstr "Butir yang diurutkan"
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Label daftar tarik-turun"
 
-#: assets/js/builder.js:1251
-msgid "Item"
-msgstr "Butir"
-
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
 msgstr "Hapus butir"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Tambah daftar tarik-turun"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:436
+#, php-format
+msgid "Level %d"
+msgstr "Level %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Satu jalur per baris, bagian dipisahkan dengan >, misalnya: Jerman > Berlin. Dua sampai empat bagian per jalur."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Butir yang diurutkan"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Butir"
+
+#: assets/js/builder.js:1280
 msgid "Add item"
 msgstr "Tambah butir"
 
-#: assets/js/builder.js:1251
+#: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
 msgstr "Butir %d"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
 msgstr "Minta baris untuk apartemen atau lantai"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for a state, province or region"
 msgstr "Minta provinsi, negara bagian, atau wilayah"
 
-#: assets/js/builder.js:1256
+#: assets/js/builder.js:1285
 msgid "Ask for the country"
 msgstr "Minta negara"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "Allowed file types"
 msgstr "Jenis file yang diizinkan"
 
-#: assets/js/builder.js:1265
+#: assets/js/builder.js:1294
 msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
 msgstr "Ekstensi file dipisahkan koma. Hanya jenis yang diizinkan WordPress sendiri yang bisa digunakan."
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 msgid "Largest file (MB)"
 msgstr "File terbesar (MB)"
 
-#: assets/js/builder.js:1271
+#: assets/js/builder.js:1300
 #, php-format
 msgid "Your server allows up to %s MB."
 msgstr "Server Anda mengizinkan hingga %s MB."
 
-#: assets/js/builder.js:1274
+#: assets/js/builder.js:1303
 msgid "Number of files"
 msgstr "Jumlah file"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "Attach to the notification email"
 msgstr "Lampirkan ke email notifikasi"
 
-#: assets/js/builder.js:1280
+#: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
 msgstr "Email selalu berisi tautan ke file. Lampiran besar bisa ditolak oleh server email."
 
-#: assets/js/builder.js:1285
+#: assets/js/builder.js:1314
 msgid "Fields of each row"
 msgstr "Kolom setiap baris"
 
-#: assets/js/builder.js:1289
+#: assets/js/builder.js:1318
 msgid "Fewest rows"
 msgstr "Baris paling sedikit"
 
-#: assets/js/builder.js:1292
+#: assets/js/builder.js:1321
 msgid "Most rows"
 msgstr "Baris paling banyak"
 
-#: assets/js/builder.js:1296
+#: assets/js/builder.js:1325
 msgid "Text of the add button"
 msgstr "Teks tombol tambah"
 
-#: assets/js/builder.js:1296 includes/Renderer.php:514
+#: assets/js/builder.js:1325 includes/Renderer.php:532
 msgid "Add another"
 msgstr "Tambah lagi"
 
-#: assets/js/builder.js:1304
+#: assets/js/builder.js:1333
 msgid "Next button"
 msgstr "Tombol Berikutnya"
 
-#: assets/js/builder.js:1304 includes/Renderer.php:248
+#: assets/js/builder.js:1333 includes/Renderer.php:251
 msgid "Next"
 msgstr "Berikutnya"
 
-#: assets/js/builder.js:1307
+#: assets/js/builder.js:1336
 msgid "Back button"
 msgstr "Tombol Kembali"
 
-#: assets/js/builder.js:1307 includes/Renderer.php:249
+#: assets/js/builder.js:1336 includes/Renderer.php:252
 msgid "Previous"
 msgstr "Sebelumnya"
 
-#: assets/js/builder.js:1313 assets/js/builder.js:2100 includes/Fields.php:48
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
 msgid "Calculation"
 msgstr "Perhitungan"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "Before the result"
 msgstr "Sebelum hasil"
 
-#: assets/js/builder.js:1317
+#: assets/js/builder.js:1346
 msgid "For example $"
 msgstr "Misalnya Rp"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "After the result"
 msgstr "Sesudah hasil"
 
-#: assets/js/builder.js:1320
+#: assets/js/builder.js:1349
 msgid "For example € or kg"
 msgstr "Misalnya € atau kg"
 
-#: assets/js/builder.js:1323
+#: assets/js/builder.js:1352
 msgid "Decimals"
 msgstr "Desimal"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Show the result in the form"
 msgstr "Tampilkan hasil di formulir"
 
-#: assets/js/builder.js:1327
+#: assets/js/builder.js:1356
 msgid "Switch off for a step that only other calculations use. The result is still in the email."
 msgstr "Matikan untuk langkah perantara yang hanya dipakai perhitungan lain. Hasilnya tetap ada di email."
 
-#: assets/js/builder.js:1332
+#: assets/js/builder.js:1361
 msgid "Help text"
 msgstr "Teks bantuan"
 
-#: assets/js/builder.js:1339
+#: assets/js/builder.js:1368
 msgid "Width"
 msgstr "Lebar"
 
-#: assets/js/builder.js:1341
+#: assets/js/builder.js:1371
 msgid "Full width"
 msgstr "Lebar penuh"
 
-#: assets/js/builder.js:1356
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Sepertiga"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Dua pertiga"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Seperempat"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Tiga perempat"
+
+#: assets/js/builder.js:1392
 msgid "Field ID"
 msgstr "ID kolom"
 
-#: assets/js/builder.js:1357
+#: assets/js/builder.js:1393
 #, php-format
 msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
 msgstr "Dipakai dalam rumus sebagai {%1$s} dan dalam email sebagai {field:%1$s}. Jika diubah, rumus di formulir ini ikut diperbarui."
 
-#: assets/js/builder.js:1406
+#: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
 msgstr "Tabel harga memberi nilai untuk setiap jawaban, atau untuk setiap kombinasi dua jawaban (misalnya zona dan ukuran paket). Gunakan dalam perhitungan lewat \"Tabel harga\". Nama baris dan kolom harus ditulis persis seperti pilihan pada kolom formulir."
 
-#: assets/js/builder.js:1414 includes/Templates.php:89 includes/Templates.php:336
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
 msgstr "Nama"
 
-#: assets/js/builder.js:1417
+#: assets/js/builder.js:1453
 #, php-format
 msgid "ID: %s"
 msgstr "ID: %s"
 
-#: assets/js/builder.js:1423
+#: assets/js/builder.js:1459
 msgid "Rows from the choices of"
 msgstr "Baris dari pilihan kolom"
 
-#: assets/js/builder.js:1441
+#: assets/js/builder.js:1477
 msgid "Columns from the choices of"
 msgstr "Kolom tabel dari pilihan kolom"
 
-#: assets/js/builder.js:1473
+#: assets/js/builder.js:1509
 msgid "Column name"
 msgstr "Nama kolom"
 
-#: assets/js/builder.js:1488
+#: assets/js/builder.js:1524
 msgid "Row name"
 msgstr "Nama baris"
 
-#: assets/js/builder.js:1509
+#: assets/js/builder.js:1545
 #, php-format
 msgid "Row %d"
 msgstr "Baris %d"
 
-#: assets/js/builder.js:1510
+#: assets/js/builder.js:1546
 msgid "Add row"
 msgstr "Tambah baris"
 
-#: assets/js/builder.js:1512
+#: assets/js/builder.js:1548
 #, php-format
 msgid "Column %d"
 msgstr "Kolom %d"
 
-#: assets/js/builder.js:1513
+#: assets/js/builder.js:1549
 msgid "Add column"
 msgstr "Tambah kolom"
 
-#: assets/js/builder.js:1516
+#: assets/js/builder.js:1552
 msgid "Remove last row"
 msgstr "Hapus baris terakhir"
 
-#: assets/js/builder.js:1519
+#: assets/js/builder.js:1555
 msgid "Remove last column"
 msgstr "Hapus kolom terakhir"
 
-#: assets/js/builder.js:1524
+#: assets/js/builder.js:1560
 msgid "Delete table"
 msgstr "Hapus tabel"
 
-#: assets/js/builder.js:1529
+#: assets/js/builder.js:1565
 msgid "Row 1"
 msgstr "Baris 1"
 
-#: assets/js/builder.js:1530
+#: assets/js/builder.js:1566
 msgid "Add price table"
 msgstr "Tambah tabel harga"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Hide smart tags"
 msgstr "Sembunyikan tag pintar"
 
-#: assets/js/builder.js:1651
+#: assets/js/builder.js:1687
 msgid "Show smart tags"
 msgstr "Tampilkan tag pintar"
 
-#: assets/js/builder.js:1657
+#: assets/js/builder.js:1693
 msgid "Smart tags"
 msgstr "Tag pintar"
 
-#: assets/js/builder.js:1670
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
 msgid "Other"
 msgstr "Lainnya"
 
-#: assets/js/builder.js:1717
+#: assets/js/builder.js:1753
 msgid "Search pages or paste an address"
 msgstr "Cari halaman atau tempel alamat"
 
-#: assets/js/builder.js:1787
+#: assets/js/builder.js:1823
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/builder.js:1801 assets/js/builder.js:1827
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
 msgid "Use the theme style"
 msgstr "Gunakan gaya tema"
 
-#: assets/js/builder.js:1809
+#: assets/js/builder.js:1845
 msgid "Button style"
 msgstr "Gaya tombol"
 
-#: assets/js/builder.js:1810
+#: assets/js/builder.js:1846
 msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
 msgstr "Secara bawaan tombol terlihat seperti tombol tema Anda. Pilih warna hanya jika Anda ingin berbeda."
 
-#: assets/js/builder.js:1812
+#: assets/js/builder.js:1848
 msgid "Background"
 msgstr "Latar"
 
-#: assets/js/builder.js:1813
+#: assets/js/builder.js:1849
 msgid "Background on hover"
 msgstr "Latar saat disorot"
 
-#: assets/js/builder.js:1815
+#: assets/js/builder.js:1851
 msgid "Text on hover"
 msgstr "Teks saat disorot"
 
-#: assets/js/builder.js:1818
+#: assets/js/builder.js:1854
 msgid "Preview"
 msgstr "Pratinjau"
 
-#: assets/js/builder.js:1849
+#: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
 msgstr "Buka halaman sesuai jawaban"
 
-#: assets/js/builder.js:1850
+#: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
 msgstr "Aturan pertama yang cocok berlaku. Jika tidak ada yang cocok, halaman di atas atau pesan digunakan."
 
-#: assets/js/builder.js:1903
+#: assets/js/builder.js:1939
 msgid "Page address"
 msgstr "Alamat halaman"
 
-#: assets/js/builder.js:1945 includes/Admin/Settings.php:58
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
 msgid "General"
 msgstr "Umum"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 msgid "Form description"
 msgstr "Deskripsi formulir"
 
-#: assets/js/builder.js:1946
+#: assets/js/builder.js:1982
 #, php-format
 msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
 msgstr "Opsional. Ditampilkan di atas formulir jika \"Tampilkan deskripsi formulir\" aktif di blok, atau dengan %s. HTML diizinkan."
 
-#: assets/js/builder.js:1949
+#: assets/js/builder.js:1985
 msgid "Button text"
 msgstr "Teks tombol"
 
-#: assets/js/builder.js:1952
+#: assets/js/builder.js:1988
 msgid "Message after sending"
 msgstr "Pesan setelah dikirim"
 
-#: assets/js/builder.js:1952 assets/js/builder.js:2012 assets/js/builder.js:2040
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
 msgstr "HTML diizinkan, misalnya <strong>, <a href=\"...\"> atau <img src=\"...\">."
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Mode kuis"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Centang jawaban yang benar pada kolom pilihan tunggal, daftar tarik-turun, dan kotak centang. Pengunjung mendapat skor yang dapat Anda tampilkan dengan {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade}, dan {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Batas kelulusan (persen)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Pesan saat lulus"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Pesan saat tidak lulus"
+
+#: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
 msgstr "Atau buka halaman ini setelah dikirim"
 
-#: assets/js/builder.js:1955
+#: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
 msgstr "Biarkan kosong untuk menampilkan pesan."
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "Show the progress bar"
 msgstr "Tampilkan bilah kemajuan"
 
-#: assets/js/builder.js:1963
+#: assets/js/builder.js:2013
 msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
 msgstr "Untuk formulir dengan pemisah halaman: \"Langkah 1 dari 3\" di atas formulir."
 
-#: assets/js/builder.js:1967
+#: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
 msgstr "Hanya pengguna yang masuk yang dapat mengisi formulir ini"
 
-#: assets/js/builder.js:1975
+#: assets/js/builder.js:2025
 msgid "Form password"
 msgstr "Kata sandi formulir"
 
-#: assets/js/builder.js:1976
+#: assets/js/builder.js:2026
 msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
 msgstr "Opsional. Pengunjung harus memasukkannya sebelum melihat formulir. Kosongkan jika tanpa kata sandi."
 
-#: assets/js/builder.js:1984 includes/Admin/Settings.php:70
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
 msgid "CAPTCHA"
 msgstr "CAPTCHA"
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "Protect this form with the CAPTCHA set up under Settings."
 msgstr "Lindungi formulir ini dengan CAPTCHA yang diatur di Pengaturan."
 
-#: assets/js/builder.js:1985
+#: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
 msgstr "Belum ada CAPTCHA yang diatur. Anda bisa menambahkannya di SmokyForms > Pengaturan. Kolom jebakan dan pemeriksaan waktu tetap melindungi setiap formulir."
 
-#: assets/js/builder.js:1998
+#: assets/js/builder.js:2048
 msgid "Notification to you"
 msgstr "Pemberitahuan untuk Anda"
 
-#: assets/js/builder.js:1999
+#: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
 msgstr "Versi gratis SmokyForms mengirim setiap kiriman ke email Anda dan tidak menyimpannya. SmokyForms Pro (segera hadir) menyimpan semua kiriman di dasbor Anda, dengan pencarian dan ekspor CSV. Jika email gagal, kiriman disimpan di SmokyForms > Tak terkirim."
 
-#: assets/js/builder.js:2000
+#: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
 msgstr "Kirimi saya email untuk setiap kiriman"
 
-#: assets/js/builder.js:2006 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:426
 msgid "Send to"
 msgstr "Kirim ke"
 
-#: assets/js/builder.js:2006
+#: assets/js/builder.js:2056
 msgid "Separate several addresses with commas."
 msgstr "Pisahkan beberapa alamat dengan koma."
 
-#: assets/js/builder.js:2009 assets/js/builder.js:2037
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
 msgid "Subject"
 msgstr "Subjek"
 
-#: assets/js/builder.js:2012 assets/js/builder.js:2040 includes/Templates.php:92
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
 msgstr "Pesan"
 
-#: assets/js/builder.js:2019
+#: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
 msgstr "Konfirmasi untuk pengunjung"
 
-#: assets/js/builder.js:2020
+#: assets/js/builder.js:2070
 msgid "Send the visitor a confirmation email"
 msgstr "Kirim email konfirmasi ke pengunjung"
 
-#: assets/js/builder.js:2027
+#: assets/js/builder.js:2077
 msgid "Address from the field"
 msgstr "Alamat dari kolom"
 
-#: assets/js/builder.js:2036
+#: assets/js/builder.js:2086
 msgid "Add an Email field to the form first."
 msgstr "Tambahkan dulu kolom email ke formulir."
 
-#: assets/js/builder.js:2087 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
 msgid "Add New Form"
 msgstr "Tambah formulir baru"
 
-#: assets/js/builder.js:2088
+#: assets/js/builder.js:2138
 msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
 msgstr "Mulai dengan formulir siap pakai atau formulir kosong. Semua templat, termasuk kalkulator, gratis."
 
-#: assets/js/builder.js:2180 includes/Importer.php:65
+#: assets/js/builder.js:2230 includes/Importer.php:65
 msgid "The form could not be saved."
 msgstr "Formulir tidak dapat disimpan."
 
-#: assets/js/builder.js:2191 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
 msgid "All Forms"
 msgstr "Semua formulir"
 
-#: assets/js/builder.js:2192 assets/js/builder.js:2192 includes/Notifications.php:41
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
 msgid "Form name"
 msgstr "Nama formulir"
 
-#: assets/js/builder.js:2196 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
 msgid "Shortcode"
 msgstr "Kode pendek"
 
-#: assets/js/builder.js:2199 includes/Admin/Menu.php:192
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
 msgid "View"
 msgstr "Lihat"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Saving…"
 msgstr "Menyimpan…"
 
-#: assets/js/builder.js:2200
+#: assets/js/builder.js:2250
 msgid "Save form"
 msgstr "Simpan formulir"
 
-#: assets/js/builder.js:2206
+#: assets/js/builder.js:2256
 msgid "Price tables"
 msgstr "Tabel harga"
 
-#: assets/js/builder.js:2206 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
 msgid "Settings"
 msgstr "Pengaturan"
 
-#: assets/js/builder.js:2328
+#: assets/js/builder.js:2379
 msgid "Add it to a page with the SmokyForms block or the shortcode."
 msgstr "Tambahkan ke halaman dengan blok SmokyForms atau kode pendek."
 
-#: assets/js/builder.js:2329
+#: assets/js/builder.js:2380
 msgid "You have unsaved changes."
 msgstr "Ada perubahan yang belum disimpan."
 
@@ -1266,58 +1332,70 @@ msgid "Forms sent faster than this after the page loaded are treated as spam. 0 
 msgstr "Formulir yang dikirim lebih cepat dari ini setelah halaman dimuat dianggap spam. 0 mematikan pemeriksaan."
 
 #: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Peristiwa Analytics"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Kirim peristiwa formulir ke Google Analytics dan Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Peristiwa smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit, dan smokyforms_error dikirim ke tag analitik Anda jika halaman memilikinya (gtag atau dataLayer). Tidak ada yang dimuat dan tidak ada data yang dikirim ke tempat lain."
+
+#: includes/Admin/Settings.php:115
 msgid "Blocked words"
 msgstr "Kata terlarang"
 
-#: includes/Admin/Settings.php:108
+#: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
 msgstr "Satu kata atau frasa per baris. Formulir yang jawaban teksnya memuat salah satunya tidak dikirim."
 
-#: includes/Admin/Settings.php:112
+#: includes/Admin/Settings.php:122
 msgid "Akismet"
 msgstr "Akismet"
 
-#: includes/Admin/Settings.php:114
+#: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
 msgstr "Periksa jawaban teks dengan Akismet"
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
 msgstr "Jawaban teks dan alamat pengunjung dikirim ke Akismet untuk diperiksa."
 
-#: includes/Admin/Settings.php:115
+#: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
 msgstr "Pasang dan atur plugin Akismet untuk menggunakan ini."
 
-#: includes/Admin/Settings.php:119
+#: includes/Admin/Settings.php:129
 msgid "Undelivered notifications"
 msgstr "Pemberitahuan tak terkirim"
 
-#: includes/Admin/Settings.php:120
+#: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
 msgstr "Versi gratis SmokyForms mengirim setiap kiriman ke email Anda dan tidak menyimpannya. SmokyForms Pro (segera hadir) menyimpan semua kiriman di dasbor Anda, dengan pencarian dan ekspor CSV. Jika email pemberitahuan tidak dapat dikirim, kiriman disimpan agar tidak hilang, dan Anda bisa mengirimnya lagi di SmokyForms > Tak terkirim."
 
-#: includes/Admin/Settings.php:123
+#: includes/Admin/Settings.php:133
 msgid "Keep for"
 msgstr "Simpan selama"
 
-#: includes/Admin/Settings.php:126 includes/Admin/Settings.php:137
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
 msgid "days"
 msgstr "hari"
 
-#: includes/Admin/Settings.php:130
+#: includes/Admin/Settings.php:140
 msgid "Uploaded files"
 msgstr "File yang diunggah"
 
-#: includes/Admin/Settings.php:131
+#: includes/Admin/Settings.php:141
 msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
 msgstr "File dan tanda tangan yang dikirim dengan formulir disimpan di folder uploads/smokyforms dengan tautan yang sulit ditebak, dan email berisi tautan ke sana."
 
-#: includes/Admin/Settings.php:134
+#: includes/Admin/Settings.php:144
 msgid "Delete uploaded files after"
 msgstr "Hapus file yang diunggah setelah"
 
-#: includes/Admin/Settings.php:138
+#: includes/Admin/Settings.php:148
 msgid "0 keeps the files until you delete them yourself."
 msgstr "0 menyimpan file sampai Anda menghapusnya sendiri."
 
@@ -1380,7 +1458,7 @@ msgstr "Hapus kiriman ini secara permanen?"
 msgid "Yes, delete"
 msgstr "Ya, hapus"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:260
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formulir tidak dapat diperiksa. Muat ulang halaman lalu coba lagi."
 
@@ -1416,7 +1494,7 @@ msgstr "Email"
 msgid "Phone"
 msgstr "Telepon"
 
-#: includes/Fields.php:31
+#: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
 msgstr "Situs web"
 
@@ -1449,112 +1527,120 @@ msgid "Likert scale"
 msgstr "Skala Likert"
 
 #: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Daftar tarik-turun terhubung"
+
+#: includes/Fields.php:41
 msgid "Ranking"
 msgstr "Peringkat"
 
-#: includes/Fields.php:41
+#: includes/Fields.php:42 includes/Templates.php:485
 msgid "Date"
 msgstr "Tanggal"
 
-#: includes/Fields.php:42
+#: includes/Fields.php:43 includes/Templates.php:467
 msgid "Address"
 msgstr "Alamat"
 
-#: includes/Fields.php:43
+#: includes/Fields.php:44
 msgid "Hidden field"
 msgstr "Kolom tersembunyi"
 
-#: includes/Fields.php:44
+#: includes/Fields.php:45
 msgid "Consent checkbox"
 msgstr "Kotak persetujuan"
 
-#: includes/Fields.php:45
+#: includes/Fields.php:46
 msgid "File upload"
 msgstr "Unggah file"
 
-#: includes/Fields.php:46
+#: includes/Fields.php:47 includes/Templates.php:484
 msgid "Signature"
 msgstr "Tanda tangan"
 
-#: includes/Fields.php:51
+#: includes/Fields.php:52
 msgid "Review answers"
 msgstr "Tinjau jawaban"
 
-#: includes/Fields.php:52
+#: includes/Fields.php:53
 msgid "Page break"
 msgstr "Pemisah halaman"
 
-#: includes/Fields.php:339 includes/Fields.php:360 includes/Renderer.php:737 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Kolom ini wajib diisi."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:342
+#: includes/Fields.php:458
 #, php-format
 msgid "Please fill in at least %s row."
 msgid_plural "Please fill in at least %s rows."
 msgstr[0] "Isi setidaknya %s baris."
 
 #. translators: %s: number of rows
-#: includes/Fields.php:345
+#: includes/Fields.php:461
 #, php-format
 msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Isi paling banyak %s baris."
 
-#: includes/Fields.php:385 includes/Renderer.php:751
+#: includes/Fields.php:501 includes/Renderer.php:769
 msgid "Please answer every row."
 msgstr "Harap jawab setiap baris."
 
-#: includes/Fields.php:417 includes/Renderer.php:752
+#: includes/Fields.php:520 includes/Renderer.php:770
+msgid "Please choose every option."
+msgstr "Pilih semua opsi."
+
+#: includes/Fields.php:552 includes/Renderer.php:771
 msgid "Please fill in the whole address."
 msgstr "Harap isi alamat selengkapnya."
 
-#: includes/Fields.php:430
+#: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
 msgstr "Tanda tangan tidak dapat dibaca. Silakan tanda tangan lagi."
 
-#: includes/Fields.php:447 includes/Renderer.php:738
+#: includes/Fields.php:582 includes/Renderer.php:756
 msgid "Please enter a valid email address."
 msgstr "Masukkan alamat email yang valid."
 
-#: includes/Fields.php:455 includes/Renderer.php:739
+#: includes/Fields.php:590 includes/Renderer.php:757
 msgid "Please enter a valid website address."
 msgstr "Masukkan alamat situs web yang valid."
 
-#: includes/Fields.php:461
+#: includes/Fields.php:596
 msgid "Please enter a valid phone number."
 msgstr "Masukkan nomor telepon yang valid."
 
-#: includes/Fields.php:468 includes/Renderer.php:740
+#: includes/Fields.php:603 includes/Renderer.php:758
 msgid "Please enter a number."
 msgstr "Masukkan angka."
 
 #. translators: %s: smallest allowed number
-#: includes/Fields.php:473
+#: includes/Fields.php:608
 #, php-format
 msgid "Please enter a number of at least %s."
 msgstr "Masukkan angka minimal %s."
 
 #. translators: %s: largest allowed number
-#: includes/Fields.php:477
+#: includes/Fields.php:612
 #, php-format
 msgid "Please enter a number of at most %s."
 msgstr "Masukkan angka maksimal %s."
 
-#: includes/Fields.php:484
+#: includes/Fields.php:619
 msgid "Please enter a valid date."
 msgstr "Masukkan tanggal yang valid."
 
-#: includes/Fields.php:490 includes/Fields.php:495 includes/Fields.php:501 includes/Renderer.php:750
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
 msgid "Please choose one of the options."
 msgstr "Pilih salah satu opsi."
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "Yes"
 msgstr "Ya"
 
-#: includes/Fields.php:612 includes/Templates.php:335
+#: includes/Fields.php:747 includes/Templates.php:335
 msgid "No"
 msgstr "Tidak"
 
@@ -1578,15 +1664,15 @@ msgstr "Kirim"
 msgid "Thank you! Your message has been sent."
 msgstr "Terima kasih! Pesan Anda sudah terkirim."
 
-#: includes/Forms.php:99
+#: includes/Forms.php:100
 msgid "New entry: {form_title}"
 msgstr "Kiriman baru: {form_title}"
 
-#: includes/Forms.php:105 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97
 msgid "Thank you for your message"
 msgstr "Terima kasih atas pesan Anda"
 
-#: includes/Forms.php:106 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98
 msgid ""
 "Hello,\n"
 "\n"
@@ -1794,115 +1880,135 @@ msgstr "Semua jawaban"
 msgid "Unique value (a reference number for each entry)"
 msgstr "Nilai unik (nomor referensi untuk setiap kiriman)"
 
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Kuis: poin diperoleh"
+
 #: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Kuis: poin maksimal"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Kuis: persentase"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Kuis: nilai huruf (A sampai F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Kuis: pesan lulus atau tidak lulus"
+
+#: includes/Notifications.php:47
 msgid "Form ID"
 msgstr "ID formulir"
 
-#: includes/Notifications.php:43
+#: includes/Notifications.php:48
 msgid "Date and time"
 msgstr "Tanggal dan waktu"
 
-#: includes/Notifications.php:44
+#: includes/Notifications.php:49
 msgid "Date in your own format"
 msgstr "Tanggal dalam format Anda sendiri"
 
-#: includes/Notifications.php:45
+#: includes/Notifications.php:50
 msgid "Site name"
 msgstr "Nama situs"
 
-#: includes/Notifications.php:46
+#: includes/Notifications.php:51
 msgid "Site address"
 msgstr "Alamat situs"
 
-#: includes/Notifications.php:47
+#: includes/Notifications.php:52
 msgid "Site admin email"
 msgstr "Email admin situs"
 
-#: includes/Notifications.php:48
+#: includes/Notifications.php:53
 msgid "Page of the form"
 msgstr "Halaman formulir"
 
-#: includes/Notifications.php:49
+#: includes/Notifications.php:54
 msgid "Title of the form page"
 msgstr "Judul halaman formulir"
 
-#: includes/Notifications.php:50
+#: includes/Notifications.php:55
 msgid "ID of the form page"
 msgstr "ID halaman formulir"
 
-#: includes/Notifications.php:51
+#: includes/Notifications.php:56
 msgid "Parameter in the page address"
 msgstr "Parameter di alamat halaman"
 
-#: includes/Notifications.php:52
+#: includes/Notifications.php:57
 msgid "Page the visitor came from"
 msgstr "Halaman asal pengunjung"
 
-#: includes/Notifications.php:53
+#: includes/Notifications.php:58
 msgid "Author of the form page"
 msgstr "Penulis halaman formulir"
 
-#: includes/Notifications.php:54
+#: includes/Notifications.php:59
 msgid "Email of the page author"
 msgstr "Email penulis halaman"
 
-#: includes/Notifications.php:55
+#: includes/Notifications.php:60
 msgid "ID of the page author"
 msgstr "ID penulis halaman"
 
-#: includes/Notifications.php:56
+#: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
 msgstr "Negara pengunjung (dua huruf, jika hosting Anda memberitahunya)"
 
-#: includes/Notifications.php:57
+#: includes/Notifications.php:62
 msgid "Visitor IP address"
 msgstr "Alamat IP pengunjung"
 
-#: includes/Notifications.php:58
+#: includes/Notifications.php:63
 msgid "Logged-in user: ID"
 msgstr "Pengguna yang masuk: ID"
 
-#: includes/Notifications.php:59
+#: includes/Notifications.php:64
 msgid "Logged-in user: display name"
 msgstr "Pengguna yang masuk: nama tampilan"
 
-#: includes/Notifications.php:60
+#: includes/Notifications.php:65
 msgid "Logged-in user: full name"
 msgstr "Pengguna yang masuk: nama lengkap"
 
-#: includes/Notifications.php:61
+#: includes/Notifications.php:66
 msgid "Logged-in user: first name"
 msgstr "Pengguna yang masuk: nama depan"
 
-#: includes/Notifications.php:62
+#: includes/Notifications.php:67
 msgid "Logged-in user: last name"
 msgstr "Pengguna yang masuk: nama belakang"
 
-#: includes/Notifications.php:63
+#: includes/Notifications.php:68
 msgid "Logged-in user: email"
 msgstr "Pengguna yang masuk: email"
 
-#: includes/Notifications.php:64
+#: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
 msgstr "Pengguna yang masuk: kolom profil"
 
-#: includes/Notifications.php:65
+#: includes/Notifications.php:70
 msgid "Login address"
 msgstr "Alamat masuk"
 
-#: includes/Notifications.php:66
+#: includes/Notifications.php:71
 msgid "Logout address"
 msgstr "Alamat keluar"
 
-#: includes/Notifications.php:67
+#: includes/Notifications.php:72
 msgid "Registration address"
 msgstr "Alamat pendaftaran"
 
-#: includes/Notifications.php:68
+#: includes/Notifications.php:73
 msgid "Lost password address"
 msgstr "Alamat lupa kata sandi"
 
-#: includes/Notifications.php:173
+#: includes/Notifications.php:178
 msgid "The site could not send the email."
 msgstr "Situs tidak dapat mengirim email."
 
@@ -1914,94 +2020,102 @@ msgstr "Maaf, Anda tidak diizinkan mengakses halaman ini."
 msgid "Not found"
 msgstr "Tidak ditemukan"
 
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Bagus, Anda lulus!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Kali ini Anda belum lulus."
+
 #: includes/Renderer.php:117
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: formulir ini tidak ada."
 
-#: includes/Renderer.php:266
+#: includes/Renderer.php:269
 msgid "Leave this field empty"
 msgstr "Biarkan kolom ini kosong"
 
-#: includes/Renderer.php:285 includes/Renderer.php:742 includes/Submission.php:182
+#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
 msgid "Please check the form and try again."
 msgstr "Periksa formulir dan coba lagi."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:409
+#: includes/Renderer.php:412
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s bintang"
 
+#: includes/Renderer.php:437 includes/Renderer.php:545
+msgid "Choose…"
+msgstr "Pilih…"
+
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:451
+#: includes/Renderer.php:469
 #, php-format
 msgid "Move up: %s"
 msgstr "Naikkan: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:453
+#: includes/Renderer.php:471
 #, php-format
 msgid "Move down: %s"
 msgstr "Turunkan: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:460
+#: includes/Renderer.php:478
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s sekarang berada di urutan %2$s dari %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:487
+#: includes/Renderer.php:505
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Jenis file yang diizinkan: %1$s. Hingga %2$s MB per file."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:489 includes/Uploads.php:207
+#: includes/Renderer.php:507 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Anda dapat mengunggah paling banyak %s file."
 
-#: includes/Renderer.php:505
+#: includes/Renderer.php:523
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Tanda tangan memerlukan JavaScript. Aktifkan di peramban Anda."
 
-#: includes/Renderer.php:527
-msgid "Choose…"
-msgstr "Pilih…"
-
-#: includes/Renderer.php:615 includes/Renderer.php:615
+#: includes/Renderer.php:633 includes/Renderer.php:633
 msgid "Remove this row"
 msgstr "Hapus baris ini"
 
-#: includes/Renderer.php:703
+#: includes/Renderer.php:721
 msgid "Security question"
 msgstr "Pertanyaan keamanan"
 
-#: includes/Renderer.php:741
+#: includes/Renderer.php:759
 msgid "Sending…"
 msgstr "Mengirim…"
 
-#: includes/Renderer.php:743
+#: includes/Renderer.php:761
 msgid "The form could not be sent. Please try again."
 msgstr "Formulir tidak dapat dikirim. Coba lagi."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:745
+#: includes/Renderer.php:763
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Langkah %1$s dari %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:747 includes/Uploads.php:220
+#: includes/Renderer.php:765 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s lebih besar dari %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:749 includes/Uploads.php:225
+#: includes/Renderer.php:767 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: jenis file ini tidak diizinkan."
@@ -2018,11 +2132,11 @@ msgstr "Pesan Anda tidak dapat dikirim karena berisi kata yang tidak diizinkan."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Pesan Anda ditandai sebagai spam dan tidak dapat dikirim."
 
-#: includes/Submission.php:263
+#: includes/Submission.php:275
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Terlalu cepat. Tunggu sebentar lalu kirim formulir lagi."
 
-#: includes/Submission.php:271
+#: includes/Submission.php:283
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Terlalu banyak kiriman. Tunggu satu menit lalu coba lagi."
 
@@ -2127,7 +2241,7 @@ msgstr "Subtotal"
 msgid "Discount (10% over 100)"
 msgstr "Diskon (10% di atas 100)"
 
-#: includes/Templates.php:204 includes/Templates.php:424
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
 msgid "Total"
 msgstr "Total"
 
@@ -2384,7 +2498,7 @@ msgstr "CV Anda"
 msgid "Cover letter"
 msgstr "Surat lamaran"
 
-#: includes/Templates.php:398
+#: includes/Templates.php:398 includes/Templates.php:471
 msgid "Thank you! We received your application."
 msgstr "Terima kasih! Kami sudah menerima lamaran Anda."
 
@@ -2419,6 +2533,443 @@ msgstr "Dewasa – 25"
 #: includes/Templates.php:420
 msgid "Child – 10"
 msgstr "Anak – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Donasi"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Jumlah tetap atau bebas, sekali atau berulang."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Jumlah donasi"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Jumlah lain"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Seberapa sering?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Sekali"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Bulanan"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Tahunan"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Terima kasih atas dukungan Anda yang murah hati!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Pendaftaran buletin"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Kumpulkan alamat email dengan kotak persetujuan."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Nama depan"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "Apa yang ingin Anda ketahui?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Berita"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Penawaran"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Acara"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Saya setuju menerima email dan dapat berhenti berlangganan kapan saja."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Anda sudah berlangganan. Terima kasih!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Pengajuan keanggotaan"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Detail kontak, alamat, dan jenis keanggotaan."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Jenis keanggotaan"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Perorangan"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Keluarga"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Pelajar"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Mengapa Anda ingin bergabung?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Formulir persetujuan"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Teks untuk dibaca, kotak centang, tanda tangan, dan tanggal."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Tulis di sini pernyataan yang harus dibaca orang."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Saya telah membaca dan menyetujui pernyataan di atas."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Terima kasih. Persetujuan Anda telah dicatat."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Testimoni"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Penilaian dan beberapa kata dari pelanggan Anda."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Bagaimana Anda menilai kami?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Testimoni Anda"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Anda boleh menerbitkan testimoni saya di situs web Anda."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Terima kasih atas testimoni Anda!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Pendaftaran kontes"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Peserta dengan persetujuan terhadap aturan kontes."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Karya Anda"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Saya menyetujui aturan kontes."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Pendaftaran Anda sudah diterima. Semoga berhasil!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Pesanan voucher hadiah"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Jumlah, penerima, dan pesan pribadi."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Jumlah"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Nama penerima"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "Email penerima"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Pesan pribadi"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Pendaftaran webinar"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Nama, email, perusahaan, dan pertanyaan untuk pembicara."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Perusahaan"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Dari mana Anda mengetahui tentang kami?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Mesin pencari"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Media sosial"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Teman atau rekan kerja"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Pertanyaan untuk pembicara"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Anda sudah terdaftar. Kami akan mengirim detailnya lewat email."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Permintaan dukungan"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Topik, prioritas, deskripsi, dan tangkapan layar."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Topik"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Penagihan"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Masalah teknis"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Akun"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Prioritas"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Rendah"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Normal"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Tinggi"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Tangkapan layar"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Terima kasih! Kami telah menerima permintaan Anda dan akan segera membalas."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Pendaftaran kursus"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Pilih kursus dan waktu yang Anda inginkan."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Kursus"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Kursus pemula"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Kursus menengah"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Kursus lanjutan"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Waktu yang diinginkan"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Hari kerja"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Malam hari"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Akhir pekan"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Adakah hal yang perlu kami ketahui?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Terima kasih! Kami telah menerima pendaftaran Anda."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Permintaan proyek"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Jenis proyek, anggaran, tanggal mulai, dan detail."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Jenis proyek"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Situs web baru"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Desain ulang"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Toko online"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Tanggal mulai yang diinginkan"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Anggaran"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Detail proyek"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Brief (opsional)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Terima kasih! Kami akan mempelajari proyek Anda dan menghubungi Anda."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Permintaan sponsor"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Untuk organisasi yang ingin menjadi sponsor Anda."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organisasi"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Paket"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Perunggu"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Perak"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Emas"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Ceritakan tentang organisasi Anda"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Terima kasih! Kami akan menghubungi Anda tentang sponsor."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Kuis"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Jawaban benar, poin, dan batas kelulusan. Pengunjung melihat skornya."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Apa ibu kota Prancis?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Manakah dari angka ini yang merupakan bilangan prima?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Berapa hari dalam seminggu?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Anda mendapat {quiz_score} dari {quiz_total} poin ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Lokasi pengiriman"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Daftar tarik-turun terhubung: daftar kota mengikuti negara."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Ke mana kami harus mengirim?"
 
 #: includes/Transfer.php:90 includes/Transfer.php:102
 msgid "Export"

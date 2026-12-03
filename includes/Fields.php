@@ -37,6 +37,7 @@ final class Fields {
 			'rating'      => array( 'label' => __( 'Rating', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'nps'         => array( 'label' => __( 'Net Promoter Score', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => true ),
 			'likert'      => array( 'label' => __( 'Likert scale', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
+			'chained'     => array( 'label' => __( 'Linked dropdowns', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
 			'ranking'     => array( 'label' => __( 'Ranking', 'smokyforms' ), 'group' => 'choice', 'input' => true, 'numeric' => false ),
 			'date'        => array( 'label' => __( 'Date', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => true ),
 			'address'     => array( 'label' => __( 'Address', 'smokyforms' ), 'group' => 'special', 'input' => true, 'numeric' => false ),
@@ -74,6 +75,11 @@ final class Fields {
 	public static function has_choices( $type ) {
 		return in_array( $type, array( 'select', 'radio', 'checkbox' ), true );
 	}
+
+	/**
+	 * Field widths in the form grid.
+	 */
+	const WIDTHS = array( 'full', 'half', 'third', 'two-thirds', 'quarter', 'three-quarters' );
 
 	/**
 	 * Types that can be used inside a repeating group.
@@ -114,7 +120,7 @@ final class Fields {
 			'help'        => isset( $f['help'] ) ? sanitize_text_field( $f['help'] ) : '',
 			'placeholder' => isset( $f['placeholder'] ) ? sanitize_text_field( $f['placeholder'] ) : '',
 			'default'     => isset( $f['default'] ) ? sanitize_text_field( $f['default'] ) : '',
-			'width'       => ( isset( $f['width'] ) && 'half' === $f['width'] ) ? 'half' : 'full',
+			'width'       => ( isset( $f['width'] ) && in_array( $f['width'], self::WIDTHS, true ) ) ? $f['width'] : 'full',
 		);
 
 		if ( self::has_choices( $type ) ) {
@@ -131,6 +137,7 @@ final class Fields {
 				$out['options'][] = array(
 					'label'    => $label,
 					'calc'     => ( isset( $o['calc'] ) && is_numeric( $o['calc'] ) ) ? (float) $o['calc'] : 0,
+					'correct'  => ! empty( $o['correct'] ),
 					'selected' => ! empty( $o['selected'] ),
 					'image'    => isset( $o['image'] ) ? esc_url_raw( (string) $o['image'] ) : '',
 				);
@@ -139,6 +146,10 @@ final class Fields {
 
 		if ( in_array( $type, array( 'radio', 'checkbox' ), true ) ) {
 			$out['images'] = ! empty( $f['images'] );
+		}
+
+		if ( in_array( $type, array( 'radio', 'select', 'checkbox' ), true ) ) {
+			$out['points'] = ( isset( $f['points'] ) && is_numeric( $f['points'] ) && $f['points'] >= 0 ) ? min( 1000, (float) $f['points'] ) : 1;
 		}
 
 		if ( 'number' === $type || 'range' === $type ) {
@@ -184,6 +195,11 @@ final class Fields {
 
 		if ( 'ranking' === $type ) {
 			$out['items'] = self::clean_list( $f['items'] ?? array(), 20 );
+		}
+
+		if ( 'chained' === $type ) {
+			$out['levels'] = self::clean_list( $f['levels'] ?? array(), 4 );
+			$out['paths']  = self::clean_paths( $f['paths'] ?? array() );
 		}
 
 		if ( 'address' === $type ) {
@@ -251,6 +267,106 @@ final class Fields {
 			}
 		}
 		return array_slice( $out, 0, $max );
+	}
+
+	/**
+	 * Cleans the paths of linked dropdowns: "Europe > Germany > Berlin", two to four parts each.
+	 *
+	 * @param mixed $paths List of paths, or text with one path per line.
+	 * @return string[]
+	 */
+	public static function clean_paths( $paths ) {
+		if ( is_string( $paths ) ) {
+			$paths = preg_split( '/\r\n|\r|\n/', $paths );
+		}
+		$out = array();
+		foreach ( is_array( $paths ) ? $paths : array() as $line ) {
+			$parts = array();
+			foreach ( explode( '>', is_scalar( $line ) ? (string) $line : '' ) as $part ) {
+				$part = sanitize_text_field( $part );
+				if ( '' !== $part ) {
+					$parts[] = $part;
+				}
+			}
+			if ( count( $parts ) < 2 || count( $parts ) > 4 ) {
+				continue;
+			}
+			$path = implode( ' > ', $parts );
+			if ( ! in_array( $path, $out, true ) ) {
+				$out[] = $path;
+			}
+			if ( count( $out ) >= 500 ) {
+				break;
+			}
+		}
+		return $out;
+	}
+
+	/**
+	 * Number of dropdowns of a linked-dropdowns field (the longest path).
+	 *
+	 * @param array $field Field.
+	 * @return int
+	 */
+	public static function chained_depth( $field ) {
+		$depth = 2;
+		foreach ( $field['paths'] ?? array() as $path ) {
+			$depth = max( $depth, count( explode( ' > ', $path ) ) );
+		}
+		return min( 4, $depth );
+	}
+
+	/**
+	 * Paths of a linked-dropdowns field as a tree: list of array( 'v' => text, 'c' => children ).
+	 *
+	 * @param array $field Field.
+	 * @return array
+	 */
+	public static function chained_tree( $field ) {
+		$tree = array();
+		foreach ( $field['paths'] ?? array() as $path ) {
+			$list = &$tree;
+			foreach ( explode( ' > ', $path ) as $part ) {
+				$found = false;
+				foreach ( $list as $i => $node ) {
+					if ( $node['v'] === $part ) {
+						$found = $i;
+						break;
+					}
+				}
+				if ( false === $found ) {
+					$list[] = array(
+						'v' => $part,
+						'c' => array(),
+					);
+					$found  = count( $list ) - 1;
+				}
+				$next = &$list[ $found ]['c'];
+				unset( $list );
+				$list = &$next;
+				unset( $next );
+			}
+			unset( $list );
+		}
+		return $tree;
+	}
+
+	/**
+	 * Every different text that appears at one level of the paths (what a visitor without JavaScript can choose).
+	 *
+	 * @param array $field Field.
+	 * @param int   $level Level, starting at 0.
+	 * @return string[]
+	 */
+	public static function chained_options( $field, $level ) {
+		$out = array();
+		foreach ( $field['paths'] ?? array() as $path ) {
+			$parts = explode( ' > ', $path );
+			if ( isset( $parts[ $level ] ) && ! in_array( $parts[ $level ], $out, true ) ) {
+				$out[] = $parts[ $level ];
+			}
+		}
+		return $out;
 	}
 
 	/**
@@ -383,6 +499,25 @@ final class Fields {
 				return array( array(), $required ? $empty : '' );
 			}
 			return array( $value, ( $required && $missed ) ? __( 'Please answer every row.', 'smokyforms' ) : '' );
+		}
+
+		if ( 'chained' === $type ) {
+			$raw   = is_array( $raw ) ? array_values( $raw ) : array();
+			$parts = array();
+			foreach ( $raw as $part ) {
+				$part = is_scalar( $part ) ? sanitize_text_field( wp_unslash( (string) $part ) ) : '';
+				if ( '' !== $part ) {
+					$parts[] = $part;
+				}
+			}
+			if ( ! $parts ) {
+				return array( '', $required ? $empty : '' );
+			}
+			$path = implode( ' > ', $parts );
+			if ( in_array( $path, $field['paths'], true ) ) {
+				return array( $path, '' );
+			}
+			return array( '', __( 'Please choose every option.', 'smokyforms' ) );
 		}
 
 		if ( 'ranking' === $type ) {
