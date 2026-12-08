@@ -356,7 +356,7 @@ msgstr "Formule schrijven"
 msgid "Undo"
 msgstr "Ongedaan maken"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "Wissen"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Keuzelijst toevoegen"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "Niveau %d"
@@ -758,7 +758,7 @@ msgstr "Meeste rijen"
 msgid "Text of the add button"
 msgstr "Tekst van de knop om toe te voegen"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "Nog een toevoegen"
 
@@ -766,7 +766,7 @@ msgstr "Nog een toevoegen"
 msgid "Next button"
 msgstr "Knop Volgende"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "Volgende"
 
@@ -774,7 +774,7 @@ msgstr "Volgende"
 msgid "Back button"
 msgstr "Knop Terug"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "Vorige"
 
@@ -1179,7 +1179,7 @@ msgstr "Dit formulier is beveiligd. Voer het wachtwoord in om het te openen."
 msgid "Open the form"
 msgstr "Formulier openen"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "Dit formulier bestaat niet."
 
@@ -1459,7 +1459,7 @@ msgstr "Deze inzending definitief verwijderen?"
 msgid "Yes, delete"
 msgstr "Ja, verwijderen"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Het formulier kon niet gecontroleerd worden. Herlaad de pagina en probeer het opnieuw."
 
@@ -1567,7 +1567,7 @@ msgstr "Antwoorden controleren"
 msgid "Page break"
 msgstr "Pagina-einde"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Dit veld is verplicht."
 
@@ -1587,15 +1587,15 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Vul hoogstens %s rij in."
 msgstr[1] "Vul hoogstens %s rijen in."
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "Beantwoord elke rij."
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "Kies alle opties."
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "Vul het volledige adres in."
 
@@ -1603,11 +1603,11 @@ msgstr "Vul het volledige adres in."
 msgid "The signature could not be read. Please sign again."
 msgstr "De handtekening kon niet worden gelezen. Teken opnieuw."
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "Vul een geldig e-mailadres in."
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "Vul een geldig websiteadres in."
 
@@ -1615,7 +1615,7 @@ msgstr "Vul een geldig websiteadres in."
 msgid "Please enter a valid phone number."
 msgstr "Vul een geldig telefoonnummer in."
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "Vul een getal in."
 
@@ -1635,7 +1635,7 @@ msgstr "Vul een getal van hoogstens %s in."
 msgid "Please enter a valid date."
 msgstr "Vul een geldige datum in."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "Kies een van de opties."
 
@@ -2035,92 +2035,92 @@ msgstr "Je bent dit keer niet geslaagd."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: dit formulier bestaat niet."
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "Laat dit veld leeg"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "Controleer het formulier en probeer het opnieuw."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s ster"
 msgstr[1] "%s sterren"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "Kies…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "Omhoog: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "Omlaag: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s staat nu op plaats %2$s van %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Toegestane bestandstypen: %1$s. Tot %2$s MB per bestand."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Je kunt hoogstens %s bestand uploaden."
 msgstr[1] "Je kunt hoogstens %s bestanden uploaden."
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Voor ondertekenen is JavaScript nodig. Zet het aan in je browser."
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "Deze rij verwijderen"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "Beveiligingsvraag"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "Versturen…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "Het formulier kon niet verstuurd worden. Probeer het opnieuw."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Stap %1$s van %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s is groter dan %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: dit bestandstype is niet toegestaan."
@@ -2137,11 +2137,11 @@ msgstr "Je bericht kon niet worden verzonden omdat het een niet-toegestaan woord
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Je bericht is als spam gemarkeerd en kon niet worden verzonden."
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Dat ging erg snel. Wacht even en verstuur het formulier opnieuw."
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Te veel inzendingen. Wacht een minuut en probeer het opnieuw."
 

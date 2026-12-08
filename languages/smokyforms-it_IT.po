@@ -356,7 +356,7 @@ msgstr "Scrivi la formula"
 msgid "Undo"
 msgstr "Annulla"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "Svuota"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Aggiungi menu a tendina"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "Livello %d"
@@ -758,7 +758,7 @@ msgstr "Righe massime"
 msgid "Text of the add button"
 msgstr "Testo del pulsante di aggiunta"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "Aggiungi un altro"
 
@@ -766,7 +766,7 @@ msgstr "Aggiungi un altro"
 msgid "Next button"
 msgstr "Pulsante Avanti"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "Avanti"
 
@@ -774,7 +774,7 @@ msgstr "Avanti"
 msgid "Back button"
 msgstr "Pulsante Indietro"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "Indietro"
 
@@ -1179,7 +1179,7 @@ msgstr "Questo modulo è protetto. Inserisci la password per aprirlo."
 msgid "Open the form"
 msgstr "Apri il modulo"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "Questo modulo non esiste."
 
@@ -1459,7 +1459,7 @@ msgstr "Eliminare definitivamente questa voce?"
 msgid "Yes, delete"
 msgstr "Sì, elimina"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Non è stato possibile verificare il modulo. Ricarica la pagina e riprova."
 
@@ -1567,7 +1567,7 @@ msgstr "Rivedi le risposte"
 msgid "Page break"
 msgstr "Interruzione di pagina"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Questo campo è obbligatorio."
 
@@ -1587,15 +1587,15 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Compila al massimo %s riga."
 msgstr[1] "Compila al massimo %s righe."
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "Rispondi a ogni riga."
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "Scegli tutte le opzioni."
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "Compila l'indirizzo completo."
 
@@ -1603,11 +1603,11 @@ msgstr "Compila l'indirizzo completo."
 msgid "The signature could not be read. Please sign again."
 msgstr "Impossibile leggere la firma. Firma di nuovo."
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "Inserisci un indirizzo email valido."
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "Inserisci un indirizzo web valido."
 
@@ -1615,7 +1615,7 @@ msgstr "Inserisci un indirizzo web valido."
 msgid "Please enter a valid phone number."
 msgstr "Inserisci un numero di telefono valido."
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "Inserisci un numero."
 
@@ -1635,7 +1635,7 @@ msgstr "Inserisci un numero di al massimo %s."
 msgid "Please enter a valid date."
 msgstr "Inserisci una data valida."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "Scegli una delle opzioni."
 
@@ -2035,92 +2035,92 @@ msgstr "Questa volta non hai superato il quiz."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: questo modulo non esiste."
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "Lascia vuoto questo campo"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "Controlla il modulo e riprova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s stella"
 msgstr[1] "%s stelle"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "Scegli…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "Sposta su: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "Sposta giù: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s è ora al numero %2$s di %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Tipi di file consentiti: %1$s. Fino a %2$s MB per file."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Puoi caricare al massimo %s file."
 msgstr[1] "Puoi caricare al massimo %s file."
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Per firmare serve JavaScript. Attivalo nel tuo browser."
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "Rimuovi questa riga"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "Domanda di sicurezza"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "Invio in corso…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "Non è stato possibile inviare il modulo. Riprova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Passo %1$s di %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s supera %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: questo tipo di file non è consentito."
@@ -2137,11 +2137,11 @@ msgstr "Non è stato possibile inviare il messaggio perché contiene una parola 
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Il messaggio è stato segnalato come spam e non è stato possibile inviarlo."
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "È stato molto veloce. Attendi un momento e invia di nuovo il modulo."
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Troppi invii. Attendi un minuto e riprova."
 

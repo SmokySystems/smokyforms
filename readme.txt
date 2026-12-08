@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.6.0
+Stable tag: 0.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -146,6 +146,10 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.1 =
+* The daily clean-up of uploaded files now finds the random upload folders, so "Delete uploaded files after" works again.
+* Submission without JavaScript: a logged-in visitor is only recognised with a valid nonce; otherwise the visitor is treated as logged out.
 
 = 0.6.0 =
 * Columns: fields can now be one half, one third, two thirds, one quarter or three quarters wide, so forms can have up to four columns.

@@ -221,6 +221,9 @@ final class Renderer {
 		>
 			<input type="hidden" name="action" value="smokyforms_submit">
 			<input type="hidden" name="smokyforms_id" value="<?php echo esc_attr( (string) $form['id'] ); ?>">
+			<?php if ( is_user_logged_in() ) : ?>
+			<input type="hidden" name="smokyforms_nonce" value="<?php echo esc_attr( wp_create_nonce( 'smokyforms_submit' ) ); ?>">
+			<?php endif; ?>
 			<input type="hidden" name="smokyforms_t" value="<?php echo esc_attr( Submission::time_token() ); ?>">
 			<input type="hidden" name="smokyforms_referrer" value="">
 			<?php if ( Translate::active() && '' !== Translate::current() ) : ?>

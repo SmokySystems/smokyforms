@@ -356,7 +356,7 @@ msgstr "数式を書く"
 msgid "Undo"
 msgstr "元に戻す"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "クリア"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "ドロップダウンを追加"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "レベル%d"
@@ -758,7 +758,7 @@ msgstr "最大行数"
 msgid "Text of the add button"
 msgstr "追加ボタンのテキスト"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "もう 1 つ追加"
 
@@ -766,7 +766,7 @@ msgstr "もう 1 つ追加"
 msgid "Next button"
 msgstr "次へボタン"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "次へ"
 
@@ -774,7 +774,7 @@ msgstr "次へ"
 msgid "Back button"
 msgstr "戻るボタン"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "前へ"
 
@@ -1179,7 +1179,7 @@ msgstr "このフォームは保護されています。開くにはパスワー
 msgid "Open the form"
 msgstr "フォームを開く"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "このフォームは存在しません。"
 
@@ -1458,7 +1458,7 @@ msgstr "この送信内容を完全に削除しますか？"
 msgid "Yes, delete"
 msgstr "はい、削除します"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "フォームを確認できませんでした。ページを再読み込みして、もう一度お試しください。"
 
@@ -1566,7 +1566,7 @@ msgstr "回答の確認"
 msgid "Page break"
 msgstr "ページ区切り"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "この項目は必須です。"
 
@@ -1584,15 +1584,15 @@ msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "%s 行以内で入力してください。"
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "すべての行に回答してください。"
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "すべての項目を選択してください。"
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "住所をすべて入力してください。"
 
@@ -1600,11 +1600,11 @@ msgstr "住所をすべて入力してください。"
 msgid "The signature could not be read. Please sign again."
 msgstr "署名を読み取れませんでした。もう一度署名してください。"
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "有効なメールアドレスを入力してください。"
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "有効なウェブサイトのアドレスを入力してください。"
 
@@ -1612,7 +1612,7 @@ msgstr "有効なウェブサイトのアドレスを入力してください。
 msgid "Please enter a valid phone number."
 msgstr "有効な電話番号を入力してください。"
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "数値を入力してください。"
 
@@ -1632,7 +1632,7 @@ msgstr "%s 以下の数値を入力してください。"
 msgid "Please enter a valid date."
 msgstr "有効な日付を入力してください。"
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "選択肢から 1 つ選んでください。"
 
@@ -2032,90 +2032,90 @@ msgstr "今回は不合格でした。"
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: このフォームは存在しません。"
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "この項目は空欄のままにしてください"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "フォームを確認して、もう一度お試しください。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "星 %s 個"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "選択してください…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "上へ移動: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "下へ移動: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "「%1$s」は現在%3$s件中%2$s位です。"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "許可するファイル形式: %1$s。1 ファイルあたり最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "アップロードできるファイルは最大 %s 個です。"
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "署名には JavaScript が必要です。ブラウザーで有効にしてください。"
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "この行を削除"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "セキュリティ質問"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "送信中…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "フォームを送信できませんでした。もう一度お試しください。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "ステップ %1$s / %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s は %2$s MB を超えています。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: このファイル形式は許可されていません。"
@@ -2132,11 +2132,11 @@ msgstr "許可されていない単語が含まれているため、メッセー
 msgid "Your message was marked as spam and could not be sent."
 msgstr "メッセージがスパムと判定されたため、送信できませんでした。"
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "送信が速すぎます。少し待ってからもう一度送信してください。"
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "送信回数が多すぎます。1 分待ってからもう一度お試しください。"
 

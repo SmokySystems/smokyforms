@@ -52,7 +52,7 @@ final class Submission {
 	 * @return \WP_REST_Response
 	 */
 	public static function rest( $request ) {
-		$result = self::process( (int) $request['id'], $request->get_body_params() );
+		$result = self::process( (int) $request['id'], $request->get_body_params(), $request->get_file_params() );
 		if ( Captcha::math_enabled() ) {
 			// A fresh question for the next try; the one just sent is used up.
 			$challenge      = Captcha::challenge();
@@ -68,9 +68,13 @@ final class Submission {
 	 * Submission without JavaScript: process, then go back to the page with a message.
 	 */
 	public static function fallback() {
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- public form, protected by the spam checks.
+		// The nonce only proves who is logged in. Without a valid one the visitor is treated as logged out (the same as a submission without JavaScript on a cached page), so a forged request is never attributed to a logged-in visitor.
+		$nonce = isset( $_POST['smokyforms_nonce'] ) ? sanitize_text_field( wp_unslash( $_POST['smokyforms_nonce'] ) ) : '';
+		if ( ! wp_verify_nonce( $nonce, 'smokyforms_submit' ) ) {
+			wp_set_current_user( 0 );
+		}
 		$id     = isset( $_POST['smokyforms_id'] ) ? absint( $_POST['smokyforms_id'] ) : 0;
-		$result = self::process( $id, wp_unslash( $_POST ) ); // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$result = self::process( $id, wp_unslash( $_POST ), $_FILES ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- every field is validated in process().
 		$back   = wp_get_referer() ? wp_get_referer() : home_url( '/' );
 		$back   = remove_query_arg( array( 'smokyforms_sent', 'smokyforms_error' ), $back );
 		if ( $result['ok'] && ! empty( $result['redirect'] ) ) {
@@ -97,7 +101,7 @@ final class Submission {
 	 *
 	 * @param int        $id    Form id.
 	 * @param array      $post  Posted data (slashes removed or not, values are cleaned per field).
-	 * @param array|null $files Uploaded files in the $_FILES format (default: $_FILES).
+	 * @param array|null $files Uploaded files in the $_FILES format (none by default).
 	 * @return array ok, message, errors, redirect
 	 */
 	public static function process( $id, $post, $files = null ) {
@@ -134,7 +138,7 @@ final class Submission {
 		}
 
 		$raw     = isset( $post['smokyforms'] ) && is_array( $post['smokyforms'] ) ? $post['smokyforms'] : array();
-		$files   = null === $files ? $_FILES : $files; // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$files   = is_array( $files ) ? $files : array();
 		$values  = array();
 		$errors  = array();
 		$pending = array();

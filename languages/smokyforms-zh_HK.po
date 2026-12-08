@@ -356,7 +356,7 @@ msgstr "撰寫公式"
 msgid "Undo"
 msgstr "復原"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "清除"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "新增下拉選單"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "層級 %d"
@@ -758,7 +758,7 @@ msgstr "最多列數"
 msgid "Text of the add button"
 msgstr "新增按鈕的文字"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "再新增一項"
 
@@ -766,7 +766,7 @@ msgstr "再新增一項"
 msgid "Next button"
 msgstr "下一步按鈕"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "下一步"
 
@@ -774,7 +774,7 @@ msgstr "下一步"
 msgid "Back button"
 msgstr "返回按鈕"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "上一步"
 
@@ -1179,7 +1179,7 @@ msgstr "此表單受到保護。請輸入密碼以開啟。"
 msgid "Open the form"
 msgstr "開啟表單"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "此表單不存在。"
 
@@ -1458,7 +1458,7 @@ msgstr "要永久刪除這筆送出內容嗎？"
 msgid "Yes, delete"
 msgstr "是，刪除"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "無法驗證表單。請重新載入頁面後再試一次。"
 
@@ -1566,7 +1566,7 @@ msgstr "檢視答案"
 msgid "Page break"
 msgstr "分頁"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "此欄位為必填。"
 
@@ -1584,15 +1584,15 @@ msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "請最多填寫 %s 列。"
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "請回答每一列。"
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "請選擇所有選項。"
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "請填寫完整地址。"
 
@@ -1600,11 +1600,11 @@ msgstr "請填寫完整地址。"
 msgid "The signature could not be read. Please sign again."
 msgstr "無法讀取簽名。請重新簽名。"
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "請輸入有效的電子郵件地址。"
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "請輸入有效的網址。"
 
@@ -1612,7 +1612,7 @@ msgstr "請輸入有效的網址。"
 msgid "Please enter a valid phone number."
 msgstr "請輸入有效的電話號碼。"
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "請輸入數字。"
 
@@ -1632,7 +1632,7 @@ msgstr "請輸入不大於 %s 的數字。"
 msgid "Please enter a valid date."
 msgstr "請輸入有效的日期。"
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "請從選項中擇一。"
 
@@ -2032,90 +2032,90 @@ msgstr "這次沒有通過。"
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms：此表單不存在。"
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "請將此欄位留白"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "請檢查表單後再試一次。"
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s 顆星"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "請選擇…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "上移：%s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "下移：%s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "「%1$s」現在排在第 %2$s 位，共 %3$s 項。"
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "允許的檔案類型：%1$s。每個檔案最大 %2$s MB。"
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "最多可以上傳 %s 個檔案。"
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "簽名需要 JavaScript。請在瀏覽器中啟用。"
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "移除此列"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "安全問題"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "傳送中…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "無法送出表單。請再試一次。"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "第 %1$s 步，共 %2$s 步"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s 超過 %2$s MB。"
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s：不允許此檔案類型。"
@@ -2132,11 +2132,11 @@ msgstr "您的訊息包含不允許的字詞，無法傳送。"
 msgid "Your message was marked as spam and could not be sent."
 msgstr "您的訊息被標記為垃圾訊息，無法傳送。"
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "送出得太快了。請稍候片刻後再送出一次。"
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "送出次數過多。請等待一分鐘後再試一次。"
 

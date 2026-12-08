@@ -402,7 +402,16 @@ final class Uploads {
 			return;
 		}
 		$limit = time() - $days * DAY_IN_SECONDS;
-		foreach ( glob( $base . '/[0-9][0-9][0-9][0-9]/[0-9][0-9]/*', GLOB_ONLYDIR ) ?: array() as $dir ) {
+		// One random folder per submission (24 letters and digits); older versions also used year/month folders.
+		$dirs = array_merge(
+			glob( $base . '/*', GLOB_ONLYDIR ) ?: array(),
+			glob( $base . '/[0-9][0-9][0-9][0-9]/[0-9][0-9]/*', GLOB_ONLYDIR ) ?: array()
+		);
+		foreach ( $dirs as $dir ) {
+			$name = basename( $dir );
+			if ( ! preg_match( '/^[A-Za-z0-9]{24}$/', $name ) ) {
+				continue;
+			}
 			if ( filemtime( $dir ) < $limit ) {
 				foreach ( glob( $dir . '/{,.}*', GLOB_BRACE ) ?: array() as $file ) {
 					if ( is_file( $file ) ) {

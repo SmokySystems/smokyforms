@@ -356,7 +356,7 @@ msgstr "Tulis rumus"
 msgid "Undo"
 msgstr "Urungkan"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "Kosongkan"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Tambah daftar tarik-turun"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "Level %d"
@@ -758,7 +758,7 @@ msgstr "Baris paling banyak"
 msgid "Text of the add button"
 msgstr "Teks tombol tambah"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "Tambah lagi"
 
@@ -766,7 +766,7 @@ msgstr "Tambah lagi"
 msgid "Next button"
 msgstr "Tombol Berikutnya"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "Berikutnya"
 
@@ -774,7 +774,7 @@ msgstr "Berikutnya"
 msgid "Back button"
 msgstr "Tombol Kembali"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "Sebelumnya"
 
@@ -1179,7 +1179,7 @@ msgstr "Formulir ini dilindungi. Masukkan kata sandi untuk membukanya."
 msgid "Open the form"
 msgstr "Buka formulir"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "Formulir ini tidak ada."
 
@@ -1458,7 +1458,7 @@ msgstr "Hapus kiriman ini secara permanen?"
 msgid "Yes, delete"
 msgstr "Ya, hapus"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formulir tidak dapat diperiksa. Muat ulang halaman lalu coba lagi."
 
@@ -1566,7 +1566,7 @@ msgstr "Tinjau jawaban"
 msgid "Page break"
 msgstr "Pemisah halaman"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Kolom ini wajib diisi."
 
@@ -1584,15 +1584,15 @@ msgid "Please fill in at most %s row."
 msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Isi paling banyak %s baris."
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "Harap jawab setiap baris."
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "Pilih semua opsi."
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "Harap isi alamat selengkapnya."
 
@@ -1600,11 +1600,11 @@ msgstr "Harap isi alamat selengkapnya."
 msgid "The signature could not be read. Please sign again."
 msgstr "Tanda tangan tidak dapat dibaca. Silakan tanda tangan lagi."
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "Masukkan alamat email yang valid."
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "Masukkan alamat situs web yang valid."
 
@@ -1612,7 +1612,7 @@ msgstr "Masukkan alamat situs web yang valid."
 msgid "Please enter a valid phone number."
 msgstr "Masukkan nomor telepon yang valid."
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "Masukkan angka."
 
@@ -1632,7 +1632,7 @@ msgstr "Masukkan angka maksimal %s."
 msgid "Please enter a valid date."
 msgstr "Masukkan tanggal yang valid."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "Pilih salah satu opsi."
 
@@ -2032,90 +2032,90 @@ msgstr "Kali ini Anda belum lulus."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: formulir ini tidak ada."
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "Biarkan kolom ini kosong"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "Periksa formulir dan coba lagi."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s bintang"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "Pilih…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "Naikkan: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "Turunkan: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s sekarang berada di urutan %2$s dari %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Jenis file yang diizinkan: %1$s. Hingga %2$s MB per file."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Anda dapat mengunggah paling banyak %s file."
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Tanda tangan memerlukan JavaScript. Aktifkan di peramban Anda."
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "Hapus baris ini"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "Pertanyaan keamanan"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "Mengirim…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "Formulir tidak dapat dikirim. Coba lagi."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Langkah %1$s dari %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s lebih besar dari %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: jenis file ini tidak diizinkan."
@@ -2132,11 +2132,11 @@ msgstr "Pesan Anda tidak dapat dikirim karena berisi kata yang tidak diizinkan."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Pesan Anda ditandai sebagai spam dan tidak dapat dikirim."
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Terlalu cepat. Tunggu sebentar lalu kirim formulir lagi."
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Terlalu banyak kiriman. Tunggu satu menit lalu coba lagi."
 

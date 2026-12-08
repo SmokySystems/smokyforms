@@ -356,7 +356,7 @@ msgstr "Napiši formulo"
 msgid "Undo"
 msgstr "Razveljavi"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "Počisti"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Dodaj spustni seznam"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "Raven %d"
@@ -758,7 +758,7 @@ msgstr "Največ vrstic"
 msgid "Text of the add button"
 msgstr "Besedilo gumba za dodajanje"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "Dodaj še enega"
 
@@ -766,7 +766,7 @@ msgstr "Dodaj še enega"
 msgid "Next button"
 msgstr "Gumb Naprej"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "Naprej"
 
@@ -774,7 +774,7 @@ msgstr "Naprej"
 msgid "Back button"
 msgstr "Gumb Nazaj"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "Nazaj"
 
@@ -1179,7 +1179,7 @@ msgstr "Ta obrazec je zaščiten. Za odprtje vnesite geslo."
 msgid "Open the form"
 msgstr "Odpri obrazec"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "Ta obrazec ne obstaja."
 
@@ -1461,7 +1461,7 @@ msgstr "Trajno izbrisati ta vnos?"
 msgid "Yes, delete"
 msgstr "Da, izbriši"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Obrazca ni bilo mogoče preveriti. Znova naložite stran in poskusite znova."
 
@@ -1569,7 +1569,7 @@ msgstr "Pregled odgovorov"
 msgid "Page break"
 msgstr "Prelom strani"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "To polje je obvezno."
 
@@ -1593,15 +1593,15 @@ msgstr[1] "Izpolnite največ %s vrstici."
 msgstr[2] "Izpolnite največ %s vrstice."
 msgstr[3] "Izpolnite največ %s vrstic."
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "Odgovorite na vsako vrstico."
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "Izberite vse možnosti."
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "Izpolnite celoten naslov."
 
@@ -1609,11 +1609,11 @@ msgstr "Izpolnite celoten naslov."
 msgid "The signature could not be read. Please sign again."
 msgstr "Podpisa ni bilo mogoče prebrati. Podpišite se znova."
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "Vnesite veljaven e-poštni naslov."
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "Vnesite veljaven spletni naslov."
 
@@ -1621,7 +1621,7 @@ msgstr "Vnesite veljaven spletni naslov."
 msgid "Please enter a valid phone number."
 msgstr "Vnesite veljavno telefonsko številko."
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "Vnesite število."
 
@@ -1641,7 +1641,7 @@ msgstr "Vnesite število, ki je največ %s."
 msgid "Please enter a valid date."
 msgstr "Vnesite veljaven datum."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "Izberite eno od možnosti."
 
@@ -2041,16 +2041,16 @@ msgstr "Tokrat vam ni uspelo."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: ta obrazec ne obstaja."
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "To polje pustite prazno"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "Preverite obrazec in poskusite znova."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -2059,36 +2059,36 @@ msgstr[1] "%s zvezdici"
 msgstr[2] "%s zvezdice"
 msgstr[3] "%s zvezdic"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "Izberite…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "Premakni navzgor: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "Premakni navzdol: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "Postavka %1$s je zdaj na mestu %2$s od %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Dovoljene vrste datotek: %1$s. Do %2$s MB na datoteko."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -2097,40 +2097,40 @@ msgstr[1] "Naložite lahko največ %s datoteki."
 msgstr[2] "Naložite lahko največ %s datoteke."
 msgstr[3] "Naložite lahko največ %s datotek."
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Za podpis je potreben JavaScript. Vklopite ga v brskalniku."
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "Odstrani to vrstico"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "Varnostno vprašanje"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "Pošiljanje…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "Obrazca ni bilo mogoče poslati. Poskusite znova."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Korak %1$s od %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s je večja od %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: ta vrsta datoteke ni dovoljena."
@@ -2147,11 +2147,11 @@ msgstr "Sporočila ni bilo mogoče poslati, ker vsebuje nedovoljeno besedo."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Vaše sporočilo je bilo označeno kot neželena pošta in ga ni bilo mogoče poslati."
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To je bilo zelo hitro. Počakajte trenutek in obrazec pošljite znova."
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Preveč pošiljanj. Počakajte minuto in poskusite znova."
 

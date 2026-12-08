@@ -356,7 +356,7 @@ msgstr "كتابة المعادلة"
 msgid "Undo"
 msgstr "تراجع"
 
-#: assets/js/builder.js:759 includes/Renderer.php:521
+#: assets/js/builder.js:759 includes/Renderer.php:524
 msgid "Clear"
 msgstr "مسح"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "إضافة قائمة منسدلة"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:436
+#: assets/js/builder.js:1272 includes/Renderer.php:439
 #, php-format
 msgid "Level %d"
 msgstr "المستوى %d"
@@ -758,7 +758,7 @@ msgstr "أكبر عدد من الصفوف"
 msgid "Text of the add button"
 msgstr "نص زر الإضافة"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:532
+#: assets/js/builder.js:1325 includes/Renderer.php:535
 msgid "Add another"
 msgstr "إضافة واحد آخر"
 
@@ -766,7 +766,7 @@ msgstr "إضافة واحد آخر"
 msgid "Next button"
 msgstr "زر التالي"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:251
+#: assets/js/builder.js:1333 includes/Renderer.php:254
 msgid "Next"
 msgstr "التالي"
 
@@ -774,7 +774,7 @@ msgstr "التالي"
 msgid "Back button"
 msgstr "زر الرجوع"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:252
+#: assets/js/builder.js:1336 includes/Renderer.php:255
 msgid "Previous"
 msgstr "السابق"
 
@@ -1179,7 +1179,7 @@ msgstr "هذا النموذج محمي. أدخل كلمة المرور لفتح�
 msgid "Open the form"
 msgstr "فتح النموذج"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:109
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
 msgid "This form does not exist."
 msgstr "هذا النموذج غير موجود."
 
@@ -1463,7 +1463,7 @@ msgstr "حذف هذه الإرسالية نهائيًا؟"
 msgid "Yes, delete"
 msgstr "نعم، احذف"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:272
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "تعذّر التحقق من النموذج. يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى."
 
@@ -1571,7 +1571,7 @@ msgstr "مراجعة الإجابات"
 msgid "Page break"
 msgstr "فاصل صفحة"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:755 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "هذا الحقل مطلوب."
 
@@ -1599,15 +1599,15 @@ msgstr[3] "يرجى ملء %s صفوف على الأكثر."
 msgstr[4] "يرجى ملء %s صفًا على الأكثر."
 msgstr[5] "يرجى ملء %s صف على الأكثر."
 
-#: includes/Fields.php:501 includes/Renderer.php:769
+#: includes/Fields.php:501 includes/Renderer.php:772
 msgid "Please answer every row."
 msgstr "يُرجى الإجابة عن كل صف."
 
-#: includes/Fields.php:520 includes/Renderer.php:770
+#: includes/Fields.php:520 includes/Renderer.php:773
 msgid "Please choose every option."
 msgstr "يُرجى اختيار جميع الخيارات."
 
-#: includes/Fields.php:552 includes/Renderer.php:771
+#: includes/Fields.php:552 includes/Renderer.php:774
 msgid "Please fill in the whole address."
 msgstr "يُرجى تعبئة العنوان بالكامل."
 
@@ -1615,11 +1615,11 @@ msgstr "يُرجى تعبئة العنوان بالكامل."
 msgid "The signature could not be read. Please sign again."
 msgstr "تعذّرت قراءة التوقيع. يرجى التوقيع مرة أخرى."
 
-#: includes/Fields.php:582 includes/Renderer.php:756
+#: includes/Fields.php:582 includes/Renderer.php:759
 msgid "Please enter a valid email address."
 msgstr "يرجى إدخال بريد إلكتروني صحيح."
 
-#: includes/Fields.php:590 includes/Renderer.php:757
+#: includes/Fields.php:590 includes/Renderer.php:760
 msgid "Please enter a valid website address."
 msgstr "يرجى إدخال عنوان موقع صحيح."
 
@@ -1627,7 +1627,7 @@ msgstr "يرجى إدخال عنوان موقع صحيح."
 msgid "Please enter a valid phone number."
 msgstr "يرجى إدخال رقم هاتف صحيح."
 
-#: includes/Fields.php:603 includes/Renderer.php:758
+#: includes/Fields.php:603 includes/Renderer.php:761
 msgid "Please enter a number."
 msgstr "يرجى إدخال رقم."
 
@@ -1647,7 +1647,7 @@ msgstr "يرجى إدخال رقم لا يزيد عن %s."
 msgid "Please enter a valid date."
 msgstr "يرجى إدخال تاريخ صحيح."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:768
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
 msgid "Please choose one of the options."
 msgstr "يرجى اختيار أحد الخيارات."
 
@@ -2047,16 +2047,16 @@ msgstr "لم تنجح هذه المرة."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: هذا النموذج غير موجود."
 
-#: includes/Renderer.php:269
+#: includes/Renderer.php:272
 msgid "Leave this field empty"
 msgstr "اترك هذا الحقل فارغًا"
 
-#: includes/Renderer.php:288 includes/Renderer.php:760 includes/Submission.php:182
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
 msgid "Please check the form and try again."
 msgstr "يرجى مراجعة النموذج والمحاولة مرة أخرى."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:412
+#: includes/Renderer.php:415
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
@@ -2067,36 +2067,36 @@ msgstr[3] "%s نجوم"
 msgstr[4] "%s نجمة"
 msgstr[5] "%s نجمة"
 
-#: includes/Renderer.php:437 includes/Renderer.php:545
+#: includes/Renderer.php:440 includes/Renderer.php:548
 msgid "Choose…"
 msgstr "اختر…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:469
+#: includes/Renderer.php:472
 #, php-format
 msgid "Move up: %s"
 msgstr "نقل لأعلى: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:471
+#: includes/Renderer.php:474
 #, php-format
 msgid "Move down: %s"
 msgstr "نقل لأسفل: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:478
+#: includes/Renderer.php:481
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "أصبح «%1$s» الآن في المرتبة %2$s من %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:505
+#: includes/Renderer.php:508
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "أنواع الملفات المسموح بها: %1$s. حتى %2$s ميغابايت لكل ملف."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:507 includes/Uploads.php:207
+#: includes/Renderer.php:510 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
@@ -2107,40 +2107,40 @@ msgstr[3] "يمكنك رفع %s ملفات كحد أقصى."
 msgstr[4] "يمكنك رفع %s ملفًا كحد أقصى."
 msgstr[5] "يمكنك رفع %s ملف كحد أقصى."
 
-#: includes/Renderer.php:523
+#: includes/Renderer.php:526
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "يحتاج التوقيع إلى JavaScript. يرجى تفعيله في المتصفح."
 
-#: includes/Renderer.php:633 includes/Renderer.php:633
+#: includes/Renderer.php:636 includes/Renderer.php:636
 msgid "Remove this row"
 msgstr "إزالة هذا الصف"
 
-#: includes/Renderer.php:721
+#: includes/Renderer.php:724
 msgid "Security question"
 msgstr "سؤال أمني"
 
-#: includes/Renderer.php:759
+#: includes/Renderer.php:762
 msgid "Sending…"
 msgstr "جارٍ الإرسال…"
 
-#: includes/Renderer.php:761
+#: includes/Renderer.php:764
 msgid "The form could not be sent. Please try again."
 msgstr "تعذّر إرسال النموذج. يرجى المحاولة مرة أخرى."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:763
+#: includes/Renderer.php:766
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "الخطوة %1$s من %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:765 includes/Uploads.php:220
+#: includes/Renderer.php:768 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s أكبر من %2$s ميغابايت."
 
 #. translators: %s: file name
-#: includes/Renderer.php:767 includes/Uploads.php:225
+#: includes/Renderer.php:770 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: نوع الملف هذا غير مسموح به."
@@ -2157,11 +2157,11 @@ msgstr "تعذّر إرسال رسالتك لأنها تحتوي على كلمة
 msgid "Your message was marked as spam and could not be sent."
 msgstr "تم تصنيف رسالتك كرسائل مزعجة وتعذّر إرسالها."
 
-#: includes/Submission.php:275
+#: includes/Submission.php:279
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "كان ذلك سريعًا جدًا. انتظر لحظة وأرسل النموذج مرة أخرى."
 
-#: includes/Submission.php:283
+#: includes/Submission.php:287
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "إرساليات كثيرة جدًا. انتظر دقيقة وحاول مرة أخرى."
 
