@@ -52,7 +52,7 @@ final class Submission {
 	 * @return \WP_REST_Response
 	 */
 	public static function rest( $request ) {
-		$result = self::process( (int) $request['id'], $request->get_body_params(), $request->get_file_params() );
+		$result = self::process( (int) $request['id'], self::clean_post( $request->get_body_params() ), $request->get_file_params() );
 		if ( Captcha::math_enabled() ) {
 			// A fresh question for the next try; the one just sent is used up.
 			$challenge      = Captcha::challenge();
@@ -74,7 +74,7 @@ final class Submission {
 			wp_set_current_user( 0 );
 		}
 		$id     = isset( $_POST['smokyforms_id'] ) ? absint( $_POST['smokyforms_id'] ) : 0;
-		$result = self::process( $id, wp_unslash( $_POST ), $_FILES ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- every field is validated in process().
+		$result = self::process( $id, self::posted(), self::posted_files() );
 		$back   = wp_get_referer() ? wp_get_referer() : home_url( '/' );
 		$back   = remove_query_arg( array( 'smokyforms_sent', 'smokyforms_error' ), $back );
 		if ( $result['ok'] && ! empty( $result['redirect'] ) ) {
@@ -84,6 +84,99 @@ final class Submission {
 		$arg = $result['ok'] ? 'smokyforms_sent' : 'smokyforms_error';
 		wp_safe_redirect( add_query_arg( $arg, $id, $back ) . '#smokyforms-' . $id . '-1' );
 		exit;
+	}
+
+	/**
+	 * Keys of the posted data that the plugin itself reads. Everything else is dropped.
+	 */
+	const POSTED_KEYS = array(
+		'smokyforms_id',
+		'smokyforms_t',
+		'smokyforms_lang',
+		'smokyforms_website',
+		'smokyforms_referrer',
+		'smokyforms_math',
+		'smokyforms_math_token',
+		'g-recaptcha-response',
+		'h-captcha-response',
+	);
+
+	/**
+	 * The posted data of a submission without JavaScript: only the known keys, each one sanitized when it is read.
+	 *
+	 * @return array
+	 */
+	private static function posted() {
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- fallback() decides with the nonce who the visitor is; the other checks do not depend on it.
+		$post = array();
+		foreach ( self::POSTED_KEYS as $key ) {
+			if ( isset( $_POST[ $key ] ) && is_scalar( $_POST[ $key ] ) ) {
+				$post[ $key ] = sanitize_text_field( wp_unslash( (string) $_POST[ $key ] ) );
+			}
+		}
+		if ( isset( $_POST['_wp_http_referer'] ) && is_scalar( $_POST['_wp_http_referer'] ) ) {
+			$post['_wp_http_referer'] = esc_url_raw( wp_unslash( (string) $_POST['_wp_http_referer'] ) );
+		}
+		if ( isset( $_POST['smokyforms'] ) && is_array( $_POST['smokyforms'] ) ) {
+			// The values of the fields (also nested rows). Each type is validated again in process().
+			$post['smokyforms'] = map_deep( wp_unslash( $_POST['smokyforms'] ), 'sanitize_textarea_field' );
+		}
+		// phpcs:enable
+		return $post;
+	}
+
+	/**
+	 * The same for data that does not come from $_POST (the REST request): known keys only, sanitized.
+	 *
+	 * @param array $data Posted data.
+	 * @return array
+	 */
+	private static function clean_post( $data ) {
+		$post = array();
+		foreach ( self::POSTED_KEYS as $key ) {
+			if ( isset( $data[ $key ] ) && is_scalar( $data[ $key ] ) ) {
+				$post[ $key ] = sanitize_text_field( (string) $data[ $key ] );
+			}
+		}
+		if ( isset( $data['_wp_http_referer'] ) && is_scalar( $data['_wp_http_referer'] ) ) {
+			$post['_wp_http_referer'] = esc_url_raw( (string) $data['_wp_http_referer'] );
+		}
+		if ( isset( $data['smokyforms'] ) && is_array( $data['smokyforms'] ) ) {
+			$post['smokyforms'] = map_deep( $data['smokyforms'], 'sanitize_textarea_field' );
+		}
+		return $post;
+	}
+
+	/**
+	 * The uploaded files of a submission without JavaScript: only `smokyforms_files`, every part cast or sanitized.
+	 *
+	 * @return array In the $_FILES format.
+	 */
+	private static function posted_files() {
+		if ( empty( $_FILES['smokyforms_files'] ) || ! is_array( $_FILES['smokyforms_files'] ) ) {
+			return array();
+		}
+		$src = $_FILES['smokyforms_files']; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- every part is cast or sanitized below.
+		$out = array();
+		foreach ( array( 'name', 'tmp_name', 'error', 'size' ) as $part ) {
+			if ( ! isset( $src[ $part ] ) || ! is_array( $src[ $part ] ) ) {
+				return array();
+			}
+			foreach ( $src[ $part ] as $field => $list ) {
+				$field = preg_replace( '/[^a-z0-9_]/', '', strtolower( (string) $field ) );
+				foreach ( (array) $list as $i => $value ) {
+					if ( 'error' === $part || 'size' === $part ) {
+						$value = absint( $value );
+					} elseif ( 'name' === $part ) {
+						$value = sanitize_file_name( wp_basename( (string) $value ) );
+					} else {
+						$value = is_string( $value ) ? $value : '';
+					}
+					$out['smokyforms_files'][ $part ][ $field ][ (int) $i ] = $value;
+				}
+			}
+		}
+		return $out;
 	}
 
 	/**

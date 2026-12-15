@@ -271,23 +271,25 @@ final class Mail {
 			wp_die( esc_html__( 'You are not allowed to do this.', 'smokyforms' ) );
 		}
 		// phpcs:disable WordPress.Security.NonceVerification.Missing -- checked above.
-		$old  = self::settings();
-		$post = wp_unslash( $_POST );
-		$new  = array(
-			'enabled'   => ! empty( $post['enabled'] ),
-			'scope'     => isset( $post['scope'] ) && 'all' === $post['scope'] ? 'all' : 'plugins',
-			'host'      => isset( $post['host'] ) ? sanitize_text_field( $post['host'] ) : '',
-			'port'      => isset( $post['port'] ) ? max( 1, min( 65535, absint( $post['port'] ) ) ) : 587,
-			'secure'    => isset( $post['secure'] ) && in_array( $post['secure'], array( 'ssl', 'tls', '' ), true ) ? $post['secure'] : 'tls',
-			'user'      => isset( $post['user'] ) ? sanitize_text_field( $post['user'] ) : '',
+		$old    = self::settings();
+		$secure = isset( $_POST['secure'] ) ? sanitize_text_field( wp_unslash( $_POST['secure'] ) ) : 'tls';
+		$new    = array(
+			'enabled'   => ! empty( $_POST['enabled'] ),
+			'scope'     => isset( $_POST['scope'] ) && 'all' === sanitize_key( wp_unslash( $_POST['scope'] ) ) ? 'all' : 'plugins',
+			'host'      => isset( $_POST['host'] ) ? sanitize_text_field( wp_unslash( $_POST['host'] ) ) : '',
+			'port'      => isset( $_POST['port'] ) ? max( 1, min( 65535, absint( $_POST['port'] ) ) ) : 587,
+			'secure'    => in_array( $secure, array( 'ssl', 'tls', '' ), true ) ? $secure : 'tls',
+			'user'      => isset( $_POST['user'] ) ? sanitize_text_field( wp_unslash( $_POST['user'] ) ) : '',
 			'pass'      => $old['pass'],
-			'from'      => isset( $post['from'] ) ? sanitize_email( $post['from'] ) : '',
-			'from_name' => isset( $post['from_name'] ) ? sanitize_text_field( $post['from_name'] ) : '',
+			'from'      => isset( $_POST['from'] ) ? sanitize_email( wp_unslash( $_POST['from'] ) ) : '',
+			'from_name' => isset( $_POST['from_name'] ) ? sanitize_text_field( wp_unslash( $_POST['from_name'] ) ) : '',
 		);
-		if ( ! empty( $post['pass_clear'] ) ) {
+		// A password is kept as typed (it may hold any character); it is only ever encrypted, never printed.
+		$pass = isset( $_POST['pass'] ) ? (string) wp_unslash( $_POST['pass'] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+		if ( ! empty( $_POST['pass_clear'] ) ) {
 			$new['pass'] = '';
-		} elseif ( isset( $post['pass'] ) && '' !== (string) $post['pass'] ) {
-			$new['pass'] = self::encrypt( (string) $post['pass'] );
+		} elseif ( '' !== $pass ) {
+			$new['pass'] = self::encrypt( $pass );
 		}
 		// phpcs:enable
 		update_option( self::OPTION, $new, false );
