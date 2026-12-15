@@ -153,6 +153,7 @@ final class Submission {
 	 * @return array In the $_FILES format.
 	 */
 	private static function posted_files() {
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- fallback() decides with the nonce who the visitor is; the other checks do not depend on it.
 		if ( empty( $_FILES['smokyforms_files'] ) || ! is_array( $_FILES['smokyforms_files'] ) ) {
 			return array();
 		}
@@ -176,6 +177,7 @@ final class Submission {
 				}
 			}
 		}
+		// phpcs:enable
 		return $out;
 	}
 
