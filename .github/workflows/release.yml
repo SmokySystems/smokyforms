@@ -2,11 +2,18 @@ name: Release
 
 # Builds the install zip on every push to main. When the version in smokyforms.php
 # has no GitHub release yet, it creates the tag and the release with the zip attached.
-# WordPress.org deployment is added once the plugin is approved in the directory.
+# After a new GitHub release it also publishes that version to WordPress.org (trunk,
+# tags/<version> and the assets). Run it by hand with "publish" ticked to send the
+# current version again. Needs the repository secrets SVN_USERNAME and SVN_PASSWORD.
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish the current version to WordPress.org'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,12 +39,32 @@ jobs:
           unzip -l "smokyforms-${{ steps.v.outputs.version }}.zip" | tail -1
 
       - name: Create release if this version has none
+        id: rel
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="v${{ steps.v.outputs.version }}"
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "Release $TAG already exists, nothing to do."
+            echo "created=false" >> "$GITHUB_OUTPUT"
           else
             gh release create "$TAG" "smokyforms-${{ steps.v.outputs.version }}.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "${{ steps.v.outputs.version }}" --generate-notes
+            echo "created=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Prepare files for WordPress.org
+        if: steps.rel.outputs.created == 'true' || inputs.publish
+        run: |
+          mkdir -p dist/smokyforms
+          rsync -a --exclude='tools' --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='README.md' --exclude='CLAUDE.md' --exclude='__pycache__' --exclude='languages/*.po' --exclude='languages/*.mo' --exclude='languages/*.php' smokyforms/ dist/smokyforms/
+
+      - name: Deploy to WordPress.org
+        if: steps.rel.outputs.created == 'true' || inputs.publish
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: smokyforms
+          VERSION: ${{ steps.v.outputs.version }}
+          BUILD_DIR: ${{ github.workspace }}/dist/smokyforms
+          ASSETS_DIR: smokyforms/.wordpress-org
