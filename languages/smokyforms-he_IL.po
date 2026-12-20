@@ -1075,7 +1075,7 @@ msgstr "הגרסה החינמית של SmokyForms שולחת לך כל פניי�
 msgid "Send me an email for every entry"
 msgstr "לשלוח לי דוא\"ל על כל שליחה"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "שליחה אל"
 
@@ -1179,7 +1179,7 @@ msgstr "טופס זה מוגן. הזינו את הסיסמה כדי לפתוח �
 msgid "Open the form"
 msgstr "פתיחת הטופס"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "הטופס הזה לא קיים."
 
@@ -1197,7 +1197,7 @@ msgstr "הטופס נשמר."
 msgid "Edit Form &lsaquo; %s"
 msgstr "עריכת טופס &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "אין לך הרשאה לעשות זאת."
 
@@ -1459,7 +1459,7 @@ msgstr "למחוק את השליחה הזו לצמיתות?"
 msgid "Yes, delete"
 msgstr "כן, למחוק"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "לא ניתן היה לבדוק את הטופס. יש לטעון מחדש את העמוד ולנסות שוב."
 
@@ -1775,103 +1775,103 @@ msgstr "לטופס הזה אין שדות שניתן היה לקרוא."
 msgid "Imported form"
 msgstr "טופס מיובא"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "דוא\"ל בדיקה"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "זהו דוא\"ל בדיקה. אם אפשר לקרוא אותו, שליחת הדוא\"ל עובדת."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "ההגדרות נשמרו."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "דוא\"ל הבדיקה נשלח אל %s. יש לבדוק את תיבת הדואר הנכנס ואת תיקיית הספאם."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "לא ניתן היה לשלוח את דוא\"ל הבדיקה."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "חברות אחסון רבות מוסרות את הודעות הדוא\"ל של WordPress באיחור או לספאם. שליחה דרך חשבון ה-SMTP של ספק הדוא\"ל שלך פותרת זאת, בלי תוסף SMTP נפרד."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s פעיל ומטפל בשליחת הדוא\"ל, ולכן ההגדרות האלה לא בשימוש."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "שליחת דוא\"ל דרך חשבון SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "רק הודעות הדוא\"ל של תוספי SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "כל הודעות הדוא\"ל של האתר הזה"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "שרת SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "פורט"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "הצפנה"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "ללא הצפנה"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "שם משתמש"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "סיסמה"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "הסיסמה מוגדרת בקובץ wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "שמורה סיסמה. אפשר להשאיר ריק כדי לשמור עליה."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "הסרת הסיסמה השמורה"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "דוא\"ל השולח"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "יש להשתמש בכתובת של חשבון ה-SMTP, אחרת ספקים רבים ידחו את ההודעה."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "שם השולח"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "שליחת דוא\"ל בדיקה"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: הטופס הזה לא קיים."
 msgid "Leave this field empty"
 msgstr "יש להשאיר את השדה הזה ריק"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "יש לבדוק את הטופס ולנסות שוב."
 
@@ -2137,11 +2137,11 @@ msgstr "לא ניתן היה לשלוח את ההודעה שלכם כי היא �
 msgid "Your message was marked as spam and could not be sent."
 msgstr "ההודעה שלכם סומנה כספאם ולא ניתן היה לשלוח אותה."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "זה היה מהיר מאוד. יש להמתין רגע ולשלוח את הטופס שוב."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "יותר מדי שליחות. יש להמתין דקה ולנסות שוב."
 

@@ -1075,7 +1075,7 @@ msgstr "De gratis versie van SmokyForms mailt je elke inzending en slaat die nie
 msgid "Send me an email for every entry"
 msgstr "Stuur me een e-mail bij elke inzending"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Versturen naar"
 
@@ -1179,7 +1179,7 @@ msgstr "Dit formulier is beveiligd. Voer het wachtwoord in om het te openen."
 msgid "Open the form"
 msgstr "Formulier openen"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Dit formulier bestaat niet."
 
@@ -1197,7 +1197,7 @@ msgstr "Formulier opgeslagen."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Formulier bewerken &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Je hebt geen toestemming om dit te doen."
 
@@ -1459,7 +1459,7 @@ msgstr "Deze inzending definitief verwijderen?"
 msgid "Yes, delete"
 msgstr "Ja, verwijderen"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Het formulier kon niet gecontroleerd worden. Herlaad de pagina en probeer het opnieuw."
 
@@ -1775,103 +1775,103 @@ msgstr "Dit formulier heeft geen velden die gelezen konden worden."
 msgid "Imported form"
 msgstr "Geïmporteerd formulier"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Testmail"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Dit is een testmail. Als je hem kunt lezen, werkt het verzenden van e-mail."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Instellingen opgeslagen."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "De testmail is verstuurd naar %s. Controleer de inbox en de spammap."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "De testmail kon niet verstuurd worden."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Veel hosts bezorgen de e-mails van WordPress laat of in de spammap. Ze versturen via het SMTP-account van je e-mailprovider lost dat op, zonder aparte SMTP-plugin."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s is actief en verzorgt het verzenden van e-mail, dus deze instellingen worden niet gebruikt."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "E-mails versturen via een SMTP-account"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Alleen de e-mails van SmokySystems-plugins"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Alle e-mails van deze site"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "SMTP-server"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Poort"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Versleuteling"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Geen versleuteling"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Gebruikersnaam"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Wachtwoord"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Het wachtwoord is ingesteld in wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Er is een wachtwoord opgeslagen. Leeg laten om het te behouden."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Opgeslagen wachtwoord verwijderen"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Afzenderadres"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Gebruik een adres van het SMTP-account, anders weigeren veel providers de e-mail."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Afzendernaam"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Testmail versturen"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: dit formulier bestaat niet."
 msgid "Leave this field empty"
 msgstr "Laat dit veld leeg"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Controleer het formulier en probeer het opnieuw."
 
@@ -2137,11 +2137,11 @@ msgstr "Je bericht kon niet worden verzonden omdat het een niet-toegestaan woord
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Je bericht is als spam gemarkeerd en kon niet worden verzonden."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Dat ging erg snel. Wacht even en verstuur het formulier opnieuw."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Te veel inzendingen. Wacht een minuut en probeer het opnieuw."
 

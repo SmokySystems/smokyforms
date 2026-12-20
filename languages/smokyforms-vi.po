@@ -1075,7 +1075,7 @@ msgstr "Phiên bản miễn phí của SmokyForms gửi mỗi lượt gửi cho 
 msgid "Send me an email for every entry"
 msgstr "Gửi email cho tôi mỗi khi có bài gửi"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Gửi đến"
 
@@ -1179,7 +1179,7 @@ msgstr "Biểu mẫu này được bảo vệ. Hãy nhập mật khẩu để m�
 msgid "Open the form"
 msgstr "Mở biểu mẫu"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Biểu mẫu này không tồn tại."
 
@@ -1197,7 +1197,7 @@ msgstr "Đã lưu biểu mẫu."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Sửa biểu mẫu &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Bạn không có quyền làm việc này."
 
@@ -1458,7 +1458,7 @@ msgstr "Xóa vĩnh viễn bài gửi này?"
 msgid "Yes, delete"
 msgstr "Có, xóa"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Không kiểm tra được biểu mẫu. Vui lòng tải lại trang và thử lại."
 
@@ -1772,103 +1772,103 @@ msgstr "Biểu mẫu này không có trường nào đọc được."
 msgid "Imported form"
 msgstr "Biểu mẫu đã nhập"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Email thử"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Đây là email thử. Nếu bạn đọc được email này thì việc gửi email đang hoạt động."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Đã lưu cài đặt."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "Email thử đã được gửi đến %s. Hãy kiểm tra hộp thư đến và thư mục thư rác."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Không gửi được email thử."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Nhiều nhà cung cấp hosting gửi email của WordPress chậm hoặc vào thư rác. Gửi qua tài khoản SMTP của nhà cung cấp email sẽ khắc phục điều đó mà không cần plugin SMTP riêng."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s đang bật và xử lý việc gửi email, vì vậy các cài đặt này không được dùng."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Gửi email qua tài khoản SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Chỉ email của các plugin SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Mọi email của trang này"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "Máy chủ SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Cổng"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Mã hóa"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Không mã hóa"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Tên đăng nhập"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Mật khẩu"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Mật khẩu được đặt trong wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Đã lưu mật khẩu. Để trống để giữ nguyên."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Xóa mật khẩu đã lưu"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Email người gửi"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Hãy dùng một địa chỉ của tài khoản SMTP, nếu không nhiều nhà cung cấp sẽ từ chối email."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Tên người gửi"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Gửi email thử"
 
@@ -2036,7 +2036,7 @@ msgstr "SmokyForms: biểu mẫu này không tồn tại."
 msgid "Leave this field empty"
 msgstr "Để trống trường này"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Vui lòng kiểm tra biểu mẫu và thử lại."
 
@@ -2132,11 +2132,11 @@ msgstr "Không thể gửi tin nhắn của bạn vì có chứa từ không đ�
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Tin nhắn của bạn bị đánh dấu là spam và không thể gửi."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Gửi quá nhanh. Hãy chờ một chút rồi gửi lại biểu mẫu."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Gửi quá nhiều lần. Hãy chờ một phút rồi thử lại."
 

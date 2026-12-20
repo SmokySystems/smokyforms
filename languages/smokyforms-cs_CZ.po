@@ -1075,7 +1075,7 @@ msgstr "Bezplatná verze SmokyForms vám každý záznam pošle e-mailem a neukl
 msgid "Send me an email for every entry"
 msgstr "Posílat mi e-mail o každém záznamu"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Komu"
 
@@ -1179,7 +1179,7 @@ msgstr "Tento formulář je chráněný. Pro jeho otevření zadejte heslo."
 msgid "Open the form"
 msgstr "Otevřít formulář"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Tento formulář neexistuje."
 
@@ -1197,7 +1197,7 @@ msgstr "Formulář uložen."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Upravit formulář &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "K tomu nemáte oprávnění."
 
@@ -1460,7 +1460,7 @@ msgstr "Smazat tento záznam natrvalo?"
 msgid "Yes, delete"
 msgstr "Ano, smazat"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Formulář se nepodařilo ověřit. Obnovte stránku a zkuste to znovu."
 
@@ -1778,103 +1778,103 @@ msgstr "Tento formulář nemá žádná pole, která by šlo přečíst."
 msgid "Imported form"
 msgstr "Importovaný formulář"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Testovací e-mail"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Toto je testovací e-mail. Pokud jej čtete, odesílání e-mailů funguje."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Nastavení uloženo."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "Testovací e-mail byl odeslán na %s. Zkontrolujte doručenou poštu a složku se spamem."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Testovací e-mail se nepodařilo odeslat."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Mnoho hostingů doručuje e-maily WordPressu pozdě nebo do spamu. Odesílání přes SMTP účet vašeho poskytovatele e-mailu to vyřeší bez samostatného SMTP pluginu."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s je aktivní a obstarává odesílání e-mailů, takže se tato nastavení nepoužívají."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Odesílat e-maily přes SMTP účet"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Jen e-maily pluginů SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Všechny e-maily tohoto webu"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "SMTP server"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Port"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Šifrování"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Bez šifrování"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Uživatelské jméno"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Heslo"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Heslo je nastaveno v souboru wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Heslo je uloženo. Nechte prázdné pro zachování."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Odebrat uložené heslo"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "E-mail odesílatele"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Použijte adresu SMTP účtu, jinak mnozí poskytovatelé e-mail odmítnou."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Jméno odesílatele"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Odeslat testovací e-mail"
 
@@ -2042,7 +2042,7 @@ msgstr "SmokyForms: tento formulář neexistuje."
 msgid "Leave this field empty"
 msgstr "Toto pole nechte prázdné"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Zkontrolujte formulář a zkuste to znovu."
 
@@ -2142,11 +2142,11 @@ msgstr "Zprávu se nepodařilo odeslat, protože obsahuje nepovolené slovo."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Zpráva byla označena jako spam a nepodařilo se ji odeslat."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To bylo velmi rychlé. Chvíli počkejte a odešlete formulář znovu."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Příliš mnoho odeslání. Počkejte minutu a zkuste to znovu."
 

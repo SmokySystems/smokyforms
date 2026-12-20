@@ -1075,7 +1075,7 @@ msgstr "Gratisversjonen av SmokyForms sender deg hver innsending på e-post og l
 msgid "Send me an email for every entry"
 msgstr "Send meg en e-post for hver innsending"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Send til"
 
@@ -1179,7 +1179,7 @@ msgstr "Dette skjemaet er beskyttet. Skriv inn passordet for å åpne det."
 msgid "Open the form"
 msgstr "Åpne skjemaet"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Skjemaet finnes ikke."
 
@@ -1197,7 +1197,7 @@ msgstr "Skjemaet er lagret."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Rediger skjema &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Du har ikke tilgang til å gjøre dette."
 
@@ -1459,7 +1459,7 @@ msgstr "Slette denne innsendingen for godt?"
 msgid "Yes, delete"
 msgstr "Ja, slett"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Skjemaet kunne ikke kontrolleres. Last inn siden på nytt og prøv igjen."
 
@@ -1775,103 +1775,103 @@ msgstr "Dette skjemaet har ingen felt som kunne leses."
 msgid "Imported form"
 msgstr "Importert skjema"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Test-e-post"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Dette er en test-e-post. Hvis du kan lese den, fungerer e-postutsendingen."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Innstillingene er lagret."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "Test-e-posten ble sendt til %s. Sjekk innboksen og søppelpostmappen."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Test-e-posten kunne ikke sendes."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Mange vertstjenester leverer WordPress-e-post sent eller til søppelpost. Å sende via SMTP-kontoen hos e-postleverandøren din løser det, uten en egen SMTP-utvidelse."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s er aktiv og tar seg av e-postutsendingen, så disse innstillingene brukes ikke."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Send e-post via en SMTP-konto"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Bare e-post fra SmokySystems-utvidelser"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "All e-post fra dette nettstedet"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "SMTP-server"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Port"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Kryptering"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Ingen kryptering"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Brukernavn"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Passord"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Passordet er angitt i wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Et passord er lagret. La stå tomt for å beholde det."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Fjern det lagrede passordet"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Avsenderadresse"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Bruk en adresse fra SMTP-kontoen, ellers avviser mange leverandører e-posten."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Avsendernavn"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Send test-e-post"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: skjemaet finnes ikke."
 msgid "Leave this field empty"
 msgstr "La dette feltet stå tomt"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Sjekk skjemaet og prøv igjen."
 
@@ -2137,11 +2137,11 @@ msgstr "Meldingen din kunne ikke sendes fordi den inneholder et ord som ikke er 
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Meldingen din ble merket som søppelpost og kunne ikke sendes."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Det gikk veldig fort. Vent litt og send skjemaet på nytt."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "For mange innsendinger. Vent ett minutt og prøv igjen."
 

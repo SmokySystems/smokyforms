@@ -1075,7 +1075,7 @@ msgstr "La versione gratuita di SmokyForms ti invia ogni risposta via email e no
 msgid "Send me an email for every entry"
 msgstr "Inviami un’email per ogni voce"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Invia a"
 
@@ -1179,7 +1179,7 @@ msgstr "Questo modulo è protetto. Inserisci la password per aprirlo."
 msgid "Open the form"
 msgstr "Apri il modulo"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Questo modulo non esiste."
 
@@ -1197,7 +1197,7 @@ msgstr "Modulo salvato."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Modifica modulo &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Non hai il permesso di farlo."
 
@@ -1459,7 +1459,7 @@ msgstr "Eliminare definitivamente questa voce?"
 msgid "Yes, delete"
 msgstr "Sì, elimina"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Non è stato possibile verificare il modulo. Ricarica la pagina e riprova."
 
@@ -1775,103 +1775,103 @@ msgstr "Questo modulo non ha campi leggibili."
 msgid "Imported form"
 msgstr "Modulo importato"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Email di prova"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Questa è un’email di prova. Se riesci a leggerla, l’invio delle email funziona."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Impostazioni salvate."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "L’email di prova è stata inviata a %s. Controlla la posta in arrivo e la cartella spam."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Non è stato possibile inviare l’email di prova."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Molti hosting consegnano le email di WordPress in ritardo o nella cartella spam. Inviarle tramite l’account SMTP del tuo provider di posta risolve il problema, senza un plugin SMTP separato."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s è attivo e gestisce l’invio delle email, quindi queste impostazioni non vengono usate."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Invia le email tramite un account SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Solo le email dei plugin SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Tutte le email di questo sito"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "Server SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Porta"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Crittografia"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Nessuna crittografia"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Nome utente"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Password"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "La password è impostata in wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "È salvata una password. Lascia vuoto per mantenerla."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Rimuovi la password salvata"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Email del mittente"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Usa un indirizzo dell’account SMTP, altrimenti molti provider rifiutano l’email."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Nome del mittente"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Invia email di prova"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: questo modulo non esiste."
 msgid "Leave this field empty"
 msgstr "Lascia vuoto questo campo"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Controlla il modulo e riprova."
 
@@ -2137,11 +2137,11 @@ msgstr "Non è stato possibile inviare il messaggio perché contiene una parola 
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Il messaggio è stato segnalato come spam e non è stato possibile inviarlo."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "È stato molto veloce. Attendi un momento e invia di nuovo il modulo."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Troppi invii. Attendi un minuto e riprova."
 

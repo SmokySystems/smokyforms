@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.6.2
+Stable tag: 0.6.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,16 +33,20 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 = Forms =
 
 * Drag and drop builder with field settings beside the form.
-* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, Net Promoter Score (0 to 10), Likert scale, ranking, linked dropdowns, date, address, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
+* Fields: single line text, paragraph, email, phone, website, number, dropdown, multiple choice, checkboxes, star rating, Net Promoter Score (0 to 10), Likert scale, ranking, slider, linked dropdowns, date, address, file upload, signature, repeating group, hidden field, consent checkbox, calculation, section heading, text block and page break.
 * **Conditional logic.** Show or hide any field depending on other answers, calculation results included.
 * **Multi-page forms.** Split a long form into steps with a progress bar; each step is checked before the next one opens.
 * **File uploads.** Choose the file types, size and number of files. Files are linked in the email and can be attached.
 * **Signature.** Visitors sign with a mouse, finger or pen; the signature is shown in the email.
 * **Repeating groups.** Let visitors add rows, for example one row per guest or product.
-* Full width or half width fields.
+* **Columns.** Make a field full width, one half, one third, two thirds, one quarter or three quarters wide, for up to four columns in a row. On a phone the columns stack.
+* **Linked dropdowns.** Each dropdown shows only the choices that belong to the one before, for example country, then city. You write the choices as lines like "Germany > Berlin".
+* **Quiz mode.** Mark the right choices, give points, set a pass mark and show the score, percentage, letter grade and a pass or fail message with the smart tags `{quiz_score}`, `{quiz_total}`, `{quiz_percent}`, `{quiz_grade}` and `{quiz_result}`.
+* **Go to a different page after sending**, depending on an answer.
+* **Google Analytics and Tag Manager events.** The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error go to the gtag or dataLayer your page already has. Nothing is loaded from outside, and you can switch them off in the settings.
 * Smart tags and HTML in emails and in the message after sending.
 * Buttons follow your theme, or pick your own colours.
-* Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application, event registration, donation, newsletter signup, membership, consent form, testimonial, contest entry, gift certificate order, webinar registration, support request, course registration, project inquiry, sponsorship request, quiz and delivery location. All free.
+* Templates: contact form, quote request, order form, booking with nights, price table, BMI calculator, loan calculator, customer feedback, job application, event registration, Net Promoter Score survey, satisfaction survey, donation, newsletter signup, membership, consent form, testimonial, contest entry, gift certificate order, webinar registration, support request, course registration, project inquiry, sponsorship request, quiz and delivery location. All free.
 * **Export and import forms.** Download one form or several as a .json file and import it on the same site or another site. Fields, logic, calculations, price tables and settings come along.
 * **Import from other form plugins.** Move your forms from Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms without paying for their export. Install SmokyForms on the same site, tick the forms and import; calculations, conditions, choices with values and email settings are converted where possible, and a report lists what could not be carried over. WPForms and Gravity Forms export files work too.
 * **Choices as pictures.** Show each choice of a multiple choice or checkbox field as a picture visitors tap.
@@ -58,7 +62,7 @@ You build a calculation by clicking: pick a field, an operator, another field, a
 
 * Notification to you for every entry, to one or more addresses, with a table of all answers.
 * Confirmation email to the visitor.
-* Smart tags: `{all_fields}`, `{form_title}`, `{site_name}`, `{date}`, `{page_url}` and `{field:ID}` for one answer.
+* Smart tags: `{all_fields}`, `{form_title}`, `{site_name}`, `{date}`, `{page_url}`, `{visitor_country}` (when your host or CDN tells it) and `{field:ID}` for one answer.
 * **Built-in SMTP.** Send through the SMTP account of your email provider so emails do not land in spam. No separate SMTP plugin needed. Test email included.
 * **No lost entries.** The free version emails every entry to you and does not save it (SmokyForms Pro, coming soon, saves all entries with search and CSV export). If a notification email fails, the entry is kept for a number of days you choose, and you can read it or send it again.
 
@@ -146,6 +150,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.3 =
+* The plugin page now lists every feature: columns, linked dropdowns, quiz mode, going to a different page depending on an answer, the Analytics and Tag Manager events and the visitor country smart tag. The template list is complete (26 templates).
 
 = 0.6.2 =
 * Posted data is now reduced to the keys the plugin reads and sanitized before it reaches any filter, for the REST request and for submissions without JavaScript. The uploaded files are cast and sanitized the same way.

@@ -1075,7 +1075,7 @@ msgstr "La versió gratuïta de SmokyForms us envia cada resposta per correu i n
 msgid "Send me an email for every entry"
 msgstr "Envia’m un correu per cada entrada"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Envia a"
 
@@ -1179,7 +1179,7 @@ msgstr "Aquest formulari està protegit. Introduïu la contrasenya per obrir-lo.
 msgid "Open the form"
 msgstr "Obre el formulari"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Aquest formulari no existeix."
 
@@ -1197,7 +1197,7 @@ msgstr "S’ha desat el formulari."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Edita el formulari &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "No teniu permís per fer això."
 
@@ -1459,7 +1459,7 @@ msgstr "Voleu suprimir aquesta entrada definitivament?"
 msgid "Yes, delete"
 msgstr "Sí, suprimeix"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "No s’ha pogut comprovar el formulari. Recarregueu la pàgina i torneu-ho a provar."
 
@@ -1775,103 +1775,103 @@ msgstr "Aquest formulari no té camps que es puguin llegir."
 msgid "Imported form"
 msgstr "Formulari importat"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Correu de prova"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Aquest és un correu de prova. Si el podeu llegir, l’enviament de correus funciona."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "S’ha desat la configuració."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "El correu de prova s’ha enviat a %s. Reviseu la safata d’entrada i la carpeta de correu brossa."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "No s’ha pogut enviar el correu de prova."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Molts allotjaments lliuren els correus de WordPress tard o a la carpeta de correu brossa. Enviar-los per mitjà del compte SMTP del vostre proveïdor de correu ho soluciona, sense una extensió SMTP a part."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s està actiu i s’encarrega de l’enviament de correus, així que aquesta configuració no s’utilitza."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Envia els correus per mitjà d’un compte SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Només els correus de les extensions de SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Tots els correus d’aquest lloc"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "Servidor SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Port"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Xifratge"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Sense xifratge"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Nom d’usuari"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Contrasenya"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "La contrasenya està definida a wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Hi ha una contrasenya desada. Deixeu-ho buit per mantenir-la."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Elimina la contrasenya desada"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Correu del remitent"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Feu servir una adreça del compte SMTP; si no, molts proveïdors rebutgen el correu."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Nom del remitent"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Envia un correu de prova"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: aquest formulari no existeix."
 msgid "Leave this field empty"
 msgstr "Deixeu aquest camp buit"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Reviseu el formulari i torneu-ho a provar."
 
@@ -2137,11 +2137,11 @@ msgstr "No s'ha pogut enviar el missatge perquè conté una paraula no permesa."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "El missatge s'ha marcat com a brossa i no s'ha pogut enviar."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Ha estat molt ràpid. Espereu un moment i torneu a enviar el formulari."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Massa enviaments. Espereu un minut i torneu-ho a provar."
 

@@ -1075,7 +1075,7 @@ msgstr "ترسل النسخة المجانية من SmokyForms كل إرسال �
 msgid "Send me an email for every entry"
 msgstr "أرسل لي بريدًا عند كل إرسالية"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "إرسال إلى"
 
@@ -1179,7 +1179,7 @@ msgstr "هذا النموذج محمي. أدخل كلمة المرور لفتح�
 msgid "Open the form"
 msgstr "فتح النموذج"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "هذا النموذج غير موجود."
 
@@ -1197,7 +1197,7 @@ msgstr "تم حفظ النموذج."
 msgid "Edit Form &lsaquo; %s"
 msgstr "تحرير النموذج &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "ليست لديك صلاحية للقيام بذلك."
 
@@ -1463,7 +1463,7 @@ msgstr "حذف هذه الإرسالية نهائيًا؟"
 msgid "Yes, delete"
 msgstr "نعم، احذف"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "تعذّر التحقق من النموذج. يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى."
 
@@ -1787,103 +1787,103 @@ msgstr "لا يحتوي هذا النموذج على حقول يمكن قراء�
 msgid "Imported form"
 msgstr "نموذج مستورد"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "بريد تجريبي"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "هذا بريد تجريبي. إذا كنت تقرأه فإن إرسال البريد يعمل."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "تم حفظ الإعدادات."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "أُرسل البريد التجريبي إلى %s. تحقق من صندوق الوارد ومجلد الرسائل المزعجة."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "تعذّر إرسال البريد التجريبي."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "كثير من الاستضافات توصل رسائل WordPress متأخرة أو إلى مجلد الرسائل المزعجة. إرسالها عبر حساب SMTP لدى مزوّد بريدك يحل ذلك دون إضافة SMTP منفصلة."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s مفعّل ويتولى إرسال البريد، لذا لا تُستخدم هذه الإعدادات."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "إرسال البريد عبر حساب SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "رسائل إضافات SmokySystems فقط"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "كل رسائل هذا الموقع"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "خادم SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "المنفذ"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "التشفير"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "بدون تشفير"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "اسم المستخدم"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "كلمة المرور"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "كلمة المرور محددة في wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "توجد كلمة مرور محفوظة. اتركه فارغًا للإبقاء عليها."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "إزالة كلمة المرور المحفوظة"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "بريد المرسل"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "استخدم عنوانًا من حساب SMTP، وإلا سيرفض كثير من المزوّدين الرسالة."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "اسم المرسل"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "إرسال بريد تجريبي"
 
@@ -2051,7 +2051,7 @@ msgstr "SmokyForms: هذا النموذج غير موجود."
 msgid "Leave this field empty"
 msgstr "اترك هذا الحقل فارغًا"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "يرجى مراجعة النموذج والمحاولة مرة أخرى."
 
@@ -2157,11 +2157,11 @@ msgstr "تعذّر إرسال رسالتك لأنها تحتوي على كلمة
 msgid "Your message was marked as spam and could not be sent."
 msgstr "تم تصنيف رسالتك كرسائل مزعجة وتعذّر إرسالها."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "كان ذلك سريعًا جدًا. انتظر لحظة وأرسل النموذج مرة أخرى."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "إرساليات كثيرة جدًا. انتظر دقيقة وحاول مرة أخرى."
 

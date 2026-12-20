@@ -1075,7 +1075,7 @@ msgstr "Η δωρεάν έκδοση του SmokyForms σας στέλνει κ�
 msgid "Send me an email for every entry"
 msgstr "Στείλτε μου email για κάθε υποβολή"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Αποστολή σε"
 
@@ -1179,7 +1179,7 @@ msgstr "Αυτή η φόρμα είναι προστατευμένη. Εισαγ
 msgid "Open the form"
 msgstr "Άνοιγμα της φόρμας"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Αυτή η φόρμα δεν υπάρχει."
 
@@ -1197,7 +1197,7 @@ msgstr "Η φόρμα αποθηκεύτηκε."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Επεξεργασία φόρμας &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Δεν έχετε δικαίωμα να το κάνετε αυτό."
 
@@ -1459,7 +1459,7 @@ msgstr "Οριστική διαγραφή αυτής της υποβολής;"
 msgid "Yes, delete"
 msgstr "Ναι, διαγραφή"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Δεν ήταν δυνατός ο έλεγχος της φόρμας. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
 
@@ -1775,103 +1775,103 @@ msgstr "Αυτή η φόρμα δεν έχει πεδία που να μπορο
 msgid "Imported form"
 msgstr "Εισαγόμενη φόρμα"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Δοκιμαστικό email"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Αυτό είναι ένα δοκιμαστικό email. Αν μπορείτε να το διαβάσετε, η αποστολή email λειτουργεί."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "Το δοκιμαστικό email στάλθηκε στο %s. Ελέγξτε τα εισερχόμενα και τον φάκελο spam."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Δεν ήταν δυνατή η αποστολή του δοκιμαστικού email."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Πολλοί πάροχοι φιλοξενίας παραδίδουν τα email του WordPress με καθυστέρηση ή στα spam. Η αποστολή μέσω του λογαριασμού SMTP του παρόχου email σας το λύνει, χωρίς ξεχωριστό πρόσθετο SMTP."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "Το %s είναι ενεργό και χειρίζεται την αποστολή email, οπότε αυτές οι ρυθμίσεις δεν χρησιμοποιούνται."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Αποστολή email μέσω λογαριασμού SMTP"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Μόνο τα email των προσθέτων SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Όλα τα email αυτού του ιστότοπου"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "Διακομιστής SMTP"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Θύρα"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Κρυπτογράφηση"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Χωρίς κρυπτογράφηση"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Όνομα χρήστη"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Κωδικός πρόσβασης"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Ο κωδικός πρόσβασης ορίζεται στο wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Υπάρχει αποθηκευμένος κωδικός. Αφήστε το κενό για να διατηρηθεί."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Αφαίρεση του αποθηκευμένου κωδικού"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "Email αποστολέα"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Χρησιμοποιήστε μια διεύθυνση του λογαριασμού SMTP, αλλιώς πολλοί πάροχοι απορρίπτουν το email."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Όνομα αποστολέα"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Αποστολή δοκιμαστικού email"
 
@@ -2039,7 +2039,7 @@ msgstr "SmokyForms: αυτή η φόρμα δεν υπάρχει."
 msgid "Leave this field empty"
 msgstr "Αφήστε αυτό το πεδίο κενό"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Ελέγξτε τη φόρμα και δοκιμάστε ξανά."
 
@@ -2137,11 +2137,11 @@ msgstr "Το μήνυμά σας δεν στάλθηκε επειδή περιέ
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Το μήνυμά σας επισημάνθηκε ως ανεπιθύμητο και δεν στάλθηκε."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Ήταν πολύ γρήγορο. Περιμένετε λίγο και στείλτε ξανά τη φόρμα."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Πάρα πολλές υποβολές. Περιμένετε ένα λεπτό και δοκιμάστε ξανά."
 

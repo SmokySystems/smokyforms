@@ -1075,7 +1075,7 @@ msgstr "Besplatna verzija SmokyForms šalje vam svaku prijavu e-poštom i ne spr
 msgid "Send me an email for every entry"
 msgstr "Pošalji mi e-poruku za svaki unos"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "Pošalji na"
 
@@ -1179,7 +1179,7 @@ msgstr "Ovaj je obrazac zaštićen. Unesite lozinku da ga otvorite."
 msgid "Open the form"
 msgstr "Otvori obrazac"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "Ovaj obrazac ne postoji."
 
@@ -1197,7 +1197,7 @@ msgstr "Obrazac je spremljen."
 msgid "Edit Form &lsaquo; %s"
 msgstr "Uredi obrazac &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "Nemate dopuštenje za to."
 
@@ -1460,7 +1460,7 @@ msgstr "Trajno izbrisati ovaj unos?"
 msgid "Yes, delete"
 msgstr "Da, izbriši"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Obrazac nije moguće provjeriti. Ponovno učitajte stranicu i pokušajte ponovno."
 
@@ -1778,103 +1778,103 @@ msgstr "Ovaj obrazac nema polja koja se mogu pročitati."
 msgid "Imported form"
 msgstr "Uvezeni obrazac"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "Probna e-poruka"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "Ovo je probna e-poruka. Ako je možete pročitati, slanje e-pošte radi."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "Postavke su spremljene."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "Probna e-poruka poslana je na %s. Provjerite ulaznu poštu i mapu neželjene pošte."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "Probnu e-poruku nije moguće poslati."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "Mnogi hostinzi dostavljaju e-poštu WordPressa sa zakašnjenjem ili u neželjenu poštu. Slanje putem SMTP računa vašeg pružatelja e-pošte to rješava bez zasebnog SMTP dodatka."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s je aktivan i brine o slanju e-pošte pa se ove postavke ne koriste."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "Šalji e-poštu putem SMTP računa"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "Samo e-pošta dodataka SmokySystems"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "Sva e-pošta ove web-stranice"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "SMTP poslužitelj"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "Priključak"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "Šifriranje"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "Bez šifriranja"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "Korisničko ime"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "Lozinka"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "Lozinka je postavljena u datoteci wp-config.php."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "Lozinka je spremljena. Ostavite prazno da je zadržite."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "Ukloni spremljenu lozinku"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "E-pošta pošiljatelja"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "Koristite adresu SMTP računa, inače mnogi pružatelji odbijaju e-poruku."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "Ime pošiljatelja"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "Pošalji probnu e-poruku"
 
@@ -2042,7 +2042,7 @@ msgstr "SmokyForms: ovaj obrazac ne postoji."
 msgid "Leave this field empty"
 msgstr "Ostavite ovo polje prazno"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "Provjerite obrazac i pokušajte ponovno."
 
@@ -2142,11 +2142,11 @@ msgstr "Vaša poruka nije poslana jer sadrži nedopuštenu riječ."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Vaša je poruka označena kao neželjena i nije poslana."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "To je bilo vrlo brzo. Pričekajte trenutak i ponovno pošaljite obrazac."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Previše slanja. Pričekajte minutu i pokušajte ponovno."
 

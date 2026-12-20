@@ -1075,7 +1075,7 @@ msgstr "SmokyForms 무료 버전은 모든 제출 내용을 이메일로 보내�
 msgid "Send me an email for every entry"
 msgstr "제출될 때마다 이메일 받기"
 
-#: assets/js/builder.js:2056 includes/Mail.php:426
+#: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
 msgstr "받는 사람"
 
@@ -1179,7 +1179,7 @@ msgstr "이 양식은 보호되어 있습니다. 열려면 비밀번호를 입�
 msgid "Open the form"
 msgstr "양식 열기"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:113
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
 msgid "This form does not exist."
 msgstr "이 양식은 존재하지 않습니다."
 
@@ -1197,7 +1197,7 @@ msgstr "양식을 저장했습니다."
 msgid "Edit Form &lsaquo; %s"
 msgstr "양식 편집 &lsaquo; %s"
 
-#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:304 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
 msgid "You are not allowed to do this."
 msgstr "이 작업을 할 권한이 없습니다."
 
@@ -1458,7 +1458,7 @@ msgstr "이 제출 내용을 영구 삭제할까요?"
 msgid "Yes, delete"
 msgstr "예, 삭제합니다"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:276
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "양식을 확인할 수 없습니다. 페이지를 새로 고친 뒤 다시 시도하세요."
 
@@ -1772,103 +1772,103 @@ msgstr "이 양식에는 읽을 수 있는 필드가 없습니다."
 msgid "Imported form"
 msgstr "가져온 양식"
 
-#: includes/Mail.php:319 includes/Mail.php:421
+#: includes/Mail.php:321 includes/Mail.php:423
 msgid "Test email"
 msgstr "테스트 이메일"
 
-#: includes/Mail.php:320
+#: includes/Mail.php:322
 msgid "This is a test email. If you can read it, email sending works."
 msgstr "테스트 이메일입니다. 이 메일을 읽을 수 있다면 이메일 전송이 잘 되고 있습니다."
 
-#: includes/Mail.php:341
+#: includes/Mail.php:343
 msgid "Settings saved."
 msgstr "설정을 저장했습니다."
 
 #. translators: %s: email address
-#: includes/Mail.php:347
+#: includes/Mail.php:349
 #, php-format
 msgid "The test email was sent to %s. Check the inbox and the spam folder."
 msgstr "테스트 이메일을 %s(으)로 보냈습니다. 받은편지함과 스팸함을 확인하세요."
 
-#: includes/Mail.php:349
+#: includes/Mail.php:351
 msgid "The test email could not be sent."
 msgstr "테스트 이메일을 보낼 수 없습니다."
 
-#: includes/Mail.php:354
+#: includes/Mail.php:356
 msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
 msgstr "많은 호스팅에서 WordPress 이메일이 늦게 도착하거나 스팸함으로 갑니다. 이메일 서비스의 SMTP 계정으로 보내면 별도의 SMTP 플러그인 없이 해결됩니다."
 
 #. translators: %s: name of another SMTP plugin
-#: includes/Mail.php:357
+#: includes/Mail.php:359
 #, php-format
 msgid "%s is active and handles email sending, so these settings are not used."
 msgstr "%s이(가) 활성화되어 이메일 전송을 맡고 있으므로 이 설정은 쓰이지 않습니다."
 
-#: includes/Mail.php:365
+#: includes/Mail.php:367
 msgid "SMTP"
 msgstr "SMTP"
 
-#: includes/Mail.php:367
+#: includes/Mail.php:369
 msgid "Send emails through an SMTP account"
 msgstr "SMTP 계정으로 이메일 보내기"
 
-#: includes/Mail.php:369
+#: includes/Mail.php:371
 msgid "Only the emails of SmokySystems plugins"
 msgstr "SmokySystems 플러그인의 이메일만"
 
-#: includes/Mail.php:370
+#: includes/Mail.php:372
 msgid "All emails of this site"
 msgstr "이 사이트의 모든 이메일"
 
-#: includes/Mail.php:375
+#: includes/Mail.php:377
 msgid "SMTP server"
 msgstr "SMTP 서버"
 
-#: includes/Mail.php:379
+#: includes/Mail.php:381
 msgid "Port"
 msgstr "포트"
 
-#: includes/Mail.php:382
+#: includes/Mail.php:384
 msgid "Encryption"
 msgstr "암호화"
 
-#: includes/Mail.php:385
+#: includes/Mail.php:387
 msgid "No encryption"
 msgstr "암호화 없음"
 
-#: includes/Mail.php:390
+#: includes/Mail.php:392
 msgid "Username"
 msgstr "사용자 이름"
 
-#: includes/Mail.php:394
+#: includes/Mail.php:396
 msgid "Password"
 msgstr "비밀번호"
 
-#: includes/Mail.php:397
+#: includes/Mail.php:399
 msgid "The password is set in wp-config.php."
 msgstr "비밀번호가 wp-config.php에 설정되어 있습니다."
 
-#: includes/Mail.php:401
+#: includes/Mail.php:403
 msgid "A password is saved. Leave this empty to keep it."
 msgstr "저장된 비밀번호가 있습니다. 유지하려면 비워 두세요."
 
-#: includes/Mail.php:402
+#: includes/Mail.php:404
 msgid "Remove the saved password"
 msgstr "저장된 비밀번호 제거"
 
-#: includes/Mail.php:408
+#: includes/Mail.php:410
 msgid "From email"
 msgstr "보내는 사람 이메일"
 
-#: includes/Mail.php:411
+#: includes/Mail.php:413
 msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
 msgstr "SMTP 계정의 주소를 쓰세요. 그렇지 않으면 많은 서비스가 이메일을 거부합니다."
 
-#: includes/Mail.php:415
+#: includes/Mail.php:417
 msgid "From name"
 msgstr "보내는 사람 이름"
 
-#: includes/Mail.php:428
+#: includes/Mail.php:430
 msgid "Send test email"
 msgstr "테스트 이메일 보내기"
 
@@ -2036,7 +2036,7 @@ msgstr "SmokyForms: 이 양식은 존재하지 않습니다."
 msgid "Leave this field empty"
 msgstr "이 필드는 비워 두세요"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:186
+#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
 msgid "Please check the form and try again."
 msgstr "양식을 확인하고 다시 시도하세요."
 
@@ -2132,11 +2132,11 @@ msgstr "허용되지 않는 단어가 포함되어 있어 메시지를 보낼 �
 msgid "Your message was marked as spam and could not be sent."
 msgstr "메시지가 스팸으로 분류되어 보낼 수 없습니다."
 
-#: includes/Submission.php:279
+#: includes/Submission.php:374
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "너무 빨리 제출했습니다. 잠시 기다린 뒤 다시 제출하세요."
 
-#: includes/Submission.php:287
+#: includes/Submission.php:382
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "제출이 너무 많습니다. 1분 뒤 다시 시도하세요."
 
