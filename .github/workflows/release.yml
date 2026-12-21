@@ -56,7 +56,7 @@ jobs:
         if: steps.rel.outputs.created == 'true' || inputs.publish
         run: |
           mkdir -p dist/smokyforms
-          rsync -a --exclude='tools' --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='README.md' --exclude='CLAUDE.md' --exclude='__pycache__' --exclude='languages/*.po' --exclude='languages/*.mo' --exclude='languages/*.php' smokyforms/ dist/smokyforms/
+          rsync -a --exclude='tools' --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='README.md' --exclude='__pycache__' --exclude='languages/*.po' --exclude='languages/*.mo' --exclude='languages/*.php' smokyforms/ dist/smokyforms/
 
       - name: Deploy to WordPress.org
         if: steps.rel.outputs.created == 'true' || inputs.publish
