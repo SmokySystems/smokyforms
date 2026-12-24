@@ -1,8 +1,41 @@
+055dcf|Zgjidhni një formular
+d359c6|Formular
+c21d00|Shfaq titullin e formularit
+266cc8|Shfaq përshkrimin e formularit
+ce7fc3|Përshkrimi shkruhet te cilësimet e formularit.
+e0a02c|Nuk keni ende formularë. Krijoni një te SmokyForms në menunë e administrimit.
+28ab5c|Zgjidhni formularin që do të shfaqet këtu.
+a86405|Fusha bazë
+6ef697|Zgjedhje
+5939b5|Fusha të veçanta
+ebd9be|Paraqitja
+f56462|nëse … atëherë … përndryshe
+7f7bde|if(kushti, vlera kur është i vërtetë, vlera kur është i gabuar)
+b7f41f|Rrumbullakos
+2e0e8d|round(vlera, shifra dhjetore)
+a3ab97|Më e vogla
+73fc19|min(a, b, …)
+f8c8f8|Më e madhja
+8902cb|max(a, b, …)
+ecb62b|Ditë midis datave
+a6db34|days(data e fillimit, data e mbarimit)
+6ff145|Rrumbullakos poshtë
+c17f8d|Rrumbullakos lart
+99e006|Pa shenjë
+921c8e|Rrënja katrore
+1fe7e9|Zgjedhja e parë
+580834|Zgjedhja e dytë
+c1dd36|Zgjedhja e tretë
 1bbdf1|Pëlqimi
 a816e9|Pajtohem me ruajtjen dhe përpunimin e të dhënave të mia nga ky sajt.
+7ef25f|Bllok teksti
+3b4836|Titull seksioni
 9499a5|Ju lutemi kontrolloni përgjigjet tuaja
 ea76bd|Aspak e mundshme
 c0aa32|Jashtëzakonisht e mundshme
+fae5ef|Pohimi një
+69c2c3|Pohimi dy
+9f3499|Pohimi tre
 f2a312|Nuk pajtohem aspak
 0ecc08|Nuk pajtohem
 e9bb53|Asnjanës
@@ -10,34 +43,344 @@ e9bb53|Asnjanës
 2383b3|Pajtohem plotësisht
 59716c|Vendi
 57d056|Qyteti
+f1ef59|Elementi i parë
+4e864a|Elementi i dytë
+1267f9|Elementi i tretë
+b37875|Grup i përsëritshëm
+d9f5f2|%s: numri i rreshtave
+16a3ac|%1$s: shuma e %2$s
+1415c1|%s: numri i skedarëve
+be5d5d|dhe
+e81c4e|ose
+35c798|Bllok teksti bosh
+b0ebea|Ende pa formulë
 374bea|Faqja tjetër
 669a90|Rruga dhe numri
 dedefe|Apartamenti, hyrja, etj.
 990379|Shteti / Provinca / Rajoni
 8a7292|Kodi postar
+907db1|Ende pa fusha
+222a8b|Pa etiketë
+5f78b2|Logjikë me kushte
+a4f784|Klikoni ose tërhiqni fusha nga lista majtas.
+85e07c|Fusha: %s
+f77af7|Lëviz lart
+dd9f0c|Lëviz poshtë
+ed7571|Dyfisho
+f2a6c4|Fshi
+458b9d|Zgjedhje
+38b2db|Vlera në llogaritje
+7a1920|Parazgjedhje
+89dc55|Përgjigjja e saktë
+400553|Zgjidhni një figurë
+8ae581|Figurë
+ceb473|Hiq zgjedhjen
+015d41|Zgjedhja %d
+d02f3c|Shto zgjedhje
+c9739f|Vlera tregon sa llogaritet kjo zgjedhje në një llogaritje, për shembull çmimi i saj. Te kutitë e zgjedhjes mblidhen vlerat e të gjitha zgjedhjeve të shënuara.
+d61d8d|Mungon fusha: %s
+a1b32d|Klikoni fushat dhe operatorët më poshtë për të ndërtuar llogaritjen.
+5de039|Ndërto me klikime
+878cdc|Shkruaj formulën
+1cdc07|Zhbëj
 dc30bc|Pastro
+a4ca5e|Fusha
+443847|Shtoni më parë fusha numri, zgjedhjeje ose date; ato shfaqen këtu.
+b3c582|Operatorë
+dd4fe0|Fuqia
+8730cc|Mbetja
+e9b53a|Presje (midis vlerave të një funksioni)
+b2ee91|Numër
+ca3aeb|Shto numër
+229eb0|Kushte
+e93acb|Funksione
+9551cd|Tabela e çmimeve
+51c45b|Tabela
+9db33f|Rreshti nga përgjigjja e
+7876f8|Kolona nga përgjigjja e
+38dded|Vetëm një kolonë
+2c4e05|Fut çmimin
+313a6a|Formula
+d9f37b|Fushat shkruhen si {field_id}. Shembull: {price} * {quantity} + 5
+c66f2e|Formula nuk është ende e plotë. Kontrolloni kllapat, presjet dhe operatorët.
+cc3a57|Formula është e vlefshme.
+5fd411|Provojeni
+5aac38|Rezultati:
+a2a551|është
+b1b55b|nuk është
+bf943a|është bosh
+9de408|nuk është bosh
+3609cb|është më e madhe se
+bed162|është më e vogël se
+857af2|përmban
+7bfdce|Shfaqni ose fshihni këtë fushë në varësi të përgjigjeve të tjera.
+004bf6|Veprimi
+3b2035|Shfaq këtë fushë
+c739ca|Fshih këtë fushë
+6da892|Përputhja
+e77510|nëse përputhen të gjitha rregullat
+83e482|nëse përputhet ndonjë rregull
+689202|Vlera
+6f16a5|Fusha
+f6c0e3|Krahasimi
+964305|Hiq rregullin
+9b5e7f|Shto rregull
+b021df|Etiketa
+a1fa27|Lloji
+b651ef|E detyrueshme
+e4bb63|Gjysmë gjerësie
+4589d5|Shto fushë
+1767e5|Zgjidhni një fushë për të ndryshuar cilësimet e saj.
+010131|Titull
+a1177e|Titulli i faqes tjetër
+415341|Opsionale. Gjithçka poshtë kësaj ndarjeje, deri te tjetra, është një faqe e formularit.
+6224e6|Teksti para se të bëhet një zgjedhje
+68753d|Tekst shembull
+31ce3c|Vlera e parazgjedhur
+b4033f|Shfaq zgjedhjet si figura
+55099e|Zgjidhni një figurë për çdo zgjedhje. Vizitorët prekin figurën për t’u përgjigjur.
+0051cd|Pikë për përgjigjen e saktë
+13cdac|Shënoni zgjedhjet e sakta më sipër. Një fushë pa zgjedhje të saktë nuk vlerësohet.
+48c7c4|Hapi
+56eb52|Teksti pranë kutisë së zgjedhjes
+58cf98|Lejohen lidhje, për shembull te politika juaj e privatësisë.
+9dffbf|Teksti
+716124|Lejohet HTML bazë.
+b27e83|Numri i yjeve
+c894ee|Teksti nën 0
+33b580|Teksti nën 10
+d5786e|Pohimet (rreshtat)
+2af6fd|Pohimi
+541c70|Hiq pohimin
+3f930f|Shto pohim
+5a4da2|Pohimi %d
+0e9e21|Përgjigjet (kolonat)
+375169|Përgjigjja
+e91e8c|Hiq përgjigjen
+7485f6|Shto përgjigje
+8553c0|Përgjigjja %d
+692a25|Etiketat e listave
+3a5ff2|Hiq elementin
+354596|Shto listë
+c111f2|Niveli %d
+884f8e|Një rrugë për rresht, pjesët të ndara me >, për shembull: Germany > Berlin. Nga dy deri në katër pjesë secila.
+3d3f24|Elementet për t’u renditur
+7d74f3|Elementi
+ff19c9|Shto element
+258c80|Elementi %d
+fc8df5|Kërko një rresht për apartamentin ose hyrjen
+edbee9|Kërko shtetin, provincën ose rajonin
+0d730a|Kërko vendin
+914ccb|Llojet e lejuara të skedarëve
+d39f1a|Prapashtesa skedarësh, të ndara me presje. Mund të përdoren vetëm llojet që lejon vetë WordPress-i.
+d8b894|Skedari më i madh (MB)
+7d8c41|Serveri juaj lejon deri në %s MB.
+18de35|Numri i skedarëve
+fc09de|Bashkëngjit te email-i i njoftimit
+b8c34f|Email-i ka gjithmonë lidhjen te skedari. Bashkëngjitjet e mëdha mund të refuzohen nga serverët e email-it.
+91d907|Fushat e çdo rreshti
+cb5ffd|Numri më i vogël i rreshtave
+161252|Numri më i madh i rreshtave
+192d51|Teksti i butonit të shtimit
 854a4e|Shto një tjetër
+d9c320|Butoni tjetër
 10ac3d|Tjetra
+fab2df|Butoni mbrapa
 dd1f77|E mëparshmja
+3ea4f7|Llogaritja
+b51e59|Para rezultatit
+62cfd9|Për shembull $
+5c6290|Pas rezultatit
+d41a8c|Për shembull € ose kg
+2b4178|Shifra dhjetore
+e7c868|Shfaq rezultatin në formular
+16feb3|Çaktivizojeni për një hap që përdoret vetëm nga llogaritje të tjera. Rezultati është gjithsesi në email.
+c10b7d|Tekst ndihme
+329546|Gjerësia
+24e61d|Gjerësi e plotë
+945cb9|Një e treta
+0c7482|Dy të tretat
+2c5184|Një e katërta
+934ecf|Tri të katërtat
+42aa94|ID-ja e fushës
+98fa53|Përdoret në formula si {%1$s} dhe në email-e si {field:%1$s}. Ndryshimi i saj përditëson formulat e këtij formulari.
+08aeea|Një tabelë çmimesh jep një vlerë për çdo përgjigje, ose për çdo kombinim të dy përgjigjeve (për shembull zona dhe madhësia e pakos). Përdoreni në një llogaritje me "Tabela e çmimeve". Emrat e rreshtave dhe kolonave duhet të shkruhen saktësisht si zgjedhjet e fushave.
 49ee30|Emri
+6c3798|ID: %s
+c0dd3a|Rreshtat nga zgjedhjet e
+923419|Kolonat nga zgjedhjet e
+710b83|Emri i kolonës
+dbe735|Emri i rreshtit
+d8353e|Rreshti %d
+19f6e2|Shto rresht
+7bce62|Kolona %d
+b61b8f|Shto kolonë
+8b0629|Hiq rreshtin e fundit
+99a139|Hiq kolonën e fundit
+9c6803|Fshi tabelën
+531553|Rreshti 1
+450423|Shto tabelë çmimesh
+0869e1|Fshih etiketat e mençura
+1e8fdb|Shfaq etiketat e mençura
+98400a|Etiketa të mençura
+6311ae|Tjetër
+31671a|Kërkoni faqe ose ngjitni një adresë
+d72175|Tema
+6d7da2|Përdor stilin e temës
+019a87|Stili i butonit
+477bdd|Si parazgjedhje butonat duken si butonat e temës suaj. Zgjidhni ngjyra vetëm nëse i doni ndryshe.
+a9ded1|Sfondi
+578392|Sfondi kur kalon miu
+1f58ec|Teksti kur kalon miu
+31fde7|Parapamje
+6c8a06|Shko te një faqe në varësi të një përgjigjeje
+279038|Vlen rregulli i parë që përputhet. Pa përputhje, përdoret faqja më sipër ose mesazhi.
+368d9e|Adresa e faqes
+0db377|Të përgjithshme
+7df0ae|Përshkrimi i formularit
+ffb213|Opsional. Shfaqet mbi formular kur "Shfaq përshkrimin e formularit" është aktiv në bllok, ose me %s. Lejohet HTML.
+111082|Teksti i butonit
+8da5e2|Mesazhi pas dërgimit
+928d86|Lejohet HTML, për shembull <strong>, <a href="..."> ose <img src="...">.
+285b0d|Mënyra kuiz
+07040d|Shënoni zgjedhjet e sakta të fushave me një zgjedhje, listave dhe kutive të zgjedhjes. Vizitori merr një rezultat, dhe mund ta shfaqni me {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} dhe {quiz_result}.
+f19610|Kufiri i kalimit (përqind)
+98f8d9|Mesazhi kur kalon
+874319|Mesazhi kur nuk kalon
+f52ff0|Ose shko te kjo faqe pas dërgimit
+aac08d|Lëreni bosh për të shfaqur mesazhin.
+57518a|Shfaq shiritin e përparimit
+0eb631|Për formularë me ndarje faqesh: "Hapi 1 nga 3" mbi formular.
+b8c076|Vetëm përdoruesit e identifikuar mund ta plotësojnë këtë formular
+154221|Fjalëkalimi i formularit
+b0e4ac|Opsional. Vizitorët duhet ta japin para se ta shohin formularin. Lëreni bosh për të mos pasur fjalëkalim.
+291d69|CAPTCHA
+86dc8e|Mbroje këtë formular me CAPTCHA-n e vendosur te Cilësimet.
+539ec8|Ende nuk është vendosur CAPTCHA. Mund ta shtoni te SmokyForms > Cilësimet. Fusha kurth dhe kontrolli i kohës e mbrojnë çdo formular gjithsesi.
+74b72d|Njoftimi për ju
+6cf0ea|Versioni falas i SmokyForms jua dërgon çdo zë me email dhe nuk e ruan. SmokyForms Pro (së shpejti) i ruan të gjithë zërat në panelin tuaj, me kërkim dhe eksport CSV. Nëse një email dështon, zëri mbahet te SmokyForms > Të padorëzuara.
+d245dd|Më dërgo një email për çdo zë
+c973ca|Dërgo te
+61739f|Ndani disa adresa me presje.
 c7892e|Tema
 4c2a8f|Mesazhi
+8970db|Konfirmimi për vizitorin
+71baeb|Dërgoji vizitorit një email konfirmimi
+b6c0d5|Adresa nga fusha
+7a2be4|Shtoni më parë një fushë Email në formular.
+45949d|Shto formular të ri
+79fd79|Filloni me një formular të gatshëm ose një bosh. Çdo model, përfshirë llogaritësit, është falas.
+cc7b22|Formulari nuk u ruajt dot.
+21954b|Të gjithë formularët
+00cd1f|Emri i formularit
+6feadb|Kodi i shkurtër
+4351cf|Shiko
+eedf6b|Po ruhet…
+4abf00|Ruaj formularin
+35cb6e|Tabela çmimesh
+f4f707|Cilësimet
+864bac|Shtojeni në një faqe me bllokun SmokyForms ose me kodin e shkurtër.
+604a9a|Keni ndryshime të paruajtura.
 c51529|Ju lutemi hyni që të plotësoni këtë formular.
 bffe9a|Hyni
 986b31|Fjalëkalimi nuk është i saktë.
 1162b4|Ky formular është i mbrojtur. Jepni fjalëkalimin për ta hapur.
 2cdeeb|Hap formularin
 6866cc|Ky formular nuk ekziston.
+d50431|Formular pa titull
+782d19|Formulari u ruajt.
+84ad74|Redakto formularin &lsaquo; %s
+2835b7|Nuk ju lejohet ta bëni këtë.
+39741d|Redakto formularin
+a986be|Po ngarkohet ndërtuesi i formularëve…
+6db07c|Ndërtuesi i formularëve kërkon JavaScript.
+a673b9|Shënoni të paktën një formular për importim.
+30fd34|Zgjidhni një skedar për importim.
+bf70e6|Skedari është tepër i madh. Një skedar eksporti është më i vogël se 2 MB.
+b5c69c|Nuk u lexua dot asnjë formular nga ky skedar.
+3bbf72|Importo nga shtojca të tjera
+23aba8|Zhvendosni formularët tuaj nga një shtojcë tjetër formularësh, përfshirë llogaritjet, pa paguar për eksportin e saj. Formularët kopjohen si formularë të rinj; në shtojcën tjetër nuk ndryshohet e nuk fshihet asgjë.
+5be66d|Importo formularët e shënuar
+2b35a0|Në këtë sajt nuk u gjetën formularë të Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ose Ninja Forms.
+6a89d6|Instaloni SmokyForms në sajtin që ka formularët, ose importoni një skedar eksporti më poshtë.
+b658d1|Importo një skedar eksporti
+65b590|Zgjidhni skedarin .json të krijuar me eksportin e WPForms ose Gravity Forms.
+72d6d7|Importo
+9fd645|Importimi përfundoi.
+c50eda|Të padorëzuara
+77c751|%s (kopje)
+645024|Formularë
+cc06ee|Cilësimet e SmokyForms
+cb7fd7|Dërgimi i email-eve
+2932b4|Mbrojtja nga spam-i
+ef7330|Çdo formular ka një fushë kurth të fshehur dhe një kontroll kohe. Mund të shtoni edhe një CAPTCHA; ajo përdoret në çdo formular ku është aktivizuar te cilësimet e formularit.
+ae5c96|Pyetje matematike
+d551e9|Bëj një pyetje të thjeshtë matematike
+e3c30f|Vizitorët zgjidhin një mbledhje të vogël si 7 + 4. Nuk kërkon llogari ose çelës dhe funksionon vetëm ose bashkë me një CAPTCHA.
+f75d8f|Çelësi i sajtit
+952bf8|Çelësi sekret
+6b2bed|U ruajt. Lëreni bosh për ta mbajtur.
+3827d8|Kontrolli i kohës
+783e8e|sekonda
+615249|Formularët e dërguar më shpejt se kaq pas ngarkimit të faqes trajtohen si spam. 0 e çaktivizon kontrollin.
+b08a6c|Ngjarje analitike
+b6d6f6|Dërgo ngjarjet e formularit te Google Analytics dhe Google Tag Manager
+120a0e|Ngjarjet smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit dhe smokyforms_error dërgohen te etiketa juaj analitike nëse faqja ka një (gtag ose dataLayer). Nuk ngarkohet asgjë dhe asnjë e dhënë nuk shkon gjetkë.
+5d9ae3|Fjalë të bllokuara
+484ee6|Një fjalë ose shprehje për rresht. Një formular, përgjigjet me tekst të të cilit përmbajnë njërën prej tyre, nuk dërgohet.
+daab5d|Akismet
+c218b2|Kontrollo përgjigjet me tekst me Akismet
+4f9233|Përgjigjet me tekst dhe adresa e vizitorit dërgohen te Akismet për t’u kontrolluar.
+2722a5|Instaloni dhe konfiguroni shtojcën Akismet për ta përdorur këtë.
+4def17|Njoftime të padorëzuara
+babed6|Versioni falas i SmokyForms jua dërgon çdo zë me email dhe nuk e ruan. SmokyForms Pro (së shpejti) i ruan të gjithë zërat në panelin tuaj, me kërkim dhe eksport CSV. Kur një email njoftimi nuk dërgohet dot, zëri mbahet që të mos humbasë, dhe mund ta dërgoni përsëri te SmokyForms > Të padorëzuara.
+f24a17|Mbaj për
+44fdec|ditë
+851653|Skedarë të ngarkuar
+168038|Skedarët dhe nënshkrimet e dërguara me një formular ruhen në dosjen uploads/smokyforms me lidhje të vështira për t’u gjetur, dhe email-i ka lidhjet drejt tyre.
+9ff4e0|Fshi skedarët e ngarkuar pas
+138ce5|0 i mban skedarët derisa t’i fshini vetë.
+c89567|SmokyForms: %s zë nuk jua dërguam dot me email. ¦ SmokyForms: %s zëra nuk jua dërguam dot me email.
+498f79|Shfaq
+effa85|Zëri u dërgua dhe u hoq nga kjo listë.
+f9eafc|Zëri ende nuk u dërgua dot. Kontrolloni cilësimet e dërgimit të email-eve.
+80da2c|Zëri u fshi.
+24c070|Zëra të padorëzuar
+c0d482|Këta zëra u dërguan përmes formularëve tuaj, por email-i i njoftimit për ju dështoi. Ata mbahen këtu që të mos humbasin dhe fshihen automatikisht pas numrit të ditëve të vendosur te Cilësimet.
+5a569c|Asgjë këtu. Të gjitha njoftimet u dorëzuan.
+0426b1|Kontrolloni cilësimet e dërgimit të email-eve
+ef546f|Formular i fshirë
+ccb168|Arsyeja:
+50ab1d|Dërgo përsëri
+50d0b5|Të fshihet ky zë përgjithmonë?
+b21c60|Po, fshije
 5bf1f6|Formulari nuk u kontrollua dot. Ju lutemi ringarkoni faqen dhe provoni përsëri.
 c74c74|Ju lutemi përgjigjuni pyetjes së matematikës.
 fa4e2a|Përgjigjja e pyetjes së matematikës nuk është e saktë.
 ccf88f|Ju lutemi konfirmoni se nuk jeni robot.
 296449|Kontrolli për robotë dështoi. Ju lutemi provoni përsëri.
+cd72d3|Tekst me një rresht
+c5a5c5|Tekst paragrafi
 ce8ae9|Email
 bcc254|Telefoni
 15bbb9|Sajti
+7498c4|Listë
+6893e5|Zgjedhje e vetme
+c425f2|Kuti zgjedhjeje
+2d9b9a|Rrëshqitës
+dda9c0|Vlerësim
+2b748e|Net Promoter Score
+3c2aa9|Shkallë Likert
+685d8b|Lista të lidhura
+37ae66|Renditje
 447497|Data
 dd7bf2|Adresa
+019003|Fushë e fshehur
+00b768|Kuti pëlqimi
+c42655|Ngarkim skedari
+8c0900|Nënshkrim
+8bcecb|Rishikim i përgjigjeve
+fdd64f|Ndarje faqeje
 9303c9|Kjo fushë është e detyrueshme.
 86757c|Ju lutemi plotësoni të paktën %s rresht. ¦ Ju lutemi plotësoni të paktën %s rreshta.
 2c2c5c|Ju lutemi plotësoni e shumta %s rresht. ¦ Ju lutemi plotësoni e shumta %s rreshta.
@@ -55,13 +398,94 @@ caf8d8|Ju lutemi jepni një numër jo më të madh se %s.
 e3264a|Ju lutemi zgjidhni një nga mundësitë.
 93cba0|Po
 bafd73|Jo
+a6c2b9|Kërko formularë
+60caa9|Ende pa formularë.
+6a1885|Asnjë formular në Hedhurina.
 a4d3b1|Dërgo
 279099|Faleminderit! Mesazhi juaj u dërgua.
 48b55f|Zë i ri: {form_title}
 81a012|Faleminderit për mesazhin tuaj
 d93e6b|Përshëndetje,\n\nfaleminderit që na kontaktuat. E morëm mesazhin tuaj dhe do t’ju përgjigjemi së shpejti.\n\n{all_fields}
+4e0256|Një kusht i grupit "%s" nuk u konvertua dot.
+abd31e|Grupi "%s" ka disa grupe kushtesh; u mbajt vetëm i pari.
+0c367a|Etiketa "%s" nuk ka ekuivalent dhe u la jashtë.
+bb4489|Fusha "%1$s" (%2$s) nuk ka ekuivalent dhe u la jashtë.
+653d3a|Rregullat me kushte të "%s" nuk u bartën. Shtojini te ndërtuesi.
+363ac6|Disa zgjedhje të "%s" kanë vlera që nuk janë numra; vlera e tyre në llogaritje është 0.
+7d4919|Formula e "%1$s" nuk u konvertua dot dhe u la bosh. Origjinali: %2$s
+9aac42|Disa rregulla me kushte të "%s" nuk u bartën dot. Kontrollojini te ndërtuesi.
+ad2afc|Produkti "%s" u bë fushë numri. Pagesat nuk barten.
+f47eb4|U bart vetëm njoftimi i parë.
+7a5dd7|Rregullat me kushte dhe llogaritjet e Ninja Forms nuk u bartën. Shtojini te ndërtuesi.
+fcf0d4|Shuma e pagesës "%s" u la jashtë. Përdorni një fushë llogaritjeje për të mbledhur çmimet.
+4f93cb|Fusha e pagesës "%s" u la jashtë. SmokyForms Pro pranon pagesa përmes PayPal.
+0d7962|Adresa për përgjigje e njoftimit nuk u bart.
+094a6d|Ky formular nuk ka fusha që mund të lexohen.
+fd537c|Formular i importuar
+d0bcd3|Email prove
+a7498e|Ky është një email prove. Nëse mund ta lexoni, dërgimi i email-eve funksionon.
+9a7e58|Cilësimet u ruajtën.
+a3fb23|Email-i i provës u dërgua te %s. Kontrolloni kutinë hyrëse dhe dosjen e spam-it.
+33de89|Email-i i provës nuk u dërgua dot.
+3a9486|Shumë ofrues strehimi i dorëzojnë email-et e WordPress-it me vonesë ose në dosjen e spam-it. Dërgimi i tyre përmes llogarisë SMTP të ofruesit tuaj të email-it e rregullon këtë, pa një shtojcë të veçantë SMTP.
+51e4ba|%s është aktive dhe merret me dërgimin e email-eve, prandaj këto cilësime nuk përdoren.
+c2239a|SMTP
+4d7db2|Dërgo email-et përmes një llogarie SMTP
+adac9e|Vetëm email-et e shtojcave SmokySystems
+f8f5e1|Të gjitha email-et e këtij sajti
+bdd48f|Serveri SMTP
+60aaf4|Porta
+d7f261|Enkriptimi
+151adf|Pa enkriptim
+f6039d|Emri i përdoruesit
+dc647e|Fjalëkalimi
+c6e6fb|Fjalëkalimi është vendosur në wp-config.php.
+0b5899|Një fjalëkalim është ruajtur. Lëreni bosh për ta mbajtur.
+d7381f|Hiq fjalëkalimin e ruajtur
+3b4d50|Email-i i dërguesit
+250019|Përdorni një adresë të llogarisë SMTP, përndryshe shumë ofrues e refuzojnë email-in.
+c3a7ea|Emri i dërguesit
+ee1851|Dërgo email prove
+1d6990|Të gjitha përgjigjet
+8488fd|Vlerë unike (një numër reference për çdo zë)
+6a5038|Kuizi: pikët e fituara
+bfdfc7|Kuizi: pikët e mundshme
+8eccc6|Kuizi: përqindja
+e117e8|Kuizi: nota me shkronjë (A deri në F)
+eacf79|Kuizi: mesazhi i kalimit ose moskalimit
+7f33b6|ID-ja e formularit
+2b0b7c|Data dhe ora
+20fb21|Data në formatin tuaj
+816667|Emri i sajtit
+af53b1|Adresa e sajtit
+e91f72|Email-i i administratorit të sajtit
+7012e0|Faqja e formularit
+14614b|Titulli i faqes së formularit
+81d3fe|ID-ja e faqes së formularit
+cbf765|Parametër në adresën e faqes
+ec0c43|Faqja nga erdhi vizitori
+787602|Autori i faqes së formularit
+5b77c1|Email-i i autorit të faqes
+48f19a|ID-ja e autorit të faqes
+2d5370|Vendi i vizitorit (dy shkronja, kur e tregon ofruesi juaj i strehimit)
+b044c3|Adresa IP e vizitorit
+316c29|Përdoruesi i identifikuar: ID
+46154b|Përdoruesi i identifikuar: emri i shfaqur
+7bc7f8|Përdoruesi i identifikuar: emri i plotë
+e30b67|Përdoruesi i identifikuar: emri
+d46f2b|Përdoruesi i identifikuar: mbiemri
+2b1fed|Përdoruesi i identifikuar: email-i
+2fe616|Përdoruesi i identifikuar: fushë profili
+45fb2d|Adresa e hyrjes
+a1782e|Adresa e daljes
+500aa5|Adresa e regjistrimit
+b4494a|Adresa për fjalëkalim të humbur
+151dca|Sajti nuk e dërgoi dot email-in.
+8f83de|Na vjen keq, nuk ju lejohet të hyni në këtë faqe.
+9e076f|Nuk u gjet
 e44380|Të lumtë, kaluat!
 592622|Këtë herë nuk kaluat.
+6ac40c|SmokyForms: ky formular nuk ekziston.
 7a4842|Lëreni bosh këtë fushë
 28b263|Ju lutemi kontrolloni formularin dhe provoni përsëri.
 54e7ab|%s yll ¦ %s yje
@@ -84,11 +508,219 @@ d0e7dd|Hapi %1$s nga %2$s
 f86f98|Mesazhi juaj u shënua si spam dhe nuk u dërgua dot.
 5934a3|Kjo ishte shumë shpejt. Ju lutemi prisni pak dhe dërgojeni formularin përsëri.
 453e43|Shumë dërgime. Ju lutemi prisni një minutë dhe provoni përsëri.
+57c955|Formular bosh
+dc8972|Filloni nga një formular bosh.
 c661cf|Formular kontakti
+dabe9b|Emri, email-i, telefoni dhe mesazhi.
+5d1cbd|Kërkesë për ofertë
+0269ab|Shërbimi, shtesat dhe madhësia japin një çmim të përafërt.
+c2ba7e|Shërbimi
+9986c1|Pastrim bazë
+cc16d7|Pastrim i thellë
+e285c9|Madhësia (m²)
+0a3f08|Shtesa
+aea234|Dritare
+2623fa|Ballkon
+482690|Furrë
+cebbfc|Çmimi i përafërt
+655157|Formular porosie
+3a11e0|Produkte me sasi, dorëzim dhe zbritje mbi një shumë.
+70fc36|Produkti A – 12.00 secili
+6e18dd|Produkti B – 18.50 secili
+065ab3|Dorëzimi
+9ae3c9|Marrje në vend
+eb6d8a|Standard
+b144fa|Ekspres
+2194aa|Nëntotali
+48909c|Zbritje (10% mbi 100)
 96b014|Gjithsej
+6fb3df|Rezervim me net
+80068a|Datat e mbërritjes dhe të nisjes japin numrin e netëve dhe çmimin.
+83bb56|Kërkesë për rezervim
+885b3c|Mbërritja
+5be0fa|Nisja
+cc3abc|Dhoma
+3bf8f2|Standarde – 80 për natë
+3ac878|Suitë – 140 për natë
+e10758|Net
+360114|Çmimi
+e6e2d9|Çmimi i dërgesës nga një tabelë zonash dhe madhësish pakosh.
+0ea6b9|Çmimi i dërgesës
+b3ff99|Zona
+93b3d7|Zona 1
+ac4ff7|Zona 2
+c48837|Zona 3
+f38e90|Pako
+266006|E vogël
+87f8a6|Mesatare
+3a69b3|E madhe
+3e1c4b|Çmimet e dërgesës
+348100|Llogaritës BMI
+d7659b|Indeksi i masës trupore nga gjatësia dhe pesha.
+20fbaa|Gjatësia (cm)
+917216|Pesha (kg)
+869598|BMI-ja juaj
 94966d|Dërgo
+f3cda5|Llogaritës kredie
+cb8a5f|Pagesa mujore nga shuma, norma e interesit dhe afati.
+59efa4|Shuma e kredisë
+202d38|Norma vjetore e interesit (%)
+a92ac9|Afati (muaj)
+647bd0|Pagesa mujore
+969c43|Mendimi i klientit
+043168|Vlerësim me yje me pyetje pasuese që varen nga vlerësimi.
+3936da|Si do ta vlerësonit përvojën tuaj?
+f04b38|Çfarë ju pëlqeu më shumë?
+4a179f|Çfarë duhet të bëjmë më mirë?
+c2be8a|A do të na rekomandonit te një mik?
+d62968|Faleminderit për mendimin tuaj!
+970517|Anketë Net Promoter Score
+91b450|Rezultat rekomandimi nga 0 në 10 me një pyetje pasuese që varet nga rezultati.
+20cd0e|Sa e mundshme është të na rekomandoni te një mik ose koleg?
+b5f287|Çfarë ju pëlqen më shumë te ne?
+16b641|Çfarë mund të bënim më mirë?
+ea5957|Email (opsional)
+f29f75|Anketë kënaqësie
+4bf430|Një shkallë Likert, një renditje dhe një pyetje e hapur.
+f6e1a6|Sa pajtoheni me këto pohime?
+2d4011|Shërbimi i përmbushi pritjet e mia.
+2d6c5e|Stafi ishte i gatshëm të ndihmonte.
+c4061f|Çmimi ishte i arsyeshëm.
+717016|Renditini sipas rëndësisë që kanë për ju.
+571094|Cilësia
+44877c|Shpejtësia
+db5eb8|Mbështetja
+4282fc|Diçka tjetër që do të donit të na thoshit?
+47b537|Aplikim për punë
+155113|Dy faqe me ngarkim të CV-së.
+5fda1c|Aplikimi juaj
+e22ca6|Pozicioni për të cilin aplikoni
+755b7f|CV-ja juaj
+50521e|Letra motivuese
+77657c|Faleminderit! E morëm aplikimin tuaj.
+c1014b|Regjistrim në ngjarje
+b266f3|Regjistroni disa persona njëherësh; totali ndjek biletat.
+0bff4c|Pjesëmarrësit
+195693|Shto një person
 f11b36|Emri i plotë
+c75143|Bileta
+abce00|I rritur – 25
+2d337d|Fëmijë – 10
+4c5fb9|Dhurim
+4a8bcd|Një shumë fikse ose e lirë, një herë ose e përsëritur.
+c8c648|Shuma e dhurimit
+0433fb|Shumë tjetër
+19cb78|Sa shpesh?
+f428d4|Një herë
+9030e3|Çdo muaj
+cf5ea7|Çdo vit
+396c94|Faleminderit për mbështetjen tuaj bujare!
+266794|Abonim në buletin
+58d202|Mblidhni adresa email me një kuti pëlqimi.
 20db0b|Emri
+47c27b|Për çfarë do të donit të merrnit lajme?
+dd1ba1|Lajme
+9461be|Oferta
+87f9f7|Ngjarje
+7a313c|Pajtohem të marr email-e dhe mund të çabonohem në çdo kohë.
+85beb7|Jeni abonuar. Faleminderit!
+765ed7|Aplikim për anëtarësim
+eeaf7c|Të dhënat e kontaktit, adresa dhe lloji i anëtarësimit.
+f8baec|Lloji i anëtarësimit
+2dd447|Individual
+cefc4f|Familjar
+f5c0a1|Student
+effcae|Pse do të donit të anëtarësoheshit?
+773b64|Formular pëlqimi
+f76b4d|Një deklaratë për t’u lexuar, një kuti zgjedhjeje, një nënshkrim dhe një datë.
+a1371f|Shkruani këtu deklaratën që njerëzit duhet të lexojnë.
+92997e|E kam lexuar deklaratën më sipër dhe pajtohem me të.
+f2969d|Faleminderit. Pëlqimi juaj u regjistrua.
+5289f1|Dëshmi klienti
+c65996|Një vlerësim dhe disa fjalë nga klientët tuaj.
+99b729|Si do të na vlerësonit?
+2ee64e|Dëshmia juaj
+bc12d8|Mund ta publikoni dëshminë time në sajtin tuaj.
+b1e709|Faleminderit për dëshminë tuaj!
+c1db6b|Pjesëmarrje në konkurs
+40ae90|Pjesëmarrje me pranimin e rregullave të konkursit.
+eb3641|Pjesëmarrja juaj
+d1fca0|I pranoj rregullat e konkursit.
+145d28|Pjesëmarrja juaj u mor. Suksese!
+c24f9e|Porosi për kartë dhuratë
+07686b|Shuma, marrësi dhe një mesazh personal.
+b2f406|Shuma
+e53280|Emri i marrësit
+094fba|Email-i i marrësit
+17e9ad|Mesazh personal
+a25120|Regjistrim në webinar
+331f97|Emri, email-i, kompania dhe një pyetje për folësin.
 1c76cb|Kompania
+676ac6|Si dëgjuat për ne?
+14e69b|Motor kërkimi
+57b76f|Rrjete sociale
+d30feb|Mik ose koleg
+5b89f9|Një pyetje për folësin
+cb9282|Jeni regjistruar. Do t’jua dërgojmë hollësitë me email.
+779814|Kërkesë për ndihmë
+223f9d|Tema, përparësia, një përshkrim dhe një pamje ekrani.
+25812b|Tema
+780c46|Faturimi
+40f736|Problem teknik
+08bd40|Llogaria
+502996|Përparësia
+28d0ed|E ulët
+960b44|Normale
+655d20|E lartë
+3afbd9|Pamje ekrani
+6741d8|Faleminderit! E morëm kërkesën tuaj dhe do të përgjigjemi së shpejti.
+085c97|Regjistrim në kurs
+caf20f|Zgjidhni një kurs dhe një orar të preferuar.
+3730c9|Kursi
+bdae87|Kurs për fillestarë
+c8d0e9|Kurs i mesëm
+34d963|Kurs i avancuar
+e756c3|Orari i preferuar
+e69f4a|Ditë jave
+ff5338|Mbrëmje
+b4d22f|Fundjavë
+d1a9e1|Diçka që duhet të dimë?
+32d352|Faleminderit! E morëm regjistrimin tuaj.
+3af76c|Kërkesë për projekt
+da7616|Lloji i projektit, buxheti, data e fillimit dhe hollësitë.
+ad6b4d|Lloji i projektit
+96009b|Sajt i ri
+7c8111|Ridizajnim
+153b50|Dyqan online
+fdcda9|Data e dëshiruar e fillimit
+822bea|Buxheti
+5a3f1a|Hollësitë e projektit
+ae2abe|Përmbledhje e kërkesave (opsionale)
+2f65ea|Faleminderit! Do ta studiojmë projektin tuaj dhe do t’ju kontaktojmë.
+07ac32|Kërkesë për sponsorizim
+efa0c6|Për organizatat që duan t’ju sponsorizojnë.
+d6b258|Organizata
+209802|Paketa
+a0df72|Bronz
+f96e34|Argjend
+9768fe|Ar
+04602f|Na tregoni për organizatën tuaj
+a7ed57|Faleminderit! Do t’ju kontaktojmë për sponsorizimin.
+ab458f|Kuiz
+937cbb|Përgjigje të sakta, pikë dhe kufi kalimi. Vizitori e sheh rezultatin.
+cb0b4a|Cili është kryeqyteti i Francës?
+22b870|Cilët nga këta numra janë të thjeshtë?
+fefeef|Sa ditë ka një javë?
 bba306|Morët {quiz_score} nga {quiz_total} pikë ({quiz_percent}%). {quiz_result}
+69aa1a|Vendi i dorëzimit
+cea28f|Lista të lidhura: lista e qyteteve ndjek vendin.
+b50ae1|Ku duhet ta dorëzojmë?
+0095a9|Eksporto
+749781|U importua %d formular. ¦ U importuan %d formularë.
+e777c7|U anashkalua %d formular sepse nuk kishte fusha. ¦ U anashkaluan %d formularë sepse nuk kishin fusha.
+1de8a1|Ky nuk është skedar eksporti i SmokyForms. Zgjidhni një skedar .json të krijuar me Eksporto.
+fd3edf|Importo formularë
+c7f171|Zgjidhni një skedar .json të krijuar me Eksporto në këtë sajt ose në një tjetër. Formularët shtohen si formularë të rinj; asgjë nuk mbishkruhet.
 ccdac9|%s nuk u ngarkua dot. Ju lutemi provoni përsëri.
+fb65b2|SmokyForms – Ndërtues formularësh me llogaritje
+9958f8|Ndërtues formularësh me zvarritje, me llogaritjet të përfshira falas. Krijoni formularë kontakti, formularë ofertash e porosish dhe llogaritës pa shkruar formula.
