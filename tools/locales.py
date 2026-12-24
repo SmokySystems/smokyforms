@@ -66,11 +66,12 @@ LOCALES = {
     'tl': {'module': 'tl', 'plural': 'n != 1'},
     'kk': {'module': 'kk', 'plural': 'n != 1'},
     'mk_MK': {'module': 'mk', 'plural': 'n != 1'},
+    'bel': {'module': 'bel', 'plural': 'ru'},
     # Texts for visitors only so far; the admin screens stay in English until the file is complete.
     **{c: {'module': m, 'plural': p, 'partial': True} for c, m, p in (
         ('fa_IR', 'fa', 'n != 1'), ('th', 'th', 'one'), ('bn_BD', 'bn', 'n != 1'), ('ur', 'ur', 'n != 1'),
         ('ka_GE', 'ka', 'n != 1'), ('hy', 'hy', 'n != 1'),
-        ('bel', 'bel', 'ru'), 
+        
         ('mn', 'mn', 'n != 1'), ('ta_IN', 'ta', 'n != 1'), 
     )},
 }
