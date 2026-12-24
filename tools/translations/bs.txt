@@ -1,8 +1,41 @@
+055dcf|Odaberite obrazac
+d359c6|Obrazac
+c21d00|Prikaži naslov obrasca
+266cc8|Prikaži opis obrasca
+ce7fc3|Opis se piše u postavkama obrasca.
+e0a02c|Još nemate obrazaca. Napravite jedan pod SmokyForms u administratorskom meniju.
+28ab5c|Odaberite obrazac koji će se ovdje prikazati.
+a86405|Osnovna polja
+6ef697|Izbori
+5939b5|Posebna polja
+ebd9be|Raspored
+f56462|ako … onda … inače
+7f7bde|if(uslov, vrijednost kada je tačno, vrijednost kada je netačno)
+b7f41f|Zaokruži
+2e0e8d|round(vrijednost, decimale)
+a3ab97|Najmanje
+73fc19|min(a, b, …)
+f8c8f8|Najveće
+8902cb|max(a, b, …)
+ecb62b|Dani između datuma
+a6db34|days(početni datum, krajnji datum)
+6ff145|Zaokruži nadolje
+c17f8d|Zaokruži nagore
+99e006|Bez predznaka
+921c8e|Kvadratni korijen
+1fe7e9|Prvi izbor
+580834|Drugi izbor
+c1dd36|Treći izbor
 1bbdf1|Saglasnost
 a816e9|Slažem se da ova web stranica čuva i obrađuje moje podatke.
+7ef25f|Tekstualni blok
+3b4836|Naslov odjeljka
 9499a5|Provjerite svoje odgovore
 ea76bd|Nimalo vjerovatno
 c0aa32|Izuzetno vjerovatno
+fae5ef|Prva izjava
+69c2c3|Druga izjava
+9f3499|Treća izjava
 f2a312|Uopće se ne slažem
 0ecc08|Ne slažem se
 e9bb53|Neutralno
@@ -10,34 +43,344 @@ e9bb53|Neutralno
 2383b3|Potpuno se slažem
 59716c|Zemlja
 57d056|Grad
+f1ef59|Prva stavka
+4e864a|Druga stavka
+1267f9|Treća stavka
+b37875|Ponavljajuća grupa
+d9f5f2|%s: broj redova
+16a3ac|%1$s: zbir za %2$s
+1415c1|%s: broj datoteka
+be5d5d|i
+e81c4e|ili
+35c798|Prazan tekstualni blok
+b0ebea|Još nema formule
 374bea|Sljedeća stranica
 669a90|Ulica i broj
 dedefe|Stan, ulaz itd.
 990379|Država / Pokrajina / Regija
 8a7292|Poštanski broj
+907db1|Još nema polja
+222a8b|Bez oznake
+5f78b2|Uslovna logika
+a4f784|Kliknite ili prevucite polja sa liste lijevo.
+85e07c|Polje: %s
+f77af7|Pomjeri gore
+dd9f0c|Pomjeri dolje
+ed7571|Dupliciraj
+f2a6c4|Obriši
+458b9d|Izbor
+38b2db|Vrijednost u računanju
+7a1920|Zadano
+89dc55|Tačan odgovor
+400553|Odaberite sliku
+8ae581|Slika
+ceb473|Ukloni izbor
+015d41|Izbor %d
+d02f3c|Dodaj izbor
+c9739f|Vrijednost je ono kako se ovaj izbor računa, na primjer njegova cijena. Kod polja za potvrdu sabiraju se vrijednosti svih označenih izbora.
+d61d8d|Nedostaje polje: %s
+a1b32d|Kliknite polja i operatore ispod da sastavite računanje.
+5de039|Sastavi klikanjem
+878cdc|Napiši formulu
+1cdc07|Poništi
 dc30bc|Očisti
+a4ca5e|Polja
+443847|Prvo dodajte polja za broj, izbor ili datum; ona se pojavljuju ovdje.
+b3c582|Operatori
+dd4fe0|Stepen
+8730cc|Ostatak
+e9b53a|Zarez (između vrijednosti funkcije)
+b2ee91|Broj
+ca3aeb|Dodaj broj
+229eb0|Uslovi
+e93acb|Funkcije
+9551cd|Tabela cijena
+51c45b|Tabela
+9db33f|Red iz odgovora na
+7876f8|Kolona iz odgovora na
+38dded|Samo jedna kolona
+2c4e05|Umetni cijenu
+313a6a|Formula
+d9f37b|Polja se pišu kao {field_id}. Primjer: {price} * {quantity} + 5
+c66f2e|Formula još nije potpuna. Provjerite zagrade, zareze i operatore.
+cc3a57|Formula je ispravna.
+5fd411|Isprobajte
+5aac38|Rezultat:
+a2a551|je
+b1b55b|nije
+bf943a|je prazno
+9de408|nije prazno
+3609cb|je veće od
+bed162|je manje od
+857af2|sadrži
+7bfdce|Prikažite ili sakrijte ovo polje zavisno od drugih odgovora.
+004bf6|Radnja
+3b2035|Prikaži ovo polje
+c739ca|Sakrij ovo polje
+6da892|Podudaranje
+e77510|ako se podudaraju sva pravila
+83e482|ako se podudara bilo koje pravilo
+689202|Vrijednost
+6f16a5|Polje
+f6c0e3|Poređenje
+964305|Ukloni pravilo
+9b5e7f|Dodaj pravilo
+b021df|Oznaka
+a1fa27|Vrsta
+b651ef|Obavezno
+e4bb63|Pola širine
+4589d5|Dodaj polje
+1767e5|Odaberite polje da promijenite njegove postavke.
+010131|Naslov
+a1177e|Naslov sljedeće stranice
+415341|Neobavezno. Sve ispod ovog prijeloma, do sljedećeg, jedna je stranica obrasca.
+6224e6|Tekst prije nego što se odabere izbor
+68753d|Primjer teksta
+31ce3c|Zadana vrijednost
+b4033f|Prikaži izbore kao slike
+55099e|Odaberite sliku za svaki izbor. Posjetioci dodiruju sliku da odgovore.
+0051cd|Bodovi za tačan odgovor
+13cdac|Označite tačne izbore iznad. Polje bez tačnog izbora se ne ocjenjuje.
+48c7c4|Korak
+56eb52|Tekst pored polja za potvrdu
+58cf98|Linkovi su dozvoljeni, na primjer na vašu politiku privatnosti.
+9dffbf|Tekst
+716124|Osnovni HTML je dozvoljen.
+b27e83|Broj zvjezdica
+c894ee|Tekst ispod 0
+33b580|Tekst ispod 10
+d5786e|Izjave (redovi)
+2af6fd|Izjava
+541c70|Ukloni izjavu
+3f930f|Dodaj izjavu
+5a4da2|Izjava %d
+0e9e21|Odgovori (kolone)
+375169|Odgovor
+e91e8c|Ukloni odgovor
+7485f6|Dodaj odgovor
+8553c0|Odgovor %d
+692a25|Oznake padajućih lista
+3a5ff2|Ukloni stavku
+354596|Dodaj padajuću listu
+c111f2|Nivo %d
+884f8e|Jedna putanja po redu, dijelovi odvojeni znakom >, na primjer: Germany > Berlin. Po dva do četiri dijela.
+3d3f24|Stavke za rangiranje
+7d74f3|Stavka
+ff19c9|Dodaj stavku
+258c80|Stavka %d
+fc8df5|Traži red za stan ili ulaz
+edbee9|Traži državu, pokrajinu ili regiju
+0d730a|Traži zemlju
+914ccb|Dozvoljene vrste datoteka
+d39f1a|Ekstenzije datoteka, odvojene zarezima. Mogu se koristiti samo vrste koje dozvoljava sam WordPress.
+d8b894|Najveća datoteka (MB)
+7d8c41|Vaš server dozvoljava do %s MB.
+18de35|Broj datoteka
+fc09de|Priloži uz e-poruku obavještenja
+b8c34f|E-poruka uvijek sadrži link do datoteke. Mail serveri mogu odbiti velike priloge.
+91d907|Polja svakog reda
+cb5ffd|Najmanje redova
+161252|Najviše redova
+192d51|Tekst dugmeta za dodavanje
 854a4e|Dodaj još
+d9c320|Dugme za dalje
 10ac3d|Dalje
+fab2df|Dugme za nazad
 dd1f77|Prethodno
+3ea4f7|Računanje
+b51e59|Ispred rezultata
+62cfd9|Na primjer $
+5c6290|Iza rezultata
+d41a8c|Na primjer € ili kg
+2b4178|Decimale
+e7c868|Prikaži rezultat u obrascu
+16feb3|Isključite za korak koji koriste samo druga računanja. Rezultat je i dalje u e-poruci.
+c10b7d|Tekst pomoći
+329546|Širina
+24e61d|Puna širina
+945cb9|Jedna trećina
+0c7482|Dvije trećine
+2c5184|Jedna četvrtina
+934ecf|Tri četvrtine
+42aa94|ID polja
+98fa53|Koristi se u formulama kao {%1$s} i u e-porukama kao {field:%1$s}. Promjena ažurira formule ovog obrasca.
+08aeea|Tabela cijena daje vrijednost za svaki odgovor ili za svaku kombinaciju dva odgovora (na primjer zona i veličina paketa). Koristite je u računanju pomoću "Tabela cijena". Nazivi redova i kolona moraju biti napisani tačno kao izbori polja.
 49ee30|Ime
+6c3798|ID: %s
+c0dd3a|Redovi iz izbora polja
+923419|Kolone iz izbora polja
+710b83|Naziv kolone
+dbe735|Naziv reda
+d8353e|Red %d
+19f6e2|Dodaj red
+7bce62|Kolona %d
+b61b8f|Dodaj kolonu
+8b0629|Ukloni zadnji red
+99a139|Ukloni zadnju kolonu
+9c6803|Obriši tabelu
+531553|Red 1
+450423|Dodaj tabelu cijena
+0869e1|Sakrij pametne oznake
+1e8fdb|Prikaži pametne oznake
+98400a|Pametne oznake
+6311ae|Ostalo
+31671a|Pretražite stranice ili zalijepite adresu
+d72175|Tema
+6d7da2|Koristi stil teme
+019a87|Stil dugmeta
+477bdd|Dugmad po zadanom izgledaju kao dugmad vaše teme. Odaberite boje samo ako želite da budu drugačija.
+a9ded1|Pozadina
+578392|Pozadina pri prelasku mišem
+1f58ec|Tekst pri prelasku mišem
+31fde7|Pregled
+6c8a06|Idi na stranicu zavisno od odgovora
+279038|Vrijedi prvo pravilo koje se podudara. Bez podudaranja se koristi stranica iznad ili poruka.
+368d9e|Adresa stranice
+0db377|Općenito
+7df0ae|Opis obrasca
+ffb213|Neobavezno. Prikazuje se iznad obrasca kada je u bloku uključeno "Prikaži opis obrasca" ili pomoću %s. HTML je dozvoljen.
+111082|Tekst dugmeta
+8da5e2|Poruka nakon slanja
+928d86|HTML je dozvoljen, na primjer <strong>, <a href="..."> ili <img src="...">.
+285b0d|Način kviza
+07040d|Označite tačne izbore polja s jednim izborom, padajućih lista i polja za potvrdu. Posjetilac dobija rezultat, a možete ga prikazati pomoću {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} i {quiz_result}.
+f19610|Prag prolaza (postotak)
+98f8d9|Poruka kod prolaza
+874319|Poruka kada nema prolaza
+f52ff0|Ili idi na ovu stranicu nakon slanja
+aac08d|Ostavite prazno da se umjesto toga prikaže poruka.
+57518a|Prikaži traku napretka
+0eb631|Za obrasce s prijelomima stranica: "Korak 1 od 3" iznad obrasca.
+b8c076|Samo prijavljeni korisnici mogu popuniti ovaj obrazac
+154221|Lozinka obrasca
+b0e4ac|Neobavezno. Posjetioci je moraju unijeti prije nego što vide obrazac. Ostavite prazno ako ne želite lozinku.
+291d69|CAPTCHA
+86dc8e|Zaštiti ovaj obrazac CAPTCHA provjerom podešenom u Postavkama.
+539ec8|CAPTCHA još nije podešena. Možete je dodati pod SmokyForms > Postavke. Polje zamka i provjera vremena svejedno štite svaki obrazac.
+74b72d|Obavještenje vama
+6cf0ea|Besplatna verzija SmokyForms šalje vam svaki unos e-poštom i ne čuva ga. SmokyForms Pro (uskoro) čuva sve unose na vašoj kontrolnoj ploči, s pretragom i CSV izvozom. Ako e-poruka ne uspije, unos se čuva pod SmokyForms > Neisporučeno.
+d245dd|Pošalji mi e-poruku za svaki unos
+c973ca|Pošalji na
+61739f|Više adresa odvojite zarezima.
 c7892e|Predmet
 4c2a8f|Poruka
+8970db|Potvrda posjetiocu
+71baeb|Pošalji posjetiocu e-poruku potvrde
+b6c0d5|Adresa iz polja
+7a2be4|Prvo dodajte polje E-pošta u obrazac.
+45949d|Dodaj novi obrazac
+79fd79|Počnite s gotovim ili praznim obrascem. Svaki predložak je besplatan, uključujući kalkulatore.
+cc7b22|Obrazac nije moguće sačuvati.
+21954b|Svi obrasci
+00cd1f|Naziv obrasca
+6feadb|Kratki kod
+4351cf|Pogledaj
+eedf6b|Čuvanje…
+4abf00|Sačuvaj obrazac
+35cb6e|Tabele cijena
+f4f707|Postavke
+864bac|Dodajte ga na stranicu pomoću SmokyForms bloka ili kratkog koda.
+604a9a|Imate nesačuvane promjene.
 c51529|Prijavite se da popunite ovaj obrazac.
 bffe9a|Prijava
 986b31|Lozinka nije ispravna.
 1162b4|Ovaj obrazac je zaštićen. Unesite lozinku da ga otvorite.
 2cdeeb|Otvori obrazac
 6866cc|Ovaj obrazac ne postoji.
+d50431|Obrazac bez naslova
+782d19|Obrazac je sačuvan.
+84ad74|Uredi obrazac &lsaquo; %s
+2835b7|Nije vam dozvoljeno da ovo uradite.
+39741d|Uredi obrazac
+a986be|Učitavanje alata za izradu obrazaca…
+6db07c|Alat za izradu obrazaca zahtijeva JavaScript.
+a673b9|Označite barem jedan obrazac za uvoz.
+30fd34|Odaberite datoteku za uvoz.
+bf70e6|Datoteka je prevelika. Izvozna datoteka je manja od 2 MB.
+b5c69c|Iz ove datoteke nije moguće pročitati nijedan obrazac.
+3bbf72|Uvoz iz drugih dodataka
+23aba8|Preselite svoje obrasce iz drugog dodatka za obrasce, uključujući računanja, bez plaćanja njegovog izvoza. Obrasci se kopiraju kao novi; u drugom dodatku se ništa ne mijenja niti briše.
+5be66d|Uvezi označene obrasce
+2b35a0|Na ovoj web stranici nisu pronađeni obrasci dodataka Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ili Ninja Forms.
+6a89d6|Instalirajte SmokyForms na web stranicu koja ima obrasce ili ispod uvezite izvoznu datoteku.
+b658d1|Uvezi izvoznu datoteku
+65b590|Odaberite .json datoteku napravljenu izvozom iz WPForms ili Gravity Forms.
+72d6d7|Uvezi
+9fd645|Uvoz je završen.
+c50eda|Neisporučeno
+77c751|%s (kopija)
+645024|Obrasci
+cc06ee|Postavke SmokyForms
+cb7fd7|Slanje e-pošte
+2932b4|Zaštita od neželjenih poruka
+ef7330|Svaki obrazac ima skriveno polje zamku i provjeru vremena. Možete dodati i CAPTCHA provjeru; koristi se na svakom obrascu gdje je uključena u postavkama obrasca.
+ae5c96|Matematičko pitanje
+d551e9|Postavi jednostavno matematičko pitanje
+e3c30f|Posjetioci rješavaju mali zadatak kao što je 7 + 4. Nije potreban račun ni ključ, a radi samostalno ili zajedno s CAPTCHA provjerom.
+f75d8f|Ključ stranice
+952bf8|Tajni ključ
+6b2bed|Sačuvano. Ostavite prazno da ga zadržite.
+3827d8|Provjera vremena
+783e8e|sekundi
+615249|Obrasci poslani brže od ovoga nakon učitavanja stranice smatraju se neželjenim. 0 isključuje provjeru.
+b08a6c|Analitički događaji
+b6d6f6|Šalji događaje obrasca u Google Analytics i Google Tag Manager
+120a0e|Događaji smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit i smokyforms_error šalju se vašoj analitičkoj oznaci ako je stranica ima (gtag ili dataLayer). Ništa se ne učitava i podaci ne idu nigdje drugdje.
+5d9ae3|Blokirane riječi
+484ee6|Jedna riječ ili fraza po redu. Obrazac čiji tekstualni odgovori sadrže neku od njih ne šalje se.
+daab5d|Akismet
+c218b2|Provjeri tekstualne odgovore pomoću Akismeta
+4f9233|Tekstualni odgovori i adresa posjetioca šalju se Akismetu na provjeru.
+2722a5|Instalirajte i podesite dodatak Akismet da ovo koristite.
+4def17|Neisporučena obavještenja
+babed6|Besplatna verzija SmokyForms šalje vam svaki unos e-poštom i ne čuva ga. SmokyForms Pro (uskoro) čuva sve unose na vašoj kontrolnoj ploči, s pretragom i CSV izvozom. Kada e-poruku obavještenja nije moguće poslati, unos se čuva da se ne izgubi i možete ga ponovo poslati pod SmokyForms > Neisporučeno.
+f24a17|Čuvaj
+44fdec|dana
+851653|Učitane datoteke
+168038|Datoteke i potpisi poslani obrascem čuvaju se u folderu uploads/smokyforms s linkovima koje je teško pogoditi, a e-poruka vodi do njih.
+9ff4e0|Obriši učitane datoteke nakon
+138ce5|0 čuva datoteke dok ih sami ne obrišete.
+c89567|SmokyForms: %s unos vam nije moguće poslati e-poštom. ¦ SmokyForms: %s unosa vam nije moguće poslati e-poštom. ¦ SmokyForms: %s unosa vam nije moguće poslati e-poštom.
+498f79|Prikaži
+effa85|Unos je poslan i uklonjen s ove liste.
+f9eafc|Unos i dalje nije moguće poslati. Provjerite postavke slanja e-pošte.
+80da2c|Unos je obrisan.
+24c070|Neisporučeni unosi
+c0d482|Ovi unosi su poslani putem vaših obrazaca, ali e-poruka obavještenja vama nije uspjela. Ovdje se čuvaju da se ne izgube i automatski se brišu nakon broja dana podešenog u Postavkama.
+5a569c|Ovdje nema ničega. Sva obavještenja su isporučena.
+0426b1|Provjerite postavke slanja e-pošte
+ef546f|Obrisan obrazac
+ccb168|Razlog:
+50ab1d|Pošalji ponovo
+50d0b5|Trajno obrisati ovaj unos?
+b21c60|Da, obriši
 5bf1f6|Obrazac nije moguće provjeriti. Ponovo učitajte stranicu i pokušajte opet.
 c74c74|Molimo odgovorite na matematičko pitanje.
 fa4e2a|Odgovor na matematičko pitanje nije tačan.
 ccf88f|Molimo potvrdite da niste robot.
 296449|Provjera robota nije uspjela. Pokušajte ponovo.
+cd72d3|Tekst u jednom redu
+c5a5c5|Tekst u više redova
 ce8ae9|E-pošta
 bcc254|Telefon
 15bbb9|Web stranica
+7498c4|Padajuća lista
+6893e5|Jedan izbor
+c425f2|Polja za potvrdu
+2d9b9a|Klizač
+dda9c0|Ocjena
+2b748e|Net Promoter Score
+3c2aa9|Likertova skala
+685d8b|Povezane padajuće liste
+37ae66|Rangiranje
 447497|Datum
 dd7bf2|Adresa
+019003|Skriveno polje
+00b768|Polje za saglasnost
+c42655|Učitavanje datoteke
+8c0900|Potpis
+8bcecb|Pregled odgovora
+fdd64f|Prijelom stranice
 9303c9|Ovo polje je obavezno.
 86757c|Popunite najmanje %s red. ¦ Popunite najmanje %s reda. ¦ Popunite najmanje %s redova.
 2c2c5c|Popunite najviše %s red. ¦ Popunite najviše %s reda. ¦ Popunite najviše %s redova.
@@ -55,13 +398,94 @@ caf8d8|Unesite broj koji je najviše %s.
 e3264a|Odaberite jednu od opcija.
 93cba0|Da
 bafd73|Ne
+a6c2b9|Pretraži obrasce
+60caa9|Još nema obrazaca.
+6a1885|Nema obrazaca u smeću.
 a4d3b1|Pošalji
 279099|Hvala! Vaša poruka je poslana.
 48b55f|Novi unos: {form_title}
 81a012|Hvala na poruci
 d93e6b|Poštovani,\n\nhvala što ste nas kontaktirali. Primili smo vašu poruku i uskoro ćemo odgovoriti.\n\n{all_fields}
+4e0256|Uslov grupe "%s" nije moguće pretvoriti.
+abd31e|Grupa "%s" ima više skupova uslova; zadržan je samo prvi.
+0c367a|Oznaka "%s" nema ekvivalent i izostavljena je.
+bb4489|Polje "%1$s" (%2$s) nema ekvivalent i izostavljeno je.
+653d3a|Uslovna pravila za "%s" nisu prenesena. Dodajte ih u alatu za izradu.
+363ac6|Neki izbori polja "%s" imaju vrijednosti koje nisu brojevi; njihova vrijednost u računanju je 0.
+7d4919|Formulu za "%1$s" nije moguće pretvoriti i ostavljena je prazna. Original: %2$s
+9aac42|Neka uslovna pravila za "%s" nije moguće prenijeti. Provjerite ih u alatu za izradu.
+ad2afc|Proizvod "%s" je postao polje za broj. Plaćanja se ne prenose.
+f47eb4|Preneseno je samo prvo obavještenje.
+7a5dd7|Uslovna pravila i računanja iz Ninja Forms nisu preneseni. Dodajte ih u alatu za izradu.
+fcf0d4|Ukupan iznos plaćanja "%s" je izostavljen. Za sabiranje cijena koristite polje za računanje.
+4f93cb|Polje za plaćanje "%s" je izostavljeno. SmokyForms Pro prima plaćanja putem PayPala.
+0d7962|Adresa za odgovor iz obavještenja nije prenesena.
+094a6d|Ovaj obrazac nema polja koja se mogu pročitati.
+fd537c|Uvezeni obrazac
+d0bcd3|Probna e-poruka
+a7498e|Ovo je probna e-poruka. Ako je možete pročitati, slanje e-pošte radi.
+9a7e58|Postavke su sačuvane.
+a3fb23|Probna e-poruka je poslana na %s. Provjerite prijemno sanduče i folder s neželjenom poštom.
+33de89|Probnu e-poruku nije moguće poslati.
+3a9486|Mnogi hosting servisi isporučuju e-poštu WordPressa kasno ili u folder s neželjenom poštom. Slanje putem SMTP računa vašeg pružaoca e-pošte to rješava, bez posebnog SMTP dodatka.
+51e4ba|%s je aktivan i upravlja slanjem e-pošte, pa se ove postavke ne koriste.
+c2239a|SMTP
+4d7db2|Šalji e-poštu putem SMTP računa
+adac9e|Samo e-poruke SmokySystems dodataka
+f8f5e1|Sve e-poruke ove web stranice
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Šifriranje
+151adf|Bez šifriranja
+f6039d|Korisničko ime
+dc647e|Lozinka
+c6e6fb|Lozinka je postavljena u wp-config.php.
+0b5899|Lozinka je sačuvana. Ostavite prazno da je zadržite.
+d7381f|Ukloni sačuvanu lozinku
+3b4d50|E-adresa pošiljaoca
+250019|Koristite adresu SMTP računa, inače mnogi pružaoci odbijaju e-poruku.
+c3a7ea|Ime pošiljaoca
+ee1851|Pošalji probnu e-poruku
+1d6990|Svi odgovori
+8488fd|Jedinstvena vrijednost (referentni broj za svaki unos)
+6a5038|Kviz: osvojeni bodovi
+bfdfc7|Kviz: mogući bodovi
+8eccc6|Kviz: postotak
+e117e8|Kviz: ocjena slovom (A do F)
+eacf79|Kviz: poruka o prolazu ili padu
+7f33b6|ID obrasca
+2b0b7c|Datum i vrijeme
+20fb21|Datum u vašem formatu
+816667|Naziv web stranice
+af53b1|Adresa web stranice
+e91f72|E-pošta administratora
+7012e0|Stranica obrasca
+14614b|Naslov stranice obrasca
+81d3fe|ID stranice obrasca
+cbf765|Parametar u adresi stranice
+ec0c43|Stranica s koje je posjetilac došao
+787602|Autor stranice obrasca
+5b77c1|E-pošta autora stranice
+48f19a|ID autora stranice
+2d5370|Zemlja posjetioca (dva slova, kada je vaš hosting javlja)
+b044c3|IP adresa posjetioca
+316c29|Prijavljeni korisnik: ID
+46154b|Prijavljeni korisnik: prikazano ime
+7bc7f8|Prijavljeni korisnik: ime i prezime
+e30b67|Prijavljeni korisnik: ime
+d46f2b|Prijavljeni korisnik: prezime
+2b1fed|Prijavljeni korisnik: e-pošta
+2fe616|Prijavljeni korisnik: polje profila
+45fb2d|Adresa za prijavu
+a1782e|Adresa za odjavu
+500aa5|Adresa za registraciju
+b4494a|Adresa za izgubljenu lozinku
+151dca|Web stranica nije mogla poslati e-poruku.
+8f83de|Žao nam je, nije vam dozvoljen pristup ovoj stranici.
+9e076f|Nije pronađeno
 e44380|Odlično, prošli ste!
 592622|Ovaj put niste prošli.
+6ac40c|SmokyForms: ovaj obrazac ne postoji.
 7a4842|Ostavite ovo polje prazno
 28b263|Provjerite obrazac i pokušajte ponovo.
 54e7ab|%s zvjezdica ¦ %s zvjezdice ¦ %s zvjezdica
@@ -84,11 +508,219 @@ d0e7dd|Korak %1$s od %2$s
 f86f98|Vaša poruka je označena kao neželjena i nije poslana.
 5934a3|To je bilo vrlo brzo. Sačekajte trenutak i ponovo pošaljite obrazac.
 453e43|Previše slanja. Sačekajte minutu i pokušajte ponovo.
+57c955|Prazan obrazac
+dc8972|Počnite od praznog obrasca.
 c661cf|Kontakt obrazac
+dabe9b|Ime, e-pošta, telefon i poruka.
+5d1cbd|Zahtjev za ponudu
+0269ab|Usluga, dodaci i veličina daju procijenjenu cijenu.
+c2ba7e|Usluga
+9986c1|Osnovno čišćenje
+cc16d7|Dubinsko čišćenje
+e285c9|Veličina (m²)
+0a3f08|Dodaci
+aea234|Prozori
+2623fa|Balkon
+482690|Pećnica
+cebbfc|Procijenjena cijena
+655157|Obrazac za narudžbu
+3a11e0|Proizvodi s količinama, dostavom i popustom iznad određenog iznosa.
+70fc36|Proizvod A – 12.00 po komadu
+6e18dd|Proizvod B – 18.50 po komadu
+065ab3|Dostava
+9ae3c9|Lično preuzimanje
+eb6d8a|Standardno
+b144fa|Ekspres
+2194aa|Međuzbir
+48909c|Popust (10% preko 100)
 96b014|Ukupno
+6fb3df|Rezervacija s noćenjima
+80068a|Datumi dolaska i odlaska daju broj noćenja i cijenu.
+83bb56|Zahtjev za rezervaciju
+885b3c|Dolazak
+5be0fa|Odlazak
+cc3abc|Soba
+3bf8f2|Standard – 80 po noći
+3ac878|Apartman – 140 po noći
+e10758|Noćenja
+360114|Cijena
+e6e2d9|Cijena dostave iz tabele zona i veličina paketa.
+0ea6b9|Cijena dostave
+b3ff99|Zona
+93b3d7|Zona 1
+ac4ff7|Zona 2
+c48837|Zona 3
+f38e90|Paket
+266006|Mali
+87f8a6|Srednji
+3a69b3|Veliki
+3e1c4b|Cijene dostave
+348100|BMI kalkulator
+d7659b|Indeks tjelesne mase na osnovu visine i težine.
+20fbaa|Visina (cm)
+917216|Težina (kg)
+869598|Vaš BMI
 94966d|Pošalji
+f3cda5|Kreditni kalkulator
+cb8a5f|Mjesečna rata na osnovu iznosa, kamatne stope i roka.
+59efa4|Iznos kredita
+202d38|Godišnja kamatna stopa (%)
+a92ac9|Rok (mjeseci)
+647bd0|Mjesečna rata
+969c43|Povratne informacije kupaca
+043168|Ocjena zvjezdicama s dodatnim pitanjima koja zavise od ocjene.
+3936da|Kako biste ocijenili svoje iskustvo?
+f04b38|Šta vam se najviše svidjelo?
+4a179f|Šta bismo trebali raditi bolje?
+c2be8a|Da li biste nas preporučili prijatelju?
+d62968|Hvala na povratnim informacijama!
+970517|Anketa Net Promoter Score
+91b450|Ocjena preporuke od 0 do 10 s dodatnim pitanjem koje zavisi od ocjene.
+20cd0e|Koliko je vjerovatno da biste nas preporučili prijatelju ili kolegi?
+b5f287|Šta vam se kod nas najviše sviđa?
+16b641|Šta bismo mogli raditi bolje?
+ea5957|E-pošta (neobavezno)
+f29f75|Anketa o zadovoljstvu
+4bf430|Likertova skala, rangiranje i otvoreno pitanje.
+f6e1a6|Koliko se slažete s ovim izjavama?
+2d4011|Usluga je ispunila moja očekivanja.
+2d6c5e|Osoblje je bilo uslužno.
+c4061f|Cijena je bila poštena.
+717016|Poredajte ovo po tome koliko vam je važno.
+571094|Kvalitet
+44877c|Brzina
+db5eb8|Podrška
+4282fc|Želite li nam reći još nešto?
+47b537|Prijava za posao
+155113|Dvije stranice s učitavanjem CV-a.
+5fda1c|Vaša prijava
+e22ca6|Pozicija za koju se prijavljujete
+755b7f|Vaš CV
+50521e|Propratno pismo
+77657c|Hvala! Primili smo vašu prijavu.
+c1014b|Prijava na događaj
+b266f3|Prijavite više osoba odjednom; ukupan iznos prati ulaznice.
+0bff4c|Učesnici
+195693|Dodaj osobu
 f11b36|Ime i prezime
+c75143|Ulaznica
+abce00|Odrasli – 25
+2d337d|Dijete – 10
+4c5fb9|Donacija
+4a8bcd|Fiksni ili proizvoljan iznos, jednokratno ili ponavljajuće.
+c8c648|Iznos donacije
+0433fb|Drugi iznos
+19cb78|Koliko često?
+f428d4|Jednokratno
+9030e3|Mjesečno
+cf5ea7|Godišnje
+396c94|Hvala vam na velikodušnoj podršci!
+266794|Prijava na bilten
+58d202|Prikupljajte adrese e-pošte uz polje za saglasnost.
 20db0b|Ime
+47c27b|O čemu biste željeli primati obavijesti?
+dd1ba1|Novosti
+9461be|Ponude
+87f9f7|Događaji
+7a313c|Slažem se da primam e-poruke i mogu se odjaviti u bilo kojem trenutku.
+85beb7|Pretplaćeni ste. Hvala!
+765ed7|Zahtjev za članstvo
+eeaf7c|Kontakt podaci, adresa i vrsta članstva.
+f8baec|Vrsta članstva
+2dd447|Pojedinačno
+cefc4f|Porodično
+f5c0a1|Studentsko
+effcae|Zašto se želite pridružiti?
+773b64|Obrazac saglasnosti
+f76b4d|Izjava za čitanje, polje za potvrdu, potpis i datum.
+a1371f|Ovdje napišite izjavu koju ljudi moraju pročitati.
+92997e|Izjava iznad mi je poznata i slažem se s njom.
+f2969d|Hvala. Vaša saglasnost je zabilježena.
+5289f1|Preporuka kupca
+c65996|Ocjena i nekoliko riječi vaših kupaca.
+99b729|Kako biste nas ocijenili?
+2ee64e|Vaša preporuka
+bc12d8|Možete objaviti moju preporuku na svojoj web stranici.
+b1e709|Hvala na vašoj preporuci!
+c1db6b|Prijava na nagradnu igru
+40ae90|Prijave uz prihvatanje pravila nagradne igre.
+eb3641|Vaša prijava
+d1fca0|Prihvatam pravila nagradne igre.
+145d28|Vaša prijava je primljena. Sretno!
+c24f9e|Narudžba poklon bona
+07686b|Iznos, primalac i lična poruka.
+b2f406|Iznos
+e53280|Ime primaoca
+094fba|E-pošta primaoca
+17e9ad|Lična poruka
+a25120|Prijava na webinar
+331f97|Ime, e-pošta, kompanija i pitanje za predavača.
 1c76cb|Kompanija
+676ac6|Kako ste čuli za nas?
+14e69b|Pretraživač
+57b76f|Društvene mreže
+d30feb|Prijatelj ili kolega
+5b89f9|Pitanje za predavača
+cb9282|Prijavljeni ste. Detalje ćemo vam poslati e-poštom.
+779814|Zahtjev za podršku
+223f9d|Tema, prioritet, opis i snimak ekrana.
+25812b|Tema
+780c46|Naplata
+40f736|Tehnički problem
+08bd40|Račun
+502996|Prioritet
+28d0ed|Nizak
+960b44|Normalan
+655d20|Visok
+3afbd9|Snimak ekrana
+6741d8|Hvala! Primili smo vaš zahtjev i uskoro ćemo odgovoriti.
+085c97|Prijava na kurs
+caf20f|Odaberite kurs i željeni termin.
+3730c9|Kurs
+bdae87|Početni kurs
+c8d0e9|Srednji kurs
+34d963|Napredni kurs
+e756c3|Željeni termin
+e69f4a|Radnim danima
+ff5338|Navečer
+b4d22f|Vikendom
+d1a9e1|Ima li nešto što bismo trebali znati?
+32d352|Hvala! Primili smo vašu prijavu.
+3af76c|Upit za projekat
+da7616|Vrsta projekta, budžet, datum početka i detalji.
+ad6b4d|Vrsta projekta
+96009b|Nova web stranica
+7c8111|Redizajn
+153b50|Online prodavnica
+fdcda9|Željeni datum početka
+822bea|Budžet
+5a3f1a|Detalji projekta
+ae2abe|Opis zadatka (neobavezno)
+2f65ea|Hvala! Proučit ćemo vaš projekat i javiti vam se.
+07ac32|Zahtjev za sponzorstvo
+efa0c6|Za organizacije koje vas žele sponzorirati.
+d6b258|Organizacija
+209802|Paket
+a0df72|Bronzani
+f96e34|Srebrni
+9768fe|Zlatni
+04602f|Recite nam nešto o svojoj organizaciji
+a7ed57|Hvala! Kontaktirat ćemo vas u vezi sa sponzorstvom.
+ab458f|Kviz
+937cbb|Tačni odgovori, bodovi i prag prolaza. Posjetilac vidi rezultat.
+cb0b4a|Koji je glavni grad Francuske?
+22b870|Koji od ovih brojeva su prosti?
+fefeef|Koliko dana ima sedmica?
 bba306|Osvojili ste {quiz_score} od {quiz_total} bodova ({quiz_percent}%). {quiz_result}
+69aa1a|Mjesto dostave
+cea28f|Povezane padajuće liste: lista gradova prati zemlju.
+b50ae1|Gdje da dostavimo?
+0095a9|Izvoz
+749781|Uvezen je %d obrazac. ¦ Uvezena su %d obrasca. ¦ Uvezeno je %d obrazaca.
+e777c7|Preskočen je %d obrazac jer nema polja. ¦ Preskočena su %d obrasca jer nemaju polja. ¦ Preskočeno je %d obrazaca jer nemaju polja.
+1de8a1|Ovo nije izvozna datoteka SmokyForms. Odaberite .json datoteku napravljenu pomoću Izvoza.
+fd3edf|Uvezi obrasce
+c7f171|Odaberite .json datoteku napravljenu pomoću Izvoza na ovoj ili drugoj web stranici. Obrasci se dodaju kao novi; ništa se ne prepisuje.
 ccdac9|%s nije moguće učitati. Pokušajte ponovo.
+fb65b2|SmokyForms – Izrada obrazaca s računanjem
+9958f8|Alat za izradu obrazaca prevlačenjem, s besplatno uključenim računanjem. Napravite kontakt obrasce, obrasce za ponude i narudžbe i kalkulatore bez pisanja formula.

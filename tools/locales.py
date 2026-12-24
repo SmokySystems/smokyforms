@@ -59,11 +59,12 @@ LOCALES = {
     'uz_UZ': {'module': 'uz', 'plural': 'n != 1'},
     'ms_MY': {'module': 'ms', 'plural': 'one'},
     'sq': {'module': 'sq', 'plural': 'n != 1'},
+    'bs_BA': {'module': 'bs', 'plural': 'ru'},
     # Texts for visitors only so far; the admin screens stay in English until the file is complete.
     **{c: {'module': m, 'plural': p, 'partial': True} for c, m, p in (
         ('fa_IR', 'fa', 'n != 1'), ('th', 'th', 'one'), ('bn_BD', 'bn', 'n != 1'), ('ur', 'ur', 'n != 1'),
         ('kk', 'kk', 'n != 1'), ('ka_GE', 'ka', 'n != 1'), ('hy', 'hy', 'n != 1'),
-        ('bs_BA', 'bs', 'ru'), ('mk_MK', 'mk', 'n != 1'), ('bel', 'bel', 'ru'), ('gl_ES', 'gl', 'n != 1'),
+        ('mk_MK', 'mk', 'n != 1'), ('bel', 'bel', 'ru'), ('gl_ES', 'gl', 'n != 1'),
         ('eu', 'eu', 'n != 1'), ('mn', 'mn', 'n != 1'), ('ta_IN', 'ta', 'n != 1'), ('sw', 'sw', 'n != 1'), ('tl', 'tl', 'n != 1'),
     )},
 }
