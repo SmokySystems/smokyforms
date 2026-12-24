@@ -1,8 +1,41 @@
+055dcf|Pumili ng form
+d359c6|Form
+c21d00|Ipakita ang pamagat ng form
+266cc8|Ipakita ang paglalarawan ng form
+ce7fc3|Isinusulat ang paglalarawan sa mga setting ng form.
+e0a02c|Wala ka pang mga form. Gumawa ng isa sa SmokyForms sa admin menu.
+28ab5c|Piliin ang form na ipapakita rito.
+a86405|Mga pangunahing field
+6ef697|Mga pagpipilian
+5939b5|Mga espesyal na field
+ebd9be|Layout
+f56462|kung … kung gayon … kung hindi
+7f7bde|if(kondisyon, halaga kapag totoo, halaga kapag hindi totoo)
+b7f41f|I-round
+2e0e8d|round(halaga, mga decimal)
+a3ab97|Pinakamaliit
+73fc19|min(a, b, …)
+f8c8f8|Pinakamalaki
+8902cb|max(a, b, …)
+ecb62b|Mga araw sa pagitan ng mga petsa
+a6db34|days(petsa ng simula, petsa ng katapusan)
+6ff145|I-round pababa
+c17f8d|I-round pataas
+99e006|Walang sign
+921c8e|Square root
+1fe7e9|Unang pagpipilian
+580834|Ikalawang pagpipilian
+c1dd36|Ikatlong pagpipilian
 1bbdf1|Pahintulot
 a816e9|Sumasang-ayon ako sa pag-iimbak at paghawak ng website na ito sa aking data.
+7ef25f|Bloke ng teksto
+3b4836|Pamagat ng seksyon
 9499a5|Pakisuri ang iyong mga sagot
 ea76bd|Talagang malabong mangyari
 c0aa32|Napakalaki ng posibilidad
+fae5ef|Unang pahayag
+69c2c3|Ikalawang pahayag
+9f3499|Ikatlong pahayag
 f2a312|Lubos na hindi sumasang-ayon
 0ecc08|Hindi sumasang-ayon
 e9bb53|Neutral
@@ -10,34 +43,344 @@ e9bb53|Neutral
 2383b3|Lubos na sumasang-ayon
 59716c|Bansa
 57d056|Lungsod
+f1ef59|Unang item
+4e864a|Ikalawang item
+1267f9|Ikatlong item
+b37875|Umuulit na grupo
+d9f5f2|%s: bilang ng mga hilera
+16a3ac|%1$s: kabuuan ng %2$s
+1415c1|%s: bilang ng mga file
+be5d5d|at
+e81c4e|o
+35c798|Walang lamang bloke ng teksto
+b0ebea|Wala pang formula
 374bea|Susunod na pahina
 669a90|Address ng kalye
 dedefe|Apartment, unit, atbp.
 990379|Estado / Lalawigan / Rehiyon
 8a7292|ZIP / Postal code
+907db1|Wala pang mga field
+222a8b|Walang label
+5f78b2|Lohikang may kondisyon
+a4f784|I-click o i-drag ang mga field mula sa listahan sa kaliwa.
+85e07c|Field: %s
+f77af7|Itaas
+dd9f0c|Ibaba
+ed7571|I-duplicate
+f2a6c4|Burahin
+458b9d|Pagpipilian
+38b2db|Halaga sa mga kalkulasyon
+7a1920|Default
+89dc55|Tamang sagot
+400553|Pumili ng larawan
+8ae581|Larawan
+ceb473|Alisin ang pagpipilian
+015d41|Pagpipilian %d
+d02f3c|Magdagdag ng pagpipilian
+c9739f|Ang halaga ang bilang ng pagpipiliang ito sa kalkulasyon, halimbawa ang presyo nito. Sa mga checkbox, pinagsasama-sama ang mga halaga ng lahat ng may tsek na pagpipilian.
+d61d8d|Nawawalang field: %s
+a1b32d|I-click ang mga field at operator sa ibaba para buuin ang kalkulasyon.
+5de039|Buuin sa pag-click
+878cdc|Isulat ang formula
+1cdc07|I-undo
 dc30bc|I-clear
+a4ca5e|Mga field
+443847|Magdagdag muna ng mga field na numero, pagpipilian o petsa; lalabas ang mga ito rito.
+b3c582|Mga operator
+dd4fe0|Power
+8730cc|Remainder
+e9b53a|Kuwit (sa pagitan ng mga halaga ng function)
+b2ee91|Numero
+ca3aeb|Magdagdag ng numero
+229eb0|Mga kondisyon
+e93acb|Mga function
+9551cd|Talaan ng presyo
+51c45b|Talaan
+9db33f|Hilera mula sa sagot sa
+7876f8|Column mula sa sagot sa
+38dded|Isang column lang
+2c4e05|Ilagay ang presyo
+313a6a|Formula
+d9f37b|Isinusulat ang mga field bilang {field_id}. Halimbawa: {price} * {quantity} + 5
+c66f2e|Hindi pa kumpleto ang formula. Suriin ang mga panaklong, kuwit at operator.
+cc3a57|Wasto ang formula.
+5fd411|Subukan
+5aac38|Resulta:
+a2a551|ay
+b1b55b|ay hindi
+bf943a|ay walang laman
+9de408|ay may laman
+3609cb|ay mas malaki sa
+bed162|ay mas maliit sa
+857af2|ay naglalaman ng
+7bfdce|Ipakita o itago ang field na ito depende sa ibang mga sagot.
+004bf6|Aksyon
+3b2035|Ipakita ang field na ito
+c739ca|Itago ang field na ito
+6da892|Pagtutugma
+e77510|kung tugma ang lahat ng panuntunan
+83e482|kung tugma ang alinmang panuntunan
+689202|Halaga
+6f16a5|Field
+f6c0e3|Paghahambing
+964305|Alisin ang panuntunan
+9b5e7f|Magdagdag ng panuntunan
+b021df|Label
+a1fa27|Uri
+b651ef|Kinakailangan
+e4bb63|Kalahating lapad
+4589d5|Magdagdag ng field
+1767e5|Pumili ng field para baguhin ang mga setting nito.
+010131|Pamagat
+a1177e|Pamagat ng susunod na pahina
+415341|Opsyonal. Isang pahina ng form ang lahat ng nasa ibaba ng page break na ito, hanggang sa susunod.
+6224e6|Teksto bago pumili
+68753d|Halimbawang teksto
+31ce3c|Default na halaga
+b4033f|Ipakita ang mga pagpipilian bilang mga larawan
+55099e|Pumili ng larawan para sa bawat pagpipilian. Tina-tap ng mga bisita ang larawan para sumagot.
+0051cd|Mga puntos para sa tamang sagot
+13cdac|Lagyan ng tsek sa itaas ang mga tamang pagpipilian. Hindi minamarkahan ang field na walang tamang pagpipilian.
+48c7c4|Hakbang
+56eb52|Teksto sa tabi ng checkbox
+58cf98|Pinapayagan ang mga link, halimbawa sa iyong patakaran sa privacy.
+9dffbf|Teksto
+716124|Pinapayagan ang simpleng HTML.
+b27e83|Bilang ng mga bituin
+c894ee|Teksto sa ilalim ng 0
+33b580|Teksto sa ilalim ng 10
+d5786e|Mga pahayag (mga hilera)
+2af6fd|Pahayag
+541c70|Alisin ang pahayag
+3f930f|Magdagdag ng pahayag
+5a4da2|Pahayag %d
+0e9e21|Mga sagot (mga column)
+375169|Sagot
+e91e8c|Alisin ang sagot
+7485f6|Magdagdag ng sagot
+8553c0|Sagot %d
+692a25|Mga label ng dropdown
+3a5ff2|Alisin ang item
+354596|Magdagdag ng dropdown
+c111f2|Antas %d
+884f8e|Isang path bawat linya, pinaghihiwalay ng > ang mga bahagi, halimbawa: Germany > Berlin. Dalawa hanggang apat na bahagi bawat isa.
+3d3f24|Mga item na iraranggo
+7d74f3|Item
+ff19c9|Magdagdag ng item
+258c80|Item %d
+fc8df5|Humingi ng linya para sa apartment o unit
+edbee9|Humingi ng estado, lalawigan o rehiyon
+0d730a|Humingi ng bansa
+914ccb|Mga pinapayagang uri ng file
+d39f1a|Mga extension ng file, pinaghihiwalay ng kuwit. Mga uri lang na pinapayagan mismo ng WordPress ang magagamit.
+d8b894|Pinakamalaking file (MB)
+7d8c41|Hanggang %s MB ang pinapayagan ng iyong server.
+18de35|Bilang ng mga file
+fc09de|Ilakip sa email ng abiso
+b8c34f|Laging may link sa file ang email. Maaaring tanggihan ng mga mail server ang malalaking kalakip.
+91d907|Mga field ng bawat hilera
+cb5ffd|Pinakakaunting hilera
+161252|Pinakamaraming hilera
+192d51|Teksto ng button na pandagdag
 854a4e|Magdagdag ng isa pa
+d9c320|Button na Susunod
 10ac3d|Susunod
+fab2df|Button na Bumalik
 dd1f77|Nakaraan
+3ea4f7|Kalkulasyon
+b51e59|Bago ang resulta
+62cfd9|Halimbawa $
+5c6290|Pagkatapos ng resulta
+d41a8c|Halimbawa € o kg
+2b4178|Mga decimal
+e7c868|Ipakita ang resulta sa form
+16feb3|I-off para sa hakbang na ginagamit lang ng ibang kalkulasyon. Nasa email pa rin ang resulta.
+c10b7d|Tekstong pantulong
+329546|Lapad
+24e61d|Buong lapad
+945cb9|Isang-katlo
+0c7482|Dalawang-katlo
+2c5184|Isang-kapat
+934ecf|Tatlong-kapat
+42aa94|ID ng field
+98fa53|Ginagamit sa mga formula bilang {%1$s} at sa mga email bilang {field:%1$s}. Kapag binago ito, naa-update ang mga formula ng form na ito.
+08aeea|Nagbibigay ang talaan ng presyo ng halaga para sa bawat sagot, o sa bawat kumbinasyon ng dalawang sagot (halimbawa sona at laki ng pakete). Gamitin ito sa kalkulasyon sa pamamagitan ng "Talaan ng presyo". Dapat isulat ang mga pangalan ng hilera at column na eksaktong katulad ng mga pagpipilian ng mga field.
 49ee30|Pangalan
+6c3798|ID: %s
+c0dd3a|Mga hilera mula sa mga pagpipilian ng
+923419|Mga column mula sa mga pagpipilian ng
+710b83|Pangalan ng column
+dbe735|Pangalan ng hilera
+d8353e|Hilera %d
+19f6e2|Magdagdag ng hilera
+7bce62|Column %d
+b61b8f|Magdagdag ng column
+8b0629|Alisin ang huling hilera
+99a139|Alisin ang huling column
+9c6803|Burahin ang talaan
+531553|Hilera 1
+450423|Magdagdag ng talaan ng presyo
+0869e1|Itago ang mga smart tag
+1e8fdb|Ipakita ang mga smart tag
+98400a|Mga smart tag
+6311ae|Iba pa
+31671a|Maghanap ng mga pahina o mag-paste ng address
+d72175|Tema
+6d7da2|Gamitin ang estilo ng tema
+019a87|Estilo ng button
+477bdd|Bilang default, kamukha ng mga button ng iyong tema ang mga button. Pumili lang ng mga kulay kung gusto mong maiba ang mga ito.
+a9ded1|Background
+578392|Background kapag naka-hover
+1f58ec|Teksto kapag naka-hover
+31fde7|Preview
+6c8a06|Pumunta sa pahina depende sa sagot
+279038|Ang unang tumugmang panuntunan ang masusunod. Kapag walang tugma, gagamitin ang pahina sa itaas o ang mensahe.
+368d9e|Address ng pahina
+0db377|Pangkalahatan
+7df0ae|Paglalarawan ng form
+ffb213|Opsyonal. Ipinapakita sa itaas ng form kapag naka-on ang "Ipakita ang paglalarawan ng form" sa block, o gamit ang %s. Pinapayagan ang HTML.
+111082|Teksto ng button
+8da5e2|Mensahe pagkatapos ipadala
+928d86|Pinapayagan ang HTML, halimbawa <strong>, <a href="..."> o <img src="...">.
+285b0d|Quiz mode
+07040d|Markahan ang mga tamang pagpipilian ng mga radio, dropdown at checkbox na field. Makakakuha ng iskor ang bisita, at maipapakita mo ito gamit ang {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} at {quiz_result}.
+f19610|Markang pasado (porsyento)
+98f8d9|Mensahe kapag pumasa
+874319|Mensahe kapag hindi pumasa
+f52ff0|O pumunta sa pahinang ito pagkatapos ipadala
+aac08d|Iwanang blangko para ipakita na lang ang mensahe.
+57518a|Ipakita ang progress bar
+0eb631|Para sa mga form na may page break: "Hakbang 1 ng 3" sa itaas ng form.
+b8c076|Mga naka-log in na user lang ang makakasagot sa form na ito
+154221|Password ng form
+b0e4ac|Opsyonal. Kailangan itong ilagay ng mga bisita bago nila makita ang form. Iwanang blangko kung walang password.
+291d69|CAPTCHA
+86dc8e|Protektahan ang form na ito gamit ang CAPTCHA na naka-set up sa Mga Setting.
+539ec8|Wala pang naka-set up na CAPTCHA. Maaari kang magdagdag sa SmokyForms > Mga Setting. Pinoprotektahan pa rin ng trap field at pagsusuri ng oras ang bawat form.
+74b72d|Abiso sa iyo
+6cf0ea|Ine-email sa iyo ng libreng bersyon ng SmokyForms ang bawat entry at hindi ito sine-save. Sine-save ng SmokyForms Pro (malapit na) ang lahat ng entry sa iyong dashboard, na may paghahanap at CSV export. Kapag pumalya ang isang email, itinatabi ang entry sa SmokyForms > Hindi Naihatid.
+d245dd|Padalhan ako ng email para sa bawat entry
+c973ca|Ipadala sa
+61739f|Paghiwalayin ng kuwit ang maraming address.
 c7892e|Paksa
 4c2a8f|Mensahe
+8970db|Kumpirmasyon sa bisita
+71baeb|Padalhan ang bisita ng email ng kumpirmasyon
+b6c0d5|Address mula sa field
+7a2be4|Magdagdag muna ng Email field sa form.
+45949d|Magdagdag ng Bagong Form
+79fd79|Magsimula sa yari nang form o sa walang laman. Libre ang bawat template, kasama ang mga calculator.
+cc7b22|Hindi ma-save ang form.
+21954b|Lahat ng Form
+00cd1f|Pangalan ng form
+6feadb|Shortcode
+4351cf|Tingnan
+eedf6b|Sine-save…
+4abf00|I-save ang form
+35cb6e|Mga talaan ng presyo
+f4f707|Mga Setting
+864bac|Idagdag ito sa pahina gamit ang SmokyForms block o ang shortcode.
+604a9a|May mga pagbabago kang hindi pa na-save.
 c51529|Mangyaring mag-log in para sagutan ang form na ito.
 bffe9a|Mag-log in
 986b31|Hindi tama ang password.
 1162b4|Protektado ang form na ito. Ilagay ang password para buksan ito.
 2cdeeb|Buksan ang form
 6866cc|Walang ganitong form.
+d50431|Form na walang pamagat
+782d19|Na-save na ang form.
+84ad74|I-edit ang Form &lsaquo; %s
+2835b7|Hindi ka pinapayagang gawin ito.
+39741d|I-edit ang Form
+a986be|Nilo-load ang form builder…
+6db07c|Kailangan ng form builder ng JavaScript.
+a673b9|Lagyan ng tsek ang kahit isang form na i-import.
+30fd34|Pumili ng file na i-import.
+bf70e6|Masyadong malaki ang file. Mas maliit sa 2 MB ang isang export file.
+b5c69c|Walang form na mabasa mula sa file na ito.
+3bbf72|Mag-import mula sa ibang mga plugin
+23aba8|Ilipat ang iyong mga form mula sa ibang form plugin, kasama ang mga kalkulasyon, nang hindi nagbabayad para sa export nito. Kinokopya ang mga form bilang mga bagong form; walang binabago o binubura sa kabilang plugin.
+5be66d|I-import ang mga form na may tsek
+2b35a0|Walang nakitang mga form ng Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms o Ninja Forms sa site na ito.
+6a89d6|I-install ang SmokyForms sa site na may mga form, o mag-import ng export file sa ibaba.
+b658d1|Mag-import ng export file
+65b590|Piliin ang .json file na ginawa sa export ng WPForms o Gravity Forms.
+72d6d7|I-import
+9fd645|Tapos na ang pag-import.
+c50eda|Hindi Naihatid
+77c751|%s (kopya)
+645024|Mga Form
+cc06ee|Mga Setting ng SmokyForms
+cb7fd7|Pagpapadala ng email
+2932b4|Proteksyon laban sa spam
+ef7330|May nakatagong trap field at pagsusuri ng oras ang bawat form. Maaari ka ring magdagdag ng CAPTCHA; ginagamit ito sa bawat form kung saan naka-on ito sa mga setting ng form.
+ae5c96|Tanong sa matematika
+d551e9|Magtanong ng simpleng tanong sa matematika
+e3c30f|Sinasagot ng mga bisita ang maikling kuwenta gaya ng 7 + 4. Hindi nito kailangan ng account o key, at gumagana mag-isa o kasabay ng CAPTCHA.
+f75d8f|Site key
+952bf8|Secret key
+6b2bed|Naka-save. Iwanang blangko para panatilihin ito.
+3827d8|Pagsusuri ng oras
+783e8e|segundo
+615249|Itinuturing na spam ang mga form na ipinadala nang mas mabilis dito matapos mag-load ang pahina. Pinapatay ng 0 ang pagsusuri.
+b08a6c|Mga event sa analytics
+b6d6f6|Magpadala ng mga event ng form sa Google Analytics at Google Tag Manager
+120a0e|Ipinapadala ang mga event na smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit at smokyforms_error sa iyong analytics tag kung mayroon nito ang pahina (gtag o dataLayer). Walang nilo-load at walang data na napupunta sa iba.
+5d9ae3|Mga naka-block na salita
+484ee6|Isang salita o parirala bawat linya. Hindi ipinapadala ang form na may alinman sa mga ito sa mga tekstong sagot.
+daab5d|Akismet
+c218b2|Suriin ang mga tekstong sagot gamit ang Akismet
+4f9233|Ipinapadala sa Akismet ang mga tekstong sagot at ang address ng bisita para suriin.
+2722a5|I-install at i-set up ang Akismet plugin para magamit ito.
+4def17|Mga abisong hindi naihatid
+babed6|Ine-email sa iyo ng libreng bersyon ng SmokyForms ang bawat entry at hindi ito sine-save. Sine-save ng SmokyForms Pro (malapit na) ang lahat ng entry sa iyong dashboard, na may paghahanap at CSV export. Kapag hindi maipadala ang email ng abiso, itinatabi ang entry para hindi ito mawala, at maaari mo itong ipadala muli sa SmokyForms > Hindi Naihatid.
+f24a17|Itabi nang
+44fdec|araw
+851653|Mga na-upload na file
+168038|Sine-save ang mga file at lagdang ipinadala kasama ng form sa folder na uploads/smokyforms na may mga link na mahirap hulaan, at may link sa mga ito ang email.
+9ff4e0|Burahin ang mga na-upload na file pagkatapos ng
+138ce5|Pinapanatili ng 0 ang mga file hanggang sa ikaw mismo ang magbura.
+c89567|SmokyForms: hindi ma-email sa iyo ang %s entry. ¦ SmokyForms: hindi ma-email sa iyo ang %s mga entry.
+498f79|Ipakita
+effa85|Naipadala na ang entry at inalis sa listahang ito.
+f9eafc|Hindi pa rin maipadala ang entry. Suriin ang mga setting ng pagpapadala ng email.
+80da2c|Nabura na ang entry.
+24c070|Mga entry na hindi naihatid
+c0d482|Ipinadala ang mga entry na ito sa pamamagitan ng iyong mga form, pero pumalya ang email ng abiso sa iyo. Itinatabi ang mga ito rito para hindi mawala, at awtomatikong binubura pagkatapos ng bilang ng mga araw na nakatakda sa Mga Setting.
+5a569c|Walang laman dito. Naihatid ang lahat ng abiso.
+0426b1|Suriin ang mga setting ng pagpapadala ng email
+ef546f|Nabura nang form
+ccb168|Dahilan:
+50ab1d|Ipadala muli
+50d0b5|Burahin nang tuluyan ang entry na ito?
+b21c60|Oo, burahin
 5bf1f6|Hindi masuri ang form. Paki-reload ang pahina at subukan muli.
 c74c74|Pakisagot ang tanong sa matematika.
 fa4e2a|Hindi tama ang sagot sa tanong sa matematika.
 ccf88f|Pakikumpirma na hindi ka robot.
 296449|Nabigo ang pagsusuri sa robot. Pakisubukan muli.
+cd72d3|Tekstong isang linya
+c5a5c5|Tekstong talata
 ce8ae9|Email
 bcc254|Telepono
 15bbb9|Website
+7498c4|Dropdown
+6893e5|Isang pagpipilian
+c425f2|Mga checkbox
+2d9b9a|Slider
+dda9c0|Rating
+2b748e|Net Promoter Score
+3c2aa9|Likert scale
+685d8b|Mga magkakaugnay na dropdown
+37ae66|Pagraranggo
 447497|Petsa
 dd7bf2|Address
+019003|Nakatagong field
+00b768|Checkbox ng pahintulot
+c42655|Pag-upload ng file
+8c0900|Lagda
+8bcecb|Pagsusuri ng mga sagot
+fdd64f|Page break
 9303c9|Kinakailangan ang field na ito.
 86757c|Mangyaring punan ang hindi bababa sa %s hilera. ¦ Mangyaring punan ang hindi bababa sa %s hilera.
 2c2c5c|Mangyaring punan ang hindi hihigit sa %s hilera. ¦ Mangyaring punan ang hindi hihigit sa %s hilera.
@@ -55,13 +398,94 @@ caf8d8|Mangyaring maglagay ng numerong hindi hihigit sa %s.
 e3264a|Mangyaring pumili ng isa sa mga opsyon.
 93cba0|Oo
 bafd73|Hindi
+a6c2b9|Maghanap ng mga Form
+60caa9|Wala pang mga form.
+6a1885|Walang mga form sa Basurahan.
 a4d3b1|Isumite
 279099|Salamat! Naipadala na ang iyong mensahe.
 48b55f|Bagong entry: {form_title}
 81a012|Salamat sa iyong mensahe
 d93e6b|Kumusta,\n\nsalamat sa pakikipag-ugnayan sa amin. Natanggap namin ang iyong mensahe at sasagot kami sa lalong madaling panahon.\n\n{all_fields}
+4e0256|Hindi ma-convert ang isang kondisyon ng grupong "%s".
+abd31e|May ilang set ng mga kondisyon ang grupong "%s"; ang una lang ang itinabi.
+0c367a|Walang katumbas ang tag na "%s" at hindi isinama.
+bb4489|Walang katumbas ang field na "%1$s" (%2$s) at hindi isinama.
+653d3a|Hindi nailipat ang mga panuntunang may kondisyon ng "%s". Idagdag ang mga ito sa builder.
+363ac6|May mga halagang hindi numero ang ilang pagpipilian ng "%s"; 0 ang halaga ng mga ito sa kalkulasyon.
+7d4919|Hindi ma-convert ang formula ng "%1$s" at iniwang walang laman. Orihinal: %2$s
+9aac42|Hindi nailipat ang ilang panuntunang may kondisyon ng "%s". Suriin ang mga ito sa builder.
+ad2afc|Naging field na numero ang produktong "%s". Hindi inililipat ang mga pagbabayad.
+f47eb4|Ang unang abiso lang ang nailipat.
+7a5dd7|Hindi nailipat ang mga panuntunang may kondisyon at kalkulasyon ng Ninja Forms. Idagdag ang mga ito sa builder.
+fcf0d4|Hindi isinama ang kabuuang bayad na "%s". Gumamit ng field na kalkulasyon para pagsamahin ang mga presyo.
+4f93cb|Hindi isinama ang field ng pagbabayad na "%s". Tumatanggap ng bayad ang SmokyForms Pro sa pamamagitan ng PayPal.
+0d7962|Hindi nailipat ang reply-to address ng abiso.
+094a6d|Walang mga field na mababasa sa form na ito.
+fd537c|Na-import na form
+d0bcd3|Pansubok na email
+a7498e|Pansubok na email ito. Kung nababasa mo ito, gumagana ang pagpapadala ng email.
+9a7e58|Na-save na ang mga setting.
+a3fb23|Ipinadala ang pansubok na email sa %s. Tingnan ang inbox at ang spam folder.
+33de89|Hindi maipadala ang pansubok na email.
+3a9486|Maraming host ang huling naghahatid ng mga email ng WordPress, o sa spam folder. Naaayos ito ng pagpapadala sa pamamagitan ng SMTP account ng iyong email provider, nang walang hiwalay na SMTP plugin.
+51e4ba|Aktibo ang %s at ito ang humahawak sa pagpapadala ng email, kaya hindi ginagamit ang mga setting na ito.
+c2239a|SMTP
+4d7db2|Ipadala ang mga email sa pamamagitan ng SMTP account
+adac9e|Mga email lang ng mga plugin ng SmokySystems
+f8f5e1|Lahat ng email ng site na ito
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Encryption
+151adf|Walang encryption
+f6039d|Username
+dc647e|Password
+c6e6fb|Nakatakda ang password sa wp-config.php.
+0b5899|May naka-save na password. Iwanan itong blangko para panatilihin.
+d7381f|Alisin ang naka-save na password
+3b4d50|Email ng nagpadala
+250019|Gumamit ng address ng SMTP account, kung hindi ay tatanggihan ng maraming provider ang email.
+c3a7ea|Pangalan ng nagpadala
+ee1851|Magpadala ng pansubok na email
+1d6990|Lahat ng sagot
+8488fd|Natatanging halaga (isang reference number para sa bawat entry)
+6a5038|Quiz: mga puntos na nakuha
+bfdfc7|Quiz: mga posibleng puntos
+8eccc6|Quiz: porsyento
+e117e8|Quiz: markang titik (A hanggang F)
+eacf79|Quiz: mensahe ng pasado o bagsak
+7f33b6|ID ng form
+2b0b7c|Petsa at oras
+20fb21|Petsa sa sarili mong format
+816667|Pangalan ng site
+af53b1|Address ng site
+e91f72|Email ng admin ng site
+7012e0|Pahina ng form
+14614b|Pamagat ng pahina ng form
+81d3fe|ID ng pahina ng form
+cbf765|Parameter sa address ng pahina
+ec0c43|Pahinang pinanggalingan ng bisita
+787602|May-akda ng pahina ng form
+5b77c1|Email ng may-akda ng pahina
+48f19a|ID ng may-akda ng pahina
+2d5370|Bansa ng bisita (dalawang titik, kapag sinasabi ito ng iyong host)
+b044c3|IP address ng bisita
+316c29|Naka-log in na user: ID
+46154b|Naka-log in na user: ipinapakitang pangalan
+7bc7f8|Naka-log in na user: buong pangalan
+e30b67|Naka-log in na user: unang pangalan
+d46f2b|Naka-log in na user: apelyido
+2b1fed|Naka-log in na user: email
+2fe616|Naka-log in na user: field ng profile
+45fb2d|Address ng pag-log in
+a1782e|Address ng pag-log out
+500aa5|Address ng pagpaparehistro
+b4494a|Address para sa nakalimutang password
+151dca|Hindi maipadala ng site ang email.
+8f83de|Paumanhin, hindi ka pinapayagang buksan ang pahinang ito.
+9e076f|Hindi nakita
 e44380|Magaling, pumasa ka!
 592622|Hindi ka pumasa sa pagkakataong ito.
+6ac40c|SmokyForms: walang ganitong form.
 7a4842|Iwanang blangko ang field na ito
 28b263|Pakisuri ang form at subukan muli.
 54e7ab|%s bituin ¦ %s bituin
@@ -84,11 +508,219 @@ d0e7dd|Hakbang %1$s ng %2$s
 f86f98|Namarkahan bilang spam ang iyong mensahe at hindi ito naipadala.
 5934a3|Masyadong mabilis iyon. Maghintay sandali at ipadala muli ang form.
 453e43|Masyadong maraming pagsumite. Maghintay ng isang minuto at subukan muli.
+57c955|Blangkong form
+dc8972|Magsimula sa walang lamang form.
 c661cf|Form sa pakikipag-ugnayan
+dabe9b|Pangalan, email, telepono at mensahe.
+5d1cbd|Paghiling ng quote
+0269ab|Nagbibigay ng tinatayang presyo ang serbisyo, mga dagdag at laki.
+c2ba7e|Serbisyo
+9986c1|Pangunahing paglilinis
+cc16d7|Masusing paglilinis
+e285c9|Laki (m²)
+0a3f08|Mga dagdag
+aea234|Mga bintana
+2623fa|Balkonahe
+482690|Oven
+cebbfc|Tinatayang presyo
+655157|Form ng order
+3a11e0|Mga produktong may dami, paghahatid at diskuwento kapag lampas sa isang halaga.
+70fc36|Produkto A – 12.00 bawat isa
+6e18dd|Produkto B – 18.50 bawat isa
+065ab3|Paghahatid
+9ae3c9|Kukunin nang personal
+eb6d8a|Standard
+b144fa|Express
+2194aa|Subtotal
+48909c|Diskuwento (10% kapag lampas 100)
 96b014|Kabuuan
+6fb3df|Booking na may mga gabi
+80068a|Ibinibigay ng mga petsa ng pagdating at pag-alis ang bilang ng mga gabi at ang presyo.
+83bb56|Paghiling ng booking
+885b3c|Pagdating
+5be0fa|Pag-alis
+cc3abc|Kuwarto
+3bf8f2|Standard – 80 bawat gabi
+3ac878|Suite – 140 bawat gabi
+e10758|Mga gabi
+360114|Presyo
+e6e2d9|Presyo ng pagpapadala mula sa talaan ng mga sona at laki ng pakete.
+0ea6b9|Presyo ng pagpapadala
+b3ff99|Sona
+93b3d7|Sona 1
+ac4ff7|Sona 2
+c48837|Sona 3
+f38e90|Pakete
+266006|Maliit
+87f8a6|Katamtaman
+3a69b3|Malaki
+3e1c4b|Mga presyo ng pagpapadala
+348100|BMI calculator
+d7659b|Body mass index mula sa taas at timbang.
+20fbaa|Taas (cm)
+917216|Timbang (kg)
+869598|Ang iyong BMI
 94966d|Ipadala
+f3cda5|Calculator ng utang
+cb8a5f|Buwanang bayad mula sa halaga, interes at tagal.
+59efa4|Halaga ng utang
+202d38|Taunang interes (%)
+a92ac9|Tagal (mga buwan)
+647bd0|Buwanang bayad
+969c43|Feedback ng customer
+043168|Star rating na may mga kasunod na tanong na nakadepende sa rating.
+3936da|Paano mo ire-rate ang iyong karanasan?
+f04b38|Ano ang pinakanagustuhan mo?
+4a179f|Ano ang dapat naming pagbutihin?
+c2be8a|Irerekomenda mo ba kami sa isang kaibigan?
+d62968|Salamat sa iyong feedback!
+970517|Survey ng Net Promoter Score
+91b450|0 hanggang 10 na iskor ng rekomendasyon na may kasunod na tanong na nakadepende sa iskor.
+20cd0e|Gaano kalaki ang posibilidad na irekomenda mo kami sa kaibigan o katrabaho?
+b5f287|Ano ang pinakagusto mo sa amin?
+16b641|Ano ang maaari naming pagbutihin?
+ea5957|Email (opsyonal)
+f29f75|Survey ng kasiyahan
+4bf430|Isang Likert scale, isang pagraranggo at isang bukas na tanong.
+f6e1a6|Gaano ka sumasang-ayon sa mga pahayag na ito?
+2d4011|Naabot ng serbisyo ang aking mga inaasahan.
+2d6c5e|Matulungin ang mga tauhan.
+c4061f|Makatwiran ang presyo.
+717016|Iranggo ang mga ito ayon sa halaga nila sa iyo.
+571094|Kalidad
+44877c|Bilis
+db5eb8|Suporta
+4282fc|May iba ka pa bang gustong sabihin sa amin?
+47b537|Aplikasyon sa trabaho
+155113|Dalawang pahina na may pag-upload ng CV.
+5fda1c|Ang iyong aplikasyon
+e22ca6|Posisyong inaaplayan mo
+755b7f|Ang iyong CV
+50521e|Cover letter
+77657c|Salamat! Natanggap namin ang iyong aplikasyon.
+c1014b|Pagpaparehistro sa kaganapan
+b266f3|Magrehistro ng ilang tao nang sabay-sabay; sumusunod ang kabuuan sa mga tiket.
+0bff4c|Mga dadalo
+195693|Magdagdag ng tao
 f11b36|Buong pangalan
+c75143|Tiket
+abce00|Matanda – 25
+2d337d|Bata – 10
+4c5fb9|Donasyon
+4a8bcd|Takda o sariling halaga, isang beses o paulit-ulit.
+c8c648|Halaga ng donasyon
+0433fb|Ibang halaga
+19cb78|Gaano kadalas?
+f428d4|Isang beses
+9030e3|Buwanan
+cf5ea7|Taunan
+396c94|Salamat sa iyong bukas-palad na suporta!
+266794|Pag-sign up sa newsletter
+58d202|Mangolekta ng mga email address na may checkbox ng pahintulot.
 20db0b|Unang pangalan
+47c27b|Tungkol saan ang gusto mong malaman?
+dd1ba1|Mga balita
+9461be|Mga alok
+87f9f7|Mga kaganapan
+7a313c|Sumasang-ayon akong tumanggap ng mga email at maaari akong mag-unsubscribe anumang oras.
+85beb7|Naka-subscribe ka na. Salamat!
+765ed7|Aplikasyon sa pagiging miyembro
+eeaf7c|Mga detalye sa pakikipag-ugnayan, address at ang uri ng pagiging miyembro.
+f8baec|Uri ng pagiging miyembro
+2dd447|Indibidwal
+cefc4f|Pamilya
+f5c0a1|Mag-aaral
+effcae|Bakit mo gustong sumali?
+773b64|Form ng pahintulot
+f76b4d|Isang pahayag na babasahin, isang checkbox, isang lagda at isang petsa.
+a1371f|Isulat dito ang pahayag na dapat basahin ng mga tao.
+92997e|Nabasa ko at sumasang-ayon ako sa pahayag sa itaas.
+f2969d|Salamat. Naitala na ang iyong pahintulot.
+5289f1|Testimonya
+c65996|Isang rating at ilang salita mula sa iyong mga customer.
+99b729|Paano mo kami ire-rate?
+2ee64e|Ang iyong testimonya
+bc12d8|Maaari ninyong ilathala ang aking testimonya sa inyong website.
+b1e709|Salamat sa iyong testimonya!
+c1db6b|Paglahok sa paligsahan
+40ae90|Mga paglahok na may pagsang-ayon sa mga patakaran ng paligsahan.
+eb3641|Ang iyong paglahok
+d1fca0|Tinatanggap ko ang mga patakaran ng paligsahan.
+145d28|Natanggap na ang iyong paglahok. Good luck!
+c24f9e|Order ng gift certificate
+07686b|Ang halaga, ang tatanggap at isang personal na mensahe.
+b2f406|Halaga
+e53280|Pangalan ng tatanggap
+094fba|Email ng tatanggap
+17e9ad|Personal na mensahe
+a25120|Pagpaparehistro sa webinar
+331f97|Pangalan, email, kumpanya at isang tanong para sa tagapagsalita.
 1c76cb|Kumpanya
+676ac6|Paano mo kami nalaman?
+14e69b|Search engine
+57b76f|Social media
+d30feb|Kaibigan o katrabaho
+5b89f9|Isang tanong para sa tagapagsalita
+cb9282|Nakarehistro ka na. Ipapadala namin sa iyo ang mga detalye sa email.
+779814|Paghiling ng suporta
+223f9d|Paksa, priyoridad, isang paglalarawan at isang screenshot.
+25812b|Paksa
+780c46|Pagsingil
+40f736|Teknikal na problema
+08bd40|Account
+502996|Priyoridad
+28d0ed|Mababa
+960b44|Karaniwan
+655d20|Mataas
+3afbd9|Screenshot
+6741d8|Salamat! Natanggap namin ang iyong hiling at sasagot kami sa lalong madaling panahon.
+085c97|Pagpaparehistro sa kurso
+caf20f|Pumili ng kurso at gustong oras.
+3730c9|Kurso
+bdae87|Kurso para sa baguhan
+c8d0e9|Kursong intermediate
+34d963|Kursong advanced
+e756c3|Gustong oras
+e69f4a|Mga araw ng trabaho
+ff5338|Mga gabi
+b4d22f|Mga katapusan ng linggo
+d1a9e1|May dapat ba kaming malaman?
+32d352|Salamat! Natanggap namin ang iyong pagpaparehistro.
+3af76c|Pagtatanong tungkol sa proyekto
+da7616|Uri ng proyekto, badyet, petsa ng simula at mga detalye.
+ad6b4d|Uri ng proyekto
+96009b|Bagong website
+7c8111|Bagong disenyo
+153b50|Online na tindahan
+fdcda9|Gustong petsa ng simula
+822bea|Badyet
+5a3f1a|Mga detalye ng proyekto
+ae2abe|Project brief (opsyonal)
+2f65ea|Salamat! Pag-aaralan namin ang iyong proyekto at babalikan ka namin.
+07ac32|Paghiling ng sponsorship
+efa0c6|Para sa mga organisasyong gustong mag-sponsor sa iyo.
+d6b258|Organisasyon
+209802|Package
+a0df72|Tanso
+f96e34|Pilak
+9768fe|Ginto
+04602f|Ikuwento sa amin ang iyong organisasyon
+a7ed57|Salamat! Makikipag-ugnayan kami sa iyo tungkol sa sponsorship.
+ab458f|Quiz
+937cbb|Mga tamang sagot, puntos at markang pasado. Nakikita ng bisita ang iskor.
+cb0b4a|Ano ang kabisera ng France?
+22b870|Alin sa mga numerong ito ang prime?
+fefeef|Ilang araw mayroon ang isang linggo?
 bba306|Nakakuha ka ng {quiz_score} sa {quiz_total} puntos ({quiz_percent}%). {quiz_result}
+69aa1a|Lokasyon ng paghahatid
+cea28f|Mga magkakaugnay na dropdown: sumusunod sa bansa ang listahan ng mga lungsod.
+b50ae1|Saan namin ihahatid?
+0095a9|I-export
+749781|%d form ang na-import. ¦ %d mga form ang na-import.
+e777c7|%d form ang nilaktawan dahil wala itong mga field. ¦ %d mga form ang nilaktawan dahil wala silang mga field.
+1de8a1|Hindi ito export file ng SmokyForms. Pumili ng .json file na ginawa sa I-export.
+fd3edf|Mag-import ng mga form
+c7f171|Pumili ng .json file na ginawa sa I-export sa site na ito o sa iba. Idinadagdag ang mga form bilang mga bagong form; walang napapatungan.
 ccdac9|Hindi ma-upload ang %s. Pakisubukan muli.
+fb65b2|SmokyForms – Form Builder na may mga Kalkulasyon
+9958f8|Drag and drop na form builder na may libreng mga kalkulasyon. Gumawa ng mga contact form, form ng quote at order at mga calculator nang hindi nagsusulat ng mga formula.
