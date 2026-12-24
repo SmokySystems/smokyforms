@@ -77,7 +77,8 @@ def check(code, T):
     for e in entries:
         tr = T.get(e['msgid'])
         if not tr:
-            problems.append('MISSING: ' + e['msgid'])
+            if not LOCALES[code].get('partial'):
+                problems.append('MISSING: ' + e['msgid'])
             continue
         if e['plural'] and (not isinstance(tr, list) or len(tr) != n):
             problems.append('PLURAL FORMS (need %d): %s' % (n, e['msgid']))
