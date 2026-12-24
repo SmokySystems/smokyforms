@@ -18,6 +18,13 @@ final class Translate {
 	const CONTEXT = 'SmokyForms';
 
 	/**
+	 * Whether switch_to() loaded only the texts of the plugin.
+	 *
+	 * @var bool
+	 */
+	private static $own = false;
+
+	/**
 	 * Registers hooks.
 	 */
 	public static function hooks() {
@@ -54,14 +61,30 @@ final class Translate {
 	 * form has no page of its own, so on a site with several languages it runs in the main language.
 	 *
 	 * @param string $locale Locale posted with the form, for example pt_BR.
-	 * @return bool Whether the language was switched (then call restore_previous_locale()).
+	 * @return bool Whether the language was switched (then call restore()).
 	 */
 	public static function switch_to( $locale ) {
 		if ( ! preg_match( '/^[A-Za-z0-9_]{2,20}$/', $locale ) || determine_locale() === $locale ) {
 			return false;
 		}
-		// WordPress itself refuses languages that are not installed on the site.
-		return switch_to_locale( $locale );
+		if ( switch_to_locale( $locale ) ) {
+			return true;
+		}
+		// WordPress itself refuses languages that are not installed on the site; the plugin brings its own files.
+		self::$own = Languages::load( $locale );
+		return self::$own;
+	}
+
+	/**
+	 * Goes back to the language of the request after switch_to() returned true.
+	 */
+	public static function restore() {
+		if ( self::$own ) {
+			self::$own = false;
+			Languages::unload();
+			return;
+		}
+		restore_previous_locale();
 	}
 
 	/**

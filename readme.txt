@@ -85,7 +85,7 @@ Files and signatures are saved in the folder `wp-content/uploads/smokyforms` wit
 
 = Your language =
 
-English by default, the plugin follows the language of your site or, with Polylang or WPML, of each page. Complete translations into 63 languages are included, and the texts your visitors see are included in 20 more, so there is nothing to install. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
+English by default, the plugin follows the language of your site or, with Polylang or WPML, of each page. Complete translations into 83 languages are included, so there is nothing to install. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
 
 = Support =
 
@@ -150,6 +150,10 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.6 =
+* The admin screens, the form builder and the templates are now also completely translated into Persian, Thai, Malay, Bengali, Urdu, Azerbaijani, Kazakh, Uzbek, Georgian, Armenian, Albanian, Bosnian, Macedonian, Belarusian, Galician, Basque, Mongolian, Tamil, Swahili and Tagalog. 83 languages are complete.
+* Sites with several languages: the messages after sending a form now also follow the page when WordPress itself has no language files for that language.
 
 = 0.6.5 =
 * Everything your visitors see (labels, buttons, messages, emails) is now also available in Persian, Thai, Malay, Bengali, Urdu, Azerbaijani, Kazakh, Uzbek, Georgian, Armenian, Albanian, Bosnian, Macedonian, Belarusian, Galician, Basque, Mongolian, Tamil, Swahili and Tagalog. The admin screens in these languages follow.

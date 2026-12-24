@@ -204,7 +204,7 @@ final class Submission {
 		$switched = Translate::switch_to( isset( $post['smokyforms_locale'] ) && is_string( $post['smokyforms_locale'] ) ? $post['smokyforms_locale'] : '' );
 		$result   = self::handle( $id, $post, $files );
 		if ( $switched ) {
-			restore_previous_locale();
+			Translate::restore();
 		}
 		return $result;
 	}

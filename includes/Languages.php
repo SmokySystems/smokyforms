@@ -69,6 +69,47 @@ final class Languages {
 	}
 
 	/**
+	 * Loads the included translations of a language that WordPress itself cannot switch to, because its
+	 * own language files are not on the site. Only texts of the plugin and its add-ons change.
+	 *
+	 * @param string $locale Locale.
+	 * @return bool Whether the language is included (then call unload()).
+	 */
+	public static function load( $locale ) {
+		$loaded = false;
+		foreach ( self::$dirs as $domain => $dir ) {
+			$best = self::best( $domain, $locale );
+			if ( '' !== $best ) {
+				self::forget( $domain );
+				$loaded = load_textdomain( $domain, $dir . $domain . '-' . $best . '.mo', determine_locale() ) || $loaded;
+			}
+		}
+		return $loaded;
+	}
+
+	/**
+	 * Goes back to the language of the request after load().
+	 */
+	public static function unload() {
+		foreach ( array_keys( self::$dirs ) as $domain ) {
+			self::forget( $domain );
+		}
+	}
+
+	/**
+	 * Drops the loaded texts of a text domain; WordPress loads them again when they are needed.
+	 *
+	 * @param string $domain Text domain.
+	 */
+	private static function forget( $domain ) {
+		unload_textdomain( $domain, true );
+		// Since WordPress 6.5 the files stay loaded for a text domain that may be loaded again.
+		if ( class_exists( '\WP_Translation_Controller' ) ) {
+			\WP_Translation_Controller::get_instance()->unload_textdomain( $domain );
+		}
+	}
+
+	/**
 	 * Chooses the .mo file. Files that the site owner keeps elsewhere are left alone.
 	 *
 	 * @param string $file   File WordPress wants to load.
