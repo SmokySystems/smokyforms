@@ -1,0 +1,3025 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: af\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "Kies ’n vorm"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "Vorm"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "Wys die vormtitel"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "Wys die vormbeskrywing"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "Die beskrywing word in die vorminstellings geskryf."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "Jy het nog geen vorms nie. Skep een onder SmokyForms in die adminkieslys."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "Kies die vorm wat hier gewys moet word."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "Basiese velde"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "Keuses"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "Spesiale velde"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "Uitleg"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "as … dan … anders"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(voorwaarde, waarde as waar, waarde as onwaar)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "Rond af"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(waarde, desimale)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "Kleinste"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "Grootste"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "Dae tussen datums"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(begindatum, einddatum)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "Rond ondertoe af"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "Rond boontoe af"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "Sonder teken"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "Vierkantswortel"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "Eerste keuse"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "Tweede keuse"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "Derde keuse"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "Toestemming"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "Ek stem in tot die berging en hantering van my data deur hierdie webwerf."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "Teksblok"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "Afdelingsopskrif"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "Gaan asseblief jou antwoorde na"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Glad nie waarskynlik nie"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Uiters waarskynlik"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "Stelling een"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "Stelling twee"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "Stelling drie"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Stem beslis nie saam nie"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Stem nie saam nie"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Neutraal"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "Stem saam"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Stem beslis saam"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Land"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Stad"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "Eerste item"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "Tweede item"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "Derde item"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "Herhalende groep"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: aantal rye"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: totaal van %2$s"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: aantal lêers"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "en"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "of"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "Leë teksblok"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "Nog geen formule nie"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "Volgende bladsy"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "Straatadres"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "Woonstel, eenheid, ens."
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "Staat / Provinsie / Streek"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "Poskode"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "Nog geen velde nie"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "Geen etiket nie"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "Voorwaardelike logika"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "Klik of sleep velde uit die lys aan die linkerkant."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "Veld: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "Skuif op"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "Skuif af"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "Dupliseer"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "Skrap"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "Keuse"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "Waarde in berekeninge"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "Verstek"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Regte antwoord"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "Kies ’n prent"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "Prent"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "Verwyder keuse"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "Keuse %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "Voeg keuse by"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "Die waarde is waarvoor hierdie keuse in ’n berekening tel, byvoorbeeld die prys. Vir merkblokkies word die waardes van alle gemerkte keuses bymekaargetel."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "Ontbrekende veld: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "Klik op die velde en operatore hieronder om die berekening te bou."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "Bou deur te klik"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "Skryf die formule"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "Ontdoen"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "Vee uit"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "Velde"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "Voeg eers getal-, keuse- of datumvelde by; hulle verskyn hier."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "Operatore"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "Mag"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "Res"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "Komma (tussen waardes van ’n funksie)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "Getal"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "Voeg getal by"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "Voorwaardes"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "Funksies"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "Prystabel"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "Tabel"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "Ry uit die antwoord van"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "Kolom uit die antwoord van"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "Net een kolom"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "Voeg prys in"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "Formule"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "Velde word as {field_id} geskryf. Voorbeeld: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "Die formule is nog nie volledig nie. Gaan hakies, kommas en operatore na."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "Die formule is geldig."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "Probeer dit"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "Resultaat:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "is"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "is nie"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "is leeg"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "is nie leeg nie"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "is groter as"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "is kleiner as"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "bevat"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "Wys of versteek hierdie veld na gelang van ander antwoorde."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "Aksie"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "Wys hierdie veld"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "Versteek hierdie veld"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "Pas"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "as alle reëls pas"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "as enige reël pas"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "Waarde"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "Veld"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "Vergelyking"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "Verwyder reël"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "Voeg reël by"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "Etiket"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "Tipe"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "Verpligtend"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "Halwe breedte"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "Voeg veld by"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "Kies ’n veld om sy instellings te verander."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "Opskrif"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "Titel van die volgende bladsy"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "Opsioneel. Alles onder hierdie breek, tot by die volgende een, is een bladsy van die vorm."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "Teks voordat ’n keuse gemaak is"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "Plekhouer"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "Verstekwaarde"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "Wys die keuses as prente"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "Kies ’n prent vir elke keuse. Besoekers tik op die prent om te antwoord."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Punte vir die regte antwoord"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Merk die regte keuses hierbo. ’n Veld sonder ’n regte keuse word nie gepunt nie."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "Stap"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "Teks langs die merkblokkie"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "Skakels word toegelaat, byvoorbeeld na jou privaatheidsbeleid."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "Teks"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "Basiese HTML word toegelaat."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "Aantal sterre"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "Teks onder 0"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "Teks onder 10"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "Stellings (rye)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "Stelling"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "Verwyder stelling"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "Voeg stelling by"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "Stelling %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "Antwoorde (kolomme)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "Antwoord"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "Verwyder antwoord"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "Voeg antwoord by"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "Antwoord %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Etikette van aftreklyste"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "Verwyder item"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Voeg aftreklys by"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "Vlak %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Een pad per reël, dele geskei deur >, byvoorbeeld: Germany > Berlin. Twee tot vier dele elk."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Items om te rangskik"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Item"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "Voeg item by"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "Item %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "Vra vir ’n woonstel- of eenheidsreël"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "Vra vir ’n staat, provinsie of streek"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "Vra vir die land"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "Toegelate lêertipes"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "Lêeruitbreidings, geskei deur kommas. Net tipes wat WordPress self toelaat, kan gebruik word."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "Grootste lêer (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "Jou bediener laat tot %s MB toe."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "Aantal lêers"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "Heg by die kennisgewing-e-pos aan"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "Die e-pos bevat altyd ’n skakel na die lêer. Posbedieners kan groot aanhegsels weier."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "Velde van elke ry"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "Minste rye"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "Meeste rye"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "Teks van die byvoegknoppie"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "Voeg nog een by"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "Volgende-knoppie"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "Volgende"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "Terug-knoppie"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "Vorige"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "Berekening"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "Voor die resultaat"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "Byvoorbeeld $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "Na die resultaat"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "Byvoorbeeld € of kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "Desimale"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "Wys die resultaat in die vorm"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "Skakel af vir ’n stap wat net ander berekeninge gebruik. Die resultaat is steeds in die e-pos."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "Hulpteks"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "Breedte"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "Volle breedte"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Een derde"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Twee derdes"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Een kwart"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Drie kwarte"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "Veld-ID"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "Word in formules as {%1$s} en in e-posse as {field:%1$s} gebruik. As jy dit verander, word die formules van hierdie vorm bygewerk."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "’n Prystabel gee ’n waarde vir elke antwoord, of vir elke kombinasie van twee antwoorde (byvoorbeeld sone en pakkiegrootte). Gebruik dit in ’n berekening met “Prystabel”. Ry- en kolomname moet presies soos die keuses van die velde geskryf word."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "Naam"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "Rye uit die keuses van"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "Kolomme uit die keuses van"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "Kolomnaam"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "Rynaam"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "Ry %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "Voeg ry by"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "Kolom %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "Voeg kolom by"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "Verwyder laaste ry"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "Verwyder laaste kolom"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "Skrap tabel"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "Ry 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "Voeg prystabel by"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "Versteek slim etikette"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "Wys slim etikette"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "Slim etikette"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "Ander"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "Soek bladsye of plak ’n adres"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "Tema"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "Gebruik die temastyl"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "Knoppiestyl"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "By verstek lyk die knoppies soos dié van jou tema. Kies net kleure as jy hulle anders wil hê."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "Agtergrond"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "Agtergrond met muis daaroor"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "Teks met muis daaroor"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "Voorskou"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "Gaan na ’n bladsy na gelang van ’n antwoord"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "Die eerste reël wat pas, geld. As niks pas nie, word die bladsy hierbo of die boodskap gebruik."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "Bladsyadres"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "Algemeen"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "Vormbeskrywing"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "Opsioneel. Word bo die vorm gewys wanneer “Wys die vormbeskrywing” in die blok aan is, of met %s. HTML word toegelaat."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "Knoppieteks"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "Boodskap ná versending"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML word toegelaat, byvoorbeeld <strong>, <a href=\"...\"> of <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Vasvramodus"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Merk die regte keuses van enkelkeuse-, aftreklys- en merkblokkievelde. Die besoeker kry ’n telling, en jy kan dit wys met {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} en {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Slaagpunt (persent)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Boodskap as geslaag"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Boodskap as nie geslaag nie"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "Of gaan ná versending na hierdie bladsy"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "Laat leeg om eerder die boodskap te wys."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "Wys die vorderingsbalk"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "Vir vorms met bladsybreke: “Stap 1 van 3” bo die vorm."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "Net aangemelde gebruikers kan hierdie vorm invul"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "Vormwagwoord"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "Opsioneel. Besoekers moet dit invoer voordat hulle die vorm sien. Laat leeg vir geen wagwoord nie."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "Beskerm hierdie vorm met die CAPTCHA wat onder Instellings opgestel is."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "Daar is nog geen CAPTCHA opgestel nie. Jy kan een onder SmokyForms > Instellings byvoeg. Die lokvalveld en tydkontrole beskerm in elk geval elke vorm."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "Kennisgewing aan jou"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "Die gratis weergawe van SmokyForms stuur elke inskrywing per e-pos aan jou en stoor dit nie. SmokyForms Pro (binnekort beskikbaar) stoor alle inskrywings in jou paneelbord, met soek en CSV-uitvoer. As ’n e-pos misluk, word die inskrywing onder SmokyForms > Nie afgelewer nie gehou."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "Stuur vir my ’n e-pos vir elke inskrywing"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "Stuur aan"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "Skei verskeie adresse met kommas."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "Onderwerp"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "Boodskap"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "Bevestiging aan die besoeker"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "Stuur ’n bevestigings-e-pos aan die besoeker"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "Adres uit die veld"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "Voeg eers ’n e-posveld by die vorm."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "Voeg nuwe vorm by"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "Begin met ’n klaargemaakte vorm of ’n leë een. Elke sjabloon, sakrekenaars ingesluit, is gratis."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "Die vorm kon nie gestoor word nie."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "Alle vorms"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "Vormnaam"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "Kortkode"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "Bekyk"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "Besig om te stoor…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "Stoor vorm"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "Prystabelle"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "Instellings"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "Voeg dit by ’n bladsy met die SmokyForms-blok of die kortkode."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "Jy het ongestoorde veranderinge."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Meld asseblief aan om hierdie vorm in te vul."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Meld aan"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Die wagwoord is nie korrek nie."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Hierdie vorm is beskerm. Voer die wagwoord in om dit oop te maak."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Maak die vorm oop"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "Hierdie vorm bestaan nie."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "Vorm sonder titel"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "Vorm gestoor."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "Wysig vorm &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "Jy mag dit nie doen nie."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "Wysig vorm"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "Laai tans die vormbouer…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "Die vormbouer vereis JavaScript."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Merk ten minste een vorm om in te voer."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Kies ’n lêer om in te voer."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Die lêer is te groot. ’n Uitvoerlêer is kleiner as 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Geen vorm kon uit hierdie lêer gelees word nie."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Voer uit ander inproppe in"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Skuif jou vorms uit ’n ander vorminprop, berekeninge ingesluit, sonder om vir die uitvoer daarvan te betaal. Die vorms word as nuwe vorms gekopieer; niks word in die ander inprop verander of geskrap nie."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Voer die gemerkte vorms in"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Geen vorms van Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms of Ninja Forms is op hierdie werf gevind nie."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Installeer SmokyForms op die werf wat die vorms het, of voer ’n uitvoerlêer hieronder in."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Voer ’n uitvoerlêer in"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Kies die .json-lêer wat met die uitvoer van WPForms of Gravity Forms gemaak is."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Voer in"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Invoer voltooi."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "Nie afgelewer nie"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (kopie)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "Vorms"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "SmokyForms-instellings"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "E-posversending"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "Strooiposbeskerming"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "Elke vorm het ’n versteekte lokvalveld en ’n tydkontrole. Jy kan ook ’n CAPTCHA byvoeg; dit word gebruik op elke vorm waar dit in die vorminstellings aangeskakel is."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "Wiskundevraag"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "Vra ’n eenvoudige wiskundevraag"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "Besoekers los ’n klein som soos 7 + 4 op. Dit vereis geen rekening of sleutel nie, en werk op sy eie of saam met ’n CAPTCHA."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "Werfsleutel"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "Geheime sleutel"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "Gestoor. Laat leeg om dit te behou."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "Tydkontrole"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "sekondes"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "Vorms wat vinniger as dit ná die laai van die bladsy gestuur word, word as strooipos hanteer. 0 skakel die kontrole af."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Ontledingsgebeurtenisse"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Stuur vormgebeurtenisse na Google Analytics en Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Die gebeurtenisse smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit en smokyforms_error word na jou ontledingsetiket gestuur as die bladsy een het (gtag of dataLayer). Niks word gelaai nie en geen data gaan elders heen nie."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "Geblokkeerde woorde"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "Een woord of frase per reël. ’n Vorm waarvan die teksantwoorde een daarvan bevat, word nie gestuur nie."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "Gaan die teksantwoorde met Akismet na"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "Die teksantwoorde en die besoeker se adres word na Akismet gestuur om dit na te gaan."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "Installeer en stel die Akismet-inprop op om dit te gebruik."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "Kennisgewings wat nie afgelewer is nie"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "Die gratis weergawe van SmokyForms stuur elke inskrywing per e-pos aan jou en stoor dit nie. SmokyForms Pro (binnekort beskikbaar) stoor alle inskrywings in jou paneelbord, met soek en CSV-uitvoer. Wanneer ’n kennisgewing-e-pos nie gestuur kan word nie, word die inskrywing gehou sodat dit nie verlore gaan nie, en jy kan dit weer stuur onder SmokyForms > Nie afgelewer nie."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "Hou vir"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "dae"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "Opgelaaide lêers"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "Lêers en handtekeninge wat saam met ’n vorm gestuur word, word in die gids uploads/smokyforms gestoor met skakels wat moeilik is om te raai, en die e-pos bevat skakels daarna."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "Skrap opgelaaide lêers ná"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 hou die lêers totdat jy dit self skrap."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: %s inskrywing kon nie per e-pos aan jou gestuur word nie."
+msgstr[1] "SmokyForms: %s inskrywings kon nie per e-pos aan jou gestuur word nie."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "Wys"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "Die inskrywing is gestuur en van hierdie lys verwyder."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "Die inskrywing kon steeds nie gestuur word nie. Gaan die instellings vir e-posversending na."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "Die inskrywing is geskrap."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "Inskrywings wat nie afgelewer is nie"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "Hierdie inskrywings is deur jou vorms gestuur, maar die kennisgewing-e-pos aan jou het misluk. Dit word hier gehou sodat dit nie verlore gaan nie, en outomaties geskrap ná die aantal dae wat onder Instellings gestel is."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "Niks hier nie. Alle kennisgewings is afgelewer."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "Gaan die instellings vir e-posversending na"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "Geskrapte vorm"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "Rede:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "Stuur weer"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "Skrap hierdie inskrywing permanent?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "Ja, skrap"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "Die vorm kon nie nagegaan word nie. Herlaai asseblief die bladsy en probeer weer."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "Beantwoord asseblief die wiskundevraag."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "Die antwoord op die wiskundevraag is nie reg nie."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "Bevestig asseblief dat jy nie ’n robot is nie."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "Die robottoets het misluk. Probeer asseblief weer."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "Enkelreëlteks"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "Paragraafteks"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "E-pos"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "Telefoon"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "Webwerf"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "Aftreklys"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "Enkelkeuse"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "Merkblokkies"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "Skuifbalk"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "Gradering"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "Likertskaal"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Gekoppelde aftreklyste"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "Rangorde"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "Datum"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "Adres"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "Versteekte veld"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "Toestemmingsblokkie"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "Lêeroplaai"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "Handtekening"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "Gaan antwoorde na"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "Bladsybreek"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "Hierdie veld is verpligtend."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "Vul asseblief ten minste %s ry in."
+msgstr[1] "Vul asseblief ten minste %s rye in."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "Vul asseblief hoogstens %s ry in."
+msgstr[1] "Vul asseblief hoogstens %s rye in."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "Beantwoord asseblief elke ry."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "Kies asseblief elke opsie."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "Vul asseblief die volledige adres in."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "Die handtekening kon nie gelees word nie. Teken asseblief weer."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "Voer asseblief ’n geldige e-posadres in."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "Voer asseblief ’n geldige webadres in."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "Voer asseblief ’n geldige telefoonnommer in."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "Voer asseblief ’n getal in."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "Voer asseblief ’n getal van ten minste %s in."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "Voer asseblief ’n getal van hoogstens %s in."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "Voer asseblief ’n geldige datum in."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "Kies asseblief een van die opsies."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "Nee"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "Soek vorms"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "Nog geen vorms nie."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "Geen vorms in die asblik nie."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "Dien in"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "Dankie! Jou boodskap is gestuur."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "Nuwe inskrywing: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "Dankie vir jou boodskap"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"Hallo,\n"
+"\n"
+"dankie dat jy ons gekontak het. Ons het jou boodskap ontvang en sal binnekort antwoord.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "’n Voorwaarde van die groep “%s” kon nie omgeskakel word nie."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "Die groep “%s” het verskeie stelle voorwaardes; net die eerste is behou."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Die etiket “%s” het geen ekwivalent nie en is weggelaat."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Veld “%1$s” (%2$s) het geen ekwivalent nie en is weggelaat."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Die voorwaardelike reëls van “%s” is nie oorgedra nie. Voeg dit in die bouer by."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Sommige keuses van “%s” het waardes wat nie getalle is nie; hul berekeningswaarde is 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Die formule van “%1$s” kon nie omgeskakel word nie en is leeg gelaat. Oorspronklik: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Sommige voorwaardelike reëls van “%s” kon nie oorgedra word nie. Gaan dit in die bouer na."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Die produk “%s” het ’n getalveld geword. Betalings word nie oorgedra nie."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Net die eerste kennisgewing is oorgedra."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Voorwaardelike reëls en berekeninge van Ninja Forms is nie oorgedra nie. Voeg dit in die bouer by."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Die betalingstotaal “%s” is weggelaat. Gebruik ’n berekeningsveld om pryse bymekaar te tel."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Die betaalveld “%s” is weggelaat. SmokyForms Pro neem betalings deur PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Die antwoordadres (reply-to) van die kennisgewing is nie oorgedra nie."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Hierdie vorm het geen velde wat gelees kon word nie."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Ingevoerde vorm"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "Toets-e-pos"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "Dit is ’n toets-e-pos. As jy dit kan lees, werk e-posversending."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "Instellings gestoor."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "Die toets-e-pos is na %s gestuur. Kyk in die inkassie en die strooiposgids."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "Die toets-e-pos kon nie gestuur word nie."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "Baie gashere lewer WordPress se e-posse laat af, of in die strooiposgids. As jy dit deur die SMTP-rekening van jou e-posverskaffer stuur, los dit die probleem op sonder ’n aparte SMTP-inprop."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s is aktief en hanteer e-posversending, dus word hierdie instellings nie gebruik nie."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "Stuur e-posse deur ’n SMTP-rekening"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "Net die e-posse van SmokySystems-inproppe"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "Alle e-posse van hierdie werf"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP-bediener"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "Poort"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "Enkripsie"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "Geen enkripsie nie"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "Wagwoord"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "Die wagwoord is in wp-config.php gestel."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "’n Wagwoord is gestoor. Laat dit leeg om dit te behou."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "Verwyder die gestoorde wagwoord"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "Afsender-e-pos"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "Gebruik ’n adres van die SMTP-rekening, anders weier baie verskaffers die e-pos."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "Afsendernaam"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "Stuur toets-e-pos"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "Alle antwoorde"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "Unieke waarde (’n verwysingsnommer vir elke inskrywing)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Vasvra: punte behaal"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Vasvra: moontlike punte"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Vasvra: persentasie"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Vasvra: lettergraad (A tot F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Vasvra: slaag- of druipboodskap"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "Vorm-ID"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "Datum en tyd"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "Datum in jou eie formaat"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "Werfnaam"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "Werfadres"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "Werfadmin se e-pos"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "Bladsy van die vorm"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "Titel van die vormbladsy"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "ID van die vormbladsy"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "Parameter in die bladsyadres"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "Bladsy waarvandaan die besoeker gekom het"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "Outeur van die vormbladsy"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "E-pos van die bladsyouteur"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "ID van die bladsyouteur"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "Land van die besoeker (twee letters, wanneer jou gasheer dit verskaf)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "Besoeker se IP-adres"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "Aangemelde gebruiker: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "Aangemelde gebruiker: vertoonnaam"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "Aangemelde gebruiker: volle naam"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "Aangemelde gebruiker: voornaam"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "Aangemelde gebruiker: van"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "Aangemelde gebruiker: e-pos"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "Aangemelde gebruiker: profielveld"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "Aanmeldadres"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "Afmeldadres"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "Registrasieadres"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "Adres vir verlore wagwoord"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "Die werf kon nie die e-pos stuur nie."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Jammer, jy het nie toegang tot hierdie bladsy nie."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "Nie gevind nie"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Mooi so, jy het geslaag!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Jy het nie hierdie keer geslaag nie."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: hierdie vorm bestaan nie."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "Laat hierdie veld leeg"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "Gaan asseblief die vorm na en probeer weer."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "%s ster"
+msgstr[1] "%s sterre"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "Kies…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "Skuif op: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "Skuif af: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s is nou nommer %2$s van %3$s."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "Toegelate lêertipes: %1$s. Tot %2$s MB per lêer."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "Jy kan hoogstens %s lêer oplaai."
+msgstr[1] "Jy kan hoogstens %s lêers oplaai."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "Teken vereis JavaScript. Skakel dit asseblief in jou blaaier aan."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "Verwyder hierdie ry"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "Sekuriteitsvraag"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "Besig om te stuur…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "Die vorm kon nie gestuur word nie. Probeer asseblief weer."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "Stap %1$s van %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s is groter as %2$s MB."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: hierdie lêertipe word nie toegelaat nie."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "Geen"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Jou boodskap kon nie gestuur word nie, want dit bevat ’n woord wat nie toegelaat word nie."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Jou boodskap is as strooipos gemerk en kon nie gestuur word nie."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "Dit was baie vinnig. Wag asseblief ’n oomblik en stuur die vorm weer."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "Te veel inskrywings. Wag asseblief ’n minuut en probeer weer."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "Leë vorm"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "Begin met ’n leë vorm."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "Kontakvorm"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "Naam, e-pos, telefoon en boodskap."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "Kwotasieversoek"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "Diens, ekstras en grootte gee ’n geskatte prys."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "Diens"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "Basiese skoonmaak"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "Diep skoonmaak"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "Grootte (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "Ekstras"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "Vensters"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "Balkon"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "Oond"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "Geskatte prys"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "Bestelvorm"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "Produkte met hoeveelhede, aflewering en ’n afslag bo ’n bedrag."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "Produk A – 12.00 elk"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "Produk B – 18.50 elk"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "Aflewering"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "Afhaal"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "Standaard"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "Ekspres"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "Subtotaal"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "Afslag (10% bo 100)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "Totaal"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "Bespreking met nagte"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "Aankoms- en vertrekdatums gee die aantal nagte en die prys."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "Besprekingsversoek"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "Aankoms"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "Vertrek"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "Kamer"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "Standaard – 80 per nag"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "Suite – 140 per nag"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "Nagte"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "Prys"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "Versendingsprys uit ’n tabel van sones en pakkiegroottes."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "Versendingsprys"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "Sone"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "Sone 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "Sone 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "Sone 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "Pakkie"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "Klein"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "Medium"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "Groot"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "Versendingspryse"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "LMI-sakrekenaar"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "Liggaamsmassa-indeks uit lengte en gewig."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "Lengte (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "Gewig (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "Jou LMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "Stuur"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "Leningsakrekenaar"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "Maandelikse betaling uit bedrag, rentekoers en termyn."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "Leningsbedrag"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "Jaarlikse rentekoers (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "Termyn (maande)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "Maandelikse betaling"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "Kliënteterugvoer"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "Stergradering met opvolgvrae wat van die gradering afhang."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "Hoe sou jy jou ervaring gradeer?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "Waarvan het jy die meeste gehou?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "Wat moet ons beter doen?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "Sou jy ons by ’n vriend aanbeveel?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "Dankie vir jou terugvoer!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score-opname"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Aanbevelingstelling van 0 tot 10 met ’n opvolgvraag wat van die telling afhang."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Hoe waarskynlik is dit dat jy ons by ’n vriend of kollega sal aanbeveel?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "Waarvan hou jy die meeste by ons?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "Wat kan ons beter doen?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "E-pos (opsioneel)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Tevredenheidsopname"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "’n Likertskaal, ’n rangorde en ’n oop vraag."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Hoeveel stem jy met hierdie stellings saam?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "Die diens het aan my verwagtinge voldoen."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "Die personeel was behulpsaam."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "Die prys was billik."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Rangskik dit volgens hoe belangrik dit vir jou is."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Gehalte"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Spoed"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Ondersteuning"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Is daar nog iets wat jy ons wil vertel?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "Werksaansoek"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "Twee bladsye met ’n CV-oplaai."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "Jou aansoek"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "Pos waarvoor jy aansoek doen"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "Jou CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "Dekbrief"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "Dankie! Ons het jou aansoek ontvang."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "Geleentheidsregistrasie"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "Registreer verskeie mense gelyk; die totaal volg die kaartjies."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "Bywoners"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "Voeg ’n persoon by"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "Volle naam"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "Kaartjie"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "Volwassene – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "Kind – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Skenking"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "’n Vaste of eie bedrag, eenmalig of herhalend."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Skenkingsbedrag"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Ander bedrag"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Hoe gereeld?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Eenmalig"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Maandeliks"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Jaarliks"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Dankie vir jou ruim ondersteuning!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Nuusbriefinskrywing"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Versamel e-posadresse met ’n toestemmingsblokkie."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Voornaam"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "Waaroor wil jy graag hoor?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Nuus"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Aanbiedinge"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Geleenthede"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Ek stem in om e-posse te ontvang en kan enige tyd uitteken."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Jy is ingeteken. Dankie!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Lidmaatskapaansoek"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Kontakbesonderhede, adres en die soort lidmaatskap."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Lidmaatskaptipe"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Individueel"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Gesin"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Student"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Hoekom wil jy graag aansluit?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Toestemmingsvorm"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "’n Verklaring om te lees, ’n merkblokkie, ’n handtekening en ’n datum."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Skryf hier die verklaring wat mense moet lees."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Ek het die verklaring hierbo gelees en stem daarmee saam."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Dankie. Jou toestemming is aangeteken."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Getuigskrif"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "’n Gradering en ’n paar woorde van jou kliënte."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Hoe sou jy ons gradeer?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Jou getuigskrif"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Julle mag my getuigskrif op julle webwerf publiseer."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Dankie vir jou getuigskrif!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Wedstrydinskrywing"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Inskrywings met instemming tot die wedstrydreëls."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Jou inskrywing"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Ek aanvaar die wedstrydreëls."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Jou inskrywing is ontvang. Sterkte!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Bestelling van geskenkbewys"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Die bedrag, die ontvanger en ’n persoonlike boodskap."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Bedrag"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Ontvanger se naam"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "Ontvanger se e-pos"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Persoonlike boodskap"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Webinaarregistrasie"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Naam, e-pos, maatskappy en ’n vraag aan die spreker."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Maatskappy"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Hoe het jy van ons gehoor?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Soekenjin"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Sosiale media"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Vriend of kollega"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "’n Vraag aan die spreker"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Jy is geregistreer. Ons sal die besonderhede per e-pos aan jou stuur."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Ondersteuningsversoek"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Onderwerp, prioriteit, ’n beskrywing en ’n skermskoot."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Onderwerp"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Fakturering"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Tegniese probleem"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Rekening"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Prioriteit"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Laag"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Normaal"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Hoog"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Skermskoot"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Dankie! Ons het jou versoek ontvang en sal binnekort antwoord."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Kursusregistrasie"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Kies ’n kursus en ’n voorkeurtyd."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Kursus"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Beginnerskursus"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Intermediêre kursus"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Gevorderde kursus"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Voorkeurtyd"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Weeksdae"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Aande"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Naweke"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Is daar iets wat ons moet weet?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Dankie! Ons het jou registrasie ontvang."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Projeknavraag"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Projektipe, begroting, begindatum en besonderhede."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Projektipe"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Nuwe webwerf"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Herontwerp"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Aanlyn winkel"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Gewenste begindatum"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Begroting"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Projekbesonderhede"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Opdrag (opsioneel)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Dankie! Ons sal jou projek bestudeer en na jou terugkom."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Borgskapversoek"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Vir organisasies wat julle wil borg."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organisasie"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Pakket"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Brons"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Silwer"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Goud"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Vertel ons van jou organisasie"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Dankie! Ons sal jou oor die borgskap kontak."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Vasvra"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Regte antwoorde, punte en ’n slaagpunt. Die besoeker sien die telling."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Wat is die hoofstad van Frankryk?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Watter van hierdie getalle is priemgetalle?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Hoeveel dae is daar in ’n week?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Jy het {quiz_score} van {quiz_total} punte behaal ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Afleweringsplek"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Gekoppelde aftreklyste: die stadslys volg die land."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Waar moet ons aflewer?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "Voer uit"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "%d vorm ingevoer."
+msgstr[1] "%d vorms ingevoer."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "%d vorm is oorgeslaan omdat dit geen velde gehad het nie."
+msgstr[1] "%d vorms is oorgeslaan omdat hulle geen velde gehad het nie."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "Dit is nie ’n SmokyForms-uitvoerlêer nie. Kies ’n .json-lêer wat met “Voer uit” gemaak is."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "Voer vorms in"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "Kies ’n .json-lêer wat met “Voer uit” op hierdie of ’n ander werf gemaak is. Die vorms word as nuwe vorms bygevoeg; niks word oorskryf nie."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "%s kon nie opgelaai word nie. Probeer asseblief weer."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Vormbouer met berekeninge"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "Sleep-en-los-vormbouer met berekeninge gratis ingesluit. Bou kontakvorms, kwotasie- en bestelvorms en sakrekenaars sonder om formules te skryf."
