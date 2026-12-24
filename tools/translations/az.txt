@@ -1,8 +1,41 @@
+055dcf|Forma seçin
+d359c6|Forma
+c21d00|Formanın başlığını göstər
+266cc8|Formanın təsvirini göstər
+ce7fc3|Təsvir formanın ayarlarında yazılır.
+e0a02c|Hələ formanız yoxdur. İdarəetmə menyusunda SmokyForms altında bir forma yaradın.
+28ab5c|Burada göstəriləcək formanı seçin.
+a86405|Əsas sahələr
+6ef697|Seçimlər
+5939b5|Xüsusi sahələr
+ebd9be|Tərtibat
+f56462|əgər … onda … əks halda
+7f7bde|if(şərt, doğru olduqda dəyər, yanlış olduqda dəyər)
+b7f41f|Yuvarlaqlaşdır
+2e0e8d|round(dəyər, onluq yerlər)
+a3ab97|Ən kiçik
+73fc19|min(a, b, …)
+f8c8f8|Ən böyük
+8902cb|max(a, b, …)
+ecb62b|Tarixlər arasındakı günlər
+a6db34|days(başlanğıc tarixi, bitmə tarixi)
+6ff145|Aşağı yuvarlaqlaşdır
+c17f8d|Yuxarı yuvarlaqlaşdır
+99e006|İşarəsiz
+921c8e|Kvadrat kök
+1fe7e9|Birinci seçim
+580834|İkinci seçim
+c1dd36|Üçüncü seçim
 1bbdf1|Razılıq
 a816e9|Məlumatlarımın bu veb-sayt tərəfindən saxlanmasına və emalına razıyam.
+7ef25f|Mətn bloku
+3b4836|Bölmə başlığı
 9499a5|Zəhmət olmasa cavablarınızı yoxlayın
 ea76bd|Heç ehtimal deyil
 c0aa32|Çox ehtimal
+fae5ef|Birinci fikir
+69c2c3|İkinci fikir
+9f3499|Üçüncü fikir
 f2a312|Qətiyyən razı deyiləm
 0ecc08|Razı deyiləm
 e9bb53|Neytral
@@ -10,34 +43,344 @@ e9bb53|Neytral
 2383b3|Tamamilə razıyam
 59716c|Ölkə
 57d056|Şəhər
+f1ef59|Birinci element
+4e864a|İkinci element
+1267f9|Üçüncü element
+b37875|Təkrarlanan qrup
+d9f5f2|%s: sətir sayı
+16a3ac|%1$s: %2$s cəmi
+1415c1|%s: fayl sayı
+be5d5d|və
+e81c4e|və ya
+35c798|Boş mətn bloku
+b0ebea|Hələ düstur yoxdur
 374bea|Növbəti səhifə
 669a90|Küçə ünvanı
 dedefe|Mənzil, blok və s.
 990379|Ştat / Vilayət / Region
 8a7292|Poçt kodu
+907db1|Hələ sahə yoxdur
+222a8b|Etiket yoxdur
+5f78b2|Şərti məntiq
+a4f784|Soldakı siyahıdan sahələrə klikləyin və ya onları sürüşdürün.
+85e07c|Sahə: %s
+f77af7|Yuxarı apar
+dd9f0c|Aşağı apar
+ed7571|Çoxalt
+f2a6c4|Sil
+458b9d|Seçim
+38b2db|Hesablamalardakı dəyər
+7a1920|Standart
+89dc55|Düzgün cavab
+400553|Şəkil seçin
+8ae581|Şəkil
+ceb473|Seçimi sil
+015d41|Seçim %d
+d02f3c|Seçim əlavə et
+c9739f|Dəyər bu seçimin hesablamada nə qədər sayıldığını göstərir, məsələn, qiyməti. İşarə qutularında bütün işarələnmiş seçimlərin dəyərləri toplanır.
+d61d8d|Çatışmayan sahə: %s
+a1b32d|Hesablamanı qurmaq üçün aşağıdakı sahələrə və operatorlara klikləyin.
+5de039|Klikləməklə qur
+878cdc|Düsturu yaz
+1cdc07|Geri al
 dc30bc|Təmizlə
+a4ca5e|Sahələr
+443847|Əvvəlcə rəqəm, seçim və ya tarix sahələri əlavə edin; onlar burada görünəcək.
+b3c582|Operatorlar
+dd4fe0|Qüvvət
+8730cc|Qalıq
+e9b53a|Vergül (funksiyanın dəyərləri arasında)
+b2ee91|Rəqəm
+ca3aeb|Rəqəm əlavə et
+229eb0|Şərtlər
+e93acb|Funksiyalar
+9551cd|Qiymət cədvəli
+51c45b|Cədvəl
+9db33f|Sətir bu sahənin cavabından
+7876f8|Sütun bu sahənin cavabından
+38dded|Yalnız bir sütun
+2c4e05|Qiyməti daxil et
+313a6a|Düstur
+d9f37b|Sahələr {field_id} kimi yazılır. Məsələn: {price} * {quantity} + 5
+c66f2e|Düstur hələ tam deyil. Mötərizələri, vergülləri və operatorları yoxlayın.
+cc3a57|Düstur düzgündür.
+5fd411|Sınayın
+5aac38|Nəticə:
+a2a551|bərabərdir
+b1b55b|bərabər deyil
+bf943a|boşdur
+9de408|boş deyil
+3609cb|böyükdür
+bed162|kiçikdir
+857af2|ehtiva edir
+7bfdce|Bu sahəni digər cavablardan asılı olaraq göstərin və ya gizlədin.
+004bf6|Əməliyyat
+3b2035|Bu sahəni göstər
+c739ca|Bu sahəni gizlət
+6da892|Uyğunluq
+e77510|bütün qaydalar uyğun olduqda
+83e482|hər hansı qayda uyğun olduqda
+689202|Dəyər
+6f16a5|Sahə
+f6c0e3|Müqayisə
+964305|Qaydanı sil
+9b5e7f|Qayda əlavə et
+b021df|Etiket
+a1fa27|Növ
+b651ef|Məcburi
+e4bb63|Yarım en
+4589d5|Sahə əlavə et
+1767e5|Ayarlarını dəyişmək üçün sahə seçin.
+010131|Başlıq
+a1177e|Növbəti səhifənin başlığı
+415341|İstəyə bağlı. Bu kəsmədən növbəti kəsməyə qədər olan hər şey formanın bir səhifəsidir.
+6224e6|Seçim edilməzdən əvvəlki mətn
+68753d|Nümunə mətni
+31ce3c|Standart dəyər
+b4033f|Seçimləri şəkil kimi göstər
+55099e|Hər seçim üçün şəkil seçin. Ziyarətçilər cavab vermək üçün şəklə toxunur.
+0051cd|Düzgün cavab üçün bal
+13cdac|Yuxarıda düzgün seçimləri işarələyin. Düzgün seçimi olmayan sahə qiymətləndirilmir.
+48c7c4|Addım
+56eb52|İşarə qutusunun yanındakı mətn
+58cf98|Keçidlərə icazə verilir, məsələn, məxfilik siyasətinizə.
+9dffbf|Mətn
+716124|Sadə HTML-ə icazə verilir.
+b27e83|Ulduz sayı
+c894ee|0-ın altındakı mətn
+33b580|10-un altındakı mətn
+d5786e|Fikirlər (sətirlər)
+2af6fd|Fikir
+541c70|Fikri sil
+3f930f|Fikir əlavə et
+5a4da2|Fikir %d
+0e9e21|Cavablar (sütunlar)
+375169|Cavab
+e91e8c|Cavabı sil
+7485f6|Cavab əlavə et
+8553c0|Cavab %d
+692a25|Açılan siyahıların etiketləri
+3a5ff2|Elementi sil
+354596|Açılan siyahı əlavə et
+c111f2|Səviyyə %d
+884f8e|Hər sətirdə bir yol, hissələr > ilə ayrılır, məsələn: Germany > Berlin. Hər birində iki-dörd hissə.
+3d3f24|Sıralanacaq elementlər
+7d74f3|Element
+ff19c9|Element əlavə et
+258c80|Element %d
+fc8df5|Mənzil və ya blok sətrini soruş
+edbee9|Ştat, vilayət və ya regionu soruş
+0d730a|Ölkəni soruş
+914ccb|İcazə verilən fayl növləri
+d39f1a|Vergüllə ayrılmış fayl uzantıları. Yalnız WordPress-in icazə verdiyi növlər istifadə oluna bilər.
+d8b894|Ən böyük fayl (MB)
+7d8c41|Serveriniz %s MB-a qədər icazə verir.
+18de35|Fayl sayı
+fc09de|Bildiriş e-məktubuna əlavə et
+b8c34f|E-məktubda həmişə fayla keçid olur. Böyük əlavələr poçt serverləri tərəfindən rədd edilə bilər.
+91d907|Hər sətrin sahələri
+cb5ffd|Ən az sətir
+161252|Ən çox sətir
+192d51|Əlavə etmə düyməsinin mətni
 854a4e|Daha birini əlavə et
+d9c320|Növbəti düyməsi
 10ac3d|Növbəti
+fab2df|Geri düyməsi
 dd1f77|Əvvəlki
+3ea4f7|Hesablama
+b51e59|Nəticədən əvvəl
+62cfd9|Məsələn, $
+5c6290|Nəticədən sonra
+d41a8c|Məsələn, € və ya kq
+2b4178|Onluq yerlər
+e7c868|Nəticəni formada göstər
+16feb3|Yalnız digər hesablamaların istifadə etdiyi addım üçün söndürün. Nəticə yenə də e-məktubda olur.
+c10b7d|Kömək mətni
+329546|En
+24e61d|Tam en
+945cb9|Üçdə bir
+0c7482|Üçdə iki
+2c5184|Dörddə bir
+934ecf|Dörddə üç
+42aa94|Sahə ID-si
+98fa53|Düsturlarda {%1$s}, e-məktublarda isə {field:%1$s} kimi istifadə olunur. Onu dəyişdikdə bu formanın düsturları yenilənir.
+08aeea|Qiymət cədvəli hər cavab və ya iki cavabın hər birləşməsi üçün (məsələn, zona və bağlama ölçüsü) dəyər verir. Onu hesablamada "Qiymət cədvəli" ilə istifadə edin. Sətir və sütun adları sahələrin seçimləri ilə eyni yazılmalıdır.
 49ee30|Ad
+6c3798|ID: %s
+c0dd3a|Sətirlər bu sahənin seçimlərindən
+923419|Sütunlar bu sahənin seçimlərindən
+710b83|Sütun adı
+dbe735|Sətir adı
+d8353e|Sətir %d
+19f6e2|Sətir əlavə et
+7bce62|Sütun %d
+b61b8f|Sütun əlavə et
+8b0629|Son sətri sil
+99a139|Son sütunu sil
+9c6803|Cədvəli sil
+531553|Sətir 1
+450423|Qiymət cədvəli əlavə et
+0869e1|Ağıllı etiketləri gizlət
+1e8fdb|Ağıllı etiketləri göstər
+98400a|Ağıllı etiketlər
+6311ae|Digər
+31671a|Səhifələri axtarın və ya ünvan yapışdırın
+d72175|Mövzu
+6d7da2|Mövzunun üslubundan istifadə et
+019a87|Düymə üslubu
+477bdd|Standart olaraq düymələr mövzunuzun düymələri kimi görünür. Yalnız fərqli olmasını istəyirsinizsə, rəng seçin.
+a9ded1|Fon
+578392|Üzərinə gəldikdə fon
+1f58ec|Üzərinə gəldikdə mətn
+31fde7|Önizləmə
+6c8a06|Cavabdan asılı olaraq səhifəyə keç
+279038|İlk uyğun gələn qayda tətbiq olunur. Uyğunluq olmadıqda yuxarıdakı səhifə və ya mesaj istifadə edilir.
+368d9e|Səhifə ünvanı
+0db377|Ümumi
+7df0ae|Formanın təsviri
+ffb213|İstəyə bağlı. Blokda "Formanın təsvirini göstər" açıq olduqda və ya %s ilə formanın üstündə göstərilir. HTML-ə icazə verilir.
+111082|Düymə mətni
+8da5e2|Göndərdikdən sonra mesaj
+928d86|HTML-ə icazə verilir, məsələn <strong>, <a href="..."> və ya <img src="...">.
+285b0d|Test rejimi
+07040d|Radio, açılan siyahı və işarə qutusu sahələrinin düzgün seçimlərini işarələyin. Ziyarətçi bal alır və siz onu {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} və {quiz_result} ilə göstərə bilərsiniz.
+f19610|Keçid balı (faiz)
+98f8d9|Keçdikdə mesaj
+874319|Keçmədikdə mesaj
+f52ff0|Və ya göndərdikdən sonra bu səhifəyə keç
+aac08d|Bunun əvəzinə mesajı göstərmək üçün boş saxlayın.
+57518a|İrəliləyiş zolağını göstər
+0eb631|Səhifə kəsməsi olan formalar üçün: formanın üstündə "Addım 1 / 3".
+b8c076|Bu formanı yalnız daxil olmuş istifadəçilər doldura bilər
+154221|Formanın parolu
+b0e4ac|İstəyə bağlı. Ziyarətçilər formanı görmək üçün onu daxil etməlidir. Parol olmasın deyə boş saxlayın.
+291d69|CAPTCHA
+86dc8e|Bu formanı Ayarlarda qurulmuş CAPTCHA ilə qoru.
+539ec8|Hələ CAPTCHA qurulmayıb. Onu SmokyForms > Ayarlar altında əlavə edə bilərsiniz. Tələ sahəsi və vaxt yoxlaması onsuz da hər formanı qoruyur.
+74b72d|Sizə bildiriş
+6cf0ea|SmokyForms-un pulsuz versiyası hər müraciəti sizə e-poçtla göndərir və saxlamır. SmokyForms Pro (tezliklə) bütün müraciətləri axtarış və CSV ixracı ilə idarə panelinizdə saxlayır. E-məktub göndərilməsə, müraciət SmokyForms > Çatdırılmayanlar altında saxlanılır.
+d245dd|Hər müraciət üçün mənə e-məktub göndər
+c973ca|Kimə göndərilsin
+61739f|Bir neçə ünvanı vergüllə ayırın.
 c7892e|Mövzu
 4c2a8f|Mesaj
+8970db|Ziyarətçiyə təsdiq
+71baeb|Ziyarətçiyə təsdiq e-məktubu göndər
+b6c0d5|Ünvan bu sahədən
+7a2be4|Əvvəlcə formaya E-poçt sahəsi əlavə edin.
+45949d|Yeni forma əlavə et
+79fd79|Hazır forma və ya boş forma ilə başlayın. Kalkulyatorlar daxil olmaqla bütün şablonlar pulsuzdur.
+cc7b22|Formanı saxlamaq mümkün olmadı.
+21954b|Bütün formalar
+00cd1f|Formanın adı
+6feadb|Qısa kod
+4351cf|Bax
+eedf6b|Saxlanılır…
+4abf00|Formanı saxla
+35cb6e|Qiymət cədvəlləri
+f4f707|Ayarlar
+864bac|Onu səhifəyə SmokyForms bloku və ya qısa kodla əlavə edin.
+604a9a|Saxlanmamış dəyişiklikləriniz var.
 c51529|Bu formanı doldurmaq üçün daxil olun.
 bffe9a|Daxil ol
 986b31|Parol düzgün deyil.
 1162b4|Bu forma qorunur. Açmaq üçün parolu daxil edin.
 2cdeeb|Formanı aç
 6866cc|Bu forma mövcud deyil.
+d50431|Adsız forma
+782d19|Forma saxlanıldı.
+84ad74|Formanı redaktə et &lsaquo; %s
+2835b7|Bunu etməyə icazəniz yoxdur.
+39741d|Formanı redaktə et
+a986be|Forma qurucusu yüklənir…
+6db07c|Forma qurucusu üçün JavaScript lazımdır.
+a673b9|İdxal etmək üçün ən azı bir forma işarələyin.
+30fd34|İdxal ediləcək faylı seçin.
+bf70e6|Fayl çox böyükdür. İxrac faylı 2 MB-dan kiçik olur.
+b5c69c|Bu fayldan heç bir forma oxunmadı.
+3bbf72|Digər plaginlərdən idxal
+23aba8|Formalarınızı, hesablamalar daxil olmaqla, başqa forma plaginindən onun ixracı üçün pul ödəmədən köçürün. Formalar yeni forma kimi kopyalanır; digər plagində heç nə dəyişdirilmir və silinmir.
+5be66d|İşarələnmiş formaları idxal et
+2b35a0|Bu saytda Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms və ya Ninja Forms formaları tapılmadı.
+6a89d6|SmokyForms-u formaların olduğu saytda quraşdırın və ya aşağıda ixrac faylını idxal edin.
+b658d1|İxrac faylını idxal et
+65b590|WPForms və ya Gravity Forms ixracı ilə yaradılmış .json faylını seçin.
+72d6d7|İdxal et
+9fd645|İdxal tamamlandı.
+c50eda|Çatdırılmayanlar
+77c751|%s (surət)
+645024|Formalar
+cc06ee|SmokyForms ayarları
+cb7fd7|E-poçt göndərilməsi
+2932b4|Spamdan qorunma
+ef7330|Hər formada gizli tələ sahəsi və vaxt yoxlaması var. Əlavə olaraq CAPTCHA qoşa bilərsiniz; o, forma ayarlarında aktiv edildiyi hər formada istifadə olunur.
+ae5c96|Riyaziyyat sualı
+d551e9|Sadə riyaziyyat sualı ver
+e3c30f|Ziyarətçilər 7 + 4 kimi kiçik bir misal həll edir. Hesab və ya açar tələb etmir, təkbaşına və ya CAPTCHA ilə birlikdə işləyir.
+f75d8f|Sayt açarı
+952bf8|Gizli açar
+6b2bed|Saxlanılıb. Dəyişməmək üçün boş saxlayın.
+3827d8|Vaxt yoxlaması
+783e8e|saniyə
+615249|Səhifə yükləndikdən sonra bundan tez göndərilən formalar spam sayılır. 0 yoxlamanı söndürür.
+b08a6c|Analitika hadisələri
+b6d6f6|Forma hadisələrini Google Analytics və Google Tag Manager-ə göndər
+120a0e|smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit və smokyforms_error hadisələri səhifədə analitika etiketi (gtag və ya dataLayer) varsa ona göndərilir. Heç nə yüklənmir və məlumat başqa yerə getmir.
+5d9ae3|Bloklanmış sözlər
+484ee6|Hər sətirdə bir söz və ya ifadə. Mətn cavablarında bunlardan biri olan forma göndərilmir.
+daab5d|Akismet
+c218b2|Mətn cavablarını Akismet ilə yoxla
+4f9233|Mətn cavabları və ziyarətçinin ünvanı yoxlanılmaq üçün Akismet-ə göndərilir.
+2722a5|Bundan istifadə etmək üçün Akismet plaginini quraşdırıb ayarlayın.
+4def17|Çatdırılmayan bildirişlər
+babed6|SmokyForms-un pulsuz versiyası hər müraciəti sizə e-poçtla göndərir və saxlamır. SmokyForms Pro (tezliklə) bütün müraciətləri axtarış və CSV ixracı ilə idarə panelinizdə saxlayır. Bildiriş e-məktubu göndərilə bilmədikdə müraciət itməsin deyə saxlanılır və siz onu SmokyForms > Çatdırılmayanlar altında yenidən göndərə bilərsiniz.
+f24a17|Saxlama müddəti
+44fdec|gün
+851653|Yüklənmiş fayllar
+168038|Forma ilə göndərilən fayllar və imzalar uploads/smokyforms qovluğunda təxmin edilməsi çətin keçidlərlə saxlanılır və e-məktubda onlara keçid verilir.
+9ff4e0|Yüklənmiş faylları bu müddətdən sonra sil
+138ce5|0 faylları siz özünüz silənə qədər saxlayır.
+c89567|SmokyForms: %s müraciəti sizə e-poçtla göndərmək mümkün olmadı. ¦ SmokyForms: %s müraciəti sizə e-poçtla göndərmək mümkün olmadı.
+498f79|Göstər
+effa85|Müraciət göndərildi və bu siyahıdan silindi.
+f9eafc|Müraciəti yenə göndərmək mümkün olmadı. E-poçt göndərmə ayarlarını yoxlayın.
+80da2c|Müraciət silindi.
+24c070|Çatdırılmayan müraciətlər
+c0d482|Bu müraciətlər formalarınızla göndərilib, lakin sizə bildiriş e-məktubu çatmayıb. Onlar itməsin deyə burada saxlanılır və Ayarlarda göstərilən gün sayından sonra avtomatik silinir.
+5a569c|Burada heç nə yoxdur. Bütün bildirişlər çatdırılıb.
+0426b1|E-poçt göndərmə ayarlarını yoxlayın
+ef546f|Silinmiş forma
+ccb168|Səbəb:
+50ab1d|Yenidən göndər
+50d0b5|Bu müraciət həmişəlik silinsin?
+b21c60|Bəli, sil
 5bf1f6|Formanı yoxlamaq mümkün olmadı. Səhifəni yeniləyib təkrar cəhd edin.
 c74c74|Zəhmət olmasa riyaziyyat sualına cavab verin.
 fa4e2a|Riyaziyyat sualının cavabı düzgün deyil.
 ccf88f|Zəhmət olmasa robot olmadığınızı təsdiqləyin.
 296449|Robot yoxlaması uğursuz oldu. Yenidən cəhd edin.
+cd72d3|Tək sətirli mətn
+c5a5c5|Abzas mətni
 ce8ae9|E-poçt
 bcc254|Telefon
 15bbb9|Veb-sayt
+7498c4|Açılan siyahı
+6893e5|Çoxvariantlı seçim
+c425f2|İşarə qutuları
+2d9b9a|Sürüşdürmə çubuğu
+dda9c0|Qiymətləndirmə
+2b748e|Net Promoter Score
+3c2aa9|Likert şkalası
+685d8b|Əlaqəli açılan siyahılar
+37ae66|Sıralama
 447497|Tarix
 dd7bf2|Ünvan
+019003|Gizli sahə
+00b768|Razılıq işarə qutusu
+c42655|Fayl yükləmə
+8c0900|İmza
+8bcecb|Cavablara baxış
+fdd64f|Səhifə kəsməsi
 9303c9|Bu sahə mütləq doldurulmalıdır.
 86757c|Zəhmət olmasa ən azı %s sətir doldurun. ¦ Zəhmət olmasa ən azı %s sətir doldurun.
 2c2c5c|Zəhmət olmasa ən çoxu %s sətir doldurun. ¦ Zəhmət olmasa ən çoxu %s sətir doldurun.
@@ -55,13 +398,94 @@ caf8d8|Zəhmət olmasa ən çoxu %s olan rəqəm daxil edin.
 e3264a|Zəhmət olmasa seçimlərdən birini seçin.
 93cba0|Bəli
 bafd73|Xeyr
+a6c2b9|Formaları axtar
+60caa9|Hələ forma yoxdur.
+6a1885|Zibil qutusunda forma yoxdur.
 a4d3b1|Göndər
 279099|Təşəkkür edirik! Mesajınız göndərildi.
 48b55f|Yeni müraciət: {form_title}
 81a012|Mesajınız üçün təşəkkür edirik
 d93e6b|Salam,\n\nbizimlə əlaqə saxladığınız üçün təşəkkür edirik. Mesajınızı aldıq və tezliklə cavab verəcəyik.\n\n{all_fields}
+4e0256|"%s" qrupunun bir şərtini çevirmək mümkün olmadı.
+abd31e|"%s" qrupunda bir neçə şərt dəsti var; yalnız birincisi saxlanıldı.
+0c367a|"%s" etiketinin qarşılığı yoxdur və buraxıldı.
+bb4489|"%1$s" (%2$s) sahəsinin qarşılığı yoxdur və buraxıldı.
+653d3a|"%s" üçün şərti qaydalar köçürülmədi. Onları qurucuda əlavə edin.
+363ac6|"%s" seçimlərindən bəzilərinin dəyəri rəqəm deyil; onların hesablama dəyəri 0-dır.
+7d4919|"%1$s" düsturu çevrilə bilmədi və boş saxlanıldı. Orijinal: %2$s
+9aac42|"%s" üçün bəzi şərti qaydaları köçürmək mümkün olmadı. Onları qurucuda yoxlayın.
+ad2afc|"%s" məhsulu rəqəm sahəsinə çevrildi. Ödənişlər köçürülmür.
+f47eb4|Yalnız birinci bildiriş köçürüldü.
+7a5dd7|Ninja Forms-un şərti qaydaları və hesablamaları köçürülmədi. Onları qurucuda əlavə edin.
+fcf0d4|"%s" ödəniş cəmi buraxıldı. Qiymətləri toplamaq üçün hesablama sahəsindən istifadə edin.
+4f93cb|"%s" ödəniş sahəsi buraxıldı. SmokyForms Pro ödənişləri PayPal ilə qəbul edir.
+0d7962|Bildirişin cavab ünvanı köçürülmədi.
+094a6d|Bu formada oxuna bilən sahə yoxdur.
+fd537c|İdxal edilmiş forma
+d0bcd3|Sınaq e-məktubu
+a7498e|Bu, sınaq e-məktubudur. Onu oxuya bilirsinizsə, e-poçt göndərilməsi işləyir.
+9a7e58|Ayarlar saxlanıldı.
+a3fb23|Sınaq e-məktubu %s ünvanına göndərildi. Gələnlər və spam qovluqlarını yoxlayın.
+33de89|Sınaq e-məktubunu göndərmək mümkün olmadı.
+3a9486|Bir çox hostinq WordPress e-məktublarını gec və ya spam qovluğuna çatdırır. Onları e-poçt provayderinizin SMTP hesabı ilə göndərmək bunu ayrıca SMTP plagini olmadan həll edir.
+51e4ba|%s aktivdir və e-poçt göndərilməsini idarə edir, ona görə bu ayarlar istifadə olunmur.
+c2239a|SMTP
+4d7db2|E-məktubları SMTP hesabı ilə göndər
+adac9e|Yalnız SmokySystems plaginlərinin e-məktubları
+f8f5e1|Bu saytın bütün e-məktubları
+bdd48f|SMTP serveri
+60aaf4|Port
+d7f261|Şifrələmə
+151adf|Şifrələmə yoxdur
+f6039d|İstifadəçi adı
+dc647e|Parol
+c6e6fb|Parol wp-config.php faylında təyin edilib.
+0b5899|Parol saxlanılıb. Dəyişməmək üçün boş saxlayın.
+d7381f|Saxlanmış parolu sil
+3b4d50|Göndərən e-poçtu
+250019|SMTP hesabının ünvanından istifadə edin, əks halda bir çox provayder e-məktubu rədd edir.
+c3a7ea|Göndərən adı
+ee1851|Sınaq e-məktubu göndər
+1d6990|Bütün cavablar
+8488fd|Unikal dəyər (hər müraciət üçün istinad nömrəsi)
+6a5038|Test: toplanan ballar
+bfdfc7|Test: mümkün ballar
+8eccc6|Test: faiz
+e117e8|Test: hərf qiyməti (A-dan F-ə)
+eacf79|Test: keçdi və ya keçmədi mesajı
+7f33b6|Forma ID-si
+2b0b7c|Tarix və vaxt
+20fb21|Öz formatınızda tarix
+816667|Saytın adı
+af53b1|Saytın ünvanı
+e91f72|Sayt administratorunun e-poçtu
+7012e0|Formanın səhifəsi
+14614b|Forma səhifəsinin başlığı
+81d3fe|Forma səhifəsinin ID-si
+cbf765|Səhifə ünvanındakı parametr
+ec0c43|Ziyarətçinin gəldiyi səhifə
+787602|Forma səhifəsinin müəllifi
+5b77c1|Səhifə müəllifinin e-poçtu
+48f19a|Səhifə müəllifinin ID-si
+2d5370|Ziyarətçinin ölkəsi (iki hərf, hostinqiniz bildirirsə)
+b044c3|Ziyarətçinin IP ünvanı
+316c29|Daxil olmuş istifadəçi: ID
+46154b|Daxil olmuş istifadəçi: görünən ad
+7bc7f8|Daxil olmuş istifadəçi: ad və soyad
+e30b67|Daxil olmuş istifadəçi: ad
+d46f2b|Daxil olmuş istifadəçi: soyad
+2b1fed|Daxil olmuş istifadəçi: e-poçt
+2fe616|Daxil olmuş istifadəçi: profil sahəsi
+45fb2d|Giriş ünvanı
+a1782e|Çıxış ünvanı
+500aa5|Qeydiyyat ünvanı
+b4494a|Unudulmuş parol ünvanı
+151dca|Sayt e-məktubu göndərə bilmədi.
+8f83de|Bu səhifəyə girişinizə icazə yoxdur.
+9e076f|Tapılmadı
 e44380|Əla, keçdiniz!
 592622|Bu dəfə keçmədiniz.
+6ac40c|SmokyForms: bu forma mövcud deyil.
 7a4842|Bu sahəni boş saxlayın
 28b263|Zəhmət olmasa formanı yoxlayıb yenidən cəhd edin.
 54e7ab|%s ulduz ¦ %s ulduz
@@ -84,11 +508,219 @@ d0e7dd|Addım %1$s / %2$s
 f86f98|Mesajınız spam kimi qeyd edildi və göndərilmədi.
 5934a3|Çox sürətli oldu. Bir az gözləyib formanı yenidən göndərin.
 453e43|Həddindən çox göndəriş. Bir dəqiqə gözləyib yenidən cəhd edin.
+57c955|Boş forma
+dc8972|Boş formadan başlayın.
 c661cf|Əlaqə forması
+dabe9b|Ad, e-poçt, telefon və mesaj.
+5d1cbd|Qiymət sorğusu
+0269ab|Xidmət, əlavələr və ölçü təxmini qiymət verir.
+c2ba7e|Xidmət
+9986c1|Adi təmizlik
+cc16d7|Dərin təmizlik
+e285c9|Sahə (m²)
+0a3f08|Əlavələr
+aea234|Pəncərələr
+2623fa|Balkon
+482690|Soba
+cebbfc|Təxmini qiymət
+655157|Sifariş forması
+3a11e0|Miqdarı olan məhsullar, çatdırılma və müəyyən məbləğdən yuxarı endirim.
+70fc36|Məhsul A – hər biri 12.00
+6e18dd|Məhsul B – hər biri 18.50
+065ab3|Çatdırılma
+9ae3c9|Özüm götürəcəyəm
+eb6d8a|Standart
+b144fa|Ekspress
+2194aa|Ara cəm
+48909c|Endirim (100-dən yuxarı 10%)
 96b014|Cəmi
+6fb3df|Gecələrlə rezervasiya
+80068a|Gəliş və gediş tarixləri gecə sayını və qiyməti verir.
+83bb56|Rezervasiya sorğusu
+885b3c|Gəliş
+5be0fa|Gediş
+cc3abc|Otaq
+3bf8f2|Standart – gecəsi 80
+3ac878|Lüks – gecəsi 140
+e10758|Gecələr
+360114|Qiymət
+e6e2d9|Zonalar və bağlama ölçüləri cədvəlindən çatdırılma qiyməti.
+0ea6b9|Çatdırılma qiyməti
+b3ff99|Zona
+93b3d7|Zona 1
+ac4ff7|Zona 2
+c48837|Zona 3
+f38e90|Bağlama
+266006|Kiçik
+87f8a6|Orta
+3a69b3|Böyük
+3e1c4b|Çatdırılma qiymətləri
+348100|BKİ kalkulyatoru
+d7659b|Boy və çəkiyə görə bədən kütləsi indeksi.
+20fbaa|Boy (sm)
+917216|Çəki (kq)
+869598|Sizin BKİ
 94966d|Göndər
+f3cda5|Kredit kalkulyatoru
+cb8a5f|Məbləğ, faiz dərəcəsi və müddətə görə aylıq ödəniş.
+59efa4|Kredit məbləği
+202d38|İllik faiz dərəcəsi (%)
+a92ac9|Müddət (ay)
+647bd0|Aylıq ödəniş
+969c43|Müştəri rəyi
+043168|Qiymətdən asılı əlavə sualları olan ulduzlu qiymətləndirmə.
+3936da|Təcrübənizi necə qiymətləndirərdiniz?
+f04b38|Ən çox nəyi bəyəndiniz?
+4a179f|Nəyi daha yaxşı etməliyik?
+c2be8a|Bizi dostunuza tövsiyə edərdinizmi?
+d62968|Rəyiniz üçün təşəkkür edirik!
+970517|Net Promoter Score sorğusu
+91b450|0-dan 10-a qədər tövsiyə balı və baldan asılı əlavə sual.
+20cd0e|Bizi dostunuza və ya həmkarınıza tövsiyə etmə ehtimalınız nə qədərdir?
+b5f287|Bizdə ən çox nəyi bəyənirsiniz?
+16b641|Nəyi daha yaxşı edə bilərdik?
+ea5957|E-poçt (istəyə bağlı)
+f29f75|Məmnunluq sorğusu
+4bf430|Likert şkalası, sıralama və açıq sual.
+f6e1a6|Bu fikirlərlə nə dərəcədə razısınız?
+2d4011|Xidmət gözləntilərimi doğrultdu.
+2d6c5e|İşçilər köməkçi idi.
+c4061f|Qiymət ədalətli idi.
+717016|Bunları sizin üçün əhəmiyyətinə görə sıralayın.
+571094|Keyfiyyət
+44877c|Sürət
+db5eb8|Dəstək
+4282fc|Bizə demək istədiyiniz başqa bir şey varmı?
+47b537|İş müraciəti
+155113|CV yükləməsi olan iki səhifə.
+5fda1c|Müraciətiniz
+e22ca6|Müraciət etdiyiniz vəzifə
+755b7f|CV-niz
+50521e|Müşayiət məktubu
+77657c|Təşəkkür edirik! Müraciətinizi aldıq.
+c1014b|Tədbirə qeydiyyat
+b266f3|Bir neçə nəfəri birdən qeydiyyatdan keçirin; cəm biletlərə görə hesablanır.
+0bff4c|İştirakçılar
+195693|Şəxs əlavə et
 f11b36|Ad və soyad
+c75143|Bilet
+abce00|Böyük – 25
+2d337d|Uşaq – 10
+4c5fb9|İanə
+4a8bcd|Sabit və ya istənilən məbləğ, birdəfəlik və ya təkrarlanan.
+c8c648|İanə məbləği
+0433fb|Başqa məbləğ
+19cb78|Nə qədər tez-tez?
+f428d4|Birdəfəlik
+9030e3|Aylıq
+cf5ea7|İllik
+396c94|Səxavətli dəstəyiniz üçün təşəkkür edirik!
+266794|Bülletenə abunə
+58d202|Razılıq işarə qutusu ilə e-poçt ünvanları toplayın.
 20db0b|Ad
+47c27b|Nə haqqında xəbər almaq istərdiniz?
+dd1ba1|Xəbərlər
+9461be|Təkliflər
+87f9f7|Tədbirlər
+7a313c|E-məktublar almağa razıyam və istənilən vaxt abunəlikdən çıxa bilərəm.
+85beb7|Abunə oldunuz. Təşəkkür edirik!
+765ed7|Üzvlük müraciəti
+eeaf7c|Əlaqə məlumatları, ünvan və üzvlük növü.
+f8baec|Üzvlük növü
+2dd447|Fərdi
+cefc4f|Ailə
+f5c0a1|Tələbə
+effcae|Niyə qoşulmaq istərdiniz?
+773b64|Razılıq forması
+f76b4d|Oxunacaq mətn, işarə qutusu, imza və tarix.
+a1371f|İnsanların oxumalı olduğu mətni bura yazın.
+92997e|Yuxarıdakı mətni oxudum və razıyam.
+f2969d|Təşəkkür edirik. Razılığınız qeydə alındı.
+5289f1|Müştəri rəyi
+c65996|Müştərilərinizdən qiymət və bir neçə söz.
+99b729|Bizi necə qiymətləndirərdiniz?
+2ee64e|Rəyiniz
+bc12d8|Rəyimi veb-saytınızda dərc edə bilərsiniz.
+b1e709|Rəyiniz üçün təşəkkür edirik!
+c1db6b|Müsabiqə iştirakı
+40ae90|Müsabiqə qaydalarına razılıqla iştirak.
+eb3641|İştirak işiniz
+d1fca0|Müsabiqə qaydalarını qəbul edirəm.
+145d28|İştirakınız qeydə alındı. Uğurlar!
+c24f9e|Hədiyyə sertifikatı sifarişi
+07686b|Məbləğ, alan şəxs və şəxsi mesaj.
+b2f406|Məbləğ
+e53280|Alanın adı
+094fba|Alanın e-poçtu
+17e9ad|Şəxsi mesaj
+a25120|Vebinara qeydiyyat
+331f97|Ad, e-poçt, şirkət və məruzəçiyə sual.
 1c76cb|Şirkət
+676ac6|Bizim haqqımızda necə eşitdiniz?
+14e69b|Axtarış sistemi
+57b76f|Sosial media
+d30feb|Dost və ya həmkar
+5b89f9|Məruzəçiyə sual
+cb9282|Qeydiyyatdan keçdiniz. Təfərrüatları e-poçtla göndərəcəyik.
+779814|Dəstək sorğusu
+223f9d|Mövzu, prioritet, təsvir və ekran görüntüsü.
+25812b|Mövzu
+780c46|Ödəniş və hesablar
+40f736|Texniki problem
+08bd40|Hesab
+502996|Prioritet
+28d0ed|Aşağı
+960b44|Normal
+655d20|Yüksək
+3afbd9|Ekran görüntüsü
+6741d8|Təşəkkür edirik! Sorğunuzu aldıq və tezliklə cavab verəcəyik.
+085c97|Kursa qeydiyyat
+caf20f|Kurs və uyğun vaxt seçin.
+3730c9|Kurs
+bdae87|Başlanğıc kurs
+c8d0e9|Orta səviyyə kursu
+34d963|Yüksək səviyyə kursu
+e756c3|Uyğun vaxt
+e69f4a|İş günləri
+ff5338|Axşamlar
+b4d22f|Həftə sonları
+d1a9e1|Bilməli olduğumuz bir şey varmı?
+32d352|Təşəkkür edirik! Qeydiyyatınızı aldıq.
+3af76c|Layihə sorğusu
+da7616|Layihə növü, büdcə, başlama tarixi və təfərrüatlar.
+ad6b4d|Layihə növü
+96009b|Yeni veb-sayt
+7c8111|Yenidən dizayn
+153b50|Onlayn mağaza
+fdcda9|İstənilən başlama tarixi
+822bea|Büdcə
+5a3f1a|Layihənin təfərrüatları
+ae2abe|Texniki tapşırıq (istəyə bağlı)
+2f65ea|Təşəkkür edirik! Layihənizi öyrənib sizinlə əlaqə saxlayacağıq.
+07ac32|Sponsorluq sorğusu
+efa0c6|Sizə sponsor olmaq istəyən təşkilatlar üçün.
+d6b258|Təşkilat
+209802|Paket
+a0df72|Bürünc
+f96e34|Gümüş
+9768fe|Qızıl
+04602f|Təşkilatınız haqqında məlumat verin
+a7ed57|Təşəkkür edirik! Sponsorluqla bağlı sizinlə əlaqə saxlayacağıq.
+ab458f|Test
+937cbb|Düzgün cavablar, ballar və keçid balı. Ziyarətçi balını görür.
+cb0b4a|Fransanın paytaxtı haradır?
+22b870|Bu ədədlərdən hansıları sadədir?
+fefeef|Bir həftədə neçə gün var?
 bba306|{quiz_total} baldan {quiz_score} bal topladınız ({quiz_percent}%). {quiz_result}
+69aa1a|Çatdırılma yeri
+cea28f|Əlaqəli açılan siyahılar: şəhər siyahısı ölkəyə görə dəyişir.
+b50ae1|Hara çatdıraq?
+0095a9|İxrac et
+749781|%d forma idxal edildi. ¦ %d forma idxal edildi.
+e777c7|%d forma sahəsi olmadığı üçün ötürüldü. ¦ %d forma sahəsi olmadığı üçün ötürüldü.
+1de8a1|Bu, SmokyForms ixrac faylı deyil. İxrac ilə yaradılmış .json faylını seçin.
+fd3edf|Formaları idxal et
+c7f171|Bu və ya başqa saytda İxrac ilə yaradılmış .json faylını seçin. Formalar yeni forma kimi əlavə olunur; heç nə üzərinə yazılmır.
 ccdac9|%s yüklənmədi. Yenidən cəhd edin.
+fb65b2|SmokyForms – Hesablamalı forma qurucusu
+9958f8|Hesablamaların pulsuz daxil olduğu sürüklə və burax forma qurucusu. Düstur yazmadan əlaqə formaları, qiymət və sifariş formaları, kalkulyatorlar yaradın.
