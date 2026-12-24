@@ -1,8 +1,41 @@
+055dcf|Pilih borang
+d359c6|Borang
+c21d00|Tunjukkan tajuk borang
+266cc8|Tunjukkan keterangan borang
+ce7fc3|Keterangan ditulis dalam tetapan borang.
+e0a02c|Anda belum mempunyai borang. Cipta satu di bawah SmokyForms dalam menu pentadbir.
+28ab5c|Pilih borang untuk ditunjukkan di sini.
+a86405|Medan asas
+6ef697|Pilihan
+5939b5|Medan khas
+ebd9be|Susun atur
+f56462|jika … maka … jika tidak
+7f7bde|if(syarat, nilai jika benar, nilai jika palsu)
+b7f41f|Bundarkan
+2e0e8d|round(nilai, perpuluhan)
+a3ab97|Terkecil
+73fc19|min(a, b, …)
+f8c8f8|Terbesar
+8902cb|max(a, b, …)
+ecb62b|Hari antara tarikh
+a6db34|days(tarikh mula, tarikh tamat)
+6ff145|Bundarkan ke bawah
+c17f8d|Bundarkan ke atas
+99e006|Tanpa tanda
+921c8e|Punca kuasa dua
+1fe7e9|Pilihan pertama
+580834|Pilihan kedua
+c1dd36|Pilihan ketiga
 1bbdf1|Persetujuan
 a816e9|Saya bersetuju dengan penyimpanan dan pengendalian data saya oleh laman web ini.
+7ef25f|Blok teks
+3b4836|Tajuk bahagian
 9499a5|Sila semak jawapan anda
 ea76bd|Tidak mungkin sama sekali
 c0aa32|Sangat mungkin
+fae5ef|Pernyataan satu
+69c2c3|Pernyataan dua
+9f3499|Pernyataan tiga
 f2a312|Sangat tidak setuju
 0ecc08|Tidak setuju
 e9bb53|Neutral
@@ -10,34 +43,344 @@ e9bb53|Neutral
 2383b3|Sangat setuju
 59716c|Negara
 57d056|Bandar
+f1ef59|Item pertama
+4e864a|Item kedua
+1267f9|Item ketiga
+b37875|Kumpulan berulang
+d9f5f2|%s: bilangan baris
+16a3ac|%1$s: jumlah %2$s
+1415c1|%s: bilangan fail
+be5d5d|dan
+e81c4e|atau
+35c798|Blok teks kosong
+b0ebea|Belum ada formula
 374bea|Halaman seterusnya
 669a90|Alamat jalan
 dedefe|Pangsapuri, unit, dll.
 990379|Negeri / Wilayah
 8a7292|Poskod
+907db1|Belum ada medan
+222a8b|Tiada label
+5f78b2|Logik bersyarat
+a4f784|Klik atau seret medan daripada senarai di sebelah kiri.
+85e07c|Medan: %s
+f77af7|Alih ke atas
+dd9f0c|Alih ke bawah
+ed7571|Gandakan
+f2a6c4|Padam
+458b9d|Pilihan
+38b2db|Nilai dalam pengiraan
+7a1920|Lalai
+89dc55|Jawapan betul
+400553|Pilih gambar
+8ae581|Gambar
+ceb473|Buang pilihan
+015d41|Pilihan %d
+d02f3c|Tambah pilihan
+c9739f|Nilai ialah kiraan pilihan ini dalam pengiraan, contohnya harganya. Bagi kotak semak, nilai semua pilihan yang ditanda dijumlahkan.
+d61d8d|Medan tiada: %s
+a1b32d|Klik medan dan operator di bawah untuk membina pengiraan.
+5de039|Bina dengan mengklik
+878cdc|Tulis formula
+1cdc07|Buat asal
 dc30bc|Kosongkan
+a4ca5e|Medan
+443847|Tambah medan nombor, pilihan atau tarikh dahulu; medan itu muncul di sini.
+b3c582|Operator
+dd4fe0|Kuasa
+8730cc|Baki
+e9b53a|Koma (antara nilai fungsi)
+b2ee91|Nombor
+ca3aeb|Tambah nombor
+229eb0|Syarat
+e93acb|Fungsi
+9551cd|Jadual harga
+51c45b|Jadual
+9db33f|Baris daripada jawapan
+7876f8|Lajur daripada jawapan
+38dded|Satu lajur sahaja
+2c4e05|Masukkan harga
+313a6a|Formula
+d9f37b|Medan ditulis sebagai {field_id}. Contoh: {price} * {quantity} + 5
+c66f2e|Formula belum lengkap. Semak kurungan, koma dan operator.
+cc3a57|Formula sah.
+5fd411|Cubalah
+5aac38|Hasil:
+a2a551|ialah
+b1b55b|bukan
+bf943a|kosong
+9de408|tidak kosong
+3609cb|lebih besar daripada
+bed162|lebih kecil daripada
+857af2|mengandungi
+7bfdce|Tunjukkan atau sembunyikan medan ini bergantung pada jawapan lain.
+004bf6|Tindakan
+3b2035|Tunjukkan medan ini
+c739ca|Sembunyikan medan ini
+6da892|Padanan
+e77510|jika semua peraturan sepadan
+83e482|jika mana-mana peraturan sepadan
+689202|Nilai
+6f16a5|Medan
+f6c0e3|Perbandingan
+964305|Buang peraturan
+9b5e7f|Tambah peraturan
+b021df|Label
+a1fa27|Jenis
+b651ef|Wajib
+e4bb63|Separuh lebar
+4589d5|Tambah medan
+1767e5|Pilih medan untuk menukar tetapannya.
+010131|Tajuk
+a1177e|Tajuk halaman seterusnya
+415341|Pilihan. Semua di bawah pemisah ini hingga pemisah seterusnya ialah satu halaman borang.
+6224e6|Teks sebelum pilihan dibuat
+68753d|Teks contoh
+31ce3c|Nilai lalai
+b4033f|Tunjukkan pilihan sebagai gambar
+55099e|Pilih gambar untuk setiap pilihan. Pelawat menyentuh gambar untuk menjawab.
+0051cd|Mata untuk jawapan betul
+13cdac|Tandakan pilihan yang betul di atas. Medan tanpa pilihan betul tidak dinilai.
+48c7c4|Langkah
+56eb52|Teks di sebelah kotak semak
+58cf98|Pautan dibenarkan, contohnya ke dasar privasi anda.
+9dffbf|Teks
+716124|HTML asas dibenarkan.
+b27e83|Bilangan bintang
+c894ee|Teks di bawah 0
+33b580|Teks di bawah 10
+d5786e|Pernyataan (baris)
+2af6fd|Pernyataan
+541c70|Buang pernyataan
+3f930f|Tambah pernyataan
+5a4da2|Pernyataan %d
+0e9e21|Jawapan (lajur)
+375169|Jawapan
+e91e8c|Buang jawapan
+7485f6|Tambah jawapan
+8553c0|Jawapan %d
+692a25|Label senarai juntai bawah
+3a5ff2|Buang item
+354596|Tambah senarai juntai bawah
+c111f2|Tahap %d
+884f8e|Satu laluan setiap baris, bahagian dipisahkan dengan >, contohnya: Germany > Berlin. Dua hingga empat bahagian setiap satu.
+3d3f24|Item untuk disusun kedudukannya
+7d74f3|Item
+ff19c9|Tambah item
+258c80|Item %d
+fc8df5|Minta baris pangsapuri atau unit
+edbee9|Minta negeri atau wilayah
+0d730a|Minta negara
+914ccb|Jenis fail yang dibenarkan
+d39f1a|Sambungan fail, dipisahkan dengan koma. Hanya jenis yang dibenarkan oleh WordPress boleh digunakan.
+d8b894|Fail terbesar (MB)
+7d8c41|Pelayan anda membenarkan sehingga %s MB.
+18de35|Bilangan fail
+fc09de|Lampirkan pada e-mel pemberitahuan
+b8c34f|E-mel sentiasa memautkan ke fail. Lampiran besar mungkin ditolak oleh pelayan mel.
+91d907|Medan setiap baris
+cb5ffd|Baris paling sedikit
+161252|Baris paling banyak
+192d51|Teks butang tambah
 854a4e|Tambah lagi
+d9c320|Butang seterusnya
 10ac3d|Seterusnya
+fab2df|Butang kembali
 dd1f77|Sebelumnya
+3ea4f7|Pengiraan
+b51e59|Sebelum hasil
+62cfd9|Contohnya $
+5c6290|Selepas hasil
+d41a8c|Contohnya € atau kg
+2b4178|Perpuluhan
+e7c868|Tunjukkan hasil dalam borang
+16feb3|Matikan untuk langkah yang hanya digunakan oleh pengiraan lain. Hasilnya masih ada dalam e-mel.
+c10b7d|Teks bantuan
+329546|Lebar
+24e61d|Lebar penuh
+945cb9|Satu pertiga
+0c7482|Dua pertiga
+2c5184|Satu perempat
+934ecf|Tiga perempat
+42aa94|ID medan
+98fa53|Digunakan dalam formula sebagai {%1$s} dan dalam e-mel sebagai {field:%1$s}. Menukarnya akan mengemas kini formula borang ini.
+08aeea|Jadual harga memberikan nilai bagi setiap jawapan, atau bagi setiap gabungan dua jawapan (contohnya zon dan saiz bungkusan). Gunakannya dalam pengiraan dengan "Jadual harga". Nama baris dan lajur mesti ditulis tepat seperti pilihan medan.
 49ee30|Nama
+6c3798|ID: %s
+c0dd3a|Baris daripada pilihan
+923419|Lajur daripada pilihan
+710b83|Nama lajur
+dbe735|Nama baris
+d8353e|Baris %d
+19f6e2|Tambah baris
+7bce62|Lajur %d
+b61b8f|Tambah lajur
+8b0629|Buang baris terakhir
+99a139|Buang lajur terakhir
+9c6803|Padam jadual
+531553|Baris 1
+450423|Tambah jadual harga
+0869e1|Sembunyikan tag pintar
+1e8fdb|Tunjukkan tag pintar
+98400a|Tag pintar
+6311ae|Lain-lain
+31671a|Cari halaman atau tampal alamat
+d72175|Tema
+6d7da2|Gunakan gaya tema
+019a87|Gaya butang
+477bdd|Secara lalai butang kelihatan seperti butang tema anda. Pilih warna hanya jika anda mahu butang berbeza.
+a9ded1|Latar belakang
+578392|Latar belakang semasa tuding
+1f58ec|Teks semasa tuding
+31fde7|Pratonton
+6c8a06|Pergi ke halaman bergantung pada jawapan
+279038|Peraturan pertama yang sepadan digunakan. Tanpa padanan, halaman di atas atau mesej digunakan.
+368d9e|Alamat halaman
+0db377|Umum
+7df0ae|Keterangan borang
+ffb213|Pilihan. Ditunjukkan di atas borang apabila "Tunjukkan keterangan borang" dihidupkan dalam blok, atau dengan %s. HTML dibenarkan.
+111082|Teks butang
+8da5e2|Mesej selepas penghantaran
+928d86|HTML dibenarkan, contohnya <strong>, <a href="..."> atau <img src="...">.
+285b0d|Mod kuiz
+07040d|Tandakan pilihan betul bagi medan radio, senarai juntai bawah dan kotak semak. Pelawat mendapat markah, dan anda boleh menunjukkannya dengan {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} dan {quiz_result}.
+f19610|Markah lulus (peratus)
+98f8d9|Mesej apabila lulus
+874319|Mesej apabila tidak lulus
+f52ff0|Atau pergi ke halaman ini selepas penghantaran
+aac08d|Biarkan kosong untuk menunjukkan mesej sahaja.
+57518a|Tunjukkan bar kemajuan
+0eb631|Untuk borang dengan pemisah halaman: "Langkah 1 daripada 3" di atas borang.
+b8c076|Hanya pengguna yang log masuk boleh mengisi borang ini
+154221|Kata laluan borang
+b0e4ac|Pilihan. Pelawat mesti memasukkannya sebelum melihat borang. Biarkan kosong untuk tiada kata laluan.
+291d69|CAPTCHA
+86dc8e|Lindungi borang ini dengan CAPTCHA yang disediakan di bawah Tetapan.
+539ec8|CAPTCHA belum disediakan. Anda boleh menambahnya di bawah SmokyForms > Tetapan. Medan perangkap dan semakan masa tetap melindungi setiap borang.
+74b72d|Pemberitahuan kepada anda
+6cf0ea|Versi percuma SmokyForms menghantar setiap entri kepada anda melalui e-mel dan tidak menyimpannya. SmokyForms Pro (akan datang) menyimpan semua entri dalam papan pemuka anda, dengan carian dan eksport CSV. Jika e-mel gagal, entri disimpan di bawah SmokyForms > Tidak dihantar.
+d245dd|Hantar e-mel kepada saya bagi setiap entri
+c973ca|Hantar kepada
+61739f|Pisahkan beberapa alamat dengan koma.
 c7892e|Subjek
 4c2a8f|Mesej
+8970db|Pengesahan kepada pelawat
+71baeb|Hantar e-mel pengesahan kepada pelawat
+b6c0d5|Alamat daripada medan
+7a2be4|Tambah medan E-mel pada borang dahulu.
+45949d|Tambah Borang Baharu
+79fd79|Mulakan dengan borang sedia ada atau borang kosong. Semua templat, termasuk kalkulator, adalah percuma.
+cc7b22|Borang tidak dapat disimpan.
+21954b|Semua Borang
+00cd1f|Nama borang
+6feadb|Kod pendek
+4351cf|Lihat
+eedf6b|Menyimpan…
+4abf00|Simpan borang
+35cb6e|Jadual harga
+f4f707|Tetapan
+864bac|Tambahkannya pada halaman dengan blok SmokyForms atau kod pendek.
+604a9a|Anda mempunyai perubahan yang belum disimpan.
 c51529|Sila log masuk untuk mengisi borang ini.
 bffe9a|Log masuk
 986b31|Kata laluan tidak betul.
 1162b4|Borang ini dilindungi. Masukkan kata laluan untuk membukanya.
 2cdeeb|Buka borang
 6866cc|Borang ini tidak wujud.
+d50431|Borang tanpa tajuk
+782d19|Borang disimpan.
+84ad74|Sunting Borang &lsaquo; %s
+2835b7|Anda tidak dibenarkan melakukan ini.
+39741d|Sunting Borang
+a986be|Memuatkan pembina borang…
+6db07c|Pembina borang memerlukan JavaScript.
+a673b9|Tandakan sekurang-kurangnya satu borang untuk diimport.
+30fd34|Pilih fail untuk diimport.
+bf70e6|Fail terlalu besar. Fail eksport lebih kecil daripada 2 MB.
+b5c69c|Tiada borang dapat dibaca daripada fail ini.
+3bbf72|Import daripada pemalam lain
+23aba8|Pindahkan borang anda daripada pemalam borang lain, termasuk pengiraan, tanpa membayar untuk eksportnya. Borang disalin sebagai borang baharu; tiada apa yang diubah atau dipadam dalam pemalam lain itu.
+5be66d|Import borang yang ditanda
+2b35a0|Tiada borang Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms atau Ninja Forms ditemui di laman ini.
+6a89d6|Pasang SmokyForms di laman yang mempunyai borang, atau import fail eksport di bawah.
+b658d1|Import fail eksport
+65b590|Pilih fail .json yang dibuat dengan eksport WPForms atau Gravity Forms.
+72d6d7|Import
+9fd645|Import selesai.
+c50eda|Tidak dihantar
+77c751|%s (salinan)
+645024|Borang
+cc06ee|Tetapan SmokyForms
+cb7fd7|Penghantaran e-mel
+2932b4|Perlindungan spam
+ef7330|Setiap borang mempunyai medan perangkap tersembunyi dan semakan masa. Anda boleh menambah CAPTCHA; ia digunakan pada setiap borang yang menghidupkannya dalam tetapan borang.
+ae5c96|Soalan matematik
+d551e9|Tanya soalan matematik mudah
+e3c30f|Pelawat menyelesaikan kiraan kecil seperti 7 + 4. Ia tidak memerlukan akaun atau kunci, dan berfungsi sendiri atau bersama CAPTCHA.
+f75d8f|Kunci laman
+952bf8|Kunci rahsia
+6b2bed|Disimpan. Biarkan kosong untuk mengekalkannya.
+3827d8|Semakan masa
+783e8e|saat
+615249|Borang yang dihantar lebih cepat daripada ini selepas halaman dimuatkan dianggap spam. 0 mematikan semakan.
+b08a6c|Peristiwa analitik
+b6d6f6|Hantar peristiwa borang ke Google Analytics dan Google Tag Manager
+120a0e|Peristiwa smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit dan smokyforms_error dihantar ke tag analitik anda jika halaman mempunyainya (gtag atau dataLayer). Tiada apa yang dimuatkan dan tiada data pergi ke tempat lain.
+5d9ae3|Perkataan disekat
+484ee6|Satu perkataan atau frasa setiap baris. Borang yang jawapan teksnya mengandungi salah satu daripadanya tidak dihantar.
+daab5d|Akismet
+c218b2|Semak jawapan teks dengan Akismet
+4f9233|Jawapan teks dan alamat pelawat dihantar ke Akismet untuk disemak.
+2722a5|Pasang dan sediakan pemalam Akismet untuk menggunakannya.
+4def17|Pemberitahuan yang tidak dihantar
+babed6|Versi percuma SmokyForms menghantar setiap entri kepada anda melalui e-mel dan tidak menyimpannya. SmokyForms Pro (akan datang) menyimpan semua entri dalam papan pemuka anda, dengan carian dan eksport CSV. Apabila e-mel pemberitahuan tidak dapat dihantar, entri disimpan supaya tidak hilang, dan anda boleh menghantarnya semula di bawah SmokyForms > Tidak dihantar.
+f24a17|Simpan selama
+44fdec|hari
+851653|Fail yang dimuat naik
+168038|Fail dan tandatangan yang dihantar dengan borang disimpan dalam folder uploads/smokyforms dengan pautan yang sukar diteka, dan e-mel memautkan kepadanya.
+9ff4e0|Padam fail yang dimuat naik selepas
+138ce5|0 menyimpan fail sehingga anda memadamnya sendiri.
+c89567|SmokyForms: %s entri tidak dapat dihantar kepada anda melalui e-mel.
+498f79|Tunjukkan
+effa85|Entri telah dihantar dan dibuang daripada senarai ini.
+f9eafc|Entri masih tidak dapat dihantar. Semak tetapan penghantaran e-mel.
+80da2c|Entri telah dipadam.
+24c070|Entri yang tidak dihantar
+c0d482|Entri ini dihantar melalui borang anda, tetapi e-mel pemberitahuan kepada anda gagal. Entri disimpan di sini supaya tidak hilang, dan dipadam secara automatik selepas bilangan hari yang ditetapkan di bawah Tetapan.
+5a569c|Tiada apa-apa di sini. Semua pemberitahuan telah dihantar.
+0426b1|Semak tetapan penghantaran e-mel
+ef546f|Borang yang dipadam
+ccb168|Sebab:
+50ab1d|Hantar semula
+50d0b5|Padam entri ini selama-lamanya?
+b21c60|Ya, padam
 5bf1f6|Borang tidak dapat disemak. Sila muat semula halaman dan cuba lagi.
 c74c74|Sila jawab soalan matematik.
 fa4e2a|Jawapan kepada soalan matematik tidak betul.
 ccf88f|Sila sahkan bahawa anda bukan robot.
 296449|Semakan robot gagal. Sila cuba lagi.
+cd72d3|Teks satu baris
+c5a5c5|Teks perenggan
 ce8ae9|E-mel
 bcc254|Telefon
 15bbb9|Laman web
+7498c4|Senarai juntai bawah
+6893e5|Aneka pilihan
+c425f2|Kotak semak
+2d9b9a|Peluncur
+dda9c0|Penilaian
+2b748e|Net Promoter Score
+3c2aa9|Skala Likert
+685d8b|Senarai juntai bawah berkait
+37ae66|Kedudukan
 447497|Tarikh
 dd7bf2|Alamat
+019003|Medan tersembunyi
+00b768|Kotak semak persetujuan
+c42655|Muat naik fail
+8c0900|Tandatangan
+8bcecb|Semakan jawapan
+fdd64f|Pemisah halaman
 9303c9|Medan ini wajib diisi.
 86757c|Sila isi sekurang-kurangnya %s baris.
 2c2c5c|Sila isi paling banyak %s baris.
@@ -55,13 +398,94 @@ caf8d8|Sila masukkan nombor tidak melebihi %s.
 e3264a|Sila pilih salah satu pilihan.
 93cba0|Ya
 bafd73|Tidak
+a6c2b9|Cari Borang
+60caa9|Belum ada borang.
+6a1885|Tiada borang dalam Tong Sampah.
 a4d3b1|Hantar
 279099|Terima kasih! Mesej anda telah dihantar.
 48b55f|Entri baharu: {form_title}
 81a012|Terima kasih atas mesej anda
 d93e6b|Salam sejahtera,\n\nterima kasih kerana menghubungi kami. Kami telah menerima mesej anda dan akan membalas tidak lama lagi.\n\n{all_fields}
+4e0256|Satu syarat kumpulan "%s" tidak dapat ditukar.
+abd31e|Kumpulan "%s" mempunyai beberapa set syarat; hanya yang pertama dikekalkan.
+0c367a|Tag "%s" tiada padanan dan ditinggalkan.
+bb4489|Medan "%1$s" (%2$s) tiada padanan dan ditinggalkan.
+653d3a|Peraturan bersyarat "%s" tidak dipindahkan. Tambahkannya dalam pembina.
+363ac6|Beberapa pilihan "%s" mempunyai nilai bukan nombor; nilai pengiraannya ialah 0.
+7d4919|Formula "%1$s" tidak dapat ditukar dan dibiarkan kosong. Asal: %2$s
+9aac42|Beberapa peraturan bersyarat "%s" tidak dapat dipindahkan. Semaknya dalam pembina.
+ad2afc|Produk "%s" menjadi medan nombor. Pembayaran tidak dipindahkan.
+f47eb4|Hanya pemberitahuan pertama dipindahkan.
+7a5dd7|Peraturan bersyarat dan pengiraan Ninja Forms tidak dipindahkan. Tambahkannya dalam pembina.
+fcf0d4|Jumlah bayaran "%s" ditinggalkan. Gunakan medan pengiraan untuk menjumlahkan harga.
+4f93cb|Medan bayaran "%s" ditinggalkan. SmokyForms Pro menerima bayaran melalui PayPal.
+0d7962|Alamat balas pemberitahuan tidak dipindahkan.
+094a6d|Borang ini tiada medan yang boleh dibaca.
+fd537c|Borang yang diimport
+d0bcd3|E-mel ujian
+a7498e|Ini e-mel ujian. Jika anda boleh membacanya, penghantaran e-mel berfungsi.
+9a7e58|Tetapan disimpan.
+a3fb23|E-mel ujian dihantar ke %s. Semak peti masuk dan folder spam.
+33de89|E-mel ujian tidak dapat dihantar.
+3a9486|Banyak hos menghantar e-mel WordPress lewat atau ke dalam folder spam. Menghantarnya melalui akaun SMTP pembekal e-mel anda menyelesaikannya, tanpa pemalam SMTP berasingan.
+51e4ba|%s aktif dan mengendalikan penghantaran e-mel, jadi tetapan ini tidak digunakan.
+c2239a|SMTP
+4d7db2|Hantar e-mel melalui akaun SMTP
+adac9e|Hanya e-mel pemalam SmokySystems
+f8f5e1|Semua e-mel laman ini
+bdd48f|Pelayan SMTP
+60aaf4|Port
+d7f261|Penyulitan
+151adf|Tiada penyulitan
+f6039d|Nama pengguna
+dc647e|Kata laluan
+c6e6fb|Kata laluan ditetapkan dalam wp-config.php.
+0b5899|Kata laluan telah disimpan. Biarkan kosong untuk mengekalkannya.
+d7381f|Buang kata laluan yang disimpan
+3b4d50|E-mel pengirim
+250019|Gunakan alamat akaun SMTP, jika tidak banyak pembekal menolak e-mel itu.
+c3a7ea|Nama pengirim
+ee1851|Hantar e-mel ujian
+1d6990|Semua jawapan
+8488fd|Nilai unik (nombor rujukan bagi setiap entri)
+6a5038|Kuiz: mata diperoleh
+bfdfc7|Kuiz: mata maksimum
+8eccc6|Kuiz: peratusan
+e117e8|Kuiz: gred huruf (A hingga F)
+eacf79|Kuiz: mesej lulus atau gagal
+7f33b6|ID borang
+2b0b7c|Tarikh dan masa
+20fb21|Tarikh dalam format anda sendiri
+816667|Nama laman
+af53b1|Alamat laman
+e91f72|E-mel pentadbir laman
+7012e0|Halaman borang
+14614b|Tajuk halaman borang
+81d3fe|ID halaman borang
+cbf765|Parameter dalam alamat halaman
+ec0c43|Halaman asal pelawat
+787602|Pengarang halaman borang
+5b77c1|E-mel pengarang halaman
+48f19a|ID pengarang halaman
+2d5370|Negara pelawat (dua huruf, apabila hos anda memberitahunya)
+b044c3|Alamat IP pelawat
+316c29|Pengguna log masuk: ID
+46154b|Pengguna log masuk: nama paparan
+7bc7f8|Pengguna log masuk: nama penuh
+e30b67|Pengguna log masuk: nama pertama
+d46f2b|Pengguna log masuk: nama akhir
+2b1fed|Pengguna log masuk: e-mel
+2fe616|Pengguna log masuk: medan profil
+45fb2d|Alamat log masuk
+a1782e|Alamat log keluar
+500aa5|Alamat pendaftaran
+b4494a|Alamat kata laluan hilang
+151dca|Laman tidak dapat menghantar e-mel.
+8f83de|Maaf, anda tidak dibenarkan mengakses halaman ini.
+9e076f|Tidak ditemui
 e44380|Syabas, anda lulus!
 592622|Anda tidak lulus kali ini.
+6ac40c|SmokyForms: borang ini tidak wujud.
 7a4842|Biarkan medan ini kosong
 28b263|Sila semak borang dan cuba lagi.
 54e7ab|%s bintang
@@ -84,11 +508,219 @@ d0e7dd|Langkah %1$s daripada %2$s
 f86f98|Mesej anda ditandakan sebagai spam dan tidak dapat dihantar.
 5934a3|Itu terlalu cepat. Sila tunggu sebentar dan hantar borang sekali lagi.
 453e43|Terlalu banyak penghantaran. Sila tunggu seminit dan cuba lagi.
+57c955|Borang kosong
+dc8972|Mulakan daripada borang kosong.
 c661cf|Borang hubungan
+dabe9b|Nama, e-mel, telefon dan mesej.
+5d1cbd|Permintaan sebut harga
+0269ab|Perkhidmatan, tambahan dan saiz memberikan anggaran harga.
+c2ba7e|Perkhidmatan
+9986c1|Pembersihan asas
+cc16d7|Pembersihan menyeluruh
+e285c9|Saiz (m²)
+0a3f08|Tambahan
+aea234|Tingkap
+2623fa|Balkoni
+482690|Ketuhar
+cebbfc|Anggaran harga
+655157|Borang pesanan
+3a11e0|Produk dengan kuantiti, penghantaran dan diskaun melebihi sesuatu jumlah.
+70fc36|Produk A – 12.00 setiap satu
+6e18dd|Produk B – 18.50 setiap satu
+065ab3|Penghantaran
+9ae3c9|Ambil sendiri
+eb6d8a|Standard
+b144fa|Ekspres
+2194aa|Subjumlah
+48909c|Diskaun (10% melebihi 100)
 96b014|Jumlah
+6fb3df|Tempahan bermalam
+80068a|Tarikh ketibaan dan pelepasan memberikan bilangan malam dan harga.
+83bb56|Permintaan tempahan
+885b3c|Ketibaan
+5be0fa|Pelepasan
+cc3abc|Bilik
+3bf8f2|Standard – 80 semalam
+3ac878|Suite – 140 semalam
+e10758|Malam
+360114|Harga
+e6e2d9|Harga penghantaran daripada jadual zon dan saiz bungkusan.
+0ea6b9|Harga penghantaran
+b3ff99|Zon
+93b3d7|Zon 1
+ac4ff7|Zon 2
+c48837|Zon 3
+f38e90|Bungkusan
+266006|Kecil
+87f8a6|Sederhana
+3a69b3|Besar
+3e1c4b|Harga penghantaran
+348100|Kalkulator BMI
+d7659b|Indeks jisim badan daripada tinggi dan berat.
+20fbaa|Tinggi (cm)
+917216|Berat (kg)
+869598|BMI anda
 94966d|Hantar
+f3cda5|Kalkulator pinjaman
+cb8a5f|Bayaran bulanan daripada jumlah, kadar faedah dan tempoh.
+59efa4|Jumlah pinjaman
+202d38|Kadar faedah tahunan (%)
+a92ac9|Tempoh (bulan)
+647bd0|Bayaran bulanan
+969c43|Maklum balas pelanggan
+043168|Penilaian bintang dengan soalan susulan yang bergantung pada penilaian.
+3936da|Bagaimanakah anda menilai pengalaman anda?
+f04b38|Apakah yang paling anda suka?
+4a179f|Apakah yang patut kami perbaiki?
+c2be8a|Adakah anda akan mengesyorkan kami kepada rakan?
+d62968|Terima kasih atas maklum balas anda!
+970517|Tinjauan Net Promoter Score
+91b450|Skor syor 0 hingga 10 dengan soalan susulan yang bergantung pada skor.
+20cd0e|Sejauh manakah anda mungkin mengesyorkan kami kepada rakan atau rakan sekerja?
+b5f287|Apakah yang paling anda suka tentang kami?
+16b641|Apakah yang boleh kami lakukan dengan lebih baik?
+ea5957|E-mel (pilihan)
+f29f75|Tinjauan kepuasan
+4bf430|Skala Likert, susunan kedudukan dan soalan terbuka.
+f6e1a6|Sejauh manakah anda bersetuju dengan pernyataan ini?
+2d4011|Perkhidmatan memenuhi jangkaan saya.
+2d6c5e|Kakitangan sangat membantu.
+c4061f|Harganya berpatutan.
+717016|Susun mengikut kepentingannya kepada anda.
+571094|Kualiti
+44877c|Kelajuan
+db5eb8|Sokongan
+4282fc|Ada apa-apa lagi yang ingin anda beritahu kami?
+47b537|Permohonan kerja
+155113|Dua halaman dengan muat naik CV.
+5fda1c|Permohonan anda
+e22ca6|Jawatan yang anda mohon
+755b7f|CV anda
+50521e|Surat iringan
+77657c|Terima kasih! Kami telah menerima permohonan anda.
+c1014b|Pendaftaran acara
+b266f3|Daftarkan beberapa orang sekali gus; jumlahnya mengikut tiket.
+0bff4c|Peserta
+195693|Tambah orang
 f11b36|Nama penuh
+c75143|Tiket
+abce00|Dewasa – 25
+2d337d|Kanak-kanak – 10
+4c5fb9|Derma
+4a8bcd|Jumlah tetap atau pilihan sendiri, sekali atau berulang.
+c8c648|Jumlah derma
+0433fb|Jumlah lain
+19cb78|Berapa kerap?
+f428d4|Sekali
+9030e3|Setiap bulan
+cf5ea7|Setiap tahun
+396c94|Terima kasih atas sokongan murah hati anda!
+266794|Langganan surat berita
+58d202|Kumpul alamat e-mel dengan kotak semak persetujuan.
 20db0b|Nama pertama
+47c27b|Apakah yang ingin anda ketahui?
+dd1ba1|Berita
+9461be|Tawaran
+87f9f7|Acara
+7a313c|Saya bersetuju menerima e-mel dan boleh berhenti melanggan pada bila-bila masa.
+85beb7|Anda telah melanggan. Terima kasih!
+765ed7|Permohonan keahlian
+eeaf7c|Butiran hubungan, alamat dan jenis keahlian.
+f8baec|Jenis keahlian
+2dd447|Individu
+cefc4f|Keluarga
+f5c0a1|Pelajar
+effcae|Mengapakah anda ingin menyertai?
+773b64|Borang persetujuan
+f76b4d|Pernyataan untuk dibaca, kotak semak, tandatangan dan tarikh.
+a1371f|Tulis pernyataan yang mesti dibaca oleh orang ramai di sini.
+92997e|Saya telah membaca dan bersetuju dengan pernyataan di atas.
+f2969d|Terima kasih. Persetujuan anda telah direkodkan.
+5289f1|Testimoni
+c65996|Penilaian dan beberapa patah kata daripada pelanggan anda.
+99b729|Bagaimanakah anda menilai kami?
+2ee64e|Testimoni anda
+bc12d8|Anda boleh menerbitkan testimoni saya di laman web anda.
+b1e709|Terima kasih atas testimoni anda!
+c1db6b|Penyertaan pertandingan
+40ae90|Penyertaan dengan persetujuan terhadap peraturan pertandingan.
+eb3641|Penyertaan anda
+d1fca0|Saya menerima peraturan pertandingan.
+145d28|Penyertaan anda telah diterima. Semoga berjaya!
+c24f9e|Pesanan sijil hadiah
+07686b|Jumlah, penerima dan mesej peribadi.
+b2f406|Jumlah
+e53280|Nama penerima
+094fba|E-mel penerima
+17e9ad|Mesej peribadi
+a25120|Pendaftaran webinar
+331f97|Nama, e-mel, syarikat dan soalan untuk penceramah.
 1c76cb|Syarikat
+676ac6|Bagaimanakah anda mengetahui tentang kami?
+14e69b|Enjin carian
+57b76f|Media sosial
+d30feb|Rakan atau rakan sekerja
+5b89f9|Soalan untuk penceramah
+cb9282|Anda telah berdaftar. Kami akan menghantar butiran melalui e-mel.
+779814|Permintaan sokongan
+223f9d|Topik, keutamaan, keterangan dan tangkapan skrin.
+25812b|Topik
+780c46|Pengebilan
+40f736|Masalah teknikal
+08bd40|Akaun
+502996|Keutamaan
+28d0ed|Rendah
+960b44|Biasa
+655d20|Tinggi
+3afbd9|Tangkapan skrin
+6741d8|Terima kasih! Kami telah menerima permintaan anda dan akan membalas tidak lama lagi.
+085c97|Pendaftaran kursus
+caf20f|Pilih kursus dan masa pilihan.
+3730c9|Kursus
+bdae87|Kursus permulaan
+c8d0e9|Kursus pertengahan
+34d963|Kursus lanjutan
+e756c3|Masa pilihan
+e69f4a|Hari bekerja
+ff5338|Waktu malam
+b4d22f|Hujung minggu
+d1a9e1|Ada apa-apa yang perlu kami tahu?
+32d352|Terima kasih! Kami telah menerima pendaftaran anda.
+3af76c|Pertanyaan projek
+da7616|Jenis projek, bajet, tarikh mula dan butiran.
+ad6b4d|Jenis projek
+96009b|Laman web baharu
+7c8111|Reka bentuk semula
+153b50|Kedai dalam talian
+fdcda9|Tarikh mula yang dikehendaki
+822bea|Bajet
+5a3f1a|Butiran projek
+ae2abe|Taklimat (pilihan)
+2f65ea|Terima kasih! Kami akan meneliti projek anda dan menghubungi anda semula.
+07ac32|Permintaan tajaan
+efa0c6|Untuk organisasi yang ingin menaja anda.
+d6b258|Organisasi
+209802|Pakej
+a0df72|Gangsa
+f96e34|Perak
+9768fe|Emas
+04602f|Ceritakan tentang organisasi anda
+a7ed57|Terima kasih! Kami akan menghubungi anda tentang tajaan itu.
+ab458f|Kuiz
+937cbb|Jawapan betul, mata dan markah lulus. Pelawat melihat markahnya.
+cb0b4a|Apakah ibu negara Perancis?
+22b870|Antara nombor ini, yang manakah nombor perdana?
+fefeef|Berapa harikah dalam seminggu?
 bba306|Anda mendapat {quiz_score} daripada {quiz_total} mata ({quiz_percent}%). {quiz_result}
+69aa1a|Lokasi penghantaran
+cea28f|Senarai juntai bawah berkait: senarai bandar mengikut negara.
+b50ae1|Ke manakah patut kami hantar?
+0095a9|Eksport
+749781|%d borang diimport.
+e777c7|%d borang dilangkau kerana tiada medan.
+1de8a1|Ini bukan fail eksport SmokyForms. Pilih fail .json yang dibuat dengan Eksport.
+fd3edf|Import borang
+c7f171|Pilih fail .json yang dibuat dengan Eksport di laman ini atau laman lain. Borang ditambah sebagai borang baharu; tiada apa yang ditulis ganti.
 ccdac9|%s tidak dapat dimuat naik. Sila cuba lagi.
+fb65b2|SmokyForms – Pembina Borang dengan Pengiraan
+9958f8|Pembina borang seret dan lepas dengan pengiraan disertakan secara percuma. Bina borang hubungan, borang sebut harga dan pesanan serta kalkulator tanpa menulis formula.

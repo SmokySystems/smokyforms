@@ -1,8 +1,41 @@
+055dcf|Shaklni tanlang
+d359c6|Shakl
+c21d00|Shakl sarlavhasini koʻrsatish
+266cc8|Shakl tavsifini koʻrsatish
+ce7fc3|Tavsif shakl sozlamalarida yoziladi.
+e0a02c|Hozircha shakllaringiz yoʻq. Boshqaruv menyusidagi SmokyForms boʻlimida shakl yarating.
+28ab5c|Bu yerda koʻrsatiladigan shaklni tanlang.
+a86405|Asosiy maydonlar
+6ef697|Tanlovlar
+5939b5|Maxsus maydonlar
+ebd9be|Tartib
+f56462|agar … unda … aks holda
+7f7bde|if(shart, toʻgʻri boʻlganda qiymat, notoʻgʻri boʻlganda qiymat)
+b7f41f|Yaxlitlash
+2e0e8d|round(qiymat, oʻnli xonalar)
+a3ab97|Eng kichik
+73fc19|min(a, b, …)
+f8c8f8|Eng katta
+8902cb|max(a, b, …)
+ecb62b|Sanalar orasidagi kunlar
+a6db34|days(boshlanish sanasi, tugash sanasi)
+6ff145|Pastga yaxlitlash
+c17f8d|Yuqoriga yaxlitlash
+99e006|Ishorasiz
+921c8e|Kvadrat ildiz
+1fe7e9|Birinchi tanlov
+580834|Ikkinchi tanlov
+c1dd36|Uchinchi tanlov
 1bbdf1|Rozilik
 a816e9|Maʼlumotlarim ushbu veb-saytda saqlanishi va qayta ishlanishiga roziman.
+7ef25f|Matn bloki
+3b4836|Boʻlim sarlavhasi
 9499a5|Iltimos, javoblaringizni tekshiring
 ea76bd|Umuman ehtimoli yoʻq
 c0aa32|Ehtimoli juda yuqori
+fae5ef|Birinchi fikr
+69c2c3|Ikkinchi fikr
+9f3499|Uchinchi fikr
 f2a312|Mutlaqo qoʻshilmayman
 0ecc08|Qoʻshilmayman
 e9bb53|Betaraf
@@ -10,34 +43,344 @@ e9bb53|Betaraf
 2383b3|Toʻliq qoʻshilaman
 59716c|Mamlakat
 57d056|Shahar
+f1ef59|Birinchi element
+4e864a|Ikkinchi element
+1267f9|Uchinchi element
+b37875|Takrorlanuvchi guruh
+d9f5f2|%s: qatorlar soni
+16a3ac|%1$s: %2$s jami
+1415c1|%s: fayllar soni
+be5d5d|va
+e81c4e|yoki
+35c798|Boʻsh matn bloki
+b0ebea|Hozircha formula yoʻq
 374bea|Keyingi sahifa
 669a90|Koʻcha manzili
 dedefe|Xonadon, blok va h.k.
 990379|Viloyat / Hudud
 8a7292|Pochta indeksi
+907db1|Hozircha maydon yoʻq
+222a8b|Yorliq yoʻq
+5f78b2|Shartli mantiq
+a4f784|Chapdagi roʻyxatdan maydonlarni bosing yoki sudrab olib keling.
+85e07c|Maydon: %s
+f77af7|Yuqoriga surish
+dd9f0c|Pastga surish
+ed7571|Nusxa yaratish
+f2a6c4|Oʻchirish
+458b9d|Tanlov
+38b2db|Hisob-kitobdagi qiymat
+7a1920|Standart
+89dc55|Toʻgʻri javob
+400553|Rasm tanlang
+8ae581|Rasm
+ceb473|Tanlovni olib tashlash
+015d41|Tanlov %d
+d02f3c|Tanlov qoʻshish
+c9739f|Qiymat bu tanlov hisob-kitobda nechaga teng ekanini bildiradi, masalan, uning narxi. Belgilash katakchalarida barcha belgilangan tanlovlarning qiymatlari qoʻshiladi.
+d61d8d|Yetishmayotgan maydon: %s
+a1b32d|Hisob-kitobni tuzish uchun quyidagi maydon va operatorlarni bosing.
+5de039|Bosib tuzish
+878cdc|Formulani yozish
+1cdc07|Bekor qilish
 dc30bc|Tozalash
+a4ca5e|Maydonlar
+443847|Avval son, tanlov yoki sana maydonlarini qoʻshing; ular shu yerda chiqadi.
+b3c582|Operatorlar
+dd4fe0|Daraja
+8730cc|Qoldiq
+e9b53a|Vergul (funksiya qiymatlari orasida)
+b2ee91|Son
+ca3aeb|Son qoʻshish
+229eb0|Shartlar
+e93acb|Funksiyalar
+9551cd|Narxlar jadvali
+51c45b|Jadval
+9db33f|Qator quyidagi javobdan
+7876f8|Ustun quyidagi javobdan
+38dded|Faqat bitta ustun
+2c4e05|Narxni qoʻyish
+313a6a|Formula
+d9f37b|Maydonlar {field_id} koʻrinishida yoziladi. Masalan: {price} * {quantity} + 5
+c66f2e|Formula hali toʻliq emas. Qavslar, vergullar va operatorlarni tekshiring.
+cc3a57|Formula toʻgʻri.
+5fd411|Sinab koʻring
+5aac38|Natija:
+a2a551|teng
+b1b55b|teng emas
+bf943a|boʻsh
+9de408|boʻsh emas
+3609cb|dan katta
+bed162|dan kichik
+857af2|oʻz ichiga oladi
+7bfdce|Bu maydonni boshqa javoblarga qarab koʻrsating yoki yashiring.
+004bf6|Amal
+3b2035|Bu maydonni koʻrsatish
+c739ca|Bu maydonni yashirish
+6da892|Moslik
+e77510|barcha qoidalar mos kelsa
+83e482|istalgan qoida mos kelsa
+689202|Qiymat
+6f16a5|Maydon
+f6c0e3|Taqqoslash
+964305|Qoidani olib tashlash
+9b5e7f|Qoida qoʻshish
+b021df|Yorliq
+a1fa27|Tur
+b651ef|Majburiy
+e4bb63|Yarim kenglik
+4589d5|Maydon qoʻshish
+1767e5|Sozlamalarini oʻzgartirish uchun maydonni tanlang.
+010131|Sarlavha
+a1177e|Keyingi sahifa sarlavhasi
+415341|Ixtiyoriy. Shu ajratkichdan keyingisigacha boʻlgan hamma narsa shaklning bitta sahifasidir.
+6224e6|Tanlov qilinmasdan oldingi matn
+68753d|Namuna matn
+31ce3c|Standart qiymat
+b4033f|Tanlovlarni rasm sifatida koʻrsatish
+55099e|Har bir tanlov uchun rasm tanlang. Tashrif buyuruvchilar javob berish uchun rasmga bosadi.
+0051cd|Toʻgʻri javob uchun ball
+13cdac|Yuqorida toʻgʻri tanlovlarni belgilang. Toʻgʻri tanlovi yoʻq maydon baholanmaydi.
+48c7c4|Qadam
+56eb52|Belgilash katakchasi yonidagi matn
+58cf98|Havolalarga ruxsat beriladi, masalan, maxfiylik siyosatingizga.
+9dffbf|Matn
+716124|Oddiy HTML ga ruxsat beriladi.
+b27e83|Yulduzlar soni
+c894ee|0 ostidagi matn
+33b580|10 ostidagi matn
+d5786e|Fikrlar (qatorlar)
+2af6fd|Fikr
+541c70|Fikrni olib tashlash
+3f930f|Fikr qoʻshish
+5a4da2|Fikr %d
+0e9e21|Javoblar (ustunlar)
+375169|Javob
+e91e8c|Javobni olib tashlash
+7485f6|Javob qoʻshish
+8553c0|Javob %d
+692a25|Ochiluvchi roʻyxat yorliqlari
+3a5ff2|Elementni olib tashlash
+354596|Ochiluvchi roʻyxat qoʻshish
+c111f2|Daraja %d
+884f8e|Har qatorda bitta yoʻl, qismlar > bilan ajratiladi, masalan: Germany > Berlin. Har birida ikkitadan toʻrttagacha qism.
+3d3f24|Tartiblanadigan elementlar
+7d74f3|Element
+ff19c9|Element qoʻshish
+258c80|Element %d
+fc8df5|Xonadon yoki blok qatorini soʻrash
+edbee9|Viloyat yoki hududni soʻrash
+0d730a|Mamlakatni soʻrash
+914ccb|Ruxsat etilgan fayl turlari
+d39f1a|Vergul bilan ajratilgan fayl kengaytmalari. Faqat WordPress ruxsat beradigan turlardan foydalanish mumkin.
+d8b894|Eng katta fayl (MB)
+7d8c41|Serveringiz %s MB gacha ruxsat beradi.
+18de35|Fayllar soni
+fc09de|Bildirishnoma xatiga ilova qilish
+b8c34f|Xatda har doim faylga havola boʻladi. Katta ilovalarni pochta serverlari rad etishi mumkin.
+91d907|Har bir qator maydonlari
+cb5ffd|Eng kam qatorlar
+161252|Eng koʻp qatorlar
+192d51|Qoʻshish tugmasi matni
 854a4e|Yana qoʻshish
+d9c320|Keyingi tugmasi
 10ac3d|Keyingi
+fab2df|Orqaga tugmasi
 dd1f77|Oldingi
+3ea4f7|Hisob-kitob
+b51e59|Natijadan oldin
+62cfd9|Masalan, $
+5c6290|Natijadan keyin
+d41a8c|Masalan, € yoki kg
+2b4178|Oʻnli xonalar
+e7c868|Natijani shaklda koʻrsatish
+16feb3|Faqat boshqa hisob-kitoblar foydalanadigan qadam uchun oʻchirib qoʻying. Natija baribir xatda boʻladi.
+c10b7d|Yordam matni
+329546|Kenglik
+24e61d|Toʻliq kenglik
+945cb9|Uchdan bir
+0c7482|Uchdan ikki
+2c5184|Toʻrtdan bir
+934ecf|Toʻrtdan uch
+42aa94|Maydon ID si
+98fa53|Formulalarda {%1$s}, xatlarda esa {field:%1$s} sifatida ishlatiladi. Uni oʻzgartirsangiz, shu shakl formulalari yangilanadi.
+08aeea|Narxlar jadvali har bir javob yoki ikki javobning har bir birikmasi uchun (masalan, zona va joʻnatma oʻlchami) qiymat beradi. Uni hisob-kitobda "Narxlar jadvali" orqali ishlating. Qator va ustun nomlari maydon tanlovlari bilan aynan bir xil yozilishi kerak.
 49ee30|Ism
+6c3798|ID: %s
+c0dd3a|Qatorlar quyidagi tanlovlardan
+923419|Ustunlar quyidagi tanlovlardan
+710b83|Ustun nomi
+dbe735|Qator nomi
+d8353e|Qator %d
+19f6e2|Qator qoʻshish
+7bce62|Ustun %d
+b61b8f|Ustun qoʻshish
+8b0629|Oxirgi qatorni olib tashlash
+99a139|Oxirgi ustunni olib tashlash
+9c6803|Jadvalni oʻchirish
+531553|Qator 1
+450423|Narxlar jadvali qoʻshish
+0869e1|Aqlli teglarni yashirish
+1e8fdb|Aqlli teglarni koʻrsatish
+98400a|Aqlli teglar
+6311ae|Boshqa
+31671a|Sahifalarni qidiring yoki manzilni joylashtiring
+d72175|Mavzu
+6d7da2|Mavzu uslubidan foydalanish
+019a87|Tugma uslubi
+477bdd|Standart holatda tugmalar mavzuingiz tugmalaridek koʻrinadi. Faqat boshqacha boʻlishini istasangiz, rang tanlang.
+a9ded1|Fon
+578392|Ustiga borganda fon
+1f58ec|Ustiga borganda matn
+31fde7|Oldindan koʻrish
+6c8a06|Javobga qarab sahifaga oʻtish
+279038|Birinchi mos kelgan qoida qoʻllanadi. Mos kelmasa, yuqoridagi sahifa yoki xabar ishlatiladi.
+368d9e|Sahifa manzili
+0db377|Umumiy
+7df0ae|Shakl tavsifi
+ffb213|Ixtiyoriy. Blokda "Shakl tavsifini koʻrsatish" yoqilgan boʻlsa yoki %s bilan shakl ustida koʻrsatiladi. HTML ga ruxsat beriladi.
+111082|Tugma matni
+8da5e2|Yuborgandan keyingi xabar
+928d86|HTML ga ruxsat beriladi, masalan <strong>, <a href="..."> yoki <img src="...">.
+285b0d|Test rejimi
+07040d|Radio, ochiluvchi roʻyxat va belgilash maydonlarining toʻgʻri tanlovlarini belgilang. Tashrif buyuruvchi ball oladi va uni {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} va {quiz_result} bilan koʻrsatishingiz mumkin.
+f19610|Oʻtish bali (foiz)
+98f8d9|Oʻtgandagi xabar
+874319|Oʻtmagandagi xabar
+f52ff0|Yoki yuborgandan keyin shu sahifaga oʻtish
+aac08d|Oʻrniga xabarni koʻrsatish uchun boʻsh qoldiring.
+57518a|Jarayon chizigʻini koʻrsatish
+0eb631|Sahifa ajratkichli shakllar uchun: shakl ustida "1-qadam, jami 3".
+b8c076|Bu shaklni faqat tizimga kirgan foydalanuvchilar toʻldira oladi
+154221|Shakl paroli
+b0e4ac|Ixtiyoriy. Tashrif buyuruvchilar shaklni koʻrishdan oldin uni kiritishi kerak. Parol boʻlmasligi uchun boʻsh qoldiring.
+291d69|CAPTCHA
+86dc8e|Bu shaklni Sozlamalarda oʻrnatilgan CAPTCHA bilan himoyalash.
+539ec8|Hozircha CAPTCHA sozlanmagan. Uni SmokyForms > Sozlamalar boʻlimida qoʻshishingiz mumkin. Tuzoq maydoni va vaqt tekshiruvi baribir har bir shaklni himoya qiladi.
+74b72d|Sizga bildirishnoma
+6cf0ea|SmokyForms ning bepul versiyasi har bir murojaatni sizga email orqali yuboradi va saqlamaydi. SmokyForms Pro (tez orada) barcha murojaatlarni qidiruv va CSV eksporti bilan boshqaruv panelingizda saqlaydi. Agar xat yuborilmasa, murojaat SmokyForms > Yetkazilmaganlar boʻlimida saqlanadi.
+d245dd|Har bir murojaat uchun menga xat yuborish
+c973ca|Kimga yuborish
+61739f|Bir nechta manzilni vergul bilan ajrating.
 c7892e|Mavzu
 4c2a8f|Xabar
+8970db|Tashrif buyuruvchiga tasdiq
+71baeb|Tashrif buyuruvchiga tasdiqlash xatini yuborish
+b6c0d5|Manzil quyidagi maydondan
+7a2be4|Avval shaklga Email maydonini qoʻshing.
+45949d|Yangi shakl qoʻshish
+79fd79|Tayyor yoki boʻsh shakldan boshlang. Barcha andozalar, jumladan kalkulyatorlar ham bepul.
+cc7b22|Shaklni saqlab boʻlmadi.
+21954b|Barcha shakllar
+00cd1f|Shakl nomi
+6feadb|Qisqa kod
+4351cf|Koʻrish
+eedf6b|Saqlanmoqda…
+4abf00|Shaklni saqlash
+35cb6e|Narxlar jadvallari
+f4f707|Sozlamalar
+864bac|Uni sahifaga SmokyForms bloki yoki qisqa kod bilan qoʻshing.
+604a9a|Saqlanmagan oʻzgarishlaringiz bor.
 c51529|Ushbu shaklni toʻldirish uchun tizimga kiring.
 bffe9a|Kirish
 986b31|Parol notoʻgʻri.
 1162b4|Bu shakl himoyalangan. Uni ochish uchun parolni kiriting.
 2cdeeb|Shaklni ochish
 6866cc|Bunday shakl mavjud emas.
+d50431|Nomsiz shakl
+782d19|Shakl saqlandi.
+84ad74|Shaklni tahrirlash &lsaquo; %s
+2835b7|Buni qilishga ruxsatingiz yoʻq.
+39741d|Shaklni tahrirlash
+a986be|Shakl quruvchi yuklanmoqda…
+6db07c|Shakl quruvchi uchun JavaScript kerak.
+a673b9|Import qilish uchun kamida bitta shaklni belgilang.
+30fd34|Import qilinadigan faylni tanlang.
+bf70e6|Fayl juda katta. Eksport fayli 2 MB dan kichik boʻladi.
+b5c69c|Bu fayldan hech qanday shakl oʻqilmadi.
+3bbf72|Boshqa plaginlardan import
+23aba8|Shakllaringizni, jumladan hisob-kitoblarni, boshqa shakl plaginidan uning eksporti uchun toʻlamasdan koʻchiring. Shakllar yangi shakl sifatida nusxalanadi; boshqa plaginda hech narsa oʻzgartirilmaydi va oʻchirilmaydi.
+5be66d|Belgilangan shakllarni import qilish
+2b35a0|Bu saytda Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms yoki Ninja Forms shakllari topilmadi.
+6a89d6|SmokyForms ni shakllar bor saytga oʻrnating yoki quyida eksport faylini import qiling.
+b658d1|Eksport faylini import qilish
+65b590|WPForms yoki Gravity Forms eksporti yaratgan .json faylni tanlang.
+72d6d7|Import qilish
+9fd645|Import tugadi.
+c50eda|Yetkazilmaganlar
+77c751|%s (nusxa)
+645024|Shakllar
+cc06ee|SmokyForms sozlamalari
+cb7fd7|Email yuborish
+2932b4|Spamdan himoya
+ef7330|Har bir shaklda yashirin tuzoq maydoni va vaqt tekshiruvi bor. Qoʻshimcha ravishda CAPTCHA qoʻshishingiz mumkin; u shakl sozlamalarida yoqilgan har bir shaklda ishlatiladi.
+ae5c96|Matematik savol
+d551e9|Oddiy matematik savol berish
+e3c30f|Tashrif buyuruvchilar 7 + 4 kabi kichik misolni yechadi. Hisob yoki kalit kerak emas, oʻzi yoki CAPTCHA bilan birga ishlaydi.
+f75d8f|Sayt kaliti
+952bf8|Maxfiy kalit
+6b2bed|Saqlangan. Oʻzgartirmaslik uchun boʻsh qoldiring.
+3827d8|Vaqt tekshiruvi
+783e8e|soniya
+615249|Sahifa yuklangandan keyin bundan tezroq yuborilgan shakllar spam hisoblanadi. 0 tekshiruvni oʻchiradi.
+b08a6c|Analitika hodisalari
+b6d6f6|Shakl hodisalarini Google Analytics va Google Tag Manager ga yuborish
+120a0e|smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit va smokyforms_error hodisalari sahifada analitika tegi (gtag yoki dataLayer) boʻlsa, unga yuboriladi. Hech narsa yuklanmaydi va maʼlumot boshqa joyga ketmaydi.
+5d9ae3|Bloklangan soʻzlar
+484ee6|Har qatorda bitta soʻz yoki ibora. Matnli javoblarida ulardan biri bor shakl yuborilmaydi.
+daab5d|Akismet
+c218b2|Matnli javoblarni Akismet bilan tekshirish
+4f9233|Matnli javoblar va tashrif buyuruvchining manzili tekshirish uchun Akismet ga yuboriladi.
+2722a5|Bundan foydalanish uchun Akismet plaginini oʻrnating va sozlang.
+4def17|Yetkazilmagan bildirishnomalar
+babed6|SmokyForms ning bepul versiyasi har bir murojaatni sizga email orqali yuboradi va saqlamaydi. SmokyForms Pro (tez orada) barcha murojaatlarni qidiruv va CSV eksporti bilan boshqaruv panelingizda saqlaydi. Bildirishnoma xatini yuborib boʻlmasa, murojaat yoʻqolmasligi uchun saqlanadi va uni SmokyForms > Yetkazilmaganlar boʻlimida qayta yuborishingiz mumkin.
+f24a17|Saqlash muddati
+44fdec|kun
+851653|Yuklangan fayllar
+168038|Shakl bilan yuborilgan fayllar va imzolar uploads/smokyforms jildida topish qiyin havolalar bilan saqlanadi va xatda ularga havola beriladi.
+9ff4e0|Yuklangan fayllarni oʻchirish muddati
+138ce5|0 fayllarni oʻzingiz oʻchirguningizcha saqlaydi.
+c89567|SmokyForms: %s murojaatni sizga email orqali yuborib boʻlmadi. ¦ SmokyForms: %s murojaatni sizga email orqali yuborib boʻlmadi.
+498f79|Koʻrsatish
+effa85|Murojaat yuborildi va bu roʻyxatdan olib tashlandi.
+f9eafc|Murojaatni hali ham yuborib boʻlmadi. Email yuborish sozlamalarini tekshiring.
+80da2c|Murojaat oʻchirildi.
+24c070|Yetkazilmagan murojaatlar
+c0d482|Bu murojaatlar shakllaringiz orqali yuborilgan, lekin sizga bildirishnoma xati yetib bormagan. Ular yoʻqolmasligi uchun shu yerda saqlanadi va Sozlamalarda belgilangan kunlardan keyin avtomatik oʻchiriladi.
+5a569c|Bu yerda hech narsa yoʻq. Barcha bildirishnomalar yetkazilgan.
+0426b1|Email yuborish sozlamalarini tekshiring
+ef546f|Oʻchirilgan shakl
+ccb168|Sabab:
+50ab1d|Qayta yuborish
+50d0b5|Bu murojaat butunlay oʻchirilsinmi?
+b21c60|Ha, oʻchirish
 5bf1f6|Shaklni tekshirib boʻlmadi. Sahifani qayta yuklab, yana urinib koʻring.
 c74c74|Iltimos, matematik savolga javob bering.
 fa4e2a|Matematik savolning javobi notoʻgʻri.
 ccf88f|Iltimos, robot emasligingizni tasdiqlang.
 296449|Robot tekshiruvi muvaffaqiyatsiz tugadi. Qayta urinib koʻring.
+cd72d3|Bir qatorli matn
+c5a5c5|Xatboshi matni
 ce8ae9|Email
 bcc254|Telefon
 15bbb9|Veb-sayt
+7498c4|Ochiluvchi roʻyxat
+6893e5|Bittasini tanlash
+c425f2|Belgilash katakchalari
+2d9b9a|Surgich
+dda9c0|Baholash
+2b748e|Net Promoter Score
+3c2aa9|Likert shkalasi
+685d8b|Bogʻlangan ochiluvchi roʻyxatlar
+37ae66|Tartiblash
 447497|Sana
 dd7bf2|Manzil
+019003|Yashirin maydon
+00b768|Rozilik katakchasi
+c42655|Fayl yuklash
+8c0900|Imzo
+8bcecb|Javoblarni koʻrib chiqish
+fdd64f|Sahifa ajratkichi
 9303c9|Bu maydonni toʻldirish shart.
 86757c|Iltimos, kamida %s qatorni toʻldiring. ¦ Iltimos, kamida %s qatorni toʻldiring.
 2c2c5c|Iltimos, koʻpi bilan %s qatorni toʻldiring. ¦ Iltimos, koʻpi bilan %s qatorni toʻldiring.
@@ -55,13 +398,94 @@ caf8d8|Iltimos, koʻpi bilan %s boʻlgan son kiriting.
 e3264a|Iltimos, variantlardan birini tanlang.
 93cba0|Ha
 bafd73|Yoʻq
+a6c2b9|Shakllarni qidirish
+60caa9|Hozircha shakl yoʻq.
+6a1885|Savatda shakl yoʻq.
 a4d3b1|Yuborish
 279099|Rahmat! Xabaringiz yuborildi.
 48b55f|Yangi murojaat: {form_title}
 81a012|Xabaringiz uchun rahmat
 d93e6b|Assalomu alaykum,\n\nbiz bilan bogʻlanganingiz uchun rahmat. Xabaringizni oldik va tez orada javob beramiz.\n\n{all_fields}
+4e0256|"%s" guruhining bir shartini oʻgirib boʻlmadi.
+abd31e|"%s" guruhida bir nechta shartlar toʻplami bor; faqat birinchisi saqlandi.
+0c367a|"%s" tegining muqobili yoʻq va tashlab ketildi.
+bb4489|"%1$s" (%2$s) maydonining muqobili yoʻq va tashlab ketildi.
+653d3a|"%s" uchun shartli qoidalar koʻchirilmadi. Ularni quruvchida qoʻshing.
+363ac6|"%s" ning baʼzi tanlovlarida son boʻlmagan qiymatlar bor; ularning hisob qiymati 0.
+7d4919|"%1$s" formulasini oʻgirib boʻlmadi va u boʻsh qoldirildi. Asl nusxa: %2$s
+9aac42|"%s" uchun baʼzi shartli qoidalarni koʻchirib boʻlmadi. Ularni quruvchida tekshiring.
+ad2afc|"%s" mahsuloti son maydoniga aylandi. Toʻlovlar koʻchirilmaydi.
+f47eb4|Faqat birinchi bildirishnoma koʻchirildi.
+7a5dd7|Ninja Forms ning shartli qoidalari va hisob-kitoblari koʻchirilmadi. Ularni quruvchida qoʻshing.
+fcf0d4|"%s" toʻlov jami tashlab ketildi. Narxlarni qoʻshish uchun hisob-kitob maydonidan foydalaning.
+4f93cb|"%s" toʻlov maydoni tashlab ketildi. SmokyForms Pro toʻlovlarni PayPal orqali qabul qiladi.
+0d7962|Bildirishnomaning javob manzili koʻchirilmadi.
+094a6d|Bu shaklda oʻqib boʻladigan maydon yoʻq.
+fd537c|Import qilingan shakl
+d0bcd3|Sinov xati
+a7498e|Bu sinov xati. Uni oʻqiy olsangiz, email yuborish ishlayapti.
+9a7e58|Sozlamalar saqlandi.
+a3fb23|Sinov xati %s manziliga yuborildi. Kiruvchi va spam jildlarini tekshiring.
+33de89|Sinov xatini yuborib boʻlmadi.
+3a9486|Koʻp xostinglar WordPress xatlarini kech yoki spam jildiga yetkazadi. Ularni email provayderingizning SMTP hisobi orqali yuborish buni alohida SMTP plaginisiz hal qiladi.
+51e4ba|%s faol va email yuborishni boshqaradi, shuning uchun bu sozlamalar ishlatilmaydi.
+c2239a|SMTP
+4d7db2|Xatlarni SMTP hisobi orqali yuborish
+adac9e|Faqat SmokySystems plaginlarining xatlari
+f8f5e1|Bu saytning barcha xatlari
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Shifrlash
+151adf|Shifrlashsiz
+f6039d|Foydalanuvchi nomi
+dc647e|Parol
+c6e6fb|Parol wp-config.php faylida belgilangan.
+0b5899|Parol saqlangan. Oʻzgartirmaslik uchun boʻsh qoldiring.
+d7381f|Saqlangan parolni olib tashlash
+3b4d50|Yuboruvchi emaili
+250019|SMTP hisobining manzilidan foydalaning, aks holda koʻp provayderlar xatni rad etadi.
+c3a7ea|Yuboruvchi nomi
+ee1851|Sinov xatini yuborish
+1d6990|Barcha javoblar
+8488fd|Noyob qiymat (har bir murojaat uchun raqam)
+6a5038|Test: toʻplangan ball
+bfdfc7|Test: mumkin boʻlgan ball
+8eccc6|Test: foiz
+e117e8|Test: harfli baho (A dan F gacha)
+eacf79|Test: oʻtdi yoki oʻtmadi xabari
+7f33b6|Shakl ID si
+2b0b7c|Sana va vaqt
+20fb21|Oʻz formatingizdagi sana
+816667|Sayt nomi
+af53b1|Sayt manzili
+e91f72|Sayt administratori emaili
+7012e0|Shakl sahifasi
+14614b|Shakl sahifasi sarlavhasi
+81d3fe|Shakl sahifasi ID si
+cbf765|Sahifa manzilidagi parametr
+ec0c43|Tashrif buyuruvchi kelgan sahifa
+787602|Shakl sahifasi muallifi
+5b77c1|Sahifa muallifi emaili
+48f19a|Sahifa muallifi ID si
+2d5370|Tashrif buyuruvchi mamlakati (ikki harf, xosting bildirsa)
+b044c3|Tashrif buyuruvchining IP manzili
+316c29|Tizimga kirgan foydalanuvchi: ID
+46154b|Tizimga kirgan foydalanuvchi: koʻrinadigan nom
+7bc7f8|Tizimga kirgan foydalanuvchi: toʻliq ism
+e30b67|Tizimga kirgan foydalanuvchi: ism
+d46f2b|Tizimga kirgan foydalanuvchi: familiya
+2b1fed|Tizimga kirgan foydalanuvchi: email
+2fe616|Tizimga kirgan foydalanuvchi: profil maydoni
+45fb2d|Kirish manzili
+a1782e|Chiqish manzili
+500aa5|Roʻyxatdan oʻtish manzili
+b4494a|Unutilgan parol manzili
+151dca|Sayt xatni yubora olmadi.
+8f83de|Bu sahifaga kirishga ruxsatingiz yoʻq.
+9e076f|Topilmadi
 e44380|Barakalla, siz oʻtdingiz!
 592622|Bu safar oʻta olmadingiz.
+6ac40c|SmokyForms: bunday shakl mavjud emas.
 7a4842|Bu maydonni boʻsh qoldiring
 28b263|Iltimos, shaklni tekshirib, qayta urinib koʻring.
 54e7ab|%s yulduz ¦ %s yulduz
@@ -84,11 +508,219 @@ d0e7dd|%1$s-qadam, jami %2$s
 f86f98|Xabaringiz spam deb belgilandi va yuborilmadi.
 5934a3|Juda tez boʻldi. Biroz kutib, shaklni qayta yuboring.
 453e43|Juda koʻp yuborildi. Bir daqiqa kutib, qayta urinib koʻring.
+57c955|Boʻsh shakl
+dc8972|Boʻsh shakldan boshlang.
 c661cf|Aloqa shakli
+dabe9b|Ism, email, telefon va xabar.
+5d1cbd|Narx soʻrovi
+0269ab|Xizmat, qoʻshimchalar va oʻlcham taxminiy narxni beradi.
+c2ba7e|Xizmat
+9986c1|Oddiy tozalash
+cc16d7|Chuqur tozalash
+e285c9|Maydon (m²)
+0a3f08|Qoʻshimchalar
+aea234|Derazalar
+2623fa|Balkon
+482690|Pech
+cebbfc|Taxminiy narx
+655157|Buyurtma shakli
+3a11e0|Miqdorli mahsulotlar, yetkazib berish va maʼlum summadan yuqori chegirma.
+70fc36|A mahsulot – har biri 12.00
+6e18dd|B mahsulot – har biri 18.50
+065ab3|Yetkazib berish
+9ae3c9|Olib ketish
+eb6d8a|Standart
+b144fa|Ekspress
+2194aa|Oraliq jami
+48909c|Chegirma (100 dan yuqori 10%)
 96b014|Jami
+6fb3df|Kechalar bilan bron qilish
+80068a|Kelish va ketish sanalari kechalar soni va narxni beradi.
+83bb56|Bron soʻrovi
+885b3c|Kelish
+5be0fa|Ketish
+cc3abc|Xona
+3bf8f2|Standart – kechasi 80
+3ac878|Lyuks – kechasi 140
+e10758|Kechalar
+360114|Narx
+e6e2d9|Zonalar va joʻnatma oʻlchamlari jadvalidan yetkazish narxi.
+0ea6b9|Yetkazish narxi
+b3ff99|Zona
+93b3d7|Zona 1
+ac4ff7|Zona 2
+c48837|Zona 3
+f38e90|Joʻnatma
+266006|Kichik
+87f8a6|Oʻrta
+3a69b3|Katta
+3e1c4b|Yetkazish narxlari
+348100|TVI kalkulyatori
+d7659b|Boʻy va vazn boʻyicha tana vazni indeksi.
+20fbaa|Boʻy (sm)
+917216|Vazn (kg)
+869598|Sizning TVI
 94966d|Yuborish
+f3cda5|Kredit kalkulyatori
+cb8a5f|Summa, foiz stavkasi va muddat boʻyicha oylik toʻlov.
+59efa4|Kredit summasi
+202d38|Yillik foiz stavkasi (%)
+a92ac9|Muddat (oy)
+647bd0|Oylik toʻlov
+969c43|Mijoz fikri
+043168|Bahoga qarab qoʻshimcha savollar beriladigan yulduzli baholash.
+3936da|Tajribangizni qanday baholaysiz?
+f04b38|Sizga nima eng koʻp yoqdi?
+4a179f|Nimani yaxshilashimiz kerak?
+c2be8a|Bizni doʻstingizga tavsiya qilasizmi?
+d62968|Fikringiz uchun rahmat!
+970517|Net Promoter Score soʻrovi
+91b450|0 dan 10 gacha tavsiya bali va ballga bogʻliq qoʻshimcha savol.
+20cd0e|Bizni doʻstingiz yoki hamkasbingizga tavsiya qilish ehtimolingiz qanchalik?
+b5f287|Bizda sizga nima eng koʻp yoqadi?
+16b641|Nimani yaxshiroq qila olardik?
+ea5957|Email (ixtiyoriy)
+f29f75|Qoniqish soʻrovi
+4bf430|Likert shkalasi, tartiblash va ochiq savol.
+f6e1a6|Bu fikrlarga qanchalik qoʻshilasiz?
+2d4011|Xizmat kutganimdek boʻldi.
+2d6c5e|Xodimlar yordam berishdi.
+c4061f|Narx adolatli edi.
+717016|Bularni siz uchun muhimligi boʻyicha tartiblang.
+571094|Sifat
+44877c|Tezlik
+db5eb8|Yordam
+4282fc|Bizga yana nima demoqchisiz?
+47b537|Ishga ariza
+155113|CV yuklanadigan ikki sahifa.
+5fda1c|Arizangiz
+e22ca6|Ariza berayotgan lavozimingiz
+755b7f|CV ingiz
+50521e|Qoʻshimcha xat
+77657c|Rahmat! Arizangizni oldik.
+c1014b|Tadbirga roʻyxatdan oʻtish
+b266f3|Bir nechta odamni birdan roʻyxatdan oʻtkazing; jami chiptalarga qarab hisoblanadi.
+0bff4c|Ishtirokchilar
+195693|Odam qoʻshish
 f11b36|Toʻliq ism
+c75143|Chipta
+abce00|Kattalar – 25
+2d337d|Bolalar – 10
+4c5fb9|Xayriya
+4a8bcd|Belgilangan yoki ixtiyoriy summa, bir martalik yoki takroriy.
+c8c648|Xayriya summasi
+0433fb|Boshqa summa
+19cb78|Qanchalik tez-tez?
+f428d4|Bir marta
+9030e3|Har oy
+cf5ea7|Har yili
+396c94|Saxiy yordamingiz uchun rahmat!
+266794|Axborot byulleteniga obuna
+58d202|Rozilik katakchasi bilan email manzillarini toʻplang.
 20db0b|Ism
+47c27b|Nima haqida xabar olishni istaysiz?
+dd1ba1|Yangiliklar
+9461be|Takliflar
+87f9f7|Tadbirlar
+7a313c|Xatlar olishga roziman va istalgan vaqtda obunani bekor qila olaman.
+85beb7|Obuna boʻldingiz. Rahmat!
+765ed7|Aʼzolik arizasi
+eeaf7c|Aloqa maʼlumotlari, manzil va aʼzolik turi.
+f8baec|Aʼzolik turi
+2dd447|Yakka
+cefc4f|Oila
+f5c0a1|Talaba
+effcae|Nima uchun qoʻshilmoqchisiz?
+773b64|Rozilik shakli
+f76b4d|Oʻqiladigan matn, belgilash katakchasi, imzo va sana.
+a1371f|Odamlar oʻqishi kerak boʻlgan matnni shu yerga yozing.
+92997e|Yuqoridagi matnni oʻqidim va roziman.
+f2969d|Rahmat. Roziligingiz qayd etildi.
+5289f1|Mijoz sharhi
+c65996|Mijozlaringizdan baho va bir necha soʻz.
+99b729|Bizni qanday baholaysiz?
+2ee64e|Sharhingiz
+bc12d8|Sharhimni veb-saytingizda eʼlon qilishingiz mumkin.
+b1e709|Sharhingiz uchun rahmat!
+c1db6b|Tanlovda ishtirok
+40ae90|Tanlov qoidalariga rozilik bilan ishtirok.
+eb3641|Ishtirok ishingiz
+d1fca0|Tanlov qoidalarini qabul qilaman.
+145d28|Ishtirokingiz qabul qilindi. Omad!
+c24f9e|Sovgʻa sertifikati buyurtmasi
+07686b|Summa, oluvchi va shaxsiy xabar.
+b2f406|Summa
+e53280|Oluvchi ismi
+094fba|Oluvchi emaili
+17e9ad|Shaxsiy xabar
+a25120|Vebinarga roʻyxatdan oʻtish
+331f97|Ism, email, kompaniya va maʼruzachiga savol.
 1c76cb|Kompaniya
+676ac6|Biz haqimizda qayerdan eshitdingiz?
+14e69b|Qidiruv tizimi
+57b76f|Ijtimoiy tarmoqlar
+d30feb|Doʻst yoki hamkasb
+5b89f9|Maʼruzachiga savol
+cb9282|Roʻyxatdan oʻtdingiz. Tafsilotlarni email orqali yuboramiz.
+779814|Yordam soʻrovi
+223f9d|Mavzu, muhimlik, tavsif va skrinshot.
+25812b|Mavzu
+780c46|Toʻlovlar
+40f736|Texnik muammo
+08bd40|Hisob
+502996|Muhimlik
+28d0ed|Past
+960b44|Oʻrtacha
+655d20|Yuqori
+3afbd9|Skrinshot
+6741d8|Rahmat! Soʻrovingizni oldik va tez orada javob beramiz.
+085c97|Kursga roʻyxatdan oʻtish
+caf20f|Kurs va qulay vaqtni tanlang.
+3730c9|Kurs
+bdae87|Boshlangʻich kurs
+c8d0e9|Oʻrta daraja kursi
+34d963|Yuqori daraja kursi
+e756c3|Qulay vaqt
+e69f4a|Ish kunlari
+ff5338|Kechqurunlari
+b4d22f|Dam olish kunlari
+d1a9e1|Bilishimiz kerak boʻlgan narsa bormi?
+32d352|Rahmat! Roʻyxatdan oʻtishingizni qabul qildik.
+3af76c|Loyiha soʻrovi
+da7616|Loyiha turi, byudjet, boshlanish sanasi va tafsilotlar.
+ad6b4d|Loyiha turi
+96009b|Yangi veb-sayt
+7c8111|Qayta dizayn
+153b50|Onlayn doʻkon
+fdcda9|Istalgan boshlanish sanasi
+822bea|Byudjet
+5a3f1a|Loyiha tafsilotlari
+ae2abe|Texnik topshiriq (ixtiyoriy)
+2f65ea|Rahmat! Loyihangizni oʻrganib, siz bilan bogʻlanamiz.
+07ac32|Homiylik soʻrovi
+efa0c6|Sizga homiylik qilmoqchi boʻlgan tashkilotlar uchun.
+d6b258|Tashkilot
+209802|Paket
+a0df72|Bronza
+f96e34|Kumush
+9768fe|Oltin
+04602f|Tashkilotingiz haqida aytib bering
+a7ed57|Rahmat! Homiylik boʻyicha siz bilan bogʻlanamiz.
+ab458f|Test
+937cbb|Toʻgʻri javoblar, ballar va oʻtish bali. Tashrif buyuruvchi balini koʻradi.
+cb0b4a|Fransiyaning poytaxti qaysi?
+22b870|Bu sonlardan qaysilari tub?
+fefeef|Bir haftada necha kun bor?
 bba306|Siz {quiz_total} balldan {quiz_score} ball toʻpladingiz ({quiz_percent}%). {quiz_result}
+69aa1a|Yetkazib berish joyi
+cea28f|Bogʻlangan ochiluvchi roʻyxatlar: shaharlar roʻyxati mamlakatga qarab oʻzgaradi.
+b50ae1|Qayerga yetkazaylik?
+0095a9|Eksport
+749781|%d shakl import qilindi. ¦ %d shakl import qilindi.
+e777c7|%d shakl maydonlari yoʻqligi uchun oʻtkazib yuborildi. ¦ %d shakl maydonlari yoʻqligi uchun oʻtkazib yuborildi.
+1de8a1|Bu SmokyForms eksport fayli emas. Eksport orqali yaratilgan .json faylni tanlang.
+fd3edf|Shakllarni import qilish
+c7f171|Shu yoki boshqa saytda Eksport orqali yaratilgan .json faylni tanlang. Shakllar yangi shakl sifatida qoʻshiladi; hech narsa ustidan yozilmaydi.
 ccdac9|%s yuklanmadi. Qayta urinib koʻring.
+fb65b2|SmokyForms – Hisob-kitobli shakl quruvchi
+9958f8|Hisob-kitoblar bepul kiritilgan sudrab-tashlash shakl quruvchisi. Formula yozmasdan aloqa shakllari, narx va buyurtma shakllari hamda kalkulyatorlar yarating.
