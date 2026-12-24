@@ -85,7 +85,7 @@ Files and signatures are saved in the folder `wp-content/uploads/smokyforms` wit
 
 = Your language =
 
-English by default, the plugin follows your site language. Every text can be translated, and translations are delivered through translate.wordpress.org. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
+English by default, the plugin follows the language of your site or, with Polylang or WPML, of each page. Translations into 63 languages are included, so there is nothing to install. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
 
 = Support =
 
@@ -150,6 +150,10 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.4 =
+* The translations are part of the plugin again: on a site in one of the 63 included languages every text appears in that language right away, with nothing else to install.
+* On sites with several languages (Polylang, WPML) the messages after sending a form are in the language of the page.
 
 = 0.6.3 =
 * The plugin page now lists every feature: columns, linked dropdowns, quiz mode, going to a different page depending on an answer, the Analytics and Tag Manager events and the visitor country smart tag. The template list is complete (26 templates).

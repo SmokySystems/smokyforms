@@ -356,7 +356,7 @@ msgstr "Kirjuta valem"
 msgid "Undo"
 msgstr "Võta tagasi"
 
-#: assets/js/builder.js:759 includes/Renderer.php:524
+#: assets/js/builder.js:759 includes/Renderer.php:525
 msgid "Clear"
 msgstr "Tühjenda"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Lisa rippmenüü"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:439
+#: assets/js/builder.js:1272 includes/Renderer.php:440
 #, php-format
 msgid "Level %d"
 msgstr "Tase %d"
@@ -758,7 +758,7 @@ msgstr "Suurim ridade arv"
 msgid "Text of the add button"
 msgstr "Lisamisnupu tekst"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:535
+#: assets/js/builder.js:1325 includes/Renderer.php:536
 msgid "Add another"
 msgstr "Lisa veel üks"
 
@@ -766,7 +766,7 @@ msgstr "Lisa veel üks"
 msgid "Next button"
 msgstr "Edasi-nupp"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:254
+#: assets/js/builder.js:1333 includes/Renderer.php:255
 msgid "Next"
 msgstr "Edasi"
 
@@ -774,7 +774,7 @@ msgstr "Edasi"
 msgid "Back button"
 msgstr "Tagasi-nupp"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:255
+#: assets/js/builder.js:1336 includes/Renderer.php:256
 msgid "Previous"
 msgstr "Tagasi"
 
@@ -1179,7 +1179,7 @@ msgstr "See vorm on kaitstud. Avamiseks sisestage parool."
 msgid "Open the form"
 msgstr "Ava vorm"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
 msgid "This form does not exist."
 msgstr "Seda vormi pole olemas."
 
@@ -1459,7 +1459,7 @@ msgstr "Kas kustutada see sisestus jäädavalt?"
 msgid "Yes, delete"
 msgstr "Jah, kustuta"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "Vormi ei õnnestunud kontrollida. Laadi leht uuesti ja proovi uuesti."
 
@@ -1567,7 +1567,7 @@ msgstr "Vastuste ülevaatus"
 msgid "Page break"
 msgstr "Lehepiir"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "See väli on kohustuslik."
 
@@ -1587,15 +1587,15 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Täida kõige rohkem %s rida."
 msgstr[1] "Täida kõige rohkem %s rida."
 
-#: includes/Fields.php:501 includes/Renderer.php:772
+#: includes/Fields.php:501 includes/Renderer.php:773
 msgid "Please answer every row."
 msgstr "Vasta igale reale."
 
-#: includes/Fields.php:520 includes/Renderer.php:773
+#: includes/Fields.php:520 includes/Renderer.php:774
 msgid "Please choose every option."
 msgstr "Valige kõik valikud."
 
-#: includes/Fields.php:552 includes/Renderer.php:774
+#: includes/Fields.php:552 includes/Renderer.php:775
 msgid "Please fill in the whole address."
 msgstr "Täida kogu aadress."
 
@@ -1603,11 +1603,11 @@ msgstr "Täida kogu aadress."
 msgid "The signature could not be read. Please sign again."
 msgstr "Allkirja ei õnnestunud lugeda. Allkirjasta uuesti."
 
-#: includes/Fields.php:582 includes/Renderer.php:759
+#: includes/Fields.php:582 includes/Renderer.php:760
 msgid "Please enter a valid email address."
 msgstr "Sisesta kehtiv e-posti aadress."
 
-#: includes/Fields.php:590 includes/Renderer.php:760
+#: includes/Fields.php:590 includes/Renderer.php:761
 msgid "Please enter a valid website address."
 msgstr "Sisesta kehtiv veebiaadress."
 
@@ -1615,7 +1615,7 @@ msgstr "Sisesta kehtiv veebiaadress."
 msgid "Please enter a valid phone number."
 msgstr "Sisesta kehtiv telefoninumber."
 
-#: includes/Fields.php:603 includes/Renderer.php:761
+#: includes/Fields.php:603 includes/Renderer.php:762
 msgid "Please enter a number."
 msgstr "Sisesta arv."
 
@@ -1635,7 +1635,7 @@ msgstr "Sisesta arv, mis on kõige rohkem %s."
 msgid "Please enter a valid date."
 msgstr "Sisesta kehtiv kuupäev."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
 msgid "Please choose one of the options."
 msgstr "Vali üks valikutest."
 
@@ -1659,11 +1659,11 @@ msgstr "Vorme veel pole."
 msgid "No forms in the Trash."
 msgstr "Prügikastis pole vorme."
 
-#: includes/Forms.php:92
+#: includes/Forms.php:92 includes/Translate.php:177
 msgid "Submit"
 msgstr "Saada"
 
-#: includes/Forms.php:93
+#: includes/Forms.php:93 includes/Translate.php:179
 msgid "Thank you! Your message has been sent."
 msgstr "Aitäh! Sinu sõnum on saadetud."
 
@@ -1671,11 +1671,11 @@ msgstr "Aitäh! Sinu sõnum on saadetud."
 msgid "New entry: {form_title}"
 msgstr "Uus sisestus: {form_title}"
 
-#: includes/Forms.php:106 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:181
 msgid "Thank you for your message"
 msgstr "Aitäh sõnumi eest"
 
-#: includes/Forms.php:107 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:183
 msgid ""
 "Hello,\n"
 "\n"
@@ -2035,92 +2035,92 @@ msgstr "Seekord ei õnnestunud."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: seda vormi pole olemas."
 
-#: includes/Renderer.php:272
+#: includes/Renderer.php:273
 msgid "Leave this field empty"
 msgstr "Jäta see väli tühjaks"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
 msgid "Please check the form and try again."
 msgstr "Kontrolli vormi ja proovi uuesti."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:415
+#: includes/Renderer.php:416
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s täht"
 msgstr[1] "%s tähte"
 
-#: includes/Renderer.php:440 includes/Renderer.php:548
+#: includes/Renderer.php:441 includes/Renderer.php:549
 msgid "Choose…"
 msgstr "Vali…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:472
+#: includes/Renderer.php:473
 #, php-format
 msgid "Move up: %s"
 msgstr "Liiguta üles: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:474
+#: includes/Renderer.php:475
 #, php-format
 msgid "Move down: %s"
 msgstr "Liiguta alla: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:481
+#: includes/Renderer.php:482
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s on nüüd kohal %2$s/%3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:508
+#: includes/Renderer.php:509
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Lubatud failitüübid: %1$s. Kuni %2$s MB faili kohta."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:510 includes/Uploads.php:207
+#: includes/Renderer.php:511 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Saad üles laadida kõige rohkem %s faili."
 msgstr[1] "Saad üles laadida kõige rohkem %s faili."
 
-#: includes/Renderer.php:526
+#: includes/Renderer.php:527
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Allkirjastamiseks on vaja JavaScripti. Lülita see brauseris sisse."
 
-#: includes/Renderer.php:636 includes/Renderer.php:636
+#: includes/Renderer.php:637 includes/Renderer.php:637
 msgid "Remove this row"
 msgstr "Eemalda see rida"
 
-#: includes/Renderer.php:724
+#: includes/Renderer.php:725
 msgid "Security question"
 msgstr "Turvaküsimus"
 
-#: includes/Renderer.php:762
+#: includes/Renderer.php:763
 msgid "Sending…"
 msgstr "Saadan…"
 
-#: includes/Renderer.php:764
+#: includes/Renderer.php:765
 msgid "The form could not be sent. Please try again."
 msgstr "Vormi ei õnnestunud saata. Proovi uuesti."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:766
+#: includes/Renderer.php:767
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Samm %1$s/%2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:768 includes/Uploads.php:220
+#: includes/Renderer.php:769 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s on suurem kui %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:770 includes/Uploads.php:225
+#: includes/Renderer.php:771 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: see failitüüp pole lubatud."
@@ -2137,11 +2137,11 @@ msgstr "Teie sõnumit ei saanud saata, sest selles on keelatud sõna."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "Teie sõnum märgiti rämpspostiks ja seda ei saanud saata."
 
-#: includes/Submission.php:374
+#: includes/Submission.php:392
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "See oli väga kiire. Oota hetk ja saada vorm uuesti."
 
-#: includes/Submission.php:382
+#: includes/Submission.php:400
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Liiga palju sisestusi. Oota üks minut ja proovi uuesti."
 

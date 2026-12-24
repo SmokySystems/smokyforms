@@ -356,7 +356,7 @@ msgstr "כתיבת הנוסחה"
 msgid "Undo"
 msgstr "ביטול"
 
-#: assets/js/builder.js:759 includes/Renderer.php:524
+#: assets/js/builder.js:759 includes/Renderer.php:525
 msgid "Clear"
 msgstr "ניקוי"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "הוספת רשימה נפתחת"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:439
+#: assets/js/builder.js:1272 includes/Renderer.php:440
 #, php-format
 msgid "Level %d"
 msgstr "רמה %d"
@@ -758,7 +758,7 @@ msgstr "מספר שורות מרבי"
 msgid "Text of the add button"
 msgstr "טקסט כפתור ההוספה"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:535
+#: assets/js/builder.js:1325 includes/Renderer.php:536
 msgid "Add another"
 msgstr "הוספת עוד אחד"
 
@@ -766,7 +766,7 @@ msgstr "הוספת עוד אחד"
 msgid "Next button"
 msgstr "כפתור הבא"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:254
+#: assets/js/builder.js:1333 includes/Renderer.php:255
 msgid "Next"
 msgstr "הבא"
 
@@ -774,7 +774,7 @@ msgstr "הבא"
 msgid "Back button"
 msgstr "כפתור חזרה"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:255
+#: assets/js/builder.js:1336 includes/Renderer.php:256
 msgid "Previous"
 msgstr "הקודם"
 
@@ -1179,7 +1179,7 @@ msgstr "טופס זה מוגן. הזינו את הסיסמה כדי לפתוח �
 msgid "Open the form"
 msgstr "פתיחת הטופס"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
 msgid "This form does not exist."
 msgstr "הטופס הזה לא קיים."
 
@@ -1459,7 +1459,7 @@ msgstr "למחוק את השליחה הזו לצמיתות?"
 msgid "Yes, delete"
 msgstr "כן, למחוק"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "לא ניתן היה לבדוק את הטופס. יש לטעון מחדש את העמוד ולנסות שוב."
 
@@ -1567,7 +1567,7 @@ msgstr "סקירת תשובות"
 msgid "Page break"
 msgstr "מעבר עמוד"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "זהו שדה חובה."
 
@@ -1587,15 +1587,15 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "יש למלא לכל היותר שורה %s."
 msgstr[1] "יש למלא לכל היותר %s שורות."
 
-#: includes/Fields.php:501 includes/Renderer.php:772
+#: includes/Fields.php:501 includes/Renderer.php:773
 msgid "Please answer every row."
 msgstr "נא להשיב בכל שורה."
 
-#: includes/Fields.php:520 includes/Renderer.php:773
+#: includes/Fields.php:520 includes/Renderer.php:774
 msgid "Please choose every option."
 msgstr "נא לבחור את כל האפשרויות."
 
-#: includes/Fields.php:552 includes/Renderer.php:774
+#: includes/Fields.php:552 includes/Renderer.php:775
 msgid "Please fill in the whole address."
 msgstr "נא למלא את הכתובת המלאה."
 
@@ -1603,11 +1603,11 @@ msgstr "נא למלא את הכתובת המלאה."
 msgid "The signature could not be read. Please sign again."
 msgstr "לא ניתן היה לקרוא את החתימה. יש לחתום שוב."
 
-#: includes/Fields.php:582 includes/Renderer.php:759
+#: includes/Fields.php:582 includes/Renderer.php:760
 msgid "Please enter a valid email address."
 msgstr "יש להזין כתובת דוא\"ל תקינה."
 
-#: includes/Fields.php:590 includes/Renderer.php:760
+#: includes/Fields.php:590 includes/Renderer.php:761
 msgid "Please enter a valid website address."
 msgstr "יש להזין כתובת אתר תקינה."
 
@@ -1615,7 +1615,7 @@ msgstr "יש להזין כתובת אתר תקינה."
 msgid "Please enter a valid phone number."
 msgstr "יש להזין מספר טלפון תקין."
 
-#: includes/Fields.php:603 includes/Renderer.php:761
+#: includes/Fields.php:603 includes/Renderer.php:762
 msgid "Please enter a number."
 msgstr "יש להזין מספר."
 
@@ -1635,7 +1635,7 @@ msgstr "יש להזין מספר של %s לכל היותר."
 msgid "Please enter a valid date."
 msgstr "יש להזין תאריך תקין."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
 msgid "Please choose one of the options."
 msgstr "יש לבחור אחת מהאפשרויות."
 
@@ -1659,11 +1659,11 @@ msgstr "עדיין אין טפסים."
 msgid "No forms in the Trash."
 msgstr "אין טפסים בפח."
 
-#: includes/Forms.php:92
+#: includes/Forms.php:92 includes/Translate.php:177
 msgid "Submit"
 msgstr "שליחה"
 
-#: includes/Forms.php:93
+#: includes/Forms.php:93 includes/Translate.php:179
 msgid "Thank you! Your message has been sent."
 msgstr "תודה! ההודעה שלך נשלחה."
 
@@ -1671,11 +1671,11 @@ msgstr "תודה! ההודעה שלך נשלחה."
 msgid "New entry: {form_title}"
 msgstr "שליחה חדשה: {form_title}"
 
-#: includes/Forms.php:106 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:181
 msgid "Thank you for your message"
 msgstr "תודה על ההודעה"
 
-#: includes/Forms.php:107 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:183
 msgid ""
 "Hello,\n"
 "\n"
@@ -2035,92 +2035,92 @@ msgstr "הפעם לא עברתם."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: הטופס הזה לא קיים."
 
-#: includes/Renderer.php:272
+#: includes/Renderer.php:273
 msgid "Leave this field empty"
 msgstr "יש להשאיר את השדה הזה ריק"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
 msgid "Please check the form and try again."
 msgstr "יש לבדוק את הטופס ולנסות שוב."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:415
+#: includes/Renderer.php:416
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "כוכב %s"
 msgstr[1] "%s כוכבים"
 
-#: includes/Renderer.php:440 includes/Renderer.php:548
+#: includes/Renderer.php:441 includes/Renderer.php:549
 msgid "Choose…"
 msgstr "בחירה…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:472
+#: includes/Renderer.php:473
 #, php-format
 msgid "Move up: %s"
 msgstr "הזזה למעלה: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:474
+#: includes/Renderer.php:475
 #, php-format
 msgid "Move down: %s"
 msgstr "הזזה למטה: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:481
+#: includes/Renderer.php:482
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s נמצא עכשיו במקום %2$s מתוך %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:508
+#: includes/Renderer.php:509
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "סוגי קבצים מותרים: %1$s. עד %2$s MB לקובץ."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:510 includes/Uploads.php:207
+#: includes/Renderer.php:511 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "אפשר להעלות לכל היותר קובץ %s."
 msgstr[1] "אפשר להעלות לכל היותר %s קבצים."
 
-#: includes/Renderer.php:526
+#: includes/Renderer.php:527
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "לחתימה נדרש JavaScript. יש להפעיל אותו בדפדפן."
 
-#: includes/Renderer.php:636 includes/Renderer.php:636
+#: includes/Renderer.php:637 includes/Renderer.php:637
 msgid "Remove this row"
 msgstr "הסרת השורה"
 
-#: includes/Renderer.php:724
+#: includes/Renderer.php:725
 msgid "Security question"
 msgstr "שאלת אבטחה"
 
-#: includes/Renderer.php:762
+#: includes/Renderer.php:763
 msgid "Sending…"
 msgstr "שולח…"
 
-#: includes/Renderer.php:764
+#: includes/Renderer.php:765
 msgid "The form could not be sent. Please try again."
 msgstr "לא ניתן היה לשלוח את הטופס. יש לנסות שוב."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:766
+#: includes/Renderer.php:767
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "שלב %1$s מתוך %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:768 includes/Uploads.php:220
+#: includes/Renderer.php:769 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s גדול מ־%2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:770 includes/Uploads.php:225
+#: includes/Renderer.php:771 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: סוג הקובץ הזה אינו מותר."
@@ -2137,11 +2137,11 @@ msgstr "לא ניתן היה לשלוח את ההודעה שלכם כי היא �
 msgid "Your message was marked as spam and could not be sent."
 msgstr "ההודעה שלכם סומנה כספאם ולא ניתן היה לשלוח אותה."
 
-#: includes/Submission.php:374
+#: includes/Submission.php:392
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "זה היה מהיר מאוד. יש להמתין רגע ולשלוח את הטופס שוב."
 
-#: includes/Submission.php:382
+#: includes/Submission.php:400
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "יותר מדי שליחות. יש להמתין דקה ולנסות שוב."
 

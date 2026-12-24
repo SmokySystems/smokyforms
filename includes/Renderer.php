@@ -225,6 +225,7 @@ final class Renderer {
 			<input type="hidden" name="smokyforms_nonce" value="<?php echo esc_attr( wp_create_nonce( 'smokyforms_submit' ) ); ?>">
 			<?php endif; ?>
 			<input type="hidden" name="smokyforms_t" value="<?php echo esc_attr( Submission::time_token() ); ?>">
+			<input type="hidden" name="smokyforms_locale" value="<?php echo esc_attr( determine_locale() ); ?>">
 			<input type="hidden" name="smokyforms_referrer" value="">
 			<?php if ( Translate::active() && '' !== Translate::current() ) : ?>
 			<input type="hidden" name="smokyforms_lang" value="<?php echo esc_attr( Translate::current() ); ?>">

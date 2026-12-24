@@ -37,6 +37,7 @@ final class Plugin {
 	 * Registers hooks.
 	 */
 	private function __construct() {
+		add_action( 'init', array( __CLASS__, 'load_translations' ), 0 );
 		add_action( 'init', array( Forms::class, 'register' ) );
 		add_action( 'init', array( Renderer::class, 'register' ) );
 		add_action( 'rest_api_init', array( Submission::class, 'routes' ) );
@@ -59,6 +60,13 @@ final class Plugin {
 			Admin\ImportPage::hooks();
 			Transfer::hooks();
 		}
+	}
+
+	/**
+	 * Bundled translations, used until WordPress has a language pack for this plugin.
+	 */
+	public static function load_translations() {
+		load_plugin_textdomain( 'smokyforms', false, dirname( plugin_basename( SMOKYFORMS_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- The bundled translations need it before WordPress 6.8.
 	}
 
 	/**

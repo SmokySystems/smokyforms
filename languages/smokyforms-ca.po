@@ -356,7 +356,7 @@ msgstr "Escriu la fórmula"
 msgid "Undo"
 msgstr "Desfés"
 
-#: assets/js/builder.js:759 includes/Renderer.php:524
+#: assets/js/builder.js:759 includes/Renderer.php:525
 msgid "Clear"
 msgstr "Esborra"
 
@@ -675,7 +675,7 @@ msgid "Add dropdown"
 msgstr "Afegeix un desplegable"
 
 #. translators: %d: position of the dropdown
-#: assets/js/builder.js:1272 includes/Renderer.php:439
+#: assets/js/builder.js:1272 includes/Renderer.php:440
 #, php-format
 msgid "Level %d"
 msgstr "Nivell %d"
@@ -758,7 +758,7 @@ msgstr "Màxim de files"
 msgid "Text of the add button"
 msgstr "Text del botó d’afegir"
 
-#: assets/js/builder.js:1325 includes/Renderer.php:535
+#: assets/js/builder.js:1325 includes/Renderer.php:536
 msgid "Add another"
 msgstr "Afegeix-ne un altre"
 
@@ -766,7 +766,7 @@ msgstr "Afegeix-ne un altre"
 msgid "Next button"
 msgstr "Botó Següent"
 
-#: assets/js/builder.js:1333 includes/Renderer.php:254
+#: assets/js/builder.js:1333 includes/Renderer.php:255
 msgid "Next"
 msgstr "Següent"
 
@@ -774,7 +774,7 @@ msgstr "Següent"
 msgid "Back button"
 msgstr "Botó Enrere"
 
-#: assets/js/builder.js:1336 includes/Renderer.php:255
+#: assets/js/builder.js:1336 includes/Renderer.php:256
 msgid "Previous"
 msgstr "Anterior"
 
@@ -1179,7 +1179,7 @@ msgstr "Aquest formulari està protegit. Introduïu la contrasenya per obrir-lo.
 msgid "Open the form"
 msgstr "Obre el formulari"
 
-#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:208
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
 msgid "This form does not exist."
 msgstr "Aquest formulari no existeix."
 
@@ -1459,7 +1459,7 @@ msgstr "Voleu suprimir aquesta entrada definitivament?"
 msgid "Yes, delete"
 msgstr "Sí, suprimeix"
 
-#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:371
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
 msgid "The form could not be checked. Please reload the page and try again."
 msgstr "No s’ha pogut comprovar el formulari. Recarregueu la pàgina i torneu-ho a provar."
 
@@ -1567,7 +1567,7 @@ msgstr "Revisió de les respostes"
 msgid "Page break"
 msgstr "Salt de pàgina"
 
-#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:758 includes/Uploads.php:203
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
 msgid "This field is required."
 msgstr "Aquest camp és obligatori."
 
@@ -1587,15 +1587,15 @@ msgid_plural "Please fill in at most %s rows."
 msgstr[0] "Ompliu com a màxim %s fila."
 msgstr[1] "Ompliu com a màxim %s files."
 
-#: includes/Fields.php:501 includes/Renderer.php:772
+#: includes/Fields.php:501 includes/Renderer.php:773
 msgid "Please answer every row."
 msgstr "Responeu a totes les files."
 
-#: includes/Fields.php:520 includes/Renderer.php:773
+#: includes/Fields.php:520 includes/Renderer.php:774
 msgid "Please choose every option."
 msgstr "Trieu totes les opcions."
 
-#: includes/Fields.php:552 includes/Renderer.php:774
+#: includes/Fields.php:552 includes/Renderer.php:775
 msgid "Please fill in the whole address."
 msgstr "Ompliu l'adreça completa."
 
@@ -1603,11 +1603,11 @@ msgstr "Ompliu l'adreça completa."
 msgid "The signature could not be read. Please sign again."
 msgstr "No s’ha pogut llegir la signatura. Torneu a signar."
 
-#: includes/Fields.php:582 includes/Renderer.php:759
+#: includes/Fields.php:582 includes/Renderer.php:760
 msgid "Please enter a valid email address."
 msgstr "Introduïu una adreça de correu vàlida."
 
-#: includes/Fields.php:590 includes/Renderer.php:760
+#: includes/Fields.php:590 includes/Renderer.php:761
 msgid "Please enter a valid website address."
 msgstr "Introduïu una adreça web vàlida."
 
@@ -1615,7 +1615,7 @@ msgstr "Introduïu una adreça web vàlida."
 msgid "Please enter a valid phone number."
 msgstr "Introduïu un número de telèfon vàlid."
 
-#: includes/Fields.php:603 includes/Renderer.php:761
+#: includes/Fields.php:603 includes/Renderer.php:762
 msgid "Please enter a number."
 msgstr "Introduïu un número."
 
@@ -1635,7 +1635,7 @@ msgstr "Introduïu un número de com a màxim %s."
 msgid "Please enter a valid date."
 msgstr "Introduïu una data vàlida."
 
-#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:771
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
 msgid "Please choose one of the options."
 msgstr "Trieu una de les opcions."
 
@@ -1659,11 +1659,11 @@ msgstr "Encara no hi ha formularis."
 msgid "No forms in the Trash."
 msgstr "No hi ha formularis a la paperera."
 
-#: includes/Forms.php:92
+#: includes/Forms.php:92 includes/Translate.php:177
 msgid "Submit"
 msgstr "Envia"
 
-#: includes/Forms.php:93
+#: includes/Forms.php:93 includes/Translate.php:179
 msgid "Thank you! Your message has been sent."
 msgstr "Gràcies! S’ha enviat el vostre missatge."
 
@@ -1671,11 +1671,11 @@ msgstr "Gràcies! S’ha enviat el vostre missatge."
 msgid "New entry: {form_title}"
 msgstr "Entrada nova: {form_title}"
 
-#: includes/Forms.php:106 includes/Templates.php:97
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:181
 msgid "Thank you for your message"
 msgstr "Gràcies pel vostre missatge"
 
-#: includes/Forms.php:107 includes/Templates.php:98
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:183
 msgid ""
 "Hello,\n"
 "\n"
@@ -2035,92 +2035,92 @@ msgstr "Aquesta vegada no heu aprovat."
 msgid "SmokyForms: this form does not exist."
 msgstr "SmokyForms: aquest formulari no existeix."
 
-#: includes/Renderer.php:272
+#: includes/Renderer.php:273
 msgid "Leave this field empty"
 msgstr "Deixeu aquest camp buit"
 
-#: includes/Renderer.php:291 includes/Renderer.php:763 includes/Submission.php:281
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
 msgid "Please check the form and try again."
 msgstr "Reviseu el formulari i torneu-ho a provar."
 
 #. translators: %s: number of stars
-#: includes/Renderer.php:415
+#: includes/Renderer.php:416
 #, php-format
 msgid "%s star"
 msgid_plural "%s stars"
 msgstr[0] "%s estrella"
 msgstr[1] "%s estrelles"
 
-#: includes/Renderer.php:440 includes/Renderer.php:548
+#: includes/Renderer.php:441 includes/Renderer.php:549
 msgid "Choose…"
 msgstr "Trieu…"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:472
+#: includes/Renderer.php:473
 #, php-format
 msgid "Move up: %s"
 msgstr "Puja: %s"
 
 #. translators: %s: item of a ranking
-#: includes/Renderer.php:474
+#: includes/Renderer.php:475
 #, php-format
 msgid "Move down: %s"
 msgstr "Baixa: %s"
 
 #. translators: 1: item of a ranking, 2: its new place, 3: number of items
-#: includes/Renderer.php:481
+#: includes/Renderer.php:482
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
 msgstr "%1$s ocupa ara el lloc %2$s de %3$s."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
-#: includes/Renderer.php:508
+#: includes/Renderer.php:509
 #, php-format
 msgid "Allowed file types: %1$s. Up to %2$s MB per file."
 msgstr "Tipus de fitxer permesos: %1$s. Fins a %2$s MB per fitxer."
 
 #. translators: %s: number of files
-#: includes/Renderer.php:510 includes/Uploads.php:207
+#: includes/Renderer.php:511 includes/Uploads.php:207
 #, php-format
 msgid "You can upload at most %s file."
 msgid_plural "You can upload at most %s files."
 msgstr[0] "Podeu pujar com a màxim %s fitxer."
 msgstr[1] "Podeu pujar com a màxim %s fitxers."
 
-#: includes/Renderer.php:526
+#: includes/Renderer.php:527
 msgid "Signing needs JavaScript. Please switch it on in your browser."
 msgstr "Per signar cal JavaScript. Activeu-lo al navegador."
 
-#: includes/Renderer.php:636 includes/Renderer.php:636
+#: includes/Renderer.php:637 includes/Renderer.php:637
 msgid "Remove this row"
 msgstr "Elimina aquesta fila"
 
-#: includes/Renderer.php:724
+#: includes/Renderer.php:725
 msgid "Security question"
 msgstr "Pregunta de seguretat"
 
-#: includes/Renderer.php:762
+#: includes/Renderer.php:763
 msgid "Sending…"
 msgstr "S’està enviant…"
 
-#: includes/Renderer.php:764
+#: includes/Renderer.php:765
 msgid "The form could not be sent. Please try again."
 msgstr "No s’ha pogut enviar el formulari. Torneu-ho a provar."
 
 #. translators: 1: number of the current step, 2: number of steps
-#: includes/Renderer.php:766
+#: includes/Renderer.php:767
 #, php-format
 msgid "Step %1$s of %2$s"
 msgstr "Pas %1$s de %2$s"
 
 #. translators: 1: file name, 2: size in MB
-#: includes/Renderer.php:768 includes/Uploads.php:220
+#: includes/Renderer.php:769 includes/Uploads.php:220
 #, php-format
 msgid "%1$s is larger than %2$s MB."
 msgstr "%1$s supera els %2$s MB."
 
 #. translators: %s: file name
-#: includes/Renderer.php:770 includes/Uploads.php:225
+#: includes/Renderer.php:771 includes/Uploads.php:225
 #, php-format
 msgid "%s: this file type is not allowed."
 msgstr "%s: aquest tipus de fitxer no està permès."
@@ -2137,11 +2137,11 @@ msgstr "No s'ha pogut enviar el missatge perquè conté una paraula no permesa."
 msgid "Your message was marked as spam and could not be sent."
 msgstr "El missatge s'ha marcat com a brossa i no s'ha pogut enviar."
 
-#: includes/Submission.php:374
+#: includes/Submission.php:392
 msgid "That was very fast. Please wait a moment and send the form again."
 msgstr "Ha estat molt ràpid. Espereu un moment i torneu a enviar el formulari."
 
-#: includes/Submission.php:382
+#: includes/Submission.php:400
 msgid "Too many submissions. Please wait a minute and try again."
 msgstr "Massa enviaments. Espereu un minut i torneu-ho a provar."
 

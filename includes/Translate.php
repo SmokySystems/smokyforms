@@ -50,6 +50,21 @@ final class Translate {
 	}
 
 	/**
+	 * Switches WordPress to the language of the page the form was sent from. The request that sends a
+	 * form has no page of its own, so on a site with several languages it runs in the main language.
+	 *
+	 * @param string $locale Locale posted with the form, for example pt_BR.
+	 * @return bool Whether the language was switched (then call restore_previous_locale()).
+	 */
+	public static function switch_to( $locale ) {
+		if ( ! preg_match( '/^[A-Za-z0-9_]{2,20}$/', $locale ) || determine_locale() === $locale ) {
+			return false;
+		}
+		// WordPress itself refuses languages that are not installed on the site.
+		return switch_to_locale( $locale );
+	}
+
+	/**
 	 * The translatable texts of a form: string name => text.
 	 *
 	 * @param array $form Form (with id).
@@ -150,6 +165,27 @@ final class Translate {
 	}
 
 	/**
+	 * A form setting that still holds the English text the plugin starts with, in the current language.
+	 * A text written by the owner of the form stays as it is.
+	 *
+	 * @param string $text Text of the form.
+	 * @return string
+	 */
+	public static function starter( $text ) {
+		switch ( str_replace( "\r\n", "\n", trim( (string) $text ) ) ) {
+			case 'Submit':
+				return __( 'Submit', 'smokyforms' );
+			case 'Thank you! Your message has been sent.':
+				return __( 'Thank you! Your message has been sent.', 'smokyforms' );
+			case 'Thank you for your message':
+				return __( 'Thank you for your message', 'smokyforms' );
+			case "Hello,\n\nthank you for contacting us. We received your message and will reply soon.\n\n{all_fields}":
+				return __( "Hello,\n\nthank you for contacting us. We received your message and will reply soon.\n\n{all_fields}", 'smokyforms' );
+		}
+		return $text;
+	}
+
+	/**
 	 * The form with its texts in a language. The labels of choices stay as they are (they are the
 	 * stored answers); the translated text is added as `display`.
 	 *
@@ -158,6 +194,21 @@ final class Translate {
 	 * @return array
 	 */
 	public static function form( $form, $lang = '' ) {
+		$form = self::translated( $form, $lang );
+		foreach ( array( 'submit_label', 'success_message' ) as $key ) {
+			$form['settings'][ $key ] = self::starter( $form['settings'][ $key ] ?? '' );
+		}
+		return $form;
+	}
+
+	/**
+	 * The form with the texts translated in Polylang or WPML.
+	 *
+	 * @param array  $form Form.
+	 * @param string $lang Language code; empty for the current one.
+	 * @return array
+	 */
+	private static function translated( $form, $lang ) {
 		if ( ! self::active() ) {
 			return $form;
 		}

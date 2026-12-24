@@ -35,7 +35,7 @@ jobs:
 
       - name: Build zip
         run: |
-          zip -qr "smokyforms-${{ steps.v.outputs.version }}.zip" smokyforms -x 'smokyforms/tools/*' 'smokyforms/.git*' 'smokyforms/README.md' 'smokyforms/.github/*' 'smokyforms/.wordpress-org/*' 'smokyforms/languages/*.po' 'smokyforms/languages/*.mo' 'smokyforms/languages/*.php' '*/__pycache__/*'
+          zip -qr "smokyforms-${{ steps.v.outputs.version }}.zip" smokyforms -x 'smokyforms/tools/*' 'smokyforms/.git*' 'smokyforms/README.md' 'smokyforms/.github/*' 'smokyforms/.wordpress-org/*' 'smokyforms/languages/*.po' '*/__pycache__/*'
           unzip -l "smokyforms-${{ steps.v.outputs.version }}.zip" | tail -1
 
       - name: Create release if this version has none
@@ -56,7 +56,7 @@ jobs:
         if: steps.rel.outputs.created == 'true' || inputs.publish
         run: |
           mkdir -p dist/smokyforms
-          rsync -a --exclude='tools' --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='README.md' --exclude='__pycache__' --exclude='languages/*.po' --exclude='languages/*.mo' --exclude='languages/*.php' smokyforms/ dist/smokyforms/
+          rsync -a --exclude='tools' --exclude='.git*' --exclude='.github' --exclude='.wordpress-org' --exclude='README.md' --exclude='__pycache__' --exclude='languages/*.po' smokyforms/ dist/smokyforms/
 
       - name: Deploy to WordPress.org
         if: steps.rel.outputs.created == 'true' || inputs.publish

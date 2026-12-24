@@ -147,8 +147,8 @@ final class Notifications {
 		if ( ! empty( $confirm['enabled'] ) && '' !== $confirm['field'] ) {
 			$address = isset( $values[ $confirm['field'] ] ) ? (string) $values[ $confirm['field'] ] : '';
 			if ( is_email( $address ) ) {
-				$subject = self::replace( $confirm['subject'], $form, $values, false );
-				$body    = self::html( self::replace( $confirm['message'], $form, $values, true ) );
+				$subject = self::replace( Translate::starter( $confirm['subject'] ), $form, $values, false );
+				$body    = self::html( self::replace( Translate::starter( $confirm['message'] ), $form, $values, true ) );
 				self::mail( $address, $subject, $body, array( 'Content-Type: text/html; charset=UTF-8' ) );
 			}
 		}

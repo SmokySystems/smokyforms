@@ -93,6 +93,7 @@ final class Submission {
 		'smokyforms_id',
 		'smokyforms_t',
 		'smokyforms_lang',
+		'smokyforms_locale',
 		'smokyforms_website',
 		'smokyforms_referrer',
 		'smokyforms_math',
@@ -192,7 +193,7 @@ final class Submission {
 	}
 
 	/**
-	 * Handles one submission.
+	 * Handles one submission, with the messages in the language of the page the form is on.
 	 *
 	 * @param int        $id    Form id.
 	 * @param array      $post  Posted data (slashes removed or not, values are cleaned per field).
@@ -200,6 +201,23 @@ final class Submission {
 	 * @return array ok, message, errors, redirect
 	 */
 	public static function process( $id, $post, $files = null ) {
+		$switched = Translate::switch_to( isset( $post['smokyforms_locale'] ) && is_string( $post['smokyforms_locale'] ) ? $post['smokyforms_locale'] : '' );
+		$result   = self::handle( $id, $post, $files );
+		if ( $switched ) {
+			restore_previous_locale();
+		}
+		return $result;
+	}
+
+	/**
+	 * Validates and sends one submission.
+	 *
+	 * @param int        $id    Form id.
+	 * @param array      $post  Posted data (slashes removed or not, values are cleaned per field).
+	 * @param array|null $files Uploaded files in the $_FILES format (none by default).
+	 * @return array ok, message, errors, redirect
+	 */
+	private static function handle( $id, $post, $files ) {
 		$form = Forms::get( $id );
 		if ( ! $form || 'publish' !== $form['status'] ) {
 			return array(
