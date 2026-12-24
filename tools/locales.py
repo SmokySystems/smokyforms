@@ -70,9 +70,10 @@ LOCALES = {
     'mn': {'module': 'mn', 'plural': 'n != 1'},
     'fa_IR': {'module': 'fa', 'plural': 'n != 1'},
     'ur': {'module': 'ur', 'plural': 'n != 1'},
+    'th': {'module': 'th', 'plural': 'one'},
     # Texts for visitors only so far; the admin screens stay in English until the file is complete.
     **{c: {'module': m, 'plural': p, 'partial': True} for c, m, p in (
-        ('th', 'th', 'one'), ('bn_BD', 'bn', 'n != 1'), 
+        ('bn_BD', 'bn', 'n != 1'), 
         ('ka_GE', 'ka', 'n != 1'), ('hy', 'hy', 'n != 1'),
         
         ('ta_IN', 'ta', 'n != 1'), 
