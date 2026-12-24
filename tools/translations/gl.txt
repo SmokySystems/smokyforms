@@ -1,8 +1,41 @@
+055dcf|Escolle un formulario
+d359c6|Formulario
+c21d00|Amosar o título do formulario
+266cc8|Amosar a descrición do formulario
+ce7fc3|A descrición escríbese nos axustes do formulario.
+e0a02c|Aínda non tes formularios. Crea un en SmokyForms, no menú de administración.
+28ab5c|Escolle o formulario que se amosará aquí.
+a86405|Campos básicos
+6ef697|Opcións
+5939b5|Campos especiais
+ebd9be|Deseño
+f56462|se … entón … se non
+7f7bde|if(condición, valor se é verdadeira, valor se é falsa)
+b7f41f|Arredondar
+2e0e8d|round(valor, decimais)
+a3ab97|O menor
+73fc19|min(a, b, …)
+f8c8f8|O maior
+8902cb|max(a, b, …)
+ecb62b|Días entre datas
+a6db34|days(data de inicio, data de fin)
+6ff145|Arredondar cara abaixo
+c17f8d|Arredondar cara arriba
+99e006|Sen signo
+921c8e|Raíz cadrada
+1fe7e9|Primeira opción
+580834|Segunda opción
+c1dd36|Terceira opción
 1bbdf1|Consentimento
 a816e9|Acepto que este sitio web garde e trate os meus datos.
+7ef25f|Bloque de texto
+3b4836|Título de sección
 9499a5|Revisa as túas respostas
 ea76bd|Nada probable
 c0aa32|Moi probable
+fae5ef|Afirmación un
+69c2c3|Afirmación dous
+9f3499|Afirmación tres
 f2a312|Totalmente en desacordo
 0ecc08|En desacordo
 e9bb53|Neutral
@@ -10,34 +43,344 @@ e9bb53|Neutral
 2383b3|Totalmente de acordo
 59716c|País
 57d056|Cidade
+f1ef59|Primeiro elemento
+4e864a|Segundo elemento
+1267f9|Terceiro elemento
+b37875|Grupo repetible
+d9f5f2|%s: número de filas
+16a3ac|%1$s: total de %2$s
+1415c1|%s: número de ficheiros
+be5d5d|e
+e81c4e|ou
+35c798|Bloque de texto baleiro
+b0ebea|Aínda sen fórmula
 374bea|Páxina seguinte
 669a90|Rúa e número
 dedefe|Piso, porta etc.
 990379|Estado / Provincia / Rexión
 8a7292|Código postal
+907db1|Aínda sen campos
+222a8b|Sen etiqueta
+5f78b2|Lóxica condicional
+a4f784|Preme ou arrastra campos desde a lista da esquerda.
+85e07c|Campo: %s
+f77af7|Mover cara arriba
+dd9f0c|Mover cara abaixo
+ed7571|Duplicar
+f2a6c4|Eliminar
+458b9d|Opción
+38b2db|Valor nos cálculos
+7a1920|Predeterminado
+89dc55|Resposta correcta
+400553|Escoller unha imaxe
+8ae581|Imaxe
+ceb473|Eliminar opción
+015d41|Opción %d
+d02f3c|Engadir opción
+c9739f|O valor é o que conta esta opción nun cálculo, por exemplo o seu prezo. Nas caixas de selección súmanse os valores de todas as opcións marcadas.
+d61d8d|Falta o campo: %s
+a1b32d|Preme nos campos e operadores de abaixo para construír o cálculo.
+5de039|Construír premendo
+878cdc|Escribir a fórmula
+1cdc07|Desfacer
 dc30bc|Limpar
+a4ca5e|Campos
+443847|Engade primeiro campos de número, opción ou data; aparecen aquí.
+b3c582|Operadores
+dd4fe0|Potencia
+8730cc|Resto
+e9b53a|Coma (entre os valores dunha función)
+b2ee91|Número
+ca3aeb|Engadir número
+229eb0|Condicións
+e93acb|Funcións
+9551cd|Táboa de prezos
+51c45b|Táboa
+9db33f|Fila segundo a resposta de
+7876f8|Columna segundo a resposta de
+38dded|Só unha columna
+2c4e05|Inserir prezo
+313a6a|Fórmula
+d9f37b|Os campos escríbense como {field_id}. Exemplo: {price} * {quantity} + 5
+c66f2e|A fórmula aínda non está completa. Revisa os parénteses, as comas e os operadores.
+cc3a57|A fórmula é válida.
+5fd411|Próbaa
+5aac38|Resultado:
+a2a551|é
+b1b55b|non é
+bf943a|está baleiro
+9de408|non está baleiro
+3609cb|é maior que
+bed162|é menor que
+857af2|contén
+7bfdce|Amosa ou oculta este campo segundo outras respostas.
+004bf6|Acción
+3b2035|Amosar este campo
+c739ca|Ocultar este campo
+6da892|Coincidencia
+e77510|se se cumpren todas as regras
+83e482|se se cumpre algunha regra
+689202|Valor
+6f16a5|Campo
+f6c0e3|Comparación
+964305|Eliminar regra
+9b5e7f|Engadir regra
+b021df|Etiqueta
+a1fa27|Tipo
+b651ef|Obrigatorio
+e4bb63|Media anchura
+4589d5|Engadir campo
+1767e5|Selecciona un campo para cambiar os seus axustes.
+010131|Título
+a1177e|Título da páxina seguinte
+415341|Opcional. Todo o que hai debaixo deste salto, ata o seguinte, é unha páxina do formulario.
+6224e6|Texto antes de escoller unha opción
+68753d|Texto de exemplo
+31ce3c|Valor predeterminado
+b4033f|Amosar as opcións como imaxes
+55099e|Escolle unha imaxe para cada opción. Os visitantes tocan a imaxe para responder.
+0051cd|Puntos pola resposta correcta
+13cdac|Marca arriba as opcións correctas. Un campo sen opción correcta non se cualifica.
+48c7c4|Paso
+56eb52|Texto a carón da caixa de selección
+58cf98|Permítense ligazóns, por exemplo á túa política de privacidade.
+9dffbf|Texto
+716124|Permítese HTML básico.
+b27e83|Número de estrelas
+c894ee|Texto debaixo do 0
+33b580|Texto debaixo do 10
+d5786e|Afirmacións (filas)
+2af6fd|Afirmación
+541c70|Eliminar afirmación
+3f930f|Engadir afirmación
+5a4da2|Afirmación %d
+0e9e21|Respostas (columnas)
+375169|Resposta
+e91e8c|Eliminar resposta
+7485f6|Engadir resposta
+8553c0|Resposta %d
+692a25|Etiquetas das listas despregables
+3a5ff2|Eliminar elemento
+354596|Engadir lista despregable
+c111f2|Nivel %d
+884f8e|Unha ruta por liña, coas partes separadas por >, por exemplo: Germany > Berlin. De dúas a catro partes cada unha.
+3d3f24|Elementos para ordenar
+7d74f3|Elemento
+ff19c9|Engadir elemento
+258c80|Elemento %d
+fc8df5|Pedir unha liña para o piso ou a porta
+edbee9|Pedir o estado, a provincia ou a rexión
+0d730a|Pedir o país
+914ccb|Tipos de ficheiro permitidos
+d39f1a|Extensións de ficheiro, separadas por comas. Só se poden usar os tipos que permite o propio WordPress.
+d8b894|Ficheiro máis grande (MB)
+7d8c41|O teu servidor permite ata %s MB.
+18de35|Número de ficheiros
+fc09de|Anexar ao correo de notificación
+b8c34f|O correo sempre leva a ligazón ao ficheiro. Os servidores de correo poden rexeitar anexos grandes.
+91d907|Campos de cada fila
+cb5ffd|Mínimo de filas
+161252|Máximo de filas
+192d51|Texto do botón de engadir
 854a4e|Engadir outro
+d9c320|Botón seguinte
 10ac3d|Seguinte
+fab2df|Botón atrás
 dd1f77|Anterior
+3ea4f7|Cálculo
+b51e59|Antes do resultado
+62cfd9|Por exemplo $
+5c6290|Despois do resultado
+d41a8c|Por exemplo € ou kg
+2b4178|Decimais
+e7c868|Amosar o resultado no formulario
+16feb3|Desactívao para un paso que só usan outros cálculos. O resultado segue aparecendo no correo.
+c10b7d|Texto de axuda
+329546|Anchura
+24e61d|Anchura completa
+945cb9|Un terzo
+0c7482|Dous terzos
+2c5184|Un cuarto
+934ecf|Tres cuartos
+42aa94|ID do campo
+98fa53|Úsase nas fórmulas como {%1$s} e nos correos como {field:%1$s}. Se o cambias, actualízanse as fórmulas deste formulario.
+08aeea|Unha táboa de prezos dá un valor para cada resposta, ou para cada combinación de dúas respostas (por exemplo zona e tamaño do paquete). Úsaa nun cálculo con «Táboa de prezos». Os nomes das filas e columnas deben escribirse exactamente como as opcións dos campos.
 49ee30|Nome
+6c3798|ID: %s
+c0dd3a|Filas segundo as opcións de
+923419|Columnas segundo as opcións de
+710b83|Nome da columna
+dbe735|Nome da fila
+d8353e|Fila %d
+19f6e2|Engadir fila
+7bce62|Columna %d
+b61b8f|Engadir columna
+8b0629|Eliminar a última fila
+99a139|Eliminar a última columna
+9c6803|Eliminar a táboa
+531553|Fila 1
+450423|Engadir táboa de prezos
+0869e1|Ocultar etiquetas intelixentes
+1e8fdb|Amosar etiquetas intelixentes
+98400a|Etiquetas intelixentes
+6311ae|Outros
+31671a|Busca páxinas ou pega un enderezo
+d72175|Tema
+6d7da2|Usar o estilo do tema
+019a87|Estilo do botón
+477bdd|De forma predeterminada os botóns son como os do teu tema. Escolle cores só se os queres diferentes.
+a9ded1|Fondo
+578392|Fondo ao pasar o rato
+1f58ec|Texto ao pasar o rato
+31fde7|Vista previa
+6c8a06|Ir a unha páxina segundo unha resposta
+279038|Vale a primeira regra que coincida. Se non coincide ningunha, úsase a páxina de arriba ou a mensaxe.
+368d9e|Enderezo da páxina
+0db377|Xeral
+7df0ae|Descrición do formulario
+ffb213|Opcional. Amósase enriba do formulario cando «Amosar a descrición do formulario» está activado no bloque, ou con %s. Permítese HTML.
+111082|Texto do botón
+8da5e2|Mensaxe despois do envío
+928d86|Permítese HTML, por exemplo <strong>, <a href="..."> ou <img src="...">.
+285b0d|Modo cuestionario
+07040d|Marca as opcións correctas dos campos de opción única, listas despregables e caixas de selección. O visitante recibe unha puntuación, e podes amosala con {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} e {quiz_result}.
+f19610|Nota para aprobar (por cento)
+98f8d9|Mensaxe se aproba
+874319|Mensaxe se non aproba
+f52ff0|Ou ir a esta páxina despois do envío
+aac08d|Déixao baleiro para amosar a mensaxe.
+57518a|Amosar a barra de progreso
+0eb631|Para formularios con saltos de páxina: «Paso 1 de 3» enriba do formulario.
+b8c076|Só os usuarios con sesión iniciada poden encher este formulario
+154221|Contrasinal do formulario
+b0e4ac|Opcional. Os visitantes deben introducilo antes de ver o formulario. Déixao baleiro se non queres contrasinal.
+291d69|CAPTCHA
+86dc8e|Protexer este formulario co CAPTCHA configurado en Axustes.
+539ec8|Aínda non hai ningún CAPTCHA configurado. Podes engadir un en SmokyForms > Axustes. O campo trampa e a comprobación do tempo protexen todos os formularios igualmente.
+74b72d|Notificación para ti
+6cf0ea|A versión gratuíta de SmokyForms envíache cada entrada por correo e non a garda. SmokyForms Pro (en breve) garda todas as entradas no teu escritorio, con busca e exportación a CSV. Se un correo falla, a entrada consérvase en SmokyForms > Sen entregar.
+d245dd|Enviarme un correo por cada entrada
+c973ca|Enviar a
+61739f|Separa varios enderezos con comas.
 c7892e|Asunto
 4c2a8f|Mensaxe
+8970db|Confirmación para o visitante
+71baeb|Enviar un correo de confirmación ao visitante
+b6c0d5|Enderezo do campo
+7a2be4|Engade primeiro un campo de correo electrónico ao formulario.
+45949d|Engadir formulario novo
+79fd79|Comeza cun formulario xa feito ou cun baleiro. Todos os modelos, calculadoras incluídas, son gratuítos.
+cc7b22|Non se puido gardar o formulario.
+21954b|Todos os formularios
+00cd1f|Nome do formulario
+6feadb|Código curto
+4351cf|Ver
+eedf6b|Gardando…
+4abf00|Gardar formulario
+35cb6e|Táboas de prezos
+f4f707|Axustes
+864bac|Engádeo a unha páxina co bloque SmokyForms ou co código curto.
+604a9a|Tes cambios sen gardar.
 c51529|Inicia sesión para encher este formulario.
 bffe9a|Iniciar sesión
 986b31|O contrasinal non é correcto.
 1162b4|Este formulario está protexido. Introduce o contrasinal para abrilo.
 2cdeeb|Abrir o formulario
 6866cc|Este formulario non existe.
+d50431|Formulario sen título
+782d19|Formulario gardado.
+84ad74|Editar formulario &lsaquo; %s
+2835b7|Non tes permiso para facer isto.
+39741d|Editar formulario
+a986be|Cargando o construtor de formularios…
+6db07c|O construtor de formularios necesita JavaScript.
+a673b9|Marca polo menos un formulario para importar.
+30fd34|Escolle un ficheiro para importar.
+bf70e6|O ficheiro é demasiado grande. Un ficheiro de exportación ocupa menos de 2 MB.
+b5c69c|Non se puido ler ningún formulario deste ficheiro.
+3bbf72|Importar doutros plugins
+23aba8|Trae os teus formularios doutro plugin de formularios, cálculos incluídos, sen pagar pola súa exportación. Os formularios cópianse como formularios novos; no outro plugin non se cambia nin se elimina nada.
+5be66d|Importar os formularios marcados
+2b35a0|Non se atoparon neste sitio formularios de Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ou Ninja Forms.
+6a89d6|Instala SmokyForms no sitio que ten os formularios, ou importa abaixo un ficheiro de exportación.
+b658d1|Importar un ficheiro de exportación
+65b590|Escolle o ficheiro .json creado coa exportación de WPForms ou Gravity Forms.
+72d6d7|Importar
+9fd645|Importación rematada.
+c50eda|Sen entregar
+77c751|%s (copia)
+645024|Formularios
+cc06ee|Axustes de SmokyForms
+cb7fd7|Envío de correo
+2932b4|Protección contra o spam
+ef7330|Cada formulario ten un campo trampa oculto e unha comprobación do tempo. Podes engadir ademais un CAPTCHA; úsase en todos os formularios nos que estea activado nos axustes do formulario.
+ae5c96|Pregunta de matemáticas
+d551e9|Facer unha pregunta sinxela de matemáticas
+e3c30f|Os visitantes resolven unha suma pequena como 7 + 4. Non precisa conta nin clave, e funciona soa ou xunto cun CAPTCHA.
+f75d8f|Clave do sitio
+952bf8|Clave secreta
+6b2bed|Gardada. Déixao baleiro para conservala.
+3827d8|Comprobación do tempo
+783e8e|segundos
+615249|Os formularios enviados antes deste tempo desde que se cargou a páxina trátanse como spam. 0 desactiva a comprobación.
+b08a6c|Eventos de analítica
+b6d6f6|Enviar eventos do formulario a Google Analytics e Google Tag Manager
+120a0e|Os eventos smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit e smokyforms_error envíanse á túa etiqueta de analítica se a páxina ten unha (gtag ou dataLayer). Non se carga nada e ningún dato vai a outro lugar.
+5d9ae3|Palabras bloqueadas
+484ee6|Unha palabra ou frase por liña. Non se envía un formulario se as súas respostas de texto conteñen algunha delas.
+daab5d|Akismet
+c218b2|Comprobar as respostas de texto con Akismet
+4f9233|As respostas de texto e o enderezo do visitante envíanse a Akismet para comprobalos.
+2722a5|Instala e configura o plugin Akismet para usar isto.
+4def17|Notificacións sen entregar
+babed6|A versión gratuíta de SmokyForms envíache cada entrada por correo e non a garda. SmokyForms Pro (en breve) garda todas as entradas no teu escritorio, con busca e exportación a CSV. Cando non se pode enviar un correo de notificación, a entrada consérvase para que non se perda, e podes enviala de novo en SmokyForms > Sen entregar.
+f24a17|Conservar durante
+44fdec|días
+851653|Ficheiros subidos
+168038|Os ficheiros e as sinaturas enviados cun formulario gárdanse no cartafol uploads/smokyforms con ligazóns difíciles de adiviñar, e o correo leva as ligazóns.
+9ff4e0|Eliminar os ficheiros subidos despois de
+138ce5|0 conserva os ficheiros ata que os elimines ti.
+c89567|SmokyForms: non se che puido enviar por correo %s entrada. ¦ SmokyForms: non se che puideron enviar por correo %s entradas.
+498f79|Amosar
+effa85|A entrada enviouse e retirouse desta lista.
+f9eafc|A entrada segue sen poder enviarse. Revisa os axustes do envío de correo.
+80da2c|Eliminouse a entrada.
+24c070|Entradas sen entregar
+c0d482|Estas entradas enviáronse cos teus formularios, pero fallou o correo de notificación para ti. Consérvanse aquí para que non se perdan, e elimínanse automaticamente despois do número de días indicado en Axustes.
+5a569c|Nada por aquí. Todas as notificacións foron entregadas.
+0426b1|Revisar os axustes do envío de correo
+ef546f|Formulario eliminado
+ccb168|Motivo:
+50ab1d|Enviar de novo
+50d0b5|Eliminar esta entrada para sempre?
+b21c60|Si, eliminar
 5bf1f6|Non se puido comprobar o formulario. Recarga a páxina e téntao de novo.
 c74c74|Responde á pregunta de matemáticas.
 fa4e2a|A resposta á pregunta de matemáticas non é correcta.
 ccf88f|Confirma que non es un robot.
 296449|A comprobación de robots fallou. Téntao de novo.
+cd72d3|Texto dunha liña
+c5a5c5|Texto de parágrafo
 ce8ae9|Correo electrónico
 bcc254|Teléfono
 15bbb9|Sitio web
+7498c4|Lista despregable
+6893e5|Opción única
+c425f2|Caixas de selección
+2d9b9a|Control desprazable
+dda9c0|Valoración
+2b748e|Net Promoter Score
+3c2aa9|Escala Likert
+685d8b|Listas despregables ligadas
+37ae66|Clasificación
 447497|Data
 dd7bf2|Enderezo
+019003|Campo oculto
+00b768|Caixa de consentimento
+c42655|Subida de ficheiros
+8c0900|Sinatura
+8bcecb|Revisión das respostas
+fdd64f|Salto de páxina
 9303c9|Este campo é obrigatorio.
 86757c|Enche polo menos %s fila. ¦ Enche polo menos %s filas.
 2c2c5c|Enche como máximo %s fila. ¦ Enche como máximo %s filas.
@@ -55,13 +398,94 @@ caf8d8|Introduce un número que sexa como máximo %s.
 e3264a|Escolle unha das opcións.
 93cba0|Si
 bafd73|Non
+a6c2b9|Buscar formularios
+60caa9|Aínda non hai formularios.
+6a1885|Non hai formularios no lixo.
 a4d3b1|Enviar
 279099|Grazas! Enviouse a túa mensaxe.
 48b55f|Nova entrada: {form_title}
 81a012|Grazas pola túa mensaxe
 d93e6b|Ola,\n\ngrazas por contactar connosco. Recibimos a túa mensaxe e responderemos axiña.\n\n{all_fields}
+4e0256|Non se puido converter unha condición do grupo «%s».
+abd31e|O grupo «%s» ten varios conxuntos de condicións; só se conservou o primeiro.
+0c367a|A etiqueta «%s» non ten equivalente e omitiuse.
+bb4489|O campo «%1$s» (%2$s) non ten equivalente e omitiuse.
+653d3a|As regras condicionais de «%s» non se trasladaron. Engádeas no construtor.
+363ac6|Algunhas opcións de «%s» teñen valores que non son números; o seu valor no cálculo é 0.
+7d4919|A fórmula de «%1$s» non se puido converter e deixouse baleira. Orixinal: %2$s
+9aac42|Algunhas regras condicionais de «%s» non se puideron trasladar. Revísaas no construtor.
+ad2afc|O produto «%s» converteuse nun campo de número. Os pagamentos non se trasladan.
+f47eb4|Só se trasladou a primeira notificación.
+7a5dd7|As regras condicionais e os cálculos de Ninja Forms non se trasladaron. Engádeos no construtor.
+fcf0d4|O total do pagamento «%s» omitiuse. Usa un campo de cálculo para sumar prezos.
+4f93cb|O campo de pagamento «%s» omitiuse. SmokyForms Pro acepta pagamentos con PayPal.
+0d7962|O enderezo de resposta da notificación non se trasladou.
+094a6d|Este formulario non ten campos que se poidan ler.
+fd537c|Formulario importado
+d0bcd3|Correo de proba
+a7498e|Este é un correo de proba. Se podes lelo, o envío de correo funciona.
+9a7e58|Axustes gardados.
+a3fb23|O correo de proba enviouse a %s. Revisa a caixa de entrada e o cartafol de spam.
+33de89|Non se puido enviar o correo de proba.
+3a9486|Moitos aloxamentos entregan tarde os correos de WordPress, ou no cartafol de spam. Envialos coa conta SMTP do teu provedor de correo resólveo, sen un plugin SMTP aparte.
+51e4ba|%s está activo e encárgase do envío de correo, polo que estes axustes non se usan.
+c2239a|SMTP
+4d7db2|Enviar os correos cunha conta SMTP
+adac9e|Só os correos dos plugins de SmokySystems
+f8f5e1|Todos os correos deste sitio
+bdd48f|Servidor SMTP
+60aaf4|Porto
+d7f261|Cifrado
+151adf|Sen cifrado
+f6039d|Nome de usuario
+dc647e|Contrasinal
+c6e6fb|O contrasinal está definido en wp-config.php.
+0b5899|Hai un contrasinal gardado. Déixao baleiro para conservalo.
+d7381f|Eliminar o contrasinal gardado
+3b4d50|Correo do remitente
+250019|Usa un enderezo da conta SMTP; se non, moitos provedores rexeitan o correo.
+c3a7ea|Nome do remitente
+ee1851|Enviar correo de proba
+1d6990|Todas as respostas
+8488fd|Valor único (un número de referencia para cada entrada)
+6a5038|Cuestionario: puntos obtidos
+bfdfc7|Cuestionario: puntos posibles
+8eccc6|Cuestionario: porcentaxe
+e117e8|Cuestionario: nota con letra (da A á F)
+eacf79|Cuestionario: mensaxe de aprobado ou suspenso
+7f33b6|ID do formulario
+2b0b7c|Data e hora
+20fb21|Data no teu propio formato
+816667|Nome do sitio
+af53b1|Enderezo do sitio
+e91f72|Correo do administrador do sitio
+7012e0|Páxina do formulario
+14614b|Título da páxina do formulario
+81d3fe|ID da páxina do formulario
+cbf765|Parámetro do enderezo da páxina
+ec0c43|Páxina da que veu o visitante
+787602|Autor da páxina do formulario
+5b77c1|Correo do autor da páxina
+48f19a|ID do autor da páxina
+2d5370|País do visitante (dúas letras, cando o indica o teu aloxamento)
+b044c3|Enderezo IP do visitante
+316c29|Usuario con sesión: ID
+46154b|Usuario con sesión: nome público
+7bc7f8|Usuario con sesión: nome completo
+e30b67|Usuario con sesión: nome
+d46f2b|Usuario con sesión: apelidos
+2b1fed|Usuario con sesión: correo electrónico
+2fe616|Usuario con sesión: campo do perfil
+45fb2d|Enderezo de inicio de sesión
+a1782e|Enderezo de peche de sesión
+500aa5|Enderezo de rexistro
+b4494a|Enderezo de contrasinal perdido
+151dca|O sitio non puido enviar o correo.
+8f83de|Sentímolo, non tes permiso para acceder a esta páxina.
+9e076f|Non se atopou
 e44380|Ben feito, aprobaches!
 592622|Esta vez non aprobaches.
+6ac40c|SmokyForms: este formulario non existe.
 7a4842|Deixa este campo baleiro
 28b263|Revisa o formulario e téntao de novo.
 54e7ab|%s estrela ¦ %s estrelas
@@ -84,11 +508,219 @@ d0e7dd|Paso %1$s de %2$s
 f86f98|A túa mensaxe marcouse como spam e non se puido enviar.
 5934a3|Foi moi rápido. Agarda un momento e envía o formulario de novo.
 453e43|Demasiados envíos. Agarda un minuto e téntao de novo.
+57c955|Formulario en branco
+dc8972|Comeza cun formulario baleiro.
 c661cf|Formulario de contacto
+dabe9b|Nome, correo, teléfono e mensaxe.
+5d1cbd|Solicitude de orzamento
+0269ab|O servizo, os extras e o tamaño dan un prezo estimado.
+c2ba7e|Servizo
+9986c1|Limpeza básica
+cc16d7|Limpeza a fondo
+e285c9|Tamaño (m²)
+0a3f08|Extras
+aea234|Fiestras
+2623fa|Balcón
+482690|Forno
+cebbfc|Prezo estimado
+655157|Formulario de pedido
+3a11e0|Produtos con cantidades, entrega e un desconto a partir dun importe.
+70fc36|Produto A – 12.00 cada un
+6e18dd|Produto B – 18.50 cada un
+065ab3|Entrega
+9ae3c9|Recollida
+eb6d8a|Estándar
+b144fa|Urxente
+2194aa|Subtotal
+48909c|Desconto (10% a partir de 100)
 96b014|Total
+6fb3df|Reserva con noites
+80068a|As datas de chegada e saída dan o número de noites e o prezo.
+83bb56|Solicitude de reserva
+885b3c|Chegada
+5be0fa|Saída
+cc3abc|Cuarto
+3bf8f2|Estándar – 80 por noite
+3ac878|Suite – 140 por noite
+e10758|Noites
+360114|Prezo
+e6e2d9|Prezo do envío a partir dunha táboa de zonas e tamaños de paquete.
+0ea6b9|Prezo do envío
+b3ff99|Zona
+93b3d7|Zona 1
+ac4ff7|Zona 2
+c48837|Zona 3
+f38e90|Paquete
+266006|Pequeno
+87f8a6|Mediano
+3a69b3|Grande
+3e1c4b|Prezos do envío
+348100|Calculadora de IMC
+d7659b|Índice de masa corporal a partir da altura e o peso.
+20fbaa|Altura (cm)
+917216|Peso (kg)
+869598|O teu IMC
 94966d|Enviar
+f3cda5|Calculadora de préstamos
+cb8a5f|Cota mensual a partir do importe, o tipo de xuro e o prazo.
+59efa4|Importe do préstamo
+202d38|Tipo de xuro anual (%)
+a92ac9|Prazo (meses)
+647bd0|Cota mensual
+969c43|Opinión dos clientes
+043168|Valoración con estrelas e preguntas de seguimento que dependen da valoración.
+3936da|Como valorarías a túa experiencia?
+f04b38|Que foi o que máis che gustou?
+4a179f|Que deberiamos facer mellor?
+c2be8a|Recomendaríasnos a unha amizade?
+d62968|Grazas pola túa opinión!
+970517|Enquisa Net Promoter Score
+91b450|Puntuación de recomendación de 0 a 10 cunha pregunta de seguimento que depende da puntuación.
+20cd0e|Que probabilidade hai de que nos recomendes a unha amizade ou a alguén do traballo?
+b5f287|Que é o que máis che gusta de nós?
+16b641|Que poderiamos facer mellor?
+ea5957|Correo electrónico (opcional)
+f29f75|Enquisa de satisfacción
+4bf430|Unha escala Likert, unha clasificación e unha pregunta aberta.
+f6e1a6|Ata que punto estás de acordo con estas afirmacións?
+2d4011|O servizo cumpriu as miñas expectativas.
+2d6c5e|O persoal foi amable e axudou.
+c4061f|O prezo foi xusto.
+717016|Ordena isto segundo a importancia que ten para ti.
+571094|Calidade
+44877c|Rapidez
+db5eb8|Soporte
+4282fc|Queres contarnos algo máis?
+47b537|Solicitude de emprego
+155113|Dúas páxinas con subida do currículo.
+5fda1c|A túa solicitude
+e22ca6|Posto que solicitas
+755b7f|O teu currículo
+50521e|Carta de presentación
+77657c|Grazas! Recibimos a túa solicitude.
+c1014b|Inscrición nun evento
+b266f3|Inscribe varias persoas á vez; o total segue as entradas.
+0bff4c|Asistentes
+195693|Engadir unha persoa
 f11b36|Nome completo
+c75143|Entrada
+abce00|Adulto – 25
+2d337d|Neno – 10
+4c5fb9|Doazón
+4a8bcd|Un importe fixo ou libre, unha soa vez ou repetido.
+c8c648|Importe da doazón
+0433fb|Outro importe
+19cb78|Con que frecuencia?
+f428d4|Unha vez
+9030e3|Cada mes
+cf5ea7|Cada ano
+396c94|Grazas polo teu xeneroso apoio!
+266794|Subscrición ao boletín
+58d202|Recolle enderezos de correo cunha caixa de consentimento.
 20db0b|Nome
+47c27b|Sobre que che gustaría recibir información?
+dd1ba1|Novas
+9461be|Ofertas
+87f9f7|Eventos
+7a313c|Acepto recibir correos e podo darme de baixa en calquera momento.
+85beb7|Xa tes a subscrición. Grazas!
+765ed7|Solicitude de membro
+eeaf7c|Datos de contacto, enderezo e o tipo de membro.
+f8baec|Tipo de membro
+2dd447|Individual
+cefc4f|Familiar
+f5c0a1|Estudante
+effcae|Por que che gustaría unirte?
+773b64|Formulario de consentimento
+f76b4d|Unha declaración para ler, unha caixa de selección, unha sinatura e unha data.
+a1371f|Escribe aquí a declaración que se debe ler.
+92997e|Lin a declaración anterior e estou de acordo.
+f2969d|Grazas. Rexistrouse o teu consentimento.
+5289f1|Testemuño
+c65996|Unha valoración e unhas palabras dos teus clientes.
+99b729|Como nos valorarías?
+2ee64e|O teu testemuño
+bc12d8|Podedes publicar o meu testemuño no voso sitio web.
+b1e709|Grazas polo teu testemuño!
+c1db6b|Participación nun concurso
+40ae90|Participacións con aceptación das bases do concurso.
+eb3641|A túa participación
+d1fca0|Acepto as bases do concurso.
+145d28|Recibimos a túa participación. Moita sorte!
+c24f9e|Pedido de vale de regalo
+07686b|O importe, o destinatario e unha mensaxe persoal.
+b2f406|Importe
+e53280|Nome do destinatario
+094fba|Correo do destinatario
+17e9ad|Mensaxe persoal
+a25120|Inscrición nun seminario web
+331f97|Nome, correo, empresa e unha pregunta para o relator.
 1c76cb|Empresa
+676ac6|Como soubeches de nós?
+14e69b|Buscador
+57b76f|Redes sociais
+d30feb|Amizade ou alguén do traballo
+5b89f9|Unha pregunta para o relator
+cb9282|Xa tes a inscrición feita. Enviarémosche os detalles por correo.
+779814|Solicitude de soporte
+223f9d|Tema, prioridade, unha descrición e unha captura de pantalla.
+25812b|Tema
+780c46|Facturación
+40f736|Problema técnico
+08bd40|Conta
+502996|Prioridade
+28d0ed|Baixa
+960b44|Normal
+655d20|Alta
+3afbd9|Captura de pantalla
+6741d8|Grazas! Recibimos a túa solicitude e responderemos axiña.
+085c97|Inscrición nun curso
+caf20f|Escolle un curso e un horario preferido.
+3730c9|Curso
+bdae87|Curso para principiantes
+c8d0e9|Curso intermedio
+34d963|Curso avanzado
+e756c3|Horario preferido
+e69f4a|Días laborables
+ff5338|Pola tarde-noite
+b4d22f|Fins de semana
+d1a9e1|Hai algo que debamos saber?
+32d352|Grazas! Recibimos a túa inscrición.
+3af76c|Consulta sobre un proxecto
+da7616|Tipo de proxecto, orzamento, data de inicio e detalles.
+ad6b4d|Tipo de proxecto
+96009b|Sitio web novo
+7c8111|Redeseño
+153b50|Tenda en liña
+fdcda9|Data de inicio desexada
+822bea|Orzamento
+5a3f1a|Detalles do proxecto
+ae2abe|Resumo do encargo (opcional)
+2f65ea|Grazas! Estudaremos o teu proxecto e responderémosche.
+07ac32|Solicitude de patrocinio
+efa0c6|Para organizacións que queiran patrocinarte.
+d6b258|Organización
+209802|Paquete
+a0df72|Bronce
+f96e34|Prata
+9768fe|Ouro
+04602f|Fálanos da túa organización
+a7ed57|Grazas! Contactaremos contigo sobre o patrocinio.
+ab458f|Cuestionario
+937cbb|Respostas correctas, puntos e nota para aprobar. O visitante ve a puntuación.
+cb0b4a|Cal é a capital de Francia?
+22b870|Cales destes números son primos?
+fefeef|Cantos días ten unha semana?
 bba306|Obtiveches {quiz_score} de {quiz_total} puntos ({quiz_percent}%). {quiz_result}
+69aa1a|Lugar de entrega
+cea28f|Listas despregables ligadas: a lista de cidades segue o país.
+b50ae1|Onde facemos a entrega?
+0095a9|Exportar
+749781|Importouse %d formulario. ¦ Importáronse %d formularios.
+e777c7|Omitiuse %d formulario porque non tiña campos. ¦ Omitíronse %d formularios porque non tiñan campos.
+1de8a1|Este non é un ficheiro de exportación de SmokyForms. Escolle un ficheiro .json creado con Exportar.
+fd3edf|Importar formularios
+c7f171|Escolle un ficheiro .json creado con Exportar neste sitio ou noutro. Os formularios engádense como novos; non se sobrescribe nada.
 ccdac9|Non se puido subir %s. Téntao de novo.
+fb65b2|SmokyForms – Construtor de formularios con cálculos
+9958f8|Construtor de formularios de arrastrar e soltar con cálculos incluídos de balde. Crea formularios de contacto, de orzamento e de pedido e calculadoras sen escribir fórmulas.
