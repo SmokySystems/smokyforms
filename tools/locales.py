@@ -74,10 +74,11 @@ LOCALES = {
     'bn_BD': {'module': 'bn', 'plural': 'n != 1'},
     'hy': {'module': 'hy', 'plural': 'n != 1'},
     'ta_IN': {'module': 'ta', 'plural': 'n != 1'},
+    'ka_GE': {'module': 'ka', 'plural': 'n != 1'},
     # Texts for visitors only so far; the admin screens stay in English until the file is complete.
     **{c: {'module': m, 'plural': p, 'partial': True} for c, m, p in (
         
-        ('ka_GE', 'ka', 'n != 1'), 
+        
         
         
     )},
