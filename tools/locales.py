@@ -80,4 +80,5 @@ LOCALES = {
     'eo': {'module': 'eo', 'plural': 'n != 1'},
     'gu': {'module': 'gu', 'plural': 'n != 1'},
     'te': {'module': 'te', 'plural': 'n != 1'},
+    'kn': {'module': 'kn', 'plural': 'n != 1'},
 }
