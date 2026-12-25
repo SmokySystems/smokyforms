@@ -109,4 +109,5 @@ LOCALES = {
     'szl': {'module': 'szl', 'plural': 'pl'},
     'arg': {'module': 'arg', 'plural': 'n != 1'},
     'fo': {'module': 'fo', 'plural': 'n != 1'},
+    'pcm': {'module': 'pcm', 'plural': 'n != 1'},
 }

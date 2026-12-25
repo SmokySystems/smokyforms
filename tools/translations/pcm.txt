@@ -1,0 +1,726 @@
+055dcf|Choose form
+d359c6|Form
+c21d00|Show di form title
+266cc8|Show di form description
+ce7fc3|Na for di form settings dem dey write di description.
+e0a02c|You never get any form. Create one under SmokyForms for di admin menu.
+28ab5c|Choose di form wey go show here.
+a86405|Basic fields
+6ef697|Choices
+5939b5|Special fields
+ebd9be|Layout
+f56462|if … then … else
+7f7bde|if(condition, value when e true, value when e no true)
+b7f41f|Round
+2e0e8d|round(value, decimals)
+a3ab97|Smallest
+73fc19|min(a, b, …)
+f8c8f8|Largest
+8902cb|max(a, b, …)
+ecb62b|Days between dates
+a6db34|days(start date, end date)
+6ff145|Round am down
+c17f8d|Round am up
+99e006|Without sign
+921c8e|Square root
+1fe7e9|First choice
+580834|Second choice
+c1dd36|Third choice
+1bbdf1|Permission
+a816e9|I gree make dis website keep and use my data.
+7ef25f|Text block
+3b4836|Section heading
+9499a5|Abeg check your answers
+ea76bd|E no fit happen at all
+c0aa32|E go happen well well
+fae5ef|Statement one
+69c2c3|Statement two
+9f3499|Statement three
+f2a312|I no gree at all
+0ecc08|I no gree
+e9bb53|I dey for middle
+1f4a3c|I gree
+2383b3|I gree well well
+59716c|Country
+57d056|City
+f1ef59|First item
+4e864a|Second item
+1267f9|Third item
+b37875|Group wey dey repeat
+d9f5f2|%s: number of rows
+16a3ac|%1$s: total of %2$s
+1415c1|%s: number of files
+be5d5d|and
+e81c4e|or
+35c798|Empty text block
+b0ebea|Formula never dey
+374bea|Next page
+669a90|Street address
+dedefe|Apartment, suite and di rest
+990379|State / Province / Region
+8a7292|ZIP / Postal code
+907db1|Field never dey
+222a8b|Label no dey
+5f78b2|Conditional logic
+a4f784|Click or drag fields from di list wey dey left.
+85e07c|Field: %s
+f77af7|Move am up
+dd9f0c|Move am down
+ed7571|Duplicate
+f2a6c4|Delete
+458b9d|Choice
+38b2db|Value for calculations
+7a1920|Default
+89dc55|Correct answer
+400553|Choose picture
+8ae581|Picture
+ceb473|Remove choice
+015d41|Choice %d
+d02f3c|Add choice
+c9739f|Di value na wetin dis choice count as for calculation, for example di price. For checkboxes, we go add di values of all di choices wey dem tick join together.
+d61d8d|Field wey miss: %s
+a1b32d|Click fields and operators wey dey below to build di calculation.
+5de039|Build am by clicking
+878cdc|Write di formula
+1cdc07|Undo
+dc30bc|Clear
+a4ca5e|Fields
+443847|Add number, choice or date fields first; dem go show here.
+b3c582|Operators
+dd4fe0|Power
+8730cc|Remainder
+e9b53a|Comma (between values of one function)
+b2ee91|Number
+ca3aeb|Add number
+229eb0|Conditions
+e93acb|Functions
+9551cd|Price table
+51c45b|Table
+9db33f|Row from di answer of
+7876f8|Column from di answer of
+38dded|Only one column
+2c4e05|Put price
+313a6a|Formula
+d9f37b|You go write fields as {field_id}. Example: {price} * {quantity} + 5
+c66f2e|Di formula never complete. Check brackets, commas and operators.
+cc3a57|Di formula correct.
+5fd411|Try am
+5aac38|Result:
+a2a551|na
+b1b55b|no be
+bf943a|dey empty
+9de408|no dey empty
+3609cb|big pass
+bed162|small pass
+857af2|get inside
+7bfdce|Show or hide dis field depending on other answers.
+004bf6|Action
+3b2035|Show dis field
+c739ca|Hide dis field
+6da892|Match
+e77510|if all rules match
+83e482|if any rule match
+689202|Value
+6f16a5|Field
+f6c0e3|Comparison
+964305|Remove rule
+9b5e7f|Add rule
+b021df|Label
+a1fa27|Type
+b651ef|Must fill
+e4bb63|Half width
+4589d5|Add field
+1767e5|Select one field to change e settings.
+010131|Heading
+a1177e|Title of di next page
+415341|No be must. Everything wey dey under dis break, reach di next one, na one page of di form.
+6224e6|Text before person choose
+68753d|Placeholder
+31ce3c|Default value
+b4033f|Show di choices as pictures
+55099e|Choose picture for each choice. Visitors go tap di picture to answer.
+0051cd|Points for di correct answer
+13cdac|Tick di correct choices wey dey up. We no go mark field wey no get correct choice.
+48c7c4|Step
+56eb52|Text wey dey near di checkbox
+58cf98|You fit put links, for example to your privacy policy.
+9dffbf|Text
+716124|You fit use basic HTML.
+b27e83|Number of stars
+c894ee|Text under 0
+33b580|Text under 10
+d5786e|Statements (rows)
+2af6fd|Statement
+541c70|Remove statement
+3f930f|Add statement
+5a4da2|Statement %d
+0e9e21|Answers (columns)
+375169|Answer
+e91e8c|Remove answer
+7485f6|Add answer
+8553c0|Answer %d
+692a25|Dropdown labels
+3a5ff2|Remove item
+354596|Add dropdown
+c111f2|Level %d
+884f8e|One path for each line, separate di parts with >, for example: Germany > Berlin. Two to four parts for each one.
+3d3f24|Items to rank
+7d74f3|Item
+ff19c9|Add item
+258c80|Item %d
+fc8df5|Ask for apartment or suite line
+edbee9|Ask for state, province or region
+0d730a|Ask for di country
+914ccb|File types wey you allow
+d39f1a|File extensions, separate dem with commas. Na only types wey WordPress itself allow you fit use.
+d8b894|Biggest file (MB)
+7d8c41|Your server dey allow reach %s MB.
+18de35|Number of files
+fc09de|Attach am to di notification email
+b8c34f|Di email go always get link to di file. Mail servers fit reject big attachments.
+91d907|Fields of each row
+cb5ffd|Smallest number of rows
+161252|Highest number of rows
+192d51|Text of di add button
+854a4e|Add another one
+d9c320|Next button
+10ac3d|Next
+fab2df|Back button
+dd1f77|Previous
+3ea4f7|Calculation
+b51e59|Before di result
+62cfd9|For example $
+5c6290|After di result
+d41a8c|For example € or kg
+2b4178|Decimals
+e7c868|Show di result for di form
+16feb3|Switch am off for step wey only other calculations dey use. Di result still dey for di email.
+c10b7d|Help text
+329546|Width
+24e61d|Full width
+945cb9|One third
+0c7482|Two thirds
+2c5184|One quarter
+934ecf|Three quarters
+42aa94|Field ID
+98fa53|We dey use am for formulas as {%1$s} and for emails as {field:%1$s}. If you change am, di formulas of dis form go update.
+08aeea|Price table dey give value for each answer, or for each combination of two answers (for example zone and parcel size). Use am for calculation with "Price table". You must write row and column names exactly like di choices of di fields.
+49ee30|Name
+6c3798|ID: %s
+c0dd3a|Rows from di choices of
+923419|Columns from di choices of
+710b83|Column name
+dbe735|Row name
+d8353e|Row %d
+19f6e2|Add row
+7bce62|Column %d
+b61b8f|Add column
+8b0629|Remove last row
+99a139|Remove last column
+9c6803|Delete table
+531553|Row 1
+450423|Add price table
+0869e1|Hide smart tags
+1e8fdb|Show smart tags
+98400a|Smart tags
+6311ae|Other
+31671a|Search pages or paste address
+d72175|Theme
+6d7da2|Use di theme style
+019a87|Button style
+477bdd|Normally di buttons go look like di buttons of your theme. Choose colours only if you want make dem different.
+a9ded1|Background
+578392|Background when mouse dey on top
+1f58ec|Text when mouse dey on top
+31fde7|Preview
+6c8a06|Go to page depending on answer
+279038|Di first rule wey match go win. If none match, we go use di page wey dey up or di message.
+368d9e|Page address
+0db377|General
+7df0ae|Form description
+ffb213|No be must. E go show on top di form when "Show di form description" dey on for di block, or with %s. You fit use HTML.
+111082|Button text
+8da5e2|Message after person send
+928d86|You fit use HTML, for example <strong>, <a href="..."> or <img src="...">.
+285b0d|Quiz mode
+07040d|Mark di correct choices of radio, dropdown and checkbox fields. Di visitor go get score, and you fit show am with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}.
+f19610|Pass mark (percent)
+98f8d9|Message when person pass
+874319|Message when person no pass
+f52ff0|Or go to dis page after person send
+aac08d|Leave am empty to show di message instead.
+57518a|Show di progress bar
+0eb631|For forms wey get page breaks: "Step 1 of 3" on top di form.
+b8c076|Only users wey don log in fit fill dis form
+154221|Form password
+b0e4ac|No be must. Visitors must put am before dem fit see di form. Leave am empty if you no want password.
+291d69|CAPTCHA
+86dc8e|Protect dis form with di CAPTCHA wey you set up under Settings.
+539ec8|You never set up any CAPTCHA. You fit add one under SmokyForms > Settings. Di trap field and time check dey protect every form anyhow.
+74b72d|Notification to you
+6cf0ea|Di free version of SmokyForms dey email every entry to you and e no dey save am. SmokyForms Pro (e dey come soon) dey save all entries for your dashboard, with search and CSV export. If one email no go, we go keep di entry under SmokyForms > Undelivered.
+d245dd|Send me email for every entry
+c973ca|Send am to
+61739f|Separate plenty addresses with commas.
+c7892e|Subject
+4c2a8f|Message
+8970db|Confirmation to di visitor
+71baeb|Send di visitor confirmation email
+b6c0d5|Address from di field
+7a2be4|Add Email field to di form first.
+45949d|Add New Form
+79fd79|Start with form wey don ready or empty one. Every template na free, calculators join.
+cc7b22|Di form no gree save.
+21954b|All Forms
+00cd1f|Form name
+6feadb|Shortcode
+4351cf|View
+eedf6b|E dey save…
+4abf00|Save form
+35cb6e|Price tables
+f4f707|Settings
+864bac|Add am to page with di SmokyForms block or di shortcode.
+604a9a|You get changes wey you never save.
+c51529|Abeg log in make you fit fill dis form.
+bffe9a|Log in
+986b31|Di password no correct.
+1162b4|Dis form get protection. Put di password make e open.
+2cdeeb|Open di form
+6866cc|Dis form no dey.
+d50431|Form wey no get title
+782d19|Form don save.
+84ad74|Edit Form &lsaquo; %s
+2835b7|You no get permission to do dis.
+39741d|Edit Form
+a986be|Di form builder dey load…
+6db07c|Di form builder need JavaScript.
+a673b9|Tick at least one form to import.
+30fd34|Choose file to import.
+bf70e6|Di file too big. Export file dey small pass 2 MB.
+b5c69c|We no fit read any form from dis file.
+3bbf72|Import from other plugins
+23aba8|Move your forms from another form plugin, calculations join, without paying for di export. We go copy di forms as new forms; nothing go change or delete for di other plugin.
+5be66d|Import di forms wey you tick
+2b35a0|We no see any form of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms for dis site.
+6a89d6|Install SmokyForms for di site wey get di forms, or import export file below.
+b658d1|Import export file
+65b590|Choose di .json file wey you make with di export of WPForms or Gravity Forms.
+72d6d7|Import
+9fd645|Import don finish.
+c50eda|Undelivered
+77c751|%s (copy)
+645024|Forms
+cc06ee|SmokyForms Settings
+cb7fd7|Email sending
+2932b4|Spam protection
+ef7330|Every form get hidden trap field and time check. You fit add CAPTCHA on top; e go work for every form wey you switch am on for di form settings.
+ae5c96|Maths question
+d551e9|Ask simple maths question
+e3c30f|Visitors go solve small sum like 7 + 4. E no need account or key, and e fit work on e own or together with CAPTCHA.
+f75d8f|Site key
+952bf8|Secret key
+6b2bed|E don save. Leave am empty to keep am.
+3827d8|Time check
+783e8e|seconds
+615249|Any form wey person send fast pass dis after di page load, we go take am as spam. 0 go switch di check off.
+b08a6c|Analytics events
+b6d6f6|Send form events go Google Analytics and Google Tag Manager
+120a0e|Di events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error dey go your analytics tag if di page get one (gtag or dataLayer). E no dey load anything and no data dey go another place.
+5d9ae3|Words wey you block
+484ee6|One word or phrase for each line. If text answer get any of dem inside, di form no go send.
+daab5d|Akismet
+c218b2|Check di text answers with Akismet
+4f9233|Di text answers and di visitor address dey go Akismet make dem check am.
+2722a5|Install and set up di Akismet plugin to use dis.
+4def17|Notifications wey no deliver
+babed6|Di free version of SmokyForms dey send every entry to you by email and e no dey save am. SmokyForms Pro (e dey come soon) dey save all entries for your dashboard, with search and CSV export. When notification email no fit go, we go keep di entry make e no lost, and you fit send am again under SmokyForms > Undelivered.
+f24a17|Keep am for
+44fdec|days
+851653|Files wey dem upload
+168038|Files and signatures wey dem send with form dey save for di folder uploads/smokyforms with links wey hard to guess, and di email get link to dem.
+9ff4e0|Delete files wey dem upload after
+138ce5|0 go keep di files until you delete dem yourself.
+c89567|SmokyForms: we no fit email %s entry to you. ¦ SmokyForms: we no fit email %s entries to you.
+498f79|Show
+effa85|Di entry don go and we don remove am from dis list.
+f9eafc|Di entry still no fit go. Check di email sending settings.
+80da2c|Di entry don delete.
+24c070|Entries wey no deliver
+c0d482|People send dis entries through your forms, but di notification email to you no go. We dey keep dem here make dem no lost, and dem go delete by demself after di number of days wey you set under Settings.
+5a569c|Nothing dey here. All notifications don deliver.
+0426b1|Check di email sending settings
+ef546f|Form wey dem don delete
+ccb168|Reason:
+50ab1d|Send am again
+50d0b5|Delete dis entry forever?
+b21c60|Yes, delete am
+5bf1f6|We no fit check di form. Abeg load di page again and try again.
+c74c74|Abeg answer di maths question.
+fa4e2a|Di answer to di maths question no correct.
+ccf88f|Abeg confirm say you no be robot.
+296449|Di robot check no work. Abeg try again.
+cd72d3|Single line text
+c5a5c5|Paragraph text
+ce8ae9|Email
+bcc254|Phone
+15bbb9|Website
+7498c4|Dropdown
+6893e5|Multiple choice
+c425f2|Checkboxes
+2d9b9a|Slider
+dda9c0|Rating
+2b748e|Net Promoter Score
+3c2aa9|Likert scale
+685d8b|Dropdowns wey link together
+37ae66|Ranking
+447497|Date
+dd7bf2|Address
+019003|Hidden field
+00b768|Permission checkbox
+c42655|File upload
+8c0900|Signature
+8bcecb|Check answers again
+fdd64f|Page break
+9303c9|You must fill dis field.
+86757c|Abeg fill at least %s row. ¦ Abeg fill at least %s rows.
+2c2c5c|Abeg no fill pass %s row. ¦ Abeg no fill pass %s rows.
+a9b7a9|Abeg answer every row.
+50bea5|Abeg choose every option.
+f4d474|Abeg fill di whole address.
+739100|We no fit read di signature. Abeg sign again.
+b5bccd|Abeg put correct email address.
+86062b|Abeg put correct website address.
+772407|Abeg put correct phone number.
+c2cb00|Abeg put number.
+69dfa7|Abeg put number wey reach at least %s.
+caf8d8|Abeg put number wey no pass %s.
+773fcd|Abeg put correct date.
+e3264a|Abeg choose one of di options.
+93cba0|Yes
+bafd73|No
+a6c2b9|Search Forms
+60caa9|Form never dey.
+6a1885|No form dey for di Trash.
+a4d3b1|Submit
+279099|Thank you! Your message don go.
+48b55f|New entry: {form_title}
+81a012|Thank you for your message
+d93e6b|Hello,\n\nthank you say you contact us. We don get your message and we go reply soon.\n\n{all_fields}
+4e0256|We no fit convert one condition of di group "%s".
+abd31e|Di group "%s" get plenty sets of conditions; we keep only di first one.
+0c367a|Di tag "%s" no get anything wey be like am, so we leave am out.
+bb4489|Field "%1$s" (%2$s) no get anything wey be like am, so we leave am out.
+653d3a|Di conditional rules of "%s" no follow come. Add dem for di builder.
+363ac6|Some choices of "%s" get values wey no be numbers; their calculation value na 0.
+7d4919|We no fit convert di formula of "%1$s", so we leave am empty. Original: %2$s
+9aac42|Some conditional rules of "%s" no fit follow come. Check dem for di builder.
+ad2afc|Di product "%s" don turn to number field. Payments no dey follow come.
+f47eb4|Na only di first notification follow come.
+7a5dd7|Conditional rules and calculations of Ninja Forms no follow come. Add dem for di builder.
+fcf0d4|We leave di payment total "%s" out. Use calculation field to add prices together.
+4f93cb|We leave di payment field "%s" out. SmokyForms Pro dey collect payment through PayPal.
+0d7962|Di reply-to address of di notification no follow come.
+094a6d|Dis form no get field wey we fit read.
+fd537c|Form wey dem import
+d0bcd3|Test email
+a7498e|Dis na test email. If you fit read am, email sending dey work.
+9a7e58|Settings don save.
+a3fb23|Di test email don go %s. Check di inbox and di spam folder.
+33de89|Di test email no gree go.
+3a9486|Plenty hosts dey deliver WordPress emails late, or inside di spam folder. If you send dem through di SMTP account of your email provider, e go fix am, and you no need another SMTP plugin.
+51e4ba|%s dey active and na e dey handle email sending, so we no dey use dis settings.
+c2239a|SMTP
+4d7db2|Send emails through SMTP account
+adac9e|Only di emails of SmokySystems plugins
+f8f5e1|All emails of dis site
+bdd48f|SMTP server
+60aaf4|Port
+d7f261|Encryption
+151adf|No encryption
+f6039d|Username
+dc647e|Password
+c6e6fb|Dem set di password for wp-config.php.
+0b5899|One password don save. Leave dis one empty to keep am.
+d7381f|Remove di password wey save
+3b4d50|From email
+250019|Use address of di SMTP account, if not plenty providers go reject di email.
+c3a7ea|From name
+ee1851|Send test email
+1d6990|All answers
+8488fd|Unique value (reference number for each entry)
+6a5038|Quiz: points wey person score
+bfdfc7|Quiz: points wey person fit get
+8eccc6|Quiz: percentage
+e117e8|Quiz: letter grade (A to F)
+eacf79|Quiz: pass or fail message
+7f33b6|Form ID
+2b0b7c|Date and time
+20fb21|Date for your own format
+816667|Site name
+af53b1|Site address
+e91f72|Site admin email
+7012e0|Page of di form
+14614b|Title of di form page
+81d3fe|ID of di form page
+cbf765|Parameter inside di page address
+ec0c43|Page wey di visitor come from
+787602|Author of di form page
+5b77c1|Email of di page author
+48f19a|ID of di page author
+2d5370|Country of di visitor (two letters, when your host tell am)
+b044c3|Visitor IP address
+316c29|User wey log in: ID
+46154b|User wey log in: display name
+7bc7f8|User wey log in: full name
+e30b67|User wey log in: first name
+d46f2b|User wey log in: last name
+2b1fed|User wey log in: email
+2fe616|User wey log in: profile field
+45fb2d|Login address
+a1782e|Logout address
+500aa5|Registration address
+b4494a|Lost password address
+151dca|Di site no fit send di email.
+8f83de|Sorry, you no get permission to enter dis page.
+9e076f|We no see am
+e44380|Well done, you don pass!
+592622|You no pass dis time.
+6ac40c|SmokyForms: dis form no dey.
+7a4842|Leave dis field empty
+28b263|Abeg check di form and try again.
+54e7ab|%s star ¦ %s stars
+3f6c9a|Choose…
+0a0a15|Move am up: %s
+6e2945|Move am down: %s
+3307d4|%1$s don be number %2$s out of %3$s now.
+0bd3e3|File types wey we allow: %1$s. Each file fit reach %2$s MB.
+2e24c6|You no fit upload pass %s file. ¦ You no fit upload pass %s files.
+02f371|To sign, JavaScript must dey on. Abeg switch am on for your browser.
+fded2f|Remove dis row
+1b1e7a|Security question
+4d01e8|E dey send…
+f83b39|Di form no gree send. Abeg try again.
+d0e7dd|Step %1$s of %2$s
+6d402b|%1$s big pass %2$s MB.
+2a8b08|%s: we no allow dis file type.
+6adf97|None
+3a510b|Your message no fit go because e get word wey we no allow.
+f86f98|Dem mark your message as spam, so e no fit go.
+5934a3|Dat one fast well well. Abeg wait small and send di form again.
+453e43|You don send am too many times. Abeg wait one minute and try again.
+57c955|Blank form
+dc8972|Start from empty form.
+c661cf|Contact form
+dabe9b|Name, email, phone and message.
+5d1cbd|Quote request
+0269ab|Service, extras and size go give estimated price.
+c2ba7e|Service
+9986c1|Basic cleaning
+cc16d7|Deep cleaning
+e285c9|Size (m²)
+0a3f08|Extras
+aea234|Windows
+2623fa|Balcony
+482690|Oven
+cebbfc|Estimated price
+655157|Order form
+3a11e0|Products with quantities, delivery and discount when di amount pass one level.
+70fc36|Product A – 12.00 each
+6e18dd|Product B – 18.50 each
+065ab3|Delivery
+9ae3c9|Come carry am yourself
+eb6d8a|Standard
+b144fa|Express
+2194aa|Subtotal
+48909c|Discount (10% when e pass 100)
+96b014|Total
+6fb3df|Booking with nights
+80068a|Arrival and departure dates go give di number of nights and di price.
+83bb56|Booking request
+885b3c|Arrival
+5be0fa|Departure
+cc3abc|Room
+3bf8f2|Standard – 80 for one night
+3ac878|Suite – 140 for one night
+e10758|Nights
+360114|Price
+e6e2d9|Shipping price from table of zones and parcel sizes.
+0ea6b9|Shipping price
+b3ff99|Zone
+93b3d7|Zone 1
+ac4ff7|Zone 2
+c48837|Zone 3
+f38e90|Parcel
+266006|Small
+87f8a6|Medium
+3a69b3|Large
+3e1c4b|Shipping prices
+348100|BMI calculator
+d7659b|Body mass index from height and weight.
+20fbaa|Height (cm)
+917216|Weight (kg)
+869598|Your BMI
+94966d|Send
+f3cda5|Loan calculator
+cb8a5f|Monthly payment from amount, interest rate and term.
+59efa4|Loan amount
+202d38|Yearly interest rate (%)
+a92ac9|Term (months)
+647bd0|Monthly payment
+969c43|Customer feedback
+043168|Star rating with more questions wey depend on di rating.
+3936da|How you go rate your experience?
+f04b38|Wetin you like pass?
+4a179f|Wetin we suppose do better?
+c2be8a|You go recommend us to your friend?
+d62968|Thank you for your feedback!
+970517|Net Promoter Score survey
+91b450|Recommendation score from 0 to 10 with another question wey depend on di score.
+20cd0e|How e go fit be say you go recommend us to friend or colleague?
+b5f287|Wetin you like pass about us?
+16b641|Wetin we fit do better?
+ea5957|Email (no be must)
+f29f75|Satisfaction survey
+4bf430|Likert scale, ranking and open question.
+f6e1a6|How much you gree with dis statements?
+2d4011|Di service reach wetin I expect.
+2d6c5e|Di staff help me well.
+c4061f|Di price fair.
+717016|Arrange dis ones by how important dem be to you.
+571094|Quality
+44877c|Speed
+db5eb8|Support
+4282fc|Any other thing wey you want tell us?
+47b537|Job application
+155113|Two pages with CV upload.
+5fda1c|Your application
+e22ca6|Position wey you dey apply for
+755b7f|Your CV
+50521e|Cover letter
+77657c|Thank you! We don get your application.
+c1014b|Event registration
+b266f3|Register plenty people at once; di total go follow di tickets.
+0bff4c|People wey dey come
+195693|Add person
+f11b36|Full name
+c75143|Ticket
+abce00|Adult – 25
+2d337d|Pikin – 10
+4c5fb9|Donation
+4a8bcd|Fixed amount or di one you want, one time or make e dey repeat.
+c8c648|Donation amount
+0433fb|Other amount
+19cb78|How many times?
+f428d4|One time
+9030e3|Every month
+cf5ea7|Every year
+396c94|Thank you for your big support!
+266794|Newsletter signup
+58d202|Collect email addresses with permission checkbox.
+20db0b|First name
+47c27b|Wetin you go like hear about?
+dd1ba1|News
+9461be|Offers
+87f9f7|Events
+7a313c|I gree to receive emails and I fit unsubscribe any time.
+85beb7|You don subscribe. Thank you!
+765ed7|Membership application
+eeaf7c|Contact details, address and di kind membership.
+f8baec|Membership type
+2dd447|Individual
+cefc4f|Family
+f5c0a1|Student
+effcae|Why you want join?
+773b64|Permission form
+f76b4d|Statement to read, checkbox, signature and date.
+a1371f|Write di statement wey people must read here.
+92997e|I don read di statement wey dey up and I gree with am.
+f2969d|Thank you. We don record your permission.
+5289f1|Testimonial
+c65996|Rating and small words from your customers.
+99b729|How you go rate us?
+2ee64e|Your testimonial
+bc12d8|You fit put my testimonial for your website.
+b1e709|Thank you for your testimonial!
+c1db6b|Contest entry
+40ae90|Entries with agreement to di contest rules.
+eb3641|Your entry
+d1fca0|I accept di contest rules.
+145d28|We don get your entry. Good luck!
+c24f9e|Gift certificate order
+07686b|Di amount, di person wey go receive am and personal message.
+b2f406|Amount
+e53280|Name of di person wey go receive am
+094fba|Email of di person wey go receive am
+17e9ad|Personal message
+a25120|Webinar registration
+331f97|Name, email, company and question for di speaker.
+1c76cb|Company
+676ac6|How you take hear about us?
+14e69b|Search engine
+57b76f|Social media
+d30feb|Friend or colleague
+5b89f9|Question for di speaker
+cb9282|You don register. We go send you di details by email.
+779814|Support request
+223f9d|Topic, priority, description and screenshot.
+25812b|Topic
+780c46|Billing
+40f736|Technical problem
+08bd40|Account
+502996|Priority
+28d0ed|Low
+960b44|Normal
+655d20|High
+3afbd9|Screenshot
+6741d8|Thank you! We don get your request and we go reply soon.
+085c97|Course registration
+caf20f|Choose course and di time wey you prefer.
+3730c9|Course
+bdae87|Beginner course
+c8d0e9|Intermediate course
+34d963|Advanced course
+e756c3|Time wey you prefer
+e69f4a|Weekdays
+ff5338|Evenings
+b4d22f|Weekends
+d1a9e1|Anything wey we suppose know?
+32d352|Thank you! We don get your registration.
+3af76c|Project inquiry
+da7616|Project type, budget, start date and details.
+ad6b4d|Project type
+96009b|New website
+7c8111|Redesign
+153b50|Online shop
+fdcda9|Start date wey you want
+822bea|Budget
+5a3f1a|Project details
+ae2abe|Brief (no be must)
+2f65ea|Thank you! We go look your project well and get back to you.
+07ac32|Sponsorship request
+efa0c6|For organizations wey want sponsor you.
+d6b258|Organization
+209802|Package
+a0df72|Bronze
+f96e34|Silver
+9768fe|Gold
+04602f|Tell us about your organization
+a7ed57|Thank you! We go contact you about di sponsorship.
+ab458f|Quiz
+937cbb|Correct answers, points and pass mark. Di visitor go see di score.
+cb0b4a|Wetin be di capital of France?
+22b870|Which of dis numbers be prime?
+fefeef|How many days dey inside one week?
+bba306|You score {quiz_score} out of {quiz_total} points ({quiz_percent}%). {quiz_result}
+69aa1a|Delivery location
+cea28f|Dropdowns wey link together: di city list dey follow di country.
+b50ae1|Where we go deliver am?
+0095a9|Export
+749781|%d form don import. ¦ %d forms don import.
+e777c7|We skip %d form because e no get fields. ¦ We skip %d forms because dem no get fields.
+1de8a1|Dis no be SmokyForms export file. Choose .json file wey you make with Export.
+fd3edf|Import forms
+c7f171|Choose .json file wey you make with Export for dis site or another one. We go add di forms as new forms; nothing go overwrite.
+ccdac9|%s no gree upload. Abeg try again.
+fb65b2|SmokyForms – Form Builder wey dey Calculate
+9958f8|Drag and drop form builder wey get calculations inside for free. Build contact forms, quote and order forms and calculators without writing formulas.
