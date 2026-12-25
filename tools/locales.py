@@ -94,4 +94,5 @@ LOCALES = {
     'kmr': {'module': 'kmr', 'plural': 'n != 1'},
     'ps': {'module': 'ps', 'plural': 'n != 1'},
     'tt_RU': {'module': 'tt', 'plural': 'one'},
+    'kir': {'module': 'kir', 'plural': 'one'},
 }

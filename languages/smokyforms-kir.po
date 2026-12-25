@@ -1,0 +1,3018 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: kir\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "Форманы тандаңыз"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "Форма"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "Форманын аталышын көрсөтүү"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "Форманын сүрөттөмөсүн көрсөтүү"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "Сүрөттөмө форманын жөндөөлөрүндө жазылат."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "Азырынча формаларыңыз жок. Админ менюсундагы SmokyForms бөлүмүндө бирөөнү түзүңүз."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "Бул жерде көрсөтүлө турган форманы тандаңыз."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "Негизги талаалар"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "Тандоолор"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "Атайын талаалар"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "Жайгашуу"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "эгер … анда … болбосо"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(шарт, чын болсо маани, жалган болсо маани)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "Тегеректөө"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(маани, ондук орундар)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "Эң кичинеси"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "Эң чоңу"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "Даталардын ортосундагы күндөр"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(башталуу датасы, аяктоо датасы)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "Ылдый тегеректөө"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "Өйдө тегеректөө"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "Белгисиз"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "Квадраттык тамыр"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "Биринчи вариант"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "Экинчи вариант"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "Үчүнчү вариант"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "Макулдук"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "Бул сайт менин маалыматымды сактап, иштетишине макулмун."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "Текст блогу"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "Бөлүмдүн аталышы"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "Жоопторуңузду текшериңиз"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Такыр мүмкүн эмес"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Абдан мүмкүн"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "Биринчи пикир"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "Экинчи пикир"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "Үчүнчү пикир"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Такыр макул эмесмин"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Макул эмесмин"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Бейтарап"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "Макулмун"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Толук макулмун"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Өлкө"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Шаар"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "Биринчи элемент"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "Экинчи элемент"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "Үчүнчү элемент"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "Кайталануучу топ"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: саптардын саны"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: %2$s суммасы"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: файлдардын саны"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "жана"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "же"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "Бош текст блогу"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "Азырынча формула жок"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "Кийинки барак"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "Көчө дареги"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "Батир, бөлмө ж.б."
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "Штат / Облус / Аймак"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "Почта индекси"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "Азырынча талаалар жок"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "Аталышы жок"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "Шарттуу логика"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "Сол жактагы тизмеден талааларды басыңыз же сүйрөңүз."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "Талаа: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "Өйдө жылдыруу"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "Ылдый жылдыруу"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "Көчүрмөлөө"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "Өчүрүү"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "Вариант"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "Эсептөөлөрдөгү маани"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "Демейки"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Туура жооп"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "Сүрөт тандаңыз"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "Сүрөт"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "Вариантты өчүрүү"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "%d-вариант"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "Вариант кошуу"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "Маани — бул вариант эсептөөдө канча болуп саналаары, мисалы, анын баасы. Белгилөө кутучаларында бардык белгиленген варианттардын маанилери кошулат."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "Табылбаган талаа: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "Эсептөөнү түзүү үчүн төмөнкү талааларды жана операторлорду басыңыз."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "Басып түзүү"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "Формуланы жазуу"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "Артка кайтаруу"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "Тазалоо"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "Талаалар"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "Адегенде сан, тандоо же дата талааларын кошуңуз; алар бул жерде көрүнөт."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "Операторлор"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "Даража"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "Калдык"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "Үтүр (функциянын маанилеринин ортосунда)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "Сан"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "Сан кошуу"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "Шарттар"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "Функциялар"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "Баалар таблицасы"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "Таблица"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "Сап ушул талаанын жообунан"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "Мамыча ушул талаанын жообунан"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "Бир гана мамыча"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "Бааны киргизүү"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "Формула"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "Талаалар {field_id} түрүндө жазылат. Мисал: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "Формула али толук эмес. Кашааларды, үтүрлөрдү жана операторлорду текшериңиз."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "Формула туура."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "Сынап көрүңүз"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "Жыйынтык:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "барабар"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "барабар эмес"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "бош"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "бош эмес"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "чоңураак"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "кичирээк"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "камтыйт"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "Башка жоопторго карап бул талааны көрсөтүү же жашыруу."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "Аракет"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "Бул талааны көрсөтүү"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "Бул талааны жашыруу"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "Дал келүү"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "бардык эрежелер дал келсе"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "кайсы бир эреже дал келсе"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "Маани"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "Талаа"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "Салыштыруу"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "Эрежени өчүрүү"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "Эреже кошуу"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "Аталыш"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "Түр"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "Милдеттүү"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "Жарым туурасы"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "Талаа кошуу"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "Жөндөөлөрүн өзгөртүү үчүн талааны тандаңыз."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "Аталыш"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "Кийинки барактын аталышы"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "Милдеттүү эмес. Бул бөлгүчтөн кийинкисине чейинки бардыгы форманын бир барагы."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "Тандоого чейин көрүнгөн текст"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "Жардамчы текст"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "Демейки маани"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "Варианттарды сүрөт катары көрсөтүү"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "Ар бир вариантка сүрөт тандаңыз. Конокторуңуз жооп берүү үчүн сүрөттү басат."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Туура жооп үчүн упай"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Жогоруда туура варианттарды белгилеңиз. Туура варианты жок талаа бааланбайт."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "Кадам"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "Белгилөө кутучасынын жанындагы текст"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "Шилтемелерге уруксат берилет, мисалы, купуялык саясатыңызга."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "Текст"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "Жөнөкөй HTML'ге уруксат берилет."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "Жылдыздардын саны"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "0 астындагы текст"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "10 астындагы текст"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "Пикирлер (саптар)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "Пикир"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "Пикирди өчүрүү"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "Пикир кошуу"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "%d-пикир"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "Жооптор (мамычалар)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "Жооп"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "Жоопту өчүрүү"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "Жооп кошуу"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "%d-жооп"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Ачылма тизмелердин аталыштары"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "Элементти өчүрүү"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Ачылма тизме кошуу"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "%d-деңгээл"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Ар бир сапта бир жол, бөлүктөрү > менен бөлүнөт, мисалы: Germany > Berlin. Ар бири экиден төрткө чейин бөлүктөн турат."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Иреттеле турган элементтер"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Элемент"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "Элемент кошуу"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "%d-элемент"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "Батир же бөлмө сабын суроо"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "Штат, облус же аймакты суроо"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "Өлкөнү суроо"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "Уруксат берилген файл түрлөрү"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "Файл кеңейтүүлөрү, үтүр менен бөлүнгөн. WordPress өзү уруксат берген түрлөрдү гана колдонууга болот."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "Эң чоң файл (МБ)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "Сервериңиз %s МБ чейин уруксат берет."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "Файлдардын саны"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "Билдирме катына тиркөө"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "Катта дайыма файлга шилтеме болот. Чоң тиркемелерди почта серверлери четке кагышы мүмкүн."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "Ар бир саптын талаалары"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "Эң аз сап"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "Эң көп сап"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "Кошуу баскычынын тексти"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "Дагы кошуу"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "Кийинки баскычы"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "Кийинки"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "Артка баскычы"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "Мурунку"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "Эсептөө"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "Жыйынтыктын алдында"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "Мисалы, $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "Жыйынтыктан кийин"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "Мисалы, € же kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "Ондук орундар"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "Жыйынтыкты формада көрсөтүү"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "Башка эсептөөлөр гана колдонгон кадам үчүн өчүрүңүз. Жыйынтык катта баары бир болот."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "Жардам тексти"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "Туурасы"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "Толук туурасы"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Үчтөн бир"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Үчтөн эки"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Төрттөн бир"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Төрттөн үч"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "Талаанын ID'си"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "Формулаларда {%1$s}, каттарда {field:%1$s} түрүндө колдонулат. Аны өзгөртүү бул форманын формулаларын жаңыртат."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "Баалар таблицасы ар бир жоопко же эки жооптун ар бир айкалышына (мисалы, аймак жана посылканын өлчөмү) маани берет. Аны эсептөөдө \"Баалар таблицасы\" менен колдонуңуз. Сап жана мамыча аталыштары талаа варианттары менен так бирдей жазылышы керек."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "Аты-жөнү"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "Саптар ушул талаанын варианттарынан"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "Мамычалар ушул талаанын варианттарынан"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "Мамычанын аталышы"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "Саптын аталышы"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "%d-сап"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "Сап кошуу"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "%d-мамыча"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "Мамыча кошуу"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "Акыркы сапты өчүрүү"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "Акыркы мамычаны өчүрүү"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "Таблицаны өчүрүү"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "1-сап"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "Баалар таблицасын кошуу"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "Акылдуу тегдерди жашыруу"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "Акылдуу тегдерди көрсөтүү"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "Акылдуу тегдер"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "Башка"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "Барактарды издеңиз же дарек коюңуз"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "Тема"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "Теманын стилин колдонуу"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "Баскычтын стили"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "Демейде баскычтар темаңыздын баскычтарына окшош болот. Башкача болушун кааласаңыз гана түстөрдү тандаңыз."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "Фон"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "Курсор үстүндө турганда фон"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "Курсор үстүндө турганда текст"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "Алдын ала көрүү"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "Жоопко жараша баракка өтүү"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "Дал келген биринчи эреже колдонулат. Дал келбесе, жогорудагы барак же билдирүү колдонулат."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "Барактын дареги"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "Жалпы"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "Форманын сүрөттөмөсү"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "Милдеттүү эмес. Блокто \"Форманын сүрөттөмөсүн көрсөтүү\" күйгүзүлгөндө же %s менен форманын үстүндө көрсөтүлөт. HTML'ге уруксат берилет."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "Баскычтын тексти"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "Жөнөткөндөн кийинки билдирүү"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML'ге уруксат берилет, мисалы, <strong>, <a href=\"...\"> же <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Викторина режими"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Бир тандоо, ачылма тизме жана белгилөө кутучасы талааларында туура варианттарды белгилеңиз. Конок упай алат, аны {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} жана {quiz_result} менен көрсөтө аласыз."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Өтүү упайы (пайыз)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Өткөндөгү билдирүү"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Өтпөй калгандагы билдирүү"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "Же жөнөткөндөн кийин бул баракка өтүү"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "Анын ордуна билдирүүнү көрсөтүү үчүн бош калтырыңыз."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "Жүрүш тилкесин көрсөтүү"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "Барак бөлгүчтөрү бар формалар үчүн: форманын үстүндө \"1-кадам, жалпы 3\"."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "Бул форманы кирген колдонуучулар гана толтура алат"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "Форманын сырсөзү"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "Милдеттүү эмес. Коноктор форманы көргөнгө чейин аны жазышы керек. Сырсөз керек болбосо, бош калтырыңыз."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "Бул форманы жөндөөлөрдө коюлган CAPTCHA менен коргоо."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "CAPTCHA али жөндөлө элек. Аны SmokyForms > Жөндөөлөр бөлүмүндө кошо аласыз. Капкан талаа жана убакыт текшерүүсү баары бир ар бир форманы коргойт."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "Сизге билдирме"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "SmokyForms'тун акысыз версиясы ар бир жазууну сизге почта менен жөнөтөт жана аны сактабайт. SmokyForms Pro (жакында) бардык жазууларды башкаруу панелиңизде издөө жана CSV экспорту менен сактайт. Кат жөнөтүлбөй калса, жазуу SmokyForms > Жеткирилбегендер бөлүмүндө калат."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "Ар бир жазуу үчүн мага кат жөнөтүү"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "Кимге жөнөтүү"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "Бир нече даректи үтүр менен бөлүңүз."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "Тема"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "Билдирүү"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "Конокко ырастоо"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "Конокко ырастоо катын жөнөтүү"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "Дарек ушул талаадан"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "Адегенде формага электрондук почта талаасын кошуңуз."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "Жаңы форма кошуу"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "Даяр же бош формадан баштаңыз. Бардык шаблондор, калькуляторлор да, акысыз."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "Форманы сактоо мүмкүн болбоду."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "Бардык формалар"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "Форманын аталышы"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "Кыска код"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "Көрүү"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "Сакталууда…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "Форманы сактоо"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "Баалар таблицалары"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "Жөндөөлөр"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "Аны SmokyForms блогу же кыска код менен баракка кошуңуз."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "Сакталбаган өзгөртүүлөр бар."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Бул форманы толтуруу үчүн кириңиз."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Кирүү"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Сырсөз туура эмес."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Бул форма корголгон. Ачуу үчүн сырсөздү жазыңыз."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Форманы ачуу"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "Мындай форма жок."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "Аталышсыз форма"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "Форма сакталды."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "Форманы түзөтүү &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "Муну жасоого уруксатыңыз жок."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "Форманы түзөтүү"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "Форма түзгүч жүктөлүүдө…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "Форма түзгүчкө JavaScript керек."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Импорттоо үчүн кеминде бир форманы белгилеңиз."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Импорттоо үчүн файл тандаңыз."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Файл өтө чоң. Экспорт файлы 2 МБдан кичине болот."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Бул файлдан бир да форма окулган жок."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Башка плагиндерден импорттоо"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Формаларыңызды башка форма плагининен, эсептөөлөрү менен кошо, анын экспортуна акы төлөбөстөн көчүрүңүз. Формалар жаңы форма катары көчүрүлөт; башка плагинде эч нерсе өзгөрбөйт жана өчүрүлбөйт."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Белгиленген формаларды импорттоо"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Бул сайтта Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms же Ninja Forms формалары табылган жок."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "SmokyForms'ту формалары бар сайтка орнотуңуз же төмөндө экспорт файлын импорттоңуз."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Экспорт файлын импорттоо"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "WPForms же Gravity Forms экспорту менен түзүлгөн .json файлын тандаңыз."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Импорттоо"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Импорт аяктады."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "Жеткирилбегендер"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (көчүрмө)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "Формалар"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "SmokyForms жөндөөлөрү"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "Кат жөнөтүү"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "Спамдан коргоо"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "Ар бир формада жашыруун капкан талаа жана убакыт текшерүүсү бар. Кошумча CAPTCHA коё аласыз; ал форманын жөндөөлөрүндө күйгүзүлгөн ар бир формада колдонулат."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "Математикалык суроо"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "Жөнөкөй математикалык суроо берүү"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "Коноктор 7 + 4 сыяктуу кичине мисал чыгарат. Аккаунт да, ачкыч да керек эмес, өзү же CAPTCHA менен бирге иштейт."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "Сайт ачкычы"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "Жашыруун ачкыч"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "Сакталган. Калтыруу үчүн бош калтырыңыз."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "Убакыт текшерүүсү"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "секунд"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "Барак жүктөлгөндөн кийин мындан тез жөнөтүлгөн формалар спам деп эсептелет. 0 текшерүүнү өчүрөт."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Аналитика окуялары"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Форма окуяларын Google Analytics жана Google Tag Manager'ге жөнөтүү"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Баракта аналитика теги (gtag же dataLayer) болсо, smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit жана smokyforms_error окуялары ага жөнөтүлөт. Эч нерсе жүктөлбөйт жана маалымат башка жакка кетпейт."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "Тыюу салынган сөздөр"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "Ар бир сапта бир сөз же сөз айкашы. Текст жоопторунда ушулардын бири бар форма жөнөтүлбөйт."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "Текст жоопторун Akismet менен текшерүү"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "Текст жооптору жана коноктун дареги текшерүү үчүн Akismet'ке жөнөтүлөт."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "Муну колдонуу үчүн Akismet плагинин орнотуп, жөндөңүз."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "Жеткирилбеген билдирмелер"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "SmokyForms'тун акысыз версиясы ар бир жазууну сизге почта менен жөнөтөт жана аны сактабайт. SmokyForms Pro (жакында) бардык жазууларды башкаруу панелиңизде издөө жана CSV экспорту менен сактайт. Билдирме каты жөнөтүлбөй калса, жазуу жоголбошу үчүн сакталат, аны SmokyForms > Жеткирилбегендер бөлүмүндө кайра жөнөтө аласыз."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "Сактоо мөөнөтү"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "күн"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "Жүктөлгөн файлдар"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "Форма менен жөнөтүлгөн файлдар жана кол тамгалар uploads/smokyforms папкасында табууга кыйын шилтемелер менен сакталат, катта аларга шилтеме болот."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "Жүктөлгөн файлдарды өчүрүү мөөнөтү"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 болсо, файлдар өзүңүз өчүргөнчө сакталат."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: %s жазууну сизге почта менен жөнөтүү мүмкүн болбоду."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "Көрсөтүү"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "Жазуу жөнөтүлүп, бул тизмеден алынды."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "Жазууну дагы эле жөнөтүү мүмкүн болбоду. Кат жөнөтүү жөндөөлөрүн текшериңиз."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "Жазуу өчүрүлдү."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "Жеткирилбеген жазуулар"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "Бул жазуулар формаларыңыз аркылуу жөнөтүлгөн, бирок сизге билдирме каты жетпей калган. Алар жоголбошу үчүн бул жерде сакталат жана жөндөөлөрдө коюлган күндөрдөн кийин автоматтык түрдө өчүрүлөт."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "Бул жерде эч нерсе жок. Бардык билдирмелер жеткирилди."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "Кат жөнөтүү жөндөөлөрүн текшерүү"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "Өчүрүлгөн форма"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "Себеби:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "Кайра жөнөтүү"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "Бул жазууну биротоло өчүрөсүзбү?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "Ооба, өчүрүү"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "Форманы текшерүү мүмкүн болбоду. Баракты жаңыртып, кайра аракет кылыңыз."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "Математикалык суроого жооп бериңиз."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "Математикалык суроонун жообу туура эмес."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "Робот эмес экениңизди ырастаңыз."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "Роботко текшерүү өтпөй калды. Кайра аракет кылыңыз."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "Бир саптуу текст"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "Көп саптуу текст"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "Электрондук почта"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "Телефон"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "Сайт"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "Ачылма тизме"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "Бир тандоо"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "Белгилөө кутучалары"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "Жылдыргыч"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "Баалоо"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "Ликерт шкаласы"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Байланышкан ачылма тизмелер"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "Иреттөө"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "Дата"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "Дарек"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "Жашыруун талаа"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "Макулдук кутучасы"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "Файл жүктөө"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "Кол тамга"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "Жоопторду карап чыгуу"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "Барак бөлгүч"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "Бул талааны толтуруу милдеттүү."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "Кеминде %s сап толтуруңуз."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "Эң көп %s сап толтуруңуз."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "Ар бир сапка жооп бериңиз."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "Ар бир вариантты тандаңыз."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "Даректи толугу менен жазыңыз."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "Кол тамганы окуу мүмкүн болбоду. Кайра кол коюңуз."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "Туура электрондук почта дарегин жазыңыз."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "Туура сайт дарегин жазыңыз."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "Туура телефон номерин жазыңыз."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "Сан жазыңыз."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "%s же андан чоң сан жазыңыз."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "%s же андан кичине сан жазыңыз."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "Туура дата жазыңыз."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "Варианттардын бирин тандаңыз."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "Ооба"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "Жок"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "Формаларды издөө"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "Азырынча формалар жок."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "Себетте формалар жок."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "Жөнөтүү"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "Рахмат! Билдирүүңүз жөнөтүлдү."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "Жаңы жазуу: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "Билдирүүңүз үчүн рахмат"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"Саламатсызбы,\n"
+"\n"
+"бизге кайрылганыңыз үчүн рахмат. Билдирүүңүздү алдык, жакында жооп беребиз.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "\"%s\" тобунун бир шартын өзгөртүү мүмкүн болбоду."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "\"%s\" тобунда бир нече шарттар жыйындысы бар; биринчиси гана калтырылды."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "\"%s\" тегинин эквиваленти жок, ал калтырылып кетти."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "\"%1$s\" (%2$s) талаасынын эквиваленти жок, ал калтырылып кетти."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "\"%s\" талаасынын шарттуу эрежелери көчүрүлгөн жок. Аларды түзгүчтө кошуңуз."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "\"%s\" талаасынын айрым варианттарынын маанилери сан эмес; алардын эсептөө мааниси 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "\"%1$s\" формуласын өзгөртүү мүмкүн болбоду, ал бош калтырылды. Түп нускасы: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "\"%s\" талаасынын айрым шарттуу эрежелерин көчүрүү мүмкүн болбоду. Аларды түзгүчтө текшериңиз."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "\"%s\" товары сан талаасына айланды. Төлөмдөр көчүрүлбөйт."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Биринчи билдирме гана көчүрүлдү."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Ninja Forms'тун шарттуу эрежелери жана эсептөөлөрү көчүрүлгөн жок. Аларды түзгүчтө кошуңуз."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "\"%s\" төлөм суммасы калтырылып кетти. Бааларды кошуу үчүн эсептөө талаасын колдонуңуз."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "\"%s\" төлөм талаасы калтырылып кетти. SmokyForms Pro төлөмдөрдү PayPal аркылуу кабыл алат."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Билдирменин жооп дареги (reply-to) көчүрүлгөн жок."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Бул формада окууга мүмкүн болгон талаалар жок."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Импорттолгон форма"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "Сыноо каты"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "Бул сыноо каты. Аны окуй алсаңыз, кат жөнөтүү иштейт."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "Жөндөөлөр сакталды."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "Сыноо каты %s дарегине жөнөтүлдү. Келген каттарды жана спам папкасын текшериңиз."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "Сыноо катын жөнөтүү мүмкүн болбоду."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "Көп хостингдер WordPress каттарын кеч же спам папкасына жеткирет. Аларды почта провайдериңиздин SMTP аккаунту аркылуу жөнөтүү муну өзүнчө SMTP плагинисиз чечет."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s активдүү жана кат жөнөтүүнү башкарат, ошондуктан бул жөндөөлөр колдонулбайт."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "Каттарды SMTP аккаунту аркылуу жөнөтүү"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "SmokySystems плагиндеринин каттары гана"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "Бул сайттын бардык каттары"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP сервери"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "Порт"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "Шифрлөө"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "Шифрлөөсүз"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "Колдонуучу аты"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "Сырсөз"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "Сырсөз wp-config.php файлында коюлган."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "Сырсөз сакталган. Калтыруу үчүн бош калтырыңыз."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "Сакталган сырсөздү өчүрүү"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "Жөнөтүүчүнүн почтасы"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "SMTP аккаунтунун дарегин колдонуңуз, болбосо көп провайдерлер катты четке кагат."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "Жөнөтүүчүнүн аты"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "Сыноо катын жөнөтүү"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "Бардык жооптор"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "Кайталангыс маани (ар бир жазуу үчүн шилтеме номери)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Викторина: алынган упайлар"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Викторина: мүмкүн болгон упайлар"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Викторина: пайыз"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Викторина: тамга менен баа (A'дан F'ге чейин)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Викторина: өтүү же өтпөө билдирүүсү"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "Форманын ID'си"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "Дата жана убакыт"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "Дата өз форматыңызда"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "Сайттын аталышы"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "Сайттын дареги"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "Сайт администраторунун почтасы"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "Форма турган барак"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "Форма барагынын аталышы"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "Форма барагынын ID'си"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "Барак дарегиндеги параметр"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "Конок келген барак"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "Форма барагынын автору"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "Барак авторунун почтасы"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "Барак авторунун ID'си"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "Коноктун өлкөсү (эки тамга, хостинг билдиргенде)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "Коноктун IP дареги"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "Кирген колдонуучу: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "Кирген колдонуучу: көрсөтүлгөн аты"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "Кирген колдонуучу: толук аты-жөнү"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "Кирген колдонуучу: аты"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "Кирген колдонуучу: фамилиясы"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "Кирген колдонуучу: электрондук почта"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "Кирген колдонуучу: профиль талаасы"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "Кирүү дареги"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "Чыгуу дареги"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "Катталуу дареги"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "Сырсөздү калыбына келтирүү дареги"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "Сайт катты жөнөтө алган жок."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Кечиресиз, бул баракка кирүүгө уруксатыңыз жок."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "Табылган жок"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Азаматсыз, өттүңүз!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Бул жолу өтпөй калдыңыз."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: мындай форма жок."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "Бул талааны бош калтырыңыз"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "Форманы текшерип, кайра аракет кылыңыз."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "%s жылдыз"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "Тандаңыз…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "Өйдө жылдыруу: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "Ылдый жылдыруу: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s азыр %3$s ичинен %2$s-орунда."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "Уруксат берилген файл түрлөрү: %1$s. Бир файл %2$s МБ чейин."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "Эң көп %s файл жүктөй аласыз."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "Кол коюу үчүн JavaScript керек. Аны браузериңизде күйгүзүңүз."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "Бул сапты өчүрүү"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "Коопсуздук суроосу"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "Жөнөтүлүүдө…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "Форманы жөнөтүү мүмкүн болбоду. Кайра аракет кылыңыз."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "%1$s-кадам, жалпы %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s файлы %2$s МБдан чоң."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: бул файл түрүнө уруксат жок."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "Жок"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Билдирүүңүз жөнөтүлбөй калды, анткени анда тыюу салынган сөз бар."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Билдирүүңүз спам деп белгиленип, жөнөтүлбөй калды."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "Өтө тез болду. Бир аз күтүп, форманы кайра жөнөтүңүз."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "Өтө көп жөнөтүлдү. Бир мүнөт күтүп, кайра аракет кылыңыз."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "Бош форма"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "Бош формадан баштаңыз."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "Байланыш формасы"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "Аты-жөнү, электрондук почта, телефон жана билдирүү."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "Баа сурамы"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "Кызмат, кошумчалар жана аянт болжолдуу бааны берет."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "Кызмат"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "Жөнөкөй тазалоо"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "Терең тазалоо"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "Аянты (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "Кошумчалар"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "Терезелер"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "Балкон"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "Духовка"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "Болжолдуу баа"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "Буйрутма формасы"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "Саны менен товарлар, жеткирүү жана белгилүү суммадан жогору арзандатуу."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "A товары – ар бири 12.00"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "B товары – ар бири 18.50"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "Жеткирүү"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "Өзү алып кетүү"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "Кадимки"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "Экспресс"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "Аралык сумма"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "Арзандатуу (100дөн ашса 10%)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "Жалпы"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "Түндөр менен брондоо"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "Келүү жана кетүү даталары түндөрдүн санын жана бааны берет."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "Брондоо сурамы"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "Келүү"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "Кетүү"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "Бөлмө"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "Кадимки – түнүнө 80"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "Люкс – түнүнө 140"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "Түндөр"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "Баа"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "Аймактар жана посылка өлчөмдөрүнүн таблицасынан жөнөтүү баасы."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "Жөнөтүү баасы"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "Аймак"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "1-аймак"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "2-аймак"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "3-аймак"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "Посылка"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "Кичине"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "Орто"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "Чоң"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "Жөнөтүү баалары"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "BMI калькулятору"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "Бой жана салмактан дене массасынын индекси."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "Бою (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "Салмагы (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "Сиздин BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "Жөнөтүү"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "Кредит калькулятору"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "Сумма, пайыздык чен жана мөөнөттөн айлык төлөм."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "Кредит суммасы"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "Жылдык пайыздык чен (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "Мөөнөт (ай)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "Айлык төлөм"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "Кардарлардын пикири"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "Баага жараша кошумча суроолор менен жылдыздуу баалоо."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "Тажрыйбаңызды кандай баалайсыз?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "Сизге эң жакканы эмне болду?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "Эмнени жакшыртышыбыз керек?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "Бизди досуңузга сунуштайт белеңиз?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "Пикириңиз үчүн рахмат!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score сурамжылоосу"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Упайга жараша кошумча суроо менен 0дөн 10го чейинки сунуштоо упайы."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Бизди досуңузга же кесиптешиңизге сунуштоо ыктымалдыгы канчалык?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "Бизде сизге эң жакканы эмне?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "Эмнени жакшыраак кыла алабыз?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "Электрондук почта (милдеттүү эмес)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Канааттануу сурамжылоосу"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Ликерт шкаласы, иреттөө жана ачык суроо."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Бул пикирлерге канчалык макулсуз?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "Кызмат күткөнүмдү актады."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "Кызматкерлер жардам берүүгө даяр болду."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "Баасы адилеттүү болду."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Буларды сиз үчүн маанилүүлүгү боюнча иреттеңиз."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Сапат"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Ылдамдык"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Колдоо"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Бизге дагы эмне айткыңыз келет?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "Жумушка арыз"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "CV жүктөө менен эки барак."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "Сиздин арызыңыз"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "Кайсы кызматка арыз берип жатасыз"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "Сиздин CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "Коштомо кат"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "Рахмат! Арызыңызды алдык."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "Иш-чарага катталуу"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "Бир нече адамды бир учурда каттаңыз; сумма билеттерге жараша өзгөрөт."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "Катышуучулар"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "Адам кошуу"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "Толук аты-жөнү"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "Билет"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "Чоңдор – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "Балдар – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Кайрымдуулук"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Белгиленген же өз сумма, бир жолу же кайталануучу."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Кайрымдуулук суммасы"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Башка сумма"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Канча жолу?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Бир жолу"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Ай сайын"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Жыл сайын"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Марттык менен колдогонуңуз үчүн рахмат!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Жаңылыктар катына жазылуу"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Макулдук кутучасы менен почта даректерин чогултуңуз."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Аты"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "Эмне жөнүндө билгиңиз келет?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Жаңылыктар"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Сунуштар"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Иш-чаралар"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Каттарды алууга макулмун жана каалаган убакта баш тарта алам."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Сиз жазылдыңыз. Рахмат!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Мүчөлүккө арыз"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Байланыш маалыматы, дарек жана мүчөлүктүн түрү."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Мүчөлүктүн түрү"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Жеке"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Үй-бүлө"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Студент"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Эмне үчүн кошулгуңуз келет?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Макулдук формасы"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Окуй турган текст, белгилөө кутучасы, кол тамга жана дата."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Адамдар окушу керек болгон текстти бул жерге жазыңыз."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Жогорудагы текстти окудум жана ага макулмун."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Рахмат. Макулдугуңуз катталды."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Кардардын пикири"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Кардарларыңыздан баа жана бир нече сөз."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Бизди кандай баалайсыз?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Сиздин пикириңиз"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Менин пикиримди сайтыңызда жарыялай аласыз."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Пикириңиз үчүн рахмат!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Конкурска катышуу"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Конкурс эрежелерине макулдук менен катышуулар."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Сиздин катышууңуз"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Конкурс эрежелерин кабыл алам."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Катышууңуз кабыл алынды. Ийгилик!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Белек сертификатына буйрутма"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Сумма, алуучу жана жеке билдирүү."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Сумма"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Алуучунун аты"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "Алуучунун почтасы"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Жеке билдирүү"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Вебинарга катталуу"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Аты-жөнү, электрондук почта, компания жана баяндамачыга суроо."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Компания"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Биз жөнүндө кайдан билдиңиз?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Издөө системасы"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Социалдык тармактар"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Дос же кесиптеш"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Баяндамачыга суроо"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Сиз катталдыңыз. Чоо-жайын почта менен жөнөтөбүз."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Колдоо сурамы"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Тема, маанилүүлүк, сүрөттөмө жана экран сүрөтү."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Тема"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Төлөм жана эсептер"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Техникалык көйгөй"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Аккаунт"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Маанилүүлүк"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Төмөн"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Кадимки"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Жогору"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Экран сүрөтү"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Рахмат! Сурамыңызды алдык, жакында жооп беребиз."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Курска катталуу"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Курсту жана ыңгайлуу убакытты тандаңыз."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Курс"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Башталгыч курс"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Орто деңгээлдеги курс"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Жогорку деңгээлдеги курс"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Ыңгайлуу убакыт"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Жумуш күндөрү"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Кечинде"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Дем алыш күндөрү"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Биз билишибиз керек болгон нерсе барбы?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Рахмат! Катталууңузду алдык."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Долбоор боюнча сурам"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Долбоордун түрү, бюджет, башталуу датасы жана чоо-жайы."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Долбоордун түрү"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Жаңы сайт"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Кайра дизайн"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Интернет-дүкөн"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Каалаган башталуу датасы"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Бюджет"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Долбоордун чоо-жайы"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Техникалык тапшырма (милдеттүү эмес)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Рахмат! Долбооруңузду изилдеп, сиз менен байланышабыз."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Демөөрчүлүк сурамы"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Сизге демөөрчү болгусу келген уюмдар үчүн."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Уюм"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Пакет"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Коло"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Күмүш"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Алтын"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Уюмуңуз жөнүндө айтып бериңиз"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Рахмат! Демөөрчүлүк боюнча сиз менен байланышабыз."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Викторина"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Туура жооптор, упайлар жана өтүү упайы. Конок упайын көрөт."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Франциянын борбору кайсы шаар?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Бул сандардын кайсылары жөнөкөй сан?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Бир жумада канча күн бар?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Сиз {quiz_total} упайдан {quiz_score} упай алдыңыз ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Жеткирүү жери"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Байланышкан ачылма тизмелер: шаарлар тизмеси өлкөгө жараша өзгөрөт."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Кайда жеткирели?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "Экспорт"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "%d форма импорттолду."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "%d форма талаалары жок болгондуктан өткөрүлүп жиберилди."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "Бул SmokyForms экспорт файлы эмес. \"Экспорт\" менен түзүлгөн .json файлын тандаңыз."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "Формаларды импорттоо"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "Бул же башка сайтта \"Экспорт\" менен түзүлгөн .json файлын тандаңыз. Формалар жаңы форма катары кошулат; эч нерсе алмаштырылбайт."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "%s файлын жүктөө мүмкүн болбоду. Кайра аракет кылыңыз."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – эсептөөлөрү бар форма түзгүч"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "Эсептөөлөрү акысыз камтылган, сүйрөп коюлуучу форма түзгүч. Формула жазбастан байланыш, баа жана буйрутма формаларын, калькуляторлорду түзүңүз."
