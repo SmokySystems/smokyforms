@@ -83,4 +83,5 @@ LOCALES = {
     'kn': {'module': 'kn', 'plural': 'n != 1'},
     'ml_IN': {'module': 'ml', 'plural': 'n != 1'},
     'mr': {'module': 'mr', 'plural': 'n != 1'},
+    'pa_IN': {'module': 'pa', 'plural': 'n != 1'},
 }
