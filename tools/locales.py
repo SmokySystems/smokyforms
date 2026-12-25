@@ -78,4 +78,5 @@ LOCALES = {
     'af': {'module': 'af', 'plural': 'n != 1'},
     'cy': {'module': 'cy', 'plural': 'one'},
     'eo': {'module': 'eo', 'plural': 'n != 1'},
+    'gu': {'module': 'gu', 'plural': 'n != 1'},
 }
