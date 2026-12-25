@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.6.7
+Stable tag: 0.6.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,7 +85,7 @@ Files and signatures are saved in the folder `wp-content/uploads/smokyforms` wit
 
 = Your language =
 
-English by default, the plugin follows the language of your site or, with Polylang or WPML, of each page. Complete translations into 117 languages are included, so there is nothing to install. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
+English by default, the plugin follows the language of your site or, with Polylang or WPML, of each page. Complete translations into 129 languages are included, so there is nothing to install. Translators are welcome on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/smokyforms/).
 
 = Support =
 
@@ -150,6 +150,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.8 =
+* Complete translations into 12 more languages: Balochi, Dzongkha, Hazaragi, Kabyle, Luganda, Nigerian Pidgin, Rohingya, Sakha, Saraiki, Sindhi, Tahitian and Tibetan. 129 languages are complete.
 
 = 0.6.7 =
 * Complete translations into 34 more languages: Afrikaans, Amharic, Aragonese, Assamese, Burmese, Cebuano, Central Kurdish, Esperanto, Faroese, Frisian, Friulian, Gujarati, Javanese, Kannada, Khmer, Kurmanji, Kyrgyz, Lao, Lower Sorbian, Malayalam, Marathi, Nepali, Occitan, Pashto, Punjabi, Scottish Gaelic, Silesian, Sinhala, South Azerbaijani, Tatar, Telugu, Upper Sorbian, Uyghur and Welsh. 117 languages are complete.
