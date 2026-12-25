@@ -118,4 +118,5 @@ LOCALES = {
     'kab': {'module': 'kab', 'plural': 'n > 1'},
     'lug': {'module': 'lug', 'plural': 'n != 1'},
     'bo': {'module': 'bo', 'plural': 'one'},
+    'dzo': {'module': 'dzo', 'plural': 'one'},
 }

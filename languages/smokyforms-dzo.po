@@ -1,0 +1,3018 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: dzo\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "འབྲི་ཤོག་སེལ་འཐུ་འབད།"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "འབྲི་ཤོག"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "འབྲི་ཤོག་གི་མགོ་མིང་སྟོན།"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "འབྲི་ཤོག་གི་འགྲེལ་བཤད་སྟོན།"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "འགྲེལ་བཤད་འདི་འབྲི་ཤོག་གི་སྒྲིག་སྟངས་ནང་བྲི་དགོ"
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "ཁྱོད་ལུ་ད་ཚུན་འབྲི་ཤོག་མེད། བདག་སྐྱོང་དཀར་ཆག་གི་ SmokyForms འོག་ལུ་གཅིག་བཟོ།"
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "ནཱ་སྟོན་ནིའི་འབྲི་ཤོག་སེལ་འཐུ་འབད།"
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "གཞི་རྩའི་ས་སྒོ།"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "གདམ་ཁ།"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "དམིགས་བསལ་ས་སྒོ།"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "སྒྲིག་བཀོད།"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "if … then … else"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(གནས་སྟངས, བདེན་པའི་སྐབས་ཀྱི་གནས་གོང་, རྫུན་མའི་སྐབས་ཀྱི་གནས་གོང་)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "སྒོར་སྒོར་བཟོ།"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(གནས་གོང་, བཅུ་ཚག་གྲངས)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "ཆུང་ཤོས།"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "སྦོམ་ཤོས།"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "ཚེས་གྲངས་བར་ནའི་ཉིནམ།"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(འགོ་བཙུགས་ཚེས་གྲངས, མཇུག་བསྡུ་ཚེས་གྲངས)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "མར་སྒོར་སྒོར་བཟོ།"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "ཡར་སྒོར་སྒོར་བཟོ།"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "རྟགས་མེད་པ།"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "གྲུ་བཞི་རྩ་བ།"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "གདམ་ཁ་དང་པ།"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "གདམ་ཁ་གཉིས་པ།"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "གདམ་ཁ་གསུམ་པ།"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "གནང་བ།"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "ཡོངས་འབྲེལ་ས་ཁོངས་འདི་གིས་ ངེའི་གནད་སྡུད་གསོག་འཇོག་དང་ལག་ལེན་འཐབ་ནི་ལུ་ མོས་མཐུན་ཡོད།"
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "ཚིག་ཡིག་སྡེབ་ཚན།"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "དབྱེ་ཚན་མགོ་མིང་།"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "ཁྱོད་ཀྱི་ལན་ཚུ་ཞིབ་དཔྱད་གནང་།"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "ནམ་ཡང་མི་སྲིད།"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "གནམ་མེད་ས་མེད་སྲིད།"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "བརྗོད་དོན་དང་པ།"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "བརྗོད་དོན་གཉིས་པ།"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "བརྗོད་དོན་གསུམ་པ།"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "རྩ་ལས་མོས་མཐུན་མེད།"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "མོས་མཐུན་མེད།"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "བར་ན།"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "མོས་མཐུན་ཡོད།"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "གནམ་མེད་ས་མེད་མོས་མཐུན་ཡོད།"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "རྒྱལ་ཁབ།"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "ཁྲོམ་སྡེ།"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "རྣམ་གྲངས་དང་པ།"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "རྣམ་གྲངས་གཉིས་པ།"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "རྣམ་གྲངས་གསུམ་པ།"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "བསྐྱར་ཟློས་སྡེ་ཚན།"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: གྲལ་ཐིག་གི་གྲངས།"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: %2$s གི་བསྡོམས།"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: ཡིག་སྣོད་ཀྱི་གྲངས།"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "དང་།"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "ཡང་ན།"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "ཚིག་ཡིག་སྡེབ་ཚན་སྟོངམ།"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "ད་ཚུན་མན་ངག་མེད།"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "ཤོག་ལེབ་ཤུལ་མམ།"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "ལམ་གྱི་ཁ་བྱང་།"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "ཁང་མིག་ ལ་སོགས་པ།"
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "མངའ་སྡེ་ / རྫོང་ཁག / ལུང་ཕྱོགས།"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "སྦྲག་ཨང་།"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "ད་ཚུན་ས་སྒོ་མེད།"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "ཁ་ཡིག་མེད།"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "གནས་སྟངས་ཅན་གྱི་གཏན་ཚིགས།"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "གཡོན་ཁ་ཐུག་གི་ཐོ་ཡིག་ལས་ ས་སྒོ་ཚུ་ཨེབ་གཏང་ ཡང་ན་ འདྲུད།"
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "ས་སྒོ། %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "ཡར་སྤོ།"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "མར་སྤོ།"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "འདྲ་བཟོ།"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "བཏོན་གཏང་།"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "གདམ་ཁ།"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "རྩིས་བཏོན་ནང་གི་གནས་གོང་།"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "སྔོན་སྒྲིག"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "ལན་ངེས་བདེན།"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "པར་སེལ་འཐུ་འབད།"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "པར།"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "གདམ་ཁ་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "གདམ་ཁ་ %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "གདམ་ཁ་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "གནས་གོང་འདི་ རྩིས་བཏོན་ནང་གདམ་ཁ་འདི་གིས་གྱངས་མི་ཨིན། དཔེར་ན་ དེའི་གོང་ཚད། བརྟག་སྒྲོམ་ཚུ་གི་དོན་ལུ་ རྟགས་བཀལ་མི་གདམ་ཁ་ཆ་མཉམ་གྱི་གནས་གོང་བསྡོམས་འོང་།"
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "མ་ཚང་བའི་ས་སྒོ། %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "རྩིས་བཏོན་བཟོ་ནི་ལུ་ འོག་གི་ས་སྒོ་དང་རྩིས་རྟགས་ཚུ་ཨེབ་གཏང་།"
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "ཨེབ་གཏང་སྟེ་བཟོ།"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "མན་ངག་བྲི།"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "འབད་བཤོལ།"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "གསལ།"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "ས་སྒོ་ཚུ།"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "ཧེ་མ་ཨང་གྲངས་ གདམ་ཁ་ ཡང་ན་ ཚེས་གྲངས་ཀྱི་ས་སྒོ་ཚུ་ཁ་སྐོང་འབད། དེ་ཚུ་ནཱ་ཐོན་འོང་།"
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "རྩིས་རྟགས།"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "ནུས་ཚད།"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "ལྷག་ལུས།"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "ལྷོད་རྟགས། (ལས་འགན་གྱི་གནས་གོང་བར་ན)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "ཨང་གྲངས།"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "ཨང་གྲངས་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "གནས་སྟངས།"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "ལས་འགན།"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "གོང་ཚད་ཐིག་ཁྲམ།"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "ཐིག་ཁྲམ།"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "འདི་གི་ལན་ལས་གྲལ་ཐིག"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "འདི་གི་ལན་ལས་ཀེར་ཐིག"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "ཀེར་ཐིག་གཅིག་རྐྱངམ་ཅིག"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "གོང་ཚད་བཙུགས།"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "མན་ངག"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "ས་སྒོ་ཚུ་ {field_id} སྦེ་བྲི་དགོ དཔེར་ན། {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "མན་ངག་འདི་ད་ཚུན་ཆ་ཚང་མིན་འདུག གུག་ཤད་དང་ལྷོད་རྟགས་ རྩིས་རྟགས་ཚུ་ཞིབ་དཔྱད་འབད།"
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "མན་ངག་འདི་ངེས་བདེན་འདུག"
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "འབད་བལྟ།"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "གྲུབ་འབྲས།"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "འདི་ཨིན།"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "འདི་མེན།"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "སྟོངམ་ཨིན།"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "སྟོངམ་མེན།"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "འདི་ལས་སྦོམ།"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "འདི་ལས་ཆུང་།"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "འདི་ཚུདཔ།"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "ལན་གཞན་ཚུ་ལུ་གཞི་བཞག་སྟེ་ ས་སྒོ་འདི་སྟོན་ ཡང་ན་ སྦ།"
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "བྱ་བ།"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "ས་སྒོ་འདི་སྟོན།"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "ས་སྒོ་འདི་སྦ།"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "མཐུན་སྒྲིག"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "ལམ་ལུགས་ཆ་མཉམ་མཐུན་པ་ཅིན།"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "ལམ་ལུགས་གང་རུང་མཐུན་པ་ཅིན།"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "གནས་གོང་།"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "ས་སྒོ།"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "ག་བསྡུར།"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "ལམ་ལུགས་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "ལམ་ལུགས་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "ཁ་ཡིག"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "དབྱེ་བ།"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "དགོས་མཁོ།"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "རྒྱ་ཚད་ཕྱེད་ཀ"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "ས་སྒོ་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "སྒྲིག་སྟངས་བསྒྱུར་བཅོས་འབད་ནི་ལུ་ ས་སྒོ་ཅིག་སེལ་འཐུ་འབད།"
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "མགོ་མིང་།"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "ཤོག་ལེབ་ཤུལ་མམ་གྱི་མགོ་མིང་།"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "གདམ་ཁ་ཅན། འདི་གི་འོག་ལས་མཚམས་ཤུལ་མམ་ཚུན་ཆ་མཉམ་ འབྲི་ཤོག་གི་ཤོག་ལེབ་གཅིག་ཨིན།"
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "གདམ་ཁ་མ་རྐྱབ་པའི་ཧེ་མའི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "དཔེ་མཚོན་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "སྔོན་སྒྲིག་གནས་གོང་།"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "གདམ་ཁ་ཚུ་པར་སྦེ་སྟོན།"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "གདམ་ཁ་རེ་ལུ་པར་ཅིག་སེལ་འཐུ་འབད། བལྟ་མི་ཚུ་གིས་པར་ཨེབ་སྟེ་ལན་གནང་འོང་།"
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "ལན་ངེས་བདེན་གྱི་སྐུགས།"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "ལྟག་གི་གདམ་ཁ་ངེས་བདེན་ལུ་རྟགས་བཀལ། གདམ་ཁ་ངེས་བདེན་མེད་པའི་ས་སྒོ་ལུ་སྐུགས་མི་བྱིན།"
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "གོ་རིམ།"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "བརྟག་སྒྲོམ་གྱི་སྦོ་ལོགས་ཁའི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "འབྲེལ་ལམ་བཙུགས་ཆོག དཔེར་ན་ ཁྱོད་ཀྱི་སྒེར་དོན་སྲིད་བྱུས།"
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "ཚིག་ཡིག"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "གཞི་རྩའི་ HTML ལག་ལེན་འཐབ་ཆོག"
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "སྐར་མའི་གྲངས།"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "0 གི་འོག་གི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "10 གི་འོག་གི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "བརྗོད་དོན་ཚུ། (གྲལ་ཐིག)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "བརྗོད་དོན།"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "བརྗོད་དོན་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "བརྗོད་དོན་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "བརྗོད་དོན་ %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "ལན་ཚུ། (ཀེར་ཐིག)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "ལན།"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "ལན་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "ལན་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "ལན་ %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "མར་འབབ་ཐོ་ཡིག་གི་ཁ་ཡིག"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "རྣམ་གྲངས་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "མར་འབབ་ཐོ་ཡིག་ཁ་སྐོང་།"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "གནས་རིམ་ %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "གྲལ་ཐིག་རེ་ལུ་འགྲུལ་ལམ་གཅིག ཆ་ཤས་ཚུ་ > གིས་དབྱེ། དཔེར་ན། Germany > Berlin རེ་རེ་ལུ་ཆ་ཤས་གཉིས་ལས་བཞི་ཚུན།"
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "གོ་རིམ་བསྒྲིག་ནིའི་རྣམ་གྲངས།"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "རྣམ་གྲངས།"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "རྣམ་གྲངས་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "རྣམ་གྲངས་ %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "ཁང་མིག་གི་གྲལ་ཐིག་འདྲི།"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "མངའ་སྡེ་ རྫོང་ཁག་ ཡང་ན་ ལུང་ཕྱོགས་འདྲི།"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "རྒྱལ་ཁབ་འདྲི།"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "འབད་ཆོག་པའི་ཡིག་སྣོད་དབྱེ་བ།"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "ཡིག་སྣོད་རྒྱ་བསྐྱེད་ཚུ་ ལྷོད་རྟགས་ཀྱིས་དབྱེ། WordPress རང་གིས་འབད་བཅུག་མི་དབྱེ་བ་རྐྱངམ་ཅིག་ལག་ལེན་འཐབ་ཚུགས།"
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "ཡིག་སྣོད་སྦོམ་ཤོས། (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "ཁྱོད་ཀྱི་སར་བར་གྱིས་ %s MB ཚུན་འབད་བཅུགཔ་ཨིན།"
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "ཡིག་སྣོད་ཀྱི་གྲངས།"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "བརྡ་བསྐུལ་གློག་འཕྲིན་ལུ་མཉམ་སྦྱར་འབད།"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "གློག་འཕྲིན་ནང་ ཨ་རྟག་ར་ཡིག་སྣོད་ཀྱི་འབྲེལ་ལམ་ཡོད། མཉམ་སྦྱར་སྦོམ་ཚུ་ གློག་འཕྲིན་སར་བར་གྱིས་ངོས་ལེན་མ་འབད་ནི་སྲིད།"
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "གྲལ་ཐིག་རེའི་ས་སྒོ་ཚུ།"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "གྲལ་ཐིག་ཉུང་ཤོས།"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "གྲལ་ཐིག་མང་ཤོས།"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "ཁ་སྐོང་ཨེབ་རྟའི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "གཞན་ཅིག་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "ཤུལ་མམ་ཨེབ་རྟ།"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "ཤུལ་མམ།"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "ལོག་ཨེབ་རྟ།"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "ཧེ་མམ།"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "རྩིས་བཏོན།"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "གྲུབ་འབྲས་ཀྱི་ཧེ་མ།"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "དཔེར་ན་ $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "གྲུབ་འབྲས་ཀྱི་ཤུལ་ལས།"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "དཔེར་ན་ € ཡང་ན་ kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "བཅུ་ཚག་གྲངས།"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "གྲུབ་འབྲས་འབྲི་ཤོག་ནང་སྟོན།"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "རྩིས་བཏོན་གཞན་གྱིས་རྐྱངམ་ཅིག་ལག་ལེན་འཐབ་མི་གོ་རིམ་གྱི་དོན་ལུ་ ཨོཕ་རྐྱབས། གྲུབ་འབྲས་འདི་གློག་འཕྲིན་ནང་ཡོད།"
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "གྲོགས་རམ་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "རྒྱ་ཚད།"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "རྒྱ་ཚད་ཆ་ཚང་།"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "གསུམ་ཆ་གཅིག"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "གསུམ་ཆ་གཉིས།"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "བཞི་ཆ་གཅིག"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "བཞི་ཆ་གསུམ།"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "ས་སྒོའི་ ID"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "མན་ངག་ནང་ {%1$s} དང་ གློག་འཕྲིན་ནང་ {field:%1$s} སྦེ་ལག་ལེན་འཐབ། འདི་བསྒྱུར་བ་ཅིན་ འབྲི་ཤོག་འདི་གི་མན་ངག་ཚུ་དུས་མཐུན་བཟོ་འོང་།"
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "གོང་ཚད་ཐིག་ཁྲམ་གྱིས་ ལན་རེ་རེ་ལུ་ ཡང་ན་ ལན་གཉིས་མཉམ་སྡེབ་རེ་ལུ་གནས་གོང་ཅིག་བྱིནམ་ཨིན། (དཔེར་ན་ ལུང་ཁོངས་དང་ཐུམ་སྒྲིལ་གྱི་ཚད།) རྩིས་བཏོན་ནང་ \"གོང་ཚད་ཐིག་ཁྲམ།\" ཐོག་ལས་ལག་ལེན་འཐབ། གྲལ་ཐིག་དང་ཀེར་ཐིག་གི་མིང་ཚུ་ ས་སྒོའི་གདམ་ཁ་དང་གཅིག་མཚུངས་སྦེ་བྲི་དགོ"
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "མིང་།"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "འདི་གི་གདམ་ཁ་ལས་གྲལ་ཐིག"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "འདི་གི་གདམ་ཁ་ལས་ཀེར་ཐིག"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "ཀེར་ཐིག་གི་མིང་།"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "གྲལ་ཐིག་གི་མིང་།"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "གྲལ་ཐིག་ %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "གྲལ་ཐིག་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "ཀེར་ཐིག་ %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "ཀེར་ཐིག་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "གྲལ་ཐིག་མཇུག་མམ་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "ཀེར་ཐིག་མཇུག་མམ་རྩ་བསྐྲད་གཏང་།"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "ཐིག་ཁྲམ་བཏོན་གཏང་།"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "གྲལ་ཐིག་ 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "གོང་ཚད་ཐིག་ཁྲམ་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "སྤུང་ཤུགས་ངོ་རྟགས་སྦ།"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "སྤུང་ཤུགས་ངོ་རྟགས་སྟོན།"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "སྤུང་ཤུགས་ངོ་རྟགས།"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "གཞན།"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "ཤོག་ལེབ་འཚོལ་ ཡང་ན་ ཁ་བྱང་སྦྱར།"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "བརྗོད་དོན་བཟོ་རྣམ།"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "བརྗོད་དོན་གྱི་བཟོ་རྣམ་ལག་ལེན་འཐབ།"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "ཨེབ་རྟའི་བཟོ་རྣམ།"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "སྔོན་སྒྲིག་སྦེ་ ཨེབ་རྟ་ཚུ་ཁྱོད་ཀྱི་བརྗོད་དོན་གྱི་ཨེབ་རྟ་བཟུམ་ཨིན། སོ་སོ་སྦེ་དགོ་པ་ཅིན་རྐྱངམ་ཅིག་ཚོས་གཞི་སེལ་འཐུ་འབད།"
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "རྒྱབ་གཞི།"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "འོད་རྟགས་བཞག་པའི་སྐབས་རྒྱབ་གཞི།"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "འོད་རྟགས་བཞག་པའི་སྐབས་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "སྔོན་ལྟ།"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "ལན་ལུ་གཞི་བཞག་སྟེ་ཤོག་ལེབ་ཅིག་ལུ་འགྱོ།"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "མཐུན་མི་ལམ་ལུགས་དང་པ་འདི་ལག་ལེན་འཐབ་འོང་། མཐུན་མི་མེད་པ་ཅིན་ ལྟག་གི་ཤོག་ལེབ་ ཡང་ན་ འཕྲིན་དོན་ལག་ལེན་འཐབ་འོང་།"
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "ཤོག་ལེབ་ཁ་བྱང་།"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "སྤྱིར་བཏང་།"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "འབྲི་ཤོག་གི་འགྲེལ་བཤད།"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "གདམ་ཁ་ཅན། སྡེབ་ཚན་ནང་ \"འབྲི་ཤོག་གི་འགྲེལ་བཤད་སྟོན།\" ཨོན་ཡོད་པའི་སྐབས་ ཡང་ན་ %s ཐོག་ལས་ འབྲི་ཤོག་གི་ལྟག་ལུ་སྟོནམ་ཨིན། HTML ལག་ལེན་འཐབ་ཆོག"
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "ཨེབ་རྟའི་ཚིག་ཡིག"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "བཏང་བའི་ཤུལ་ལས་འཕྲིན་དོན།"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML ལག་ལེན་འཐབ་ཆོག དཔེར་ན་ <strong>, <a href=\"...\"> ཡང་ན་ <img src=\"...\">"
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "དྲི་བ་དྲིས་ལན་ཐབས་ལམ།"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "རེ་ཌིའོ་ མར་འབབ་ཐོ་ཡིག་ བརྟག་སྒྲོམ་ས་སྒོ་ཚུ་གི་གདམ་ཁ་ངེས་བདེན་ལུ་རྟགས་བཀལ། བལྟ་མི་ལུ་སྐུགས་ཐོབ་འོང་། ཁྱོད་ཀྱིས་ {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade}, {quiz_result} ཐོག་ལས་སྟོན་ཚུགས།"
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "མཐར་འཁྱོལ་སྐུགས། (བརྒྱ་ཆ)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "མཐར་འཁྱོལ་བའི་སྐབས་འཕྲིན་དོན།"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "མཐར་མ་འཁྱོལ་བའི་སྐབས་འཕྲིན་དོན།"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "ཡང་ན་ བཏང་བའི་ཤུལ་ལས་ཤོག་ལེབ་འདི་ལུ་འགྱོ།"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "འཕྲིན་དོན་སྟོན་ནི་ཨིན་པ་ཅིན་ སྟོངམ་སྦེ་བཞག"
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "ཡར་འཕེལ་ཕྲ་རིང་སྟོན།"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "ཤོག་ལེབ་མཚམས་ཡོད་མི་འབྲི་ཤོག་གི་དོན་ལུ། འབྲི་ཤོག་གི་ལྟག་ལུ་ \"གོ་རིམ་ 3 ནང་ལས་ 1\""
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ་རྐྱངམ་ཅིག་གིས་ འབྲི་ཤོག་འདི་བཀང་ཆོག"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "འབྲི་ཤོག་གི་ཆོག་ཡིག"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "གདམ་ཁ་ཅན། བལྟ་མི་ཚུ་གིས་འབྲི་ཤོག་མ་མཐོང་བའི་ཧེ་མར་འདི་བཙུགས་དགོ ཆོག་ཡིག་མ་དགོ་པ་ཅིན་སྟོངམ་སྦེ་བཞག"
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "སྒྲིག་སྟངས་ནང་གཞི་བཙུགས་འབད་མི་ CAPTCHA གིས་འབྲི་ཤོག་འདི་ཉེན་སྐྱོབ་འབད།"
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "ད་ཚུན་ CAPTCHA གཞི་བཙུགས་མ་འབད། SmokyForms > སྒྲིག་སྟངས་འོག་ལུ་ཁ་སྐོང་འབད་ཚུགས། ཨིན་རུང་ རྙི་ཅན་ས་སྒོ་དང་དུས་ཚོད་ཞིབ་དཔྱད་ཀྱིས་འབྲི་ཤོག་ཆ་མཉམ་ཉེན་སྐྱོབ་འབདཝ་ཨིན།"
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "ཁྱོད་ལུ་བརྡ་བསྐུལ།"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "SmokyForms རིན་མེད་ཐོན་རིམ་གྱིས་ ཐོ་བཀོད་རེ་རེ་ཁྱོད་ལུ་གློག་འཕྲིན་ཐོག་ལས་གཏངམ་ཨིན་རུང་ སྲུང་མི་བཞག SmokyForms Pro (མགྱོགས་པར་འོང་ནི་) གིས་ ཐོ་བཀོད་ཆ་མཉམ་ཁྱོད་ཀྱི་བདག་སྐྱོང་ངོས་ལུ་སྲུངསམ་ཨིན། འཚོལ་ཞིབ་དང་ CSV ཕྱིར་འདྲེན་ཡང་ཡོད། གློག་འཕྲིན་མ་ཚུགས་པ་ཅིན་ ཐོ་བཀོད་འདི་ SmokyForms > མ་ལྷོད་མི་འོག་ལུ་བཞགཔ་ཨིན།"
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "ཐོ་བཀོད་རེ་ལུ་ང་ལུ་གློག་འཕྲིན་གཏང་།"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "གཏང་ས།"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "ཁ་བྱང་ལེ་ཤ་ཅིག་ལྷོད་རྟགས་ཀྱིས་དབྱེ།"
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "དོན་ཚན།"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "འཕྲིན་དོན།"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "བལྟ་མི་ལུ་ངེས་བརྟན།"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "བལྟ་མི་ལུ་ངེས་བརྟན་གློག་འཕྲིན་གཏང་།"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "ས་སྒོ་འདི་ལས་ཁ་བྱང་།"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "ཧེ་མ་འབྲི་ཤོག་ལུ་གློག་འཕྲིན་ས་སྒོ་ཁ་སྐོང་འབད།"
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "འབྲི་ཤོག་གསརཔ་ཁ་སྐོང་།"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "གྲ་སྒྲིག་ཡོད་པའི་འབྲི་ཤོག་ ཡང་ན་ སྟོངམ་ཅིག་ལས་འགོ་བཙུགས། རྩིས་འཕྲུལ་ཚུདཔ་སྦེ་ ཊེམ་པེལེཊི་ཆ་མཉམ་རིན་མེད་ཨིན།"
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "འབྲི་ཤོག་སྲུང་མ་ཚུགས།"
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "འབྲི་ཤོག་ཆ་མཉམ།"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "འབྲི་ཤོག་གི་མིང་།"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "ཐུང་རྟགས།"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "བལྟ།"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "སྲུང་དོ…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "འབྲི་ཤོག་སྲུངས།"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "གོང་ཚད་ཐིག་ཁྲམ་ཚུ།"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "སྒྲིག་སྟངས།"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "SmokyForms སྡེབ་ཚན་ ཡང་ན་ ཐུང་རྟགས་ཀྱི་ཐོག་ལས་ ཤོག་ལེབ་ལུ་ཁ་སྐོང་འབད།"
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "ཁྱོད་ལུ་མ་སྲུངས་པའི་བསྒྱུར་བཅོས་ཡོད།"
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "འབྲི་ཤོག་འདི་བཀང་ནི་ལུ་ ནང་བསྐྱོད་འབད་གནང་།"
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "ནང་བསྐྱོད།"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "ཆོག་ཡིག་འདི་ངེས་བདེན་མེན་པས།"
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "འབྲི་ཤོག་འདི་ཉེན་སྐྱོབ་འབད་ཡོདཔ་ཨིན། ཁ་ཕྱེ་ནི་ལུ་ ཆོག་ཡིག་བཙུགས་གནང་།"
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "འབྲི་ཤོག་ཁ་ཕྱེ།"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "འབྲི་ཤོག་འདི་མེད།"
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "མགོ་མིང་མེད་པའི་འབྲི་ཤོག"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "འབྲི་ཤོག་སྲུངས་ཡི།"
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "འབྲི་ཤོག་ཞུན་དག &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "ཁྱོད་ལུ་འདི་འབད་ནིའི་གནང་བ་མེད།"
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "འབྲི་ཤོག་ཞུན་དག"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "འབྲི་ཤོག་བཟོ་བྱེད་མངོན་གསལ་འབད་དོ…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "འབྲི་ཤོག་བཟོ་བྱེད་ལུ་ JavaScript དགོ"
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "ནང་འདྲེན་འབད་ནི་ལུ་ ཉུང་ཤོས་འབྲི་ཤོག་གཅིག་ལུ་རྟགས་བཀལ།"
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "ནང་འདྲེན་འབད་ནིའི་ཡིག་སྣོད་སེལ་འཐུ་འབད།"
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "ཡིག་སྣོད་སྦོམ་དྲགས་འདུག ཕྱིར་འདྲེན་ཡིག་སྣོད་འདི་ 2 MB ལས་ཆུང་།"
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "ཡིག་སྣོད་འདི་ལས་འབྲི་ཤོག་ག་ཅི་ཡང་ལྷག་མ་ཚུགས།"
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "པ་ལག་ཨིན་གཞན་ལས་ནང་འདྲེན།"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "འབྲི་ཤོག་པ་ལག་ཨིན་གཞན་ལས་ ཁྱོད་ཀྱི་འབྲི་ཤོག་ཚུ་ རྩིས་བཏོན་དང་བཅས་སྤོ། ཕྱིར་འདྲེན་གྱི་དངུལ་སྤྲོད་མི་དགོ འབྲི་ཤོག་ཚུ་གསརཔ་སྦེ་འདྲ་བཤུས་འབདཝ་ཨིན། པ་ལག་ཨིན་གཞན་ནང་ ག་ཅི་ཡང་བསྒྱུར་བཅོས་དང་བཏོན་གཏང་ནི་མེད།"
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "རྟགས་བཀལ་མི་འབྲི་ཤོག་ཚུ་ནང་འདྲེན་འབད།"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "ས་ཁོངས་འདི་ནང་ Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ཡང་ན་ Ninja Forms གི་འབྲི་ཤོག་མ་ཐོབ།"
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "འབྲི་ཤོག་ཡོད་སའི་ས་ཁོངས་ལུ་ SmokyForms གཞི་བཙུགས་འབད་ ཡང་ན་ འོག་ལུ་ཕྱིར་འདྲེན་ཡིག་སྣོད་ནང་འདྲེན་འབད།"
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "ཕྱིར་འདྲེན་ཡིག་སྣོད་ནང་འདྲེན་འབད།"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "WPForms ཡང་ན་ Gravity Forms གི་ཕྱིར་འདྲེན་གྱིས་བཟོ་མི་ .json ཡིག་སྣོད་སེལ་འཐུ་འབད།"
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "ནང་འདྲེན།"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "ནང་འདྲེན་མཇུག་བསྡུ་ཡི།"
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "མ་ལྷོད་མི།"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (འདྲ་བཤུས)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "འབྲི་ཤོག་ཚུ།"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "SmokyForms སྒྲིག་སྟངས།"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "གློག་འཕྲིན་གཏང་ནི།"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "མཁོ་མེད་འཕྲིན་ཉེན་སྐྱོབ།"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "འབྲི་ཤོག་རེ་རེ་ལུ་ སྦ་བཞག་མི་རྙི་ཅན་ས་སྒོ་དང་དུས་ཚོད་ཞིབ་དཔྱད་ཡོད། དེའི་ལྟག་ལུ་ CAPTCHA ཁ་སྐོང་འབད་ཚུགས། འབྲི་ཤོག་གི་སྒྲིག་སྟངས་ནང་ཨོན་ཡོད་མི་རེ་ལུ་ལག་ལེན་འཐབ་འོང་།"
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "ཨང་རྩིས་ཀྱི་དྲི་བ།"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "ཨང་རྩིས་ཀྱི་དྲི་བ་འཇམ་སམ་ཅིག་འདྲི།"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "བལྟ་མི་ཚུ་གིས་ 7 + 4 བཟུམ་གྱི་རྩིས་ཆུང་ཀུ་ཅིག་རྐྱབ་དགོ རྩིས་ཁྲ་ ཡང་ན་ ལྡེ་མིག་མི་དགོ གཅིག་པོ་ ཡང་ན་ CAPTCHA དང་མཉམ་ལཱ་འབདཝ་ཨིན།"
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "ས་ཁོངས་ལྡེ་མིག"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "གསང་བའི་ལྡེ་མིག"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "སྲུངས་ཡི། བཞག་ནི་ཨིན་པ་ཅིན་སྟོངམ་སྦེ་བཞག"
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "དུས་ཚོད་ཞིབ་དཔྱད།"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "སྐར་ཆ།"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "ཤོག་ལེབ་མངོན་པའི་ཤུལ་ལས་ འདི་ལས་མགྱོགས་པར་བཏང་མི་འབྲི་ཤོག་ཚུ་མཁོ་མེད་འཕྲིན་སྦེ་བརྩི་འོང་། 0 གིས་ཞིབ་དཔྱད་ཨོཕ་རྐྱབ།"
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "དབྱེ་དཔྱད་བྱུང་ལས།"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "འབྲི་ཤོག་གི་བྱུང་ལས་ཚུ་ Google Analytics དང་ Google Tag Manager ལུ་གཏང་།"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "ཤོག་ལེབ་ནང་དབྱེ་དཔྱད་ངོ་རྟགས་ (gtag ཡང་ན་ dataLayer) ཡོད་པ་ཅིན་ བྱུང་ལས་ smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit, smokyforms_error ཚུ་དེ་ལུ་གཏང་འོང་། ག་ཅི་ཡང་མངོན་གསལ་མི་འབད། གནད་སྡུད་གཞན་ཁར་མི་འགྱོ།"
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "བཀག་ཆ་འབད་མི་ཚིག"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "གྲལ་ཐིག་རེ་ལུ་ཚིག་ ཡང་ན་ ཚིག་རྐང་གཅིག ཚིག་ཡིག་ལན་ནང་དེ་ཚུ་ལས་ཅིག་ཡོད་མི་འབྲི་ཤོག་གཏང་མི་བཏུབ།"
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "ཚིག་ཡིག་ལན་ཚུ་ Akismet གིས་ཞིབ་དཔྱད་འབད།"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "ཞིབ་དཔྱད་འབད་ནི་ལུ་ ཚིག་ཡིག་ལན་དང་བལྟ་མིའི་ཁ་བྱང་ Akismet ལུ་གཏངམ་ཨིན།"
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "འདི་ལག་ལེན་འཐབ་ནི་ལུ་ Akismet པ་ལག་ཨིན་གཞི་བཙུགས་དང་གཞི་སྒྲིག་འབད།"
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "མ་ལྷོད་མི་བརྡ་བསྐུལ།"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "SmokyForms རིན་མེད་ཐོན་རིམ་གྱིས་ ཐོ་བཀོད་རེ་རེ་ཁྱོད་ལུ་གློག་འཕྲིན་ཐོག་ལས་གཏངམ་ཨིན་རུང་ སྲུང་མི་བཞག SmokyForms Pro (མགྱོགས་པར་འོང་ནི་) གིས་ ཐོ་བཀོད་ཆ་མཉམ་ཁྱོད་ཀྱི་བདག་སྐྱོང་ངོས་ལུ་སྲུངསམ་ཨིན། འཚོལ་ཞིབ་དང་ CSV ཕྱིར་འདྲེན་ཡང་ཡོད། བརྡ་བསྐུལ་གློག་འཕྲིན་གཏང་མ་ཚུགས་པའི་སྐབས་ ཐོ་བཀོད་མ་བརླག་ནིའི་དོན་ལུ་བཞགཔ་ཨིན། SmokyForms > མ་ལྷོད་མི་འོག་ལས་ལོག་གཏང་ཚུགས།"
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "བཞག་ནིའི་དུས་ཡུན།"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "ཉིནམ།"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "སྐྱེལ་བཙུགས་འབད་མི་ཡིག་སྣོད།"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "འབྲི་ཤོག་དང་མཉམ་བཏང་མི་ཡིག་སྣོད་དང་མིང་རྟགས་ཚུ་ ཚོད་དཔག་ལཱ་ཁག་གི་འབྲེལ་ལམ་དང་བཅས་ uploads/smokyforms སྣོད་འཛིན་ནང་སྲུངསམ་ཨིན། གློག་འཕྲིན་ནང་དེ་ཚུའི་འབྲེལ་ལམ་ཡོད།"
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "སྐྱེལ་བཙུགས་འབད་མི་ཡིག་སྣོད་བཏོན་གཏང་ནིའི་དུས།"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 བཙུགས་པ་ཅིན་ ཁྱོད་རང་གིས་མ་བཏོན་ཚུན་ཡིག་སྣོད་ཚུ་བཞག་འོང་།"
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: ཐོ་བཀོད་ %s ཁྱོད་ལུ་གློག་འཕྲིན་ཐོག་ལས་གཏང་མ་ཚུགས།"
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "སྟོན།"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "ཐོ་བཀོད་བཏང་ཞིནམ་ལས་ ཐོ་ཡིག་འདི་ལས་རྩ་བསྐྲད་བཏང་ཡི།"
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "ཐོ་བཀོད་ད་རུང་གཏང་མ་ཚུགས། གློག་འཕྲིན་གཏང་ནིའི་སྒྲིག་སྟངས་ཞིབ་དཔྱད་འབད།"
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "ཐོ་བཀོད་བཏོན་བཏང་ཡི།"
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "མ་ལྷོད་མི་ཐོ་བཀོད།"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "ཐོ་བཀོད་འདི་ཚུ་ཁྱོད་ཀྱི་འབྲི་ཤོག་ཐོག་ལས་བཏང་ནུག ཨིན་རུང་ ཁྱོད་ལུ་བརྡ་བསྐུལ་གློག་འཕྲིན་མ་ལྷོད། མ་བརླག་ནིའི་དོན་ལུ་ནཱ་བཞག་ཡོད། སྒྲིག་སྟངས་ནང་བཀོད་མི་ཉིནམ་གྱི་ཤུལ་ལས་ རང་བཞིན་གྱིས་བཏོན་གཏང་འོང་།"
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "ནཱ་ག་ཅི་ཡང་མེད། བརྡ་བསྐུལ་ཆ་མཉམ་ལྷོད་ཡི།"
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "གློག་འཕྲིན་གཏང་ནིའི་སྒྲིག་སྟངས་ཞིབ་དཔྱད་འབད།"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "བཏོན་བཏང་མི་འབྲི་ཤོག"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "རྒྱུ་མཚན།"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "ལོག་གཏང་།"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "ཐོ་བཀོད་འདི་གཏན་འབད་བཏོན་གཏང་ནི་ཨིན་ན།"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "ཨིན། བཏོན་གཏང་།"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "འབྲི་ཤོག་ཞིབ་དཔྱད་འབད་མ་ཚུགས། ཤོག་ལེབ་ལོག་མངོན་གསལ་འབད་ཞིནམ་ལས་ ལོག་འབད་བལྟ་གནང་།"
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "ཨང་རྩིས་ཀྱི་དྲི་བ་ལུ་ལན་གནང་།"
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "ཨང་རྩིས་ཀྱི་དྲི་བའི་ལན་འདི་ངེས་བདེན་མེན་པས།"
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "ཁྱོད་རོ་བོཊི་མེན་པའི་ངེས་བརྟན་གནང་།"
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "རོ་བོཊི་ཞིབ་དཔྱད་མ་ཚུགས། ལོག་འབད་བལྟ་གནང་།"
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "གྲལ་ཐིག་གཅིག་གི་ཚིག་ཡིག"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "དོན་མཚམས་ཚིག་ཡིག"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "གློག་འཕྲིན།"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "བརྒྱུད་འཕྲིན།"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "ཡོངས་འབྲེལ་ས་ཁོངས།"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "མར་འབབ་ཐོ་ཡིག"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "གདམ་ཁ་ལེ་ཤ།"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "བརྟག་སྒྲོམ།"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "ཤུད་བྱེད།"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "གནས་རིམ་བྱིན་ནི།"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "Likert ཚད་གཞི།"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "འབྲེལ་མཐུད་འབད་མི་མར་འབབ་ཐོ་ཡིག"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "གོ་རིམ་བསྒྲིག་ནི།"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "ཚེས་གྲངས།"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "ཁ་བྱང་།"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "སྦ་བཞག་མི་ས་སྒོ།"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "གནང་བའི་བརྟག་སྒྲོམ།"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "ཡིག་སྣོད་སྐྱེལ་བཙུགས།"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "མིང་རྟགས།"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "ལན་ཚུ་བསྐྱར་ཞིབ།"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "ཤོག་ལེབ་མཚམས།"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "ས་སྒོ་འདི་ངེས་པར་བཀང་དགོ"
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "ཉུང་ཤོས་གྲལ་ཐིག་ %s བཀང་གནང་།"
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "མང་ཤོས་གྲལ་ཐིག་ %s བཀང་གནང་།"
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "གྲལ་ཐིག་རེ་རེ་ལུ་ལན་གནང་།"
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "གདམ་ཁ་ཆ་མཉམ་སེལ་འཐུ་གནང་།"
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "ཁ་བྱང་ཆ་ཚང་བཀང་གནང་།"
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "མིང་རྟགས་ལྷག་མ་ཚུགས། ལོག་མིང་རྟགས་བཀོད་གནང་།"
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "གློག་འཕྲིན་ཁ་བྱང་ངེས་བདེན་ཅིག་བཙུགས་གནང་།"
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "ཡོངས་འབྲེལ་ས་ཁོངས་ཀྱི་ཁ་བྱང་ངེས་བདེན་ཅིག་བཙུགས་གནང་།"
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "བརྒྱུད་འཕྲིན་ཨང་ངེས་བདེན་ཅིག་བཙུགས་གནང་།"
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "ཨང་གྲངས་ཅིག་བཙུགས་གནང་།"
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "%s ལས་མ་ཉུང་བའི་ཨང་གྲངས་བཙུགས་གནང་།"
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "%s ལས་མ་མང་བའི་ཨང་གྲངས་བཙུགས་གནང་།"
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "ཚེས་གྲངས་ངེས་བདེན་ཅིག་བཙུགས་གནང་།"
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "གདམ་ཁ་ཅིག་སེལ་འཐུ་གནང་།"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "ཨིན།"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "མེན།"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "འབྲི་ཤོག་འཚོལ།"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "ད་ཚུན་འབྲི་ཤོག་མེད།"
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "ཕྱགས་སྣོད་ནང་འབྲི་ཤོག་མེད།"
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "ཕུལ།"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་འཕྲིན་དོན་བཏང་ཚུགས་ཡི།"
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "ཐོ་བཀོད་གསརཔ། {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "ཁྱོད་ཀྱི་འཕྲིན་དོན་ལུ་བཀྲིན་ཆེ།"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"སྐུ་གཟུགས་བཟང་པོ།\n"
+"\n"
+"ང་བཅས་ལུ་འབྲེལ་བ་གནང་མི་ལུ་བཀྲིན་ཆེ། ཁྱོད་ཀྱི་འཕྲིན་དོན་འཐོབ་ཡི། མགྱོགས་པར་ལན་ཕུལ་འོང་།\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "\"%s\" སྡེ་ཚན་གྱི་གནས་སྟངས་ཅིག་གཞི་བསྒྱུར་འབད་མ་ཚུགས།"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "\"%s\" སྡེ་ཚན་ལུ་གནས་སྟངས་ཆ་ཚན་ལེ་ཤ་འདུག དང་པ་རྐྱངམ་ཅིག་བཞག་ཡི།"
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "\"%s\" ངོ་རྟགས་ལུ་འདྲ་མཉམ་མེད་ནི་འདི་གིས་ བཞག་བཏང་ཡི།"
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "\"%1$s\" (%2$s) ས་སྒོ་ལུ་འདྲ་མཉམ་མེད་ནི་འདི་གིས་ བཞག་བཏང་ཡི།"
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "\"%s\" གི་གནས་སྟངས་ལམ་ལུགས་ཚུ་མ་འབག བཟོ་བྱེད་ནང་ཁ་སྐོང་འབད།"
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "\"%s\" གི་གདམ་ཁ་ལ་ལུ་ལུ་ ཨང་གྲངས་མེན་པའི་གནས་གོང་འདུག དེ་ཚུའི་རྩིས་བཏོན་གནས་གོང་ 0 ཨིན།"
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "\"%1$s\" གི་མན་ངག་གཞི་བསྒྱུར་འབད་མ་ཚུགས་ལས་ སྟོངམ་སྦེ་བཞག་ཡི། ཨ་མ། %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "\"%s\" གི་གནས་སྟངས་ལམ་ལུགས་ལ་ལུ་འབག་མ་ཚུགས། བཟོ་བྱེད་ནང་ཞིབ་དཔྱད་འབད།"
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "\"%s\" ཐོན་སྐྱེད་འདི་ཨང་གྲངས་ས་སྒོ་ལུ་གྱུར་ཡི། དངུལ་སྤྲོད་ཚུ་མི་འབག"
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "བརྡ་བསྐུལ་དང་པ་རྐྱངམ་ཅིག་འབག་ཡི།"
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Ninja Forms གི་གནས་སྟངས་ལམ་ལུགས་དང་རྩིས་བཏོན་ཚུ་མ་འབག བཟོ་བྱེད་ནང་ཁ་སྐོང་འབད།"
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "\"%s\" དངུལ་སྤྲོད་བསྡོམས་བཞག་བཏང་ཡི། གོང་ཚད་བསྡོམས་ནི་ལུ་རྩིས་བཏོན་ས་སྒོ་ལག་ལེན་འཐབ།"
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "\"%s\" དངུལ་སྤྲོད་ས་སྒོ་བཞག་བཏང་ཡི། SmokyForms Pro གིས་ PayPal ཐོག་ལས་དངུལ་ལེནམ་ཨིན།"
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "བརྡ་བསྐུལ་གྱི་ལན་གསལ་ཁ་བྱང་མ་འབག"
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "འབྲི་ཤོག་འདི་ལུ་ལྷག་ཚུགས་པའི་ས་སྒོ་མེད།"
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "ནང་འདྲེན་འབད་མི་འབྲི་ཤོག"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "བརྟག་དཔྱད་གློག་འཕྲིན།"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "འདི་བརྟག་དཔྱད་གློག་འཕྲིན་ཨིན། ཁྱོད་ཀྱིས་ལྷག་ཚུགས་པ་ཅིན་ གློག་འཕྲིན་གཏང་ནི་ལཱ་འབད་དོ།"
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "སྒྲིག་སྟངས་སྲུངས་ཡི།"
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "བརྟག་དཔྱད་གློག་འཕྲིན་ %s ལུ་བཏང་ཡི། ནང་འབབ་སྒྲོམ་དང་མཁོ་མེད་འཕྲིན་སྣོད་འཛིན་ནང་བལྟ།"
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "བརྟག་དཔྱད་གློག་འཕྲིན་གཏང་མ་ཚུགས།"
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "ཧོསཊི་ལེ་ཤ་གིས་ WordPress གི་གློག་འཕྲིན་ཚུ་ཕྱི་སྟེ་ ཡང་ན་ མཁོ་མེད་འཕྲིན་སྣོད་འཛིན་ནང་བཀྲམ་སྤེལ་འབདཝ་ཨིན། ཁྱོད་ཀྱི་གློག་འཕྲིན་བྱིན་མིའི་ SMTP རྩིས་ཁྲ་ཐོག་ལས་བཏང་པ་ཅིན་ SMTP པ་ལག་ཨིན་སོ་སོ་མ་དགོ་པར་འདི་སེལཝ་ཨིན།"
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s འདི་ཤུགས་ལྡན་ཨིནམ་ལས་ གློག་འཕྲིན་གཏང་ནི་དེ་གིས་འབདཝ་ཨིན། དེ་འབདཝ་ལས་སྒྲིག་སྟངས་འདི་ཚུ་ལག་ལེན་མི་འཐབ།"
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "SMTP རྩིས་ཁྲ་ཐོག་ལས་གློག་འཕྲིན་གཏང་།"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "SmokySystems པ་ལག་ཨིན་གྱི་གློག་འཕྲིན་རྐྱངམ་ཅིག"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "ས་ཁོངས་འདི་གི་གློག་འཕྲིན་ཆ་མཉམ།"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP སར་བར།"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "འདྲེན་ལམ། (Port)"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "གསང་བཟོ།"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "གསང་བཟོ་མེད།"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "ལག་ལེན་པའི་མིང་།"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "ཆོག་ཡིག"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "ཆོག་ཡིག་འདི་ wp-config.php ནང་བཀོད་ཡོད།"
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "ཆོག་ཡིག་སྲུངས་ཡོད། བཞག་ནི་ཨིན་པ་ཅིན་ འདི་སྟོངམ་སྦེ་བཞག"
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "སྲུངས་བཞག་མི་ཆོག་ཡིག་རྩ་བསྐྲད་གཏང་།"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "གཏང་མིའི་གློག་འཕྲིན།"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "SMTP རྩིས་ཁྲའི་ཁ་བྱང་ལག་ལེན་འཐབ། དེ་མེན་པ་ཅིན་ བྱིན་མི་ལེ་ཤ་གིས་གློག་འཕྲིན་ངོས་ལེན་མི་འབད།"
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "གཏང་མིའི་མིང་།"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "བརྟག་དཔྱད་གློག་འཕྲིན་གཏང་།"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "ལན་ཆ་མཉམ།"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "ཐུན་མོང་མེན་པའི་གནས་གོང་། (ཐོ་བཀོད་རེ་གི་གཞི་བསྟུན་ཨང་)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "དྲི་བ་དྲིས་ལན། ཐོབ་མི་སྐུགས།"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "དྲི་བ་དྲིས་ལན། ཐོབ་ཚུགས་པའི་སྐུགས།"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "དྲི་བ་དྲིས་ལན། བརྒྱ་ཆ།"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "དྲི་བ་དྲིས་ལན། ཡི་གུའི་གནས་རིམ། (A ལས་ F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "དྲི་བ་དྲིས་ལན། མཐར་འཁྱོལ་མ་འཁྱོལ་གྱི་འཕྲིན་དོན།"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "འབྲི་ཤོག་གི་ ID"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "ཚེས་གྲངས་དང་དུས་ཚོད།"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "ཁྱོད་རང་གི་རྩ་སྒྲིག་གི་ཚེས་གྲངས།"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "ས་ཁོངས་ཀྱི་མིང་།"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "ས་ཁོངས་ཀྱི་ཁ་བྱང་།"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "ས་ཁོངས་བདག་སྐྱོང་པའི་གློག་འཕྲིན།"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "འབྲི་ཤོག་གི་ཤོག་ལེབ།"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "འབྲི་ཤོག་ཤོག་ལེབ་ཀྱི་མགོ་མིང་།"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "འབྲི་ཤོག་ཤོག་ལེབ་ཀྱི་ ID"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "ཤོག་ལེབ་ཁ་བྱང་ནང་གི་ཚད་བཟུང་།"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "བལྟ་མི་འོང་སའི་ཤོག་ལེབ།"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "འབྲི་ཤོག་ཤོག་ལེབ་ཀྱི་རྩོམ་པ་པོ།"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "ཤོག་ལེབ་རྩོམ་པ་པོའི་གློག་འཕྲིན།"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "ཤོག་ལེབ་རྩོམ་པ་པོའི་ ID"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "བལྟ་མིའི་རྒྱལ་ཁབ། (ཡི་གུ་གཉིས། ཁྱོད་ཀྱི་ཧོསཊི་གིས་སླབ་པའི་སྐབས)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "བལྟ་མིའི་ IP ཁ་བྱང་།"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། བཀྲམ་སྟོན་མིང་།"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། མིང་ཆ་ཚང་།"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། མིང་དང་པ།"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། མིང་མཇུག་མམ།"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། གློག་འཕྲིན།"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "ནང་བསྐྱོད་འབད་མི་ལག་ལེན་པ། གསལ་སྡུད་ས་སྒོ།"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "ནང་བསྐྱོད་ཁ་བྱང་།"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "ཕྱིར་བསྐྱོད་ཁ་བྱང་།"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "ཐོ་བཀོད་ཁ་བྱང་།"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "ཆོག་ཡིག་བརླག་མིའི་ཁ་བྱང་།"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "ས་ཁོངས་ཀྱིས་གློག་འཕྲིན་གཏང་མ་ཚུགས།"
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "ཧམ་མ་སེམས། ཁྱོད་ལུ་ཤོག་ལེབ་འདི་འཛུལ་སྤྱོད་འབད་ནིའི་གནང་བ་མེད།"
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "མ་ཐོབ།"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "ལེགས་ཤོམ་འབད་ཡི། ཁྱོད་མཐར་འཁྱོལ་ཡི།"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "ད་རེས་ཁྱོད་མཐར་འཁྱོལ་མ་ཚུགས།"
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: འབྲི་ཤོག་འདི་མེད།"
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "ས་སྒོ་འདི་སྟོངམ་སྦེ་བཞག"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "འབྲི་ཤོག་ཞིབ་དཔྱད་འབད་ཞིནམ་ལས་ ལོག་འབད་བལྟ་གནང་།"
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "སྐར་མ་ %s"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "སེལ་འཐུ་འབད…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "ཡར་སྤོ། %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "མར་སྤོ། %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s ད་ལྟོ་ %3$s ནང་ལས་ཨང་ %2$s ཨིན།"
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "འབད་ཆོག་པའི་ཡིག་སྣོད་དབྱེ་བ། %1$s ཡིག་སྣོད་རེ་ལུ་མང་ཤོས་ %2$s MB"
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "ཡིག་སྣོད་མང་ཤོས་ %s སྐྱེལ་བཙུགས་འབད་ཆོག"
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "མིང་རྟགས་བཀོད་ནི་ལུ་ JavaScript དགོ ཁྱོད་ཀྱི་བརའུ་ཟར་ནང་ལྕོགས་ཅན་བཟོ་གནང་།"
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "གྲལ་ཐིག་འདི་རྩ་བསྐྲད་གཏང་།"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "ཉེན་སྲུང་དྲི་བ།"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "གཏང་དོ…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "འབྲི་ཤོག་གཏང་མ་ཚུགས། ལོག་འབད་བལྟ་གནང་།"
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "གོ་རིམ་ %2$s ནང་ལས་ %1$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s འདི་ %2$s MB ལས་སྦོམ་འདུག"
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: ཡིག་སྣོད་དབྱེ་བ་འདི་འབད་མི་ཆོག"
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "མེད།"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "ཁྱོད་ཀྱི་འཕྲིན་དོན་ནང་ མི་ཆོག་པའི་ཚིག་ཡོད་ནི་འདི་གིས་ གཏང་མ་ཚུགས།"
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "ཁྱོད་ཀྱི་འཕྲིན་དོན་ལུ་ མཁོ་མེད་འཕྲིན་སྦེ་རྟགས་བཀལ་ཏེ་ གཏང་མ་ཚུགས།"
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "གནམ་མེད་ས་མེད་མགྱོགས་པས། ཨ་ཙི་ཅིག་བསྒུག་ཞིནམ་ལས་ འབྲི་ཤོག་ལོག་གཏང་གནང་།"
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "ཕུལ་ཐེངས་མང་དྲགས་པས། སྐར་མ་གཅིག་བསྒུག་ཞིནམ་ལས་ ལོག་འབད་བལྟ་གནང་།"
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "འབྲི་ཤོག་སྟོངམ།"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "འབྲི་ཤོག་སྟོངམ་ཅིག་ལས་འགོ་བཙུགས།"
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "འབྲེལ་བའི་འབྲི་ཤོག"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "མིང་ གློག་འཕྲིན་ བརྒྱུད་འཕྲིན་ དང་ འཕྲིན་དོན།"
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "གོང་ཚད་ཞུ་བ།"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "ཞབས་ཏོག་ ཁ་སྐོང་ དང་ ཚད་ཀྱིས་ ཚོད་རྩིས་གོང་ཚད་བྱིནམ་ཨིན།"
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "ཞབས་ཏོག"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "གཞི་རྩའི་གཙང་སྦྲ།"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "གཏིང་ཟབ་གཙང་སྦྲ།"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "ཚད། (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "ཁ་སྐོང་ཚུ།"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "སྒོ་སྒྲིག"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "རབ་གསལ།"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "ཐབ།"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "ཚོད་རྩིས་གོང་ཚད།"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "མངགས་ཉོའི་འབྲི་ཤོག"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "གྱངས་ཁ་ཡོད་མི་ཐོན་སྐྱེད་ སྐྱེལ་འདྲེན་ དང་ དངུལ་བསྡོམས་ཅིག་ལས་བརྒལ་བའི་གོང་ཕབ།"
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "ཐོན་སྐྱེད་ A – རེ་ལུ་ 12.00"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "ཐོན་སྐྱེད་ B – རེ་ལུ་ 18.50"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "སྐྱེལ་འདྲེན།"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "རང་གིས་ལེན་ནི།"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "ཚད་ལྡན།"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "མགྱོགས་སྐྱེལ།"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "ཡན་ལག་བསྡོམས།"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "གོང་ཕབ། (100 ལས་བརྒལ་བ་ཅིན་ 10%)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "བསྡོམས།"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "ཕྱི་རུའི་གྱངས་ཁ་དང་བཅས་པའི་སྔོན་མངགས།"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "ལྷོད་ཚེས་དང་འགྱོ་ཚེས་ཀྱིས་ ཕྱི་རུའི་གྱངས་ཁ་དང་གོང་ཚད་བྱིནམ་ཨིན།"
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "སྔོན་མངགས་ཞུ་བ།"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "ལྷོད་ནི།"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "འགྱོ་ནི།"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "ཁང་མིག"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "ཚད་ལྡན་ – ཕྱི་རུ་རེ་ལུ་ 80"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "Suite – ཕྱི་རུ་རེ་ལུ་ 140"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "ཕྱི་རུ།"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "གོང་ཚད།"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "ལུང་ཁོངས་དང་ཐུམ་སྒྲིལ་ཚད་ཀྱི་ཐིག་ཁྲམ་ལས་སྐྱེལ་འདྲེན་གོང་ཚད།"
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "སྐྱེལ་འདྲེན་གོང་ཚད།"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "ལུང་ཁོངས།"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "ལུང་ཁོངས་ 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "ལུང་ཁོངས་ 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "ལུང་ཁོངས་ 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "ཐུམ་སྒྲིལ།"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "ཆུང་ཀུ།"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "འབྲིང་མ།"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "སྦོམ།"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "སྐྱེལ་འདྲེན་གོང་ཚད་ཚུ།"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "BMI རྩིས་འཕྲུལ།"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "རིང་ཚད་དང་ལྗིད་ཚད་ལས་གཟུགས་ཀྱི་ལྗིད་ཚད་ཟུར་རྟགས།"
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "རིང་ཚད། (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "ལྗིད་ཚད། (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "ཁྱོད་ཀྱི་ BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "གཏང་།"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "སྐྱིན་འགྲུལ་རྩིས་འཕྲུལ།"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "དངུལ་བསྡོམས་ སྐྱེད་ཚད་ དང་ དུས་ཡུན་ལས་ ཟླ་རིམ་དངུལ་སྤྲོད།"
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "སྐྱིན་འགྲུལ་དངུལ་བསྡོམས།"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "ལོ་རིམ་སྐྱེད་ཚད། (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "དུས་ཡུན། (ཟླཝ)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "ཟླ་རིམ་དངུལ་སྤྲོད།"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "ཚོང་མགྲོན་པའི་བསམ་ལན།"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "སྐར་མའི་གནས་རིམ་དང་ དེ་ལུ་གཞི་བཞག་པའི་རྗེས་འབྲང་དྲི་བ།"
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "ཁྱོད་ཀྱི་ཉམས་མྱོང་ལུ་གནས་རིམ་ག་ཅི་བྱིན་ནི་སྨོ།"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "ཁྱོད་ལུ་ག་ཅི་དགའ་ཤོས་སྨོ།"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "ང་བཅས་ཀྱིས་ག་ཅི་ཡར་དྲག་གཏང་དགོཔ་སྨོ།"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "ཁྱོད་ཀྱིས་ང་བཅས་ཆ་རོགས་ལུ་རྒྱབ་སྣོན་འབད་ནི་ཨིན་ན།"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "ཁྱོད་ཀྱི་བསམ་ལན་ལུ་བཀྲིན་ཆེ།"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score བརྟག་ཞིབ།"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "0 ལས་ 10 ཚུན་གྱི་རྒྱབ་སྣོན་སྐུགས་དང་ དེ་ལུ་གཞི་བཞག་པའི་རྗེས་འབྲང་དྲི་བ།"
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "ཁྱོད་ཀྱིས་ང་བཅས་ཆ་རོགས་ ཡང་ན་ ལཱ་རོགས་ལུ་ རྒྱབ་སྣོན་འབད་ནིའི་སྲིད་ཚད་ག་དེམ་ཅིག་སྨོ།"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "ང་བཅས་ཀྱི་སྐོར་ལས་ཁྱོད་ལུ་ག་ཅི་དགའ་ཤོས་སྨོ།"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "ང་བཅས་ཀྱིས་ག་ཅི་ཡར་དྲག་གཏང་ཚུགས་ནི་སྨོ།"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "གློག་འཕྲིན། (གདམ་ཁ་ཅན)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "བློ་ཚིམ་བརྟག་ཞིབ།"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Likert ཚད་གཞི་ གོ་རིམ་བསྒྲིག་ནི་ དང་ ཁ་ཕྱེ་མི་དྲི་བ།"
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "བརྗོད་དོན་འདི་ཚུ་ལུ་ཁྱོད་མོས་མཐུན་ག་དེམ་ཅིག་ཡོད་ག"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "ཞབས་ཏོག་འདི་ངེའི་རེ་བ་དང་འཁྲིལ་བྱུང་ཡི།"
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "ལས་བྱེདཔ་ཚུ་གིས་གྲོགས་རམ་ལེགས་ཤོམ་འབད་ཡི།"
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "གོང་ཚད་འོས་འབབ་ལྡན་པས།"
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "ཁྱོད་ལུ་གལ་ཆེ་ཚད་དང་འཁྲིལ་ཏེ་འདི་ཚུ་གོ་རིམ་བསྒྲིག"
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "སྤུས་ཚད།"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "མགྱོགས་ཚད།"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "རྒྱབ་སྐྱོར།"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "ང་བཅས་ལུ་སླབ་དགོ་མནོ་མི་གཞན་ཡོད་ག"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "ལཱ་གཡོག་ཞུ་ཡིག"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "CV སྐྱེལ་བཙུགས་ཡོད་པའི་ཤོག་ལེབ་གཉིས།"
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "ཁྱོད་ཀྱི་ཞུ་ཡིག"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "ཁྱོད་ཀྱིས་ཞུ་མི་གོ་གནས།"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "ཁྱོད་ཀྱི་ CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "ཁ་བྱང་ཡི་གུ།"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་ཞུ་ཡིག་འཐོབ་ཡི།"
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "བྱུང་རིམ་ཐོ་བཀོད།"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "མི་ལེ་ཤ་དུས་མཉམ་ཐོ་བཀོད་འབད། བསྡོམས་འདི་ཤོག་འཛིན་དང་འཁྲིལ་ཏེ་འགྱུརཝ་ཨིན།"
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "བཅའ་མར་གཏོགས་མི།"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "མི་ཅིག་ཁ་སྐོང་།"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "མིང་ཆ་ཚང་།"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "ཤོག་འཛིན།"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "དར་མ་ – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "ཨ་ལོ་ – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "ཞལ་འདེབས།"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "གཏན་འཁེལ་ ཡང་ན་ རང་གདམ་དངུལ་བསྡོམས། ཐེངས་གཅིག་ ཡང་ན་ བསྐྱར་ཟློས།"
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "ཞལ་འདེབས་དངུལ་བསྡོམས།"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "དངུལ་བསྡོམས་གཞན།"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "ཐེངས་ག་དེམ་ཅིག"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "ཐེངས་གཅིག"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "ཟླ་རིམ།"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "ལོ་རིམ།"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "ཁྱོད་ཀྱི་རྒྱབ་སྐྱོར་རྒྱ་ཆེན་ལུ་བཀྲིན་ཆེ།"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "གསར་འཕྲིན་ཐོ་བཀོད།"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "གནང་བའི་བརྟག་སྒྲོམ་དང་བཅས་གློག་འཕྲིན་ཁ་བྱང་བསྡུ་ལེན་འབད།"
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "མིང་དང་པ།"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "ཁྱོད་ག་ཅི་གི་སྐོར་ལས་གོ་ནི་འདོད་པ་ཡོད་ག"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "གནས་ཚུལ།"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "གོང་ཕབ་སྤྲོད་ལེན།"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "བྱུང་རིམ།"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "ང་གློག་འཕྲིན་ལེན་ནི་ལུ་མོས་མཐུན་ཡོད། ནམ་རང་འབད་རུང་བཀག་ཚུགས།"
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "ཁྱོད་མཁོ་མངགས་འབད་ཡི། བཀྲིན་ཆེ།"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "འཐུས་མིའི་ཞུ་ཡིག"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "འབྲེལ་བའི་རྒྱས་བཤད་ ཁ་བྱང་ དང་ འཐུས་མིའི་དབྱེ་བ།"
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "འཐུས་མིའི་དབྱེ་བ།"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "སྒེར།"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "བཟའ་ཚང་།"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "སློབ་ཕྲུག"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "ཁྱོད་ག་ཅི་འབད་འཛུལ་དགོ་མནོཝ་སྨོ།"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "གནང་བའི་འབྲི་ཤོག"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "ལྷག་དགོ་པའི་བརྗོད་དོན་ བརྟག་སྒྲོམ་ མིང་རྟགས་ དང་ ཚེས་གྲངས།"
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "མི་ཚུ་གིས་ལྷག་དགོ་པའི་བརྗོད་དོན་འདི་ནཱ་བྲི།"
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "ངེ་གིས་ལྟག་གི་བརྗོད་དོན་ལྷག་ཡི། མོས་མཐུན་ཡོད།"
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་གནང་བ་ཐོ་བཀོད་འབད་ཡི།"
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "བསྔགས་བརྗོད།"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "ཁྱོད་ཀྱི་ཚོང་མགྲོན་པའི་གནས་རིམ་དང་ཚིག་དུམ་གྲ་རེ།"
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "ཁྱོད་ཀྱིས་ང་བཅས་ལུ་གནས་རིམ་ག་ཅི་བྱིན་ནི་སྨོ།"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "ཁྱོད་ཀྱི་བསྔགས་བརྗོད།"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "ངེའི་བསྔགས་བརྗོད་ཁྱོད་ཀྱི་ཡོངས་འབྲེལ་ས་ཁོངས་ལུ་དཔར་བསྐྲུན་འབད་ཆོག"
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "ཁྱོད་ཀྱི་བསྔགས་བརྗོད་ལུ་བཀྲིན་ཆེ།"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "འགྲན་བསྡུར་འཛུལ་ཞུགས།"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "འགྲན་བསྡུར་ལམ་ལུགས་ལུ་གནང་བ་དང་བཅས་པའི་འཛུལ་ཞུགས།"
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "ཁྱོད་ཀྱི་འཛུལ་ཞུགས།"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "ངེ་གིས་འགྲན་བསྡུར་གྱི་ལམ་ལུགས་ངོས་ལེན་འབདཝ་ཨིན།"
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "ཁྱོད་ཀྱི་འཛུལ་ཞུགས་འཐོབ་ཡི། བསོད་ནམས་འཐོན་བཅུག"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "གནང་སྦྱིན་ལག་ཁྱེར་མངགས་ཉོ།"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "དངུལ་བསྡོམས་ ལེན་མི་ དང་ སྒེར་གྱི་འཕྲིན་དོན།"
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "དངུལ་བསྡོམས།"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "ལེན་མིའི་མིང་།"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "ལེན་མིའི་གློག་འཕྲིན།"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "སྒེར་གྱི་འཕྲིན་དོན།"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "ཡོངས་འབྲེལ་སྒྲོ་བསླབ་ཐོ་བཀོད།"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "མིང་ གློག་འཕྲིན་ ལས་སྡེ་ དང་ སློབ་སྟོན་པ་ལུ་དྲི་བ།"
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "ལས་སྡེ།"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "ཁྱོད་ཀྱིས་ང་བཅས་ཀྱི་སྐོར་ལས་ག་དེ་སྦེ་གོ་ཡི་ག"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "འཚོལ་ཞིབ་འཕྲུལ་ཆས།"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "མི་སྡེ་བརྡ་བརྒྱུད།"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "ཆ་རོགས་ ཡང་ན་ ལཱ་རོགས།"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "སློབ་སྟོན་པ་ལུ་དྲི་བ།"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "ཁྱོད་ཐོ་བཀོད་འབད་ཡི། རྒྱས་བཤད་ཚུ་གློག་འཕྲིན་ཐོག་ལས་གཏང་འོང་།"
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "རྒྱབ་སྐྱོར་ཞུ་བ།"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "དོན་ཚན་ གཙོ་རིམ་ འགྲེལ་བཤད་ དང་ གསལ་གཞིའི་པར།"
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "དོན་ཚན།"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "དངུལ་རྩིས།"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "འཕྲུལ་རིག་དཀའ་ངལ།"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "རྩིས་ཁྲ།"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "གཙོ་རིམ།"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "དམའ་བ།"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "སྤྱིར་བཏང་།"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "མཐོ་བ།"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "གསལ་གཞིའི་པར།"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་ཞུ་བ་འཐོབ་ཡི། མགྱོགས་པར་ལན་ཕུལ་འོང་།"
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "ཆོས་ཚན་ཐོ་བཀོད།"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "ཆོས་ཚན་དང་དགོ་པའི་དུས་ཚོད་སེལ་འཐུ་འབད།"
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "ཆོས་ཚན།"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "འགོ་བཙུགས་ཆོས་ཚན།"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "འབྲིང་རིམ་ཆོས་ཚན།"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "མཐོ་རིམ་ཆོས་ཚན།"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "དགོ་པའི་དུས་ཚོད།"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "ལཱ་འབད་བའི་ཉིནམ།"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "ཕྱི་རུ།"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "བངས་མཇུག"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "ང་བཅས་ཀྱིས་ཤེས་དགོཔ་ཡོད་ག"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་ཐོ་བཀོད་འཐོབ་ཡི།"
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "ལས་འགུལ་འདྲི་དཔྱད།"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "ལས་འགུལ་དབྱེ་བ་ འཆར་དངུལ་ འགོ་བཙུགས་ཚེས་གྲངས་ དང་ རྒྱས་བཤད།"
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "ལས་འགུལ་དབྱེ་བ།"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "ཡོངས་འབྲེལ་ས་ཁོངས་གསརཔ།"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "བསྐྱར་བཟོ།"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "ཡོངས་འབྲེལ་ཚོང་ཁང་།"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "དགོ་པའི་འགོ་བཙུགས་ཚེས་གྲངས།"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "འཆར་དངུལ།"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "ལས་འགུལ་རྒྱས་བཤད།"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "མདོར་བསྡུས། (གདམ་ཁ་ཅན)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "བཀྲིན་ཆེ། ཁྱོད་ཀྱི་ལས་འགུལ་ཞིབ་དཔྱད་འབད་ཞིནམ་ལས་ལན་ཕུལ་འོང་།"
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "མ་དངུལ་རྒྱབ་སྐྱོར་ཞུ་བ།"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "ཁྱོད་ལུ་མ་དངུལ་རྒྱབ་སྐྱོར་འབད་དགོ་མནོ་མི་གཙུག་སྡེ་ཚུ་གི་དོན་ལུ།"
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "གཙུག་སྡེ།"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "ཐུམ་སྒྲིལ་གདམ་ཁ།"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "ལི།"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "དངུལ།"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "གསེར།"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "ཁྱོད་ཀྱི་གཙུག་སྡེའི་སྐོར་ལས་ང་བཅས་ལུ་སླབ་གནང་།"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "བཀྲིན་ཆེ། མ་དངུལ་རྒྱབ་སྐྱོར་གྱི་སྐོར་ལས་ཁྱོད་ལུ་འབྲེལ་བ་འཐབ་འོང་།"
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "དྲི་བ་དྲིས་ལན།"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "ལན་ངེས་བདེན་ སྐུགས་ དང་ མཐར་འཁྱོལ་སྐུགས། བལྟ་མི་གིས་སྐུགས་མཐོངམ་ཨིན།"
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "ཕརཱནསི་གི་རྒྱལ་ས་ག་ཏེ་སྨོ།"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "ཨང་གྲངས་འདི་ཚུ་ལས་རྐྱང་གྲངས་ག་ཅི་ར་སྨོ།"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "བདུན་ཕྲག་གཅིག་ལུ་ཉིནམ་ག་དེམ་ཅིག་ཡོདཔ་སྨོ།"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "ཁྱོད་ལུ་སྐུགས་ {quiz_total} ནང་ལས་ {quiz_score} ཐོབ་ཅི། ({quiz_percent}%) {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "སྐྱེལ་འདྲེན་ས་གནས།"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "འབྲེལ་མཐུད་འབད་མི་མར་འབབ་ཐོ་ཡིག ཁྲོམ་སྡེའི་ཐོ་ཡིག་འདི་རྒྱལ་ཁབ་དང་འཁྲིལཝ་ཨིན།"
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "ང་བཅས་ཀྱིས་ག་ཏེ་སྐྱེལ་དགོཔ་སྨོ།"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "ཕྱིར་འདྲེན།"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "འབྲི་ཤོག་ %d ནང་འདྲེན་འབད་ཡི།"
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "ས་སྒོ་མེད་ནི་འདི་གིས་ འབྲི་ཤོག་ %d བཞག་བཏང་ཡི།"
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "འདི་ SmokyForms ཕྱིར་འདྲེན་ཡིག་སྣོད་མེན། ཕྱིར་འདྲེན་གྱིས་བཟོ་མི་ .json ཡིག་སྣོད་སེལ་འཐུ་འབད།"
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "འབྲི་ཤོག་ནང་འདྲེན།"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "ས་ཁོངས་འདི་ ཡང་ན་ གཞན་ལུ་ཕྱིར་འདྲེན་གྱིས་བཟོ་མི་ .json ཡིག་སྣོད་སེལ་འཐུ་འབད། འབྲི་ཤོག་ཚུ་གསརཔ་སྦེ་ཁ་སྐོང་འབདཝ་ཨིན། ག་ཅི་ཡང་ཚབ་བཙུགས་མི་འབད།"
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "%s སྐྱེལ་བཙུགས་འབད་མ་ཚུགས། ལོག་འབད་བལྟ་གནང་།"
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – རྩིས་བཏོན་ཡོད་པའི་འབྲི་ཤོག་བཟོ་བྱེད།"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "འདྲུད་བཞག་ཐོག་ལས་འབྲི་ཤོག་བཟོ་བྱེད། རྩིས་བཏོན་རིན་མེད་ཚུད་ཡོད། མན་ངག་མ་བྲི་བར་ འབྲེལ་བ་ གོང་ཚད་ མངགས་ཉོའི་འབྲི་ཤོག་དང་རྩིས་འཕྲུལ་ཚུ་བཟོ།"
