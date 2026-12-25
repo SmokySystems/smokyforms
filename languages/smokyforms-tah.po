@@ -1,0 +1,3025 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: tah\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "A mā’iti i te hō’ē parau"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "Parau"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "Fa’a’ite i te upo’o parau"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "Fa’a’ite i te fa’ata’ara’a o te parau"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "E pāpa’ihia te fa’ata’ara’a i roto i te fa’anahora’a o te parau."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "’Aita ā tā ’oe e parau. A hāmani i te hō’ē i raro a’e ia SmokyForms i te tāpura fa’atere."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "A mā’iti i te parau nō te fa’a’ite i ’ō nei."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "Vāhi matamua"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "Mā’itira’a"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "Vāhi ta’a ’ē"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "Fa’anahora’a ’api"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "if … then … else"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(titaura’a, faufa’a mai te peu e parau mau, faufa’a mai te peu e ’aita)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "Fa’ahope"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(faufa’a, nūmera i muri i te toma)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "Iti roa a’e"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "Rahi roa a’e"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "Mahana i rotopū i te mau tai’o mahana"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(mahana ha’amata, mahana hope)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "Fa’ahope i raro"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "Fa’ahope i ni’a"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "Ma te tāpa’o ’ore"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "A’a tuea"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "Mā’itira’a mātāmua"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "Mā’itira’a piti"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "Mā’itira’a toru"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "Fa’ati’ara’a"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "Tē fa’ati’a nei au ia fa’aherehere ’e ia fa’a’ohipa teie tahua uira i tō’u mau ha’amāramaramara’a."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "Tuha’a pāpa’i"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "Upo’o tuha’a"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "A hi’opo’a i tā ’oe mau pahonora’a"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "E’ita roa e tupu"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "E tupu mau ā"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "Parau mātāmua"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "Parau piti"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "Parau toru"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "’Aita roa vau e fa’ati’a"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "’Aita vau e fa’ati’a"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "I rōpū"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "Tē fa’ati’a nei au"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Tē fa’ati’a roa nei au"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Fenua"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "’Oire"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "Tao’a mātāmua"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "Tao’a piti"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "Tao’a toru"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "Pupu fa’ahitihia"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: rahira’a reni"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: tā’āto’ara’a o %2$s"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: rahira’a faira"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "’e"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "’aore rā"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "Tuha’a pāpa’i vata"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "’Aita ā e ture numera"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "’Api i muri iho"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "Aroā"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "Fare tāhu’a, piha, ’e te vai atu ra"
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "Hau / Māta’eina’a / Tuha’a fenua"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "Nūmera fare rata"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "’Aita ā e vāhi"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "’Aita e i’oa"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "Ture titaura’a"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "A pata ’aore rā a tō i te mau vāhi mai te tāpura i te pae ’aui."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "Vāhi: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "Fa’anu’u i ni’a"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "Fa’anu’u i raro"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "Tāpiti"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "Tūmā"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "Mā’itira’a"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "Faufa’a i roto i te numerara’a"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "Matamua"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Pahonora’a ti’a"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "A mā’iti i te hōho’a"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "Hōho’a"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "Tātara i te mā’itira’a"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "Mā’itira’a %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "Tāpiri i te mā’itira’a"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "Te faufa’a, ’o te nūmera ïa o teie mā’itira’a i roto i te numerara’a, mai tōna moni ho’o. Nō te mau ’āfata tāpa’o, e ’āmuihia te faufa’a o te mau mā’itira’a ato’a i tāpa’ohia."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "Vāhi mo’e: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "A pata i te mau vāhi ’e te mau tāpa’o i raro nei nō te hāmani i te numerara’a."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "Hāmani nā roto i te patara’a"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "Pāpa’i i te ture numera"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "Fa’aho’i"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "Tāmā"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "Vāhi"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "A tāpiri nā mua i te mau vāhi nūmera, mā’itira’a ’aore rā tai’o mahana; e fā mai i ’ō nei."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "Tāpa’o numera"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "Mana"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "Toe’a"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "Toma (i rotopū i te mau faufa’a o te ’ohipa)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "Nūmera"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "Tāpiri i te nūmera"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "Titaura’a"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "’Ohipa numera"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "Tāpura moni ho’o"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "Tāpura"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "Reni mai te pahonora’a o"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "Pou mai te pahonora’a o"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "Hō’ē noa pou"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "Tu’u i te moni ho’o"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "Ture numera"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "E pāpa’ihia te mau vāhi mai teie {field_id}. Hi’ora’a: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "’Aita ā te ture numera i hope. A hi’opo’a i te mau ’āva’e, te mau toma ’e te mau tāpa’o numera."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "E mea ti’a te ture numera."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "A tāmata"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "Hope’a:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "’o ïa"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "’aita ’o ïa"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "e mea vata"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "e ’ere i te mea vata"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "e rahi a’e i te"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "e iti a’e i te"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "tei roto te"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "Fa’a’ite ’aore rā hūnā i teie vāhi ia au i te tahi atu mau pahonora’a."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "’Ohipa"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "Fa’a’ite i teie vāhi"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "Hūnā i teie vāhi"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "Tū’atira’a"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "mai te peu e tū’ati te mau ture ato’a"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "mai te peu e tū’ati te hō’ē ture"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "Faufa’a"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "Vāhi"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "Fa’aaura’a"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "Tātara i te ture"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "Tāpiri i te ture"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "I’oa vāhi"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "Huru"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "Tītauhia"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "’Āfa ’ā’ano"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "Tāpiri i te vāhi"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "A mā’iti i te hō’ē vāhi nō te taui i tōna fa’anahora’a."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "Upo’o parau"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "Upo’o parau o te ’api i muri iho"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "’Aita e fa’ahepohia. Te mau mea ato’a i raro a’e i teie tāpūra’a, e tae atu i te tāpūra’a i muri iho, hō’ē ïa ’api o te parau."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "Parau hou te mā’itira’a"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "Parau hi’ora’a"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "Faufa’a matamua"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "Fa’a’ite i te mau mā’itira’a mai te hōho’a"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "A mā’iti i te hō’ē hōho’a nō te mā’itira’a tāta’itahi. E pata te mau manihini i te hōho’a nō te pahono."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Tāpa’o nō te pahonora’a ti’a"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "A tāpa’o i te mau mā’itira’a ti’a i ni’a nei. ’Aita te vāhi ’aita e mā’itira’a ti’a e hōro’ahia te tāpa’o."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "Ta’ahira’a"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "Parau i te hiti o te ’āfata tāpa’o"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "Ua fa’ati’ahia te mau tū’ati, mai tā ’oe ture pāruru ha’amāramaramara’a."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "Parau pāpa’i"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "Ua fa’ati’ahia te HTML ’ōhie."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "Rahira’a feti’a"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "Parau i raro a’e i te 0"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "Parau i raro a’e i te 10"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "Mau parau (reni)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "Parau"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "Tātara i te parau"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "Tāpiri i te parau"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "Parau %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "Pahonora’a (pou)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "Pahonora’a"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "Tātara i te pahonora’a"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "Tāpiri i te pahonora’a"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "Pahonora’a %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "I’oa o te mau tāpura topa"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "Tātara i te tao’a"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Tāpiri i te tāpura topa"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "Fāito %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Hō’ē ’ē’a i te reni hō’ē, ta’a ’ē te mau tuha’a nā roto i te >, hi’ora’a: Germany > Berlin. E piti e tae atu i te maha tuha’a tāta’itahi."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Tao’a nō te fa’anaho"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Tao’a"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "Tāpiri i te tao’a"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "Tao’a %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "Ani i te reni piha ’aore rā fare tāhu’a"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "Ani i te hau, te māta’eina’a ’aore rā te tuha’a fenua"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "Ani i te fenua"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "Huru faira fa’ati’ahia"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "Hope’a i’oa faira, ta’a ’ē nā roto i te toma. Te mau huru ana’e tā WordPress iho e fa’ati’a tē nehenehe ia fa’a’ohipahia."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "Faira rahi roa a’e (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "Tē fa’ati’a nei tā ’oe server e tae atu i te %s MB."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "Rahira’a faira"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "Tāpiri i te rata uira fa’aārara’a"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "Tē vai noa ra te tū’ati o te faira i roto i te rata uira. E nehenehe te mau server rata e pāto’i i te mau faira rahi."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "Vāhi o te reni tāta’itahi"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "Reni iti roa a’e"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "Reni rahi roa a’e"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "Parau o te pitopito tāpiri"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "Tāpiri fa’ahou"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "Pitopito i muri iho"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "I muri iho"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "Pitopito ho’i i muri"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "I mua atu"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "Numerara’a"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "Nā mua i te hope’a"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "Hi’ora’a $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "I muri i te hope’a"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "Hi’ora’a € ’aore rā kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "Nūmera i muri i te toma"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "Fa’a’ite i te hope’a i roto i te parau"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "A tūpohe nō te ta’ahira’a tā te tahi atu ana’e mau numerara’a e fa’a’ohipa. Tei roto noa te hope’a i te rata uira."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "Parau tauturu"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "’Ā’ano"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "’Ā’ano tā’āto’a"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Hō’ē tuha’a toru"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "E piti tuha’a toru"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Hō’ē tuha’a maha"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "E toru tuha’a maha"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "ID o te vāhi"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "E fa’a’ohipahia i roto i te ture numera mai {%1$s} ’e i roto i te rata uira mai {field:%1$s}. Mai te peu e tauihia, e tauihia ato’a te mau ture numera o teie parau."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "E hōro’a te tāpura moni ho’o i te hō’ē faufa’a nō te pahonora’a tāta’itahi, ’aore rā nō te ’āmuira’a o nā pahonora’a e piti (hi’ora’a te tuha’a ’e te rahira’a pū’ohu). A fa’a’ohipa i roto i te numerara’a nā roto i te \"Tāpura moni ho’o\". E ti’a ia pāpa’ihia te i’oa o te mau reni ’e te mau pou mai te mau mā’itira’a o te mau vāhi iho."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "I’oa"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "Reni mai te mau mā’itira’a o"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "Pou mai te mau mā’itira’a o"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "I’oa pou"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "I’oa reni"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "Reni %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "Tāpiri i te reni"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "Pou %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "Tāpiri i te pou"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "Tātara i te reni hope’a"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "Tātara i te pou hope’a"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "Tūmā i te tāpura"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "Reni 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "Tāpiri i te tāpura moni ho’o"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "Hūnā i te mau tāpa’o ’aravihi"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "Fa’a’ite i te mau tāpa’o ’aravihi"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "Tāpa’o ’aravihi"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "Tahi atu"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "A ’imi i te ’api ’aore rā a tāpiri i te vāhi"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "Tumu parau"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "Fa’a’ohipa i te huru o te tumu parau"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "Huru pitopito"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "Mai te mātāmua, hō’ē ā huru te mau pitopito ’e tō tā ’oe tumu parau. A mā’iti i te ’ū mai te peu ana’e e hina’aro ’oe i te huru ’ē."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "I muri"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "I muri ’ia tae mai te ’iore"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "Parau ’ia tae mai te ’iore"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "Hi’ora’a nā mua"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "Haere i te hō’ē ’api ia au i te pahonora’a"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "E fa’a’ohipahia te ture mātāmua e tū’ati. Mai te peu ’aita e tū’ati, e fa’a’ohipahia te ’api i ni’a nei ’aore rā te poro’i."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "Vāhi o te ’api"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "Rahi"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "Fa’ata’ara’a o te parau"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "’Aita e fa’ahepohia. E fa’a’itehia i ni’a a’e i te parau mai te peu e ora te \"Fa’a’ite i te fa’ata’ara’a o te parau\" i roto i te tuha’a, ’aore rā nā roto i te %s. Ua fa’ati’ahia te HTML."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "Parau o te pitopito"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "Poro’i i muri i te hāponora’a"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "Ua fa’ati’ahia te HTML, hi’ora’a <strong>, <a href=\"...\"> ’aore rā <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Huru uiuira’a"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "A tāpa’o i te mau mā’itira’a ti’a o te mau vāhi radio, tāpura topa ’e ’āfata tāpa’o. E noa’a i te manihini te mau tāpa’o, ’e e nehenehe tā ’oe e fa’a’ite nā roto i te {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} ’e {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Tāpa’o manuia (hanere)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Poro’i mai te peu ua manuia"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Poro’i mai te peu ’aita i manuia"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "’Aore rā haere i teie ’api i muri i te hāponora’a"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "Vaiiho vata nō te fa’a’ite i te poro’i."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "Fa’a’ite i te reni haerera’a i mua"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "Nō te mau parau e tāpūra’a ’api tō rātou: \"Ta’ahira’a 1 o te 3\" i ni’a a’e i te parau."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "Te mau ta’ata ana’e i tomo tē nehenehe e fa’a’ī i teie parau"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "Parau huna o te parau"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "’Aita e fa’ahepohia. E ti’a i te mau manihini ia pāpa’i hou a ’ite ai i te parau. Vaiiho vata mai te peu ’aita e parau huna."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "Pāruru i teie parau nā roto i te CAPTCHA i fa’anahohia i roto i te Fa’anahora’a."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "’Aita ā e CAPTCHA i fa’anahohia. E nehenehe tā ’oe e tāpiri i raro a’e ia SmokyForms > Fa’anahora’a. E pāruru noa te vāhi hereti’a ’e te hi’opo’ara’a hora i te mau parau ato’a."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "Fa’aārara’a ia ’oe"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "E hāpono te SmokyForms tāmoni ’ore i te mau fa’aōra’a ato’a ia ’oe nā roto i te rata uira, ’aita rā e fa’aherehere. E fa’aherehere o SmokyForms Pro (fātata i te tae mai) i te mau fa’aōra’a ato’a i roto i tā ’oe pū fa’aterera’a, ma te ’imira’a ’e te hāponora’a CSV. Mai te peu ’aita te rata uira i manuia, e tāpe’ahia te fa’aōra’a i raro a’e ia SmokyForms > ’Aita i tae."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "A hāpono mai i te rata uira nō te fa’aōra’a tāta’itahi"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "Hāpono ia"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "A fa’ata’a ’ē i te mau vāhi e rave rahi nā roto i te toma."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "Upo’o parau"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "Poro’i"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "Ha’apāpūra’a i te manihini"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "Hāpono i te rata uira ha’apāpūra’a i te manihini"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "Vāhi mai te vāhi fa’a’ī"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "A tāpiri nā mua i te hō’ē vāhi Rata uira i te parau."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "Tāpiri i te parau ’āpī"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "A ha’amata i te hō’ē parau ineine ’aore rā i te hō’ē parau vata. E mea tāmoni ’ore te mau hi’ora’a ato’a, ’e te mau mātini numera ato’a."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "’Aita i nehenehe ia fa’aherehere i te parau."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "Te mau parau ato’a"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "I’oa o te parau"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "Tāpa’o poto"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "Hi’o"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "Te fa’ahereherehia nei…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "Fa’aherehere i te parau"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "Tāpura moni ho’o"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "Fa’anahora’a"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "A tāpiri i te ’api nā roto i te tuha’a SmokyForms ’aore rā te tāpa’o poto."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "Tē vai ra tā ’oe mau tauira’a ’aita i fa’ahereherehia."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "A tomo mai nō te fa’a’ī i teie parau."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Tomo"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "E ’ere te parau huna i te mea ti’a."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Ua pāruruhia teie parau. A pāpa’i i te parau huna nō te ’īriti."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "’Īriti i te parau"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "’Aita teie parau e vai ra."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "Parau ’aita e upo’o"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "Ua fa’ahereherehia te parau."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "Taui i te parau &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "’Aita ’oe i fa’ati’ahia ia rave i te reira."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "Taui i te parau"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "Te ’īritihia nei te hāmanira’a parau…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "E tītauhia o JavaScript nō te hāmanira’a parau."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "A tāpa’o i te hō’ē parau i te iti roa a’e nō te fa’aō mai."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "A mā’iti i te hō’ē faira nō te fa’aō mai."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "E mea rahi roa te faira. E iti a’e te faira hāponora’a i te 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "’Aita e parau i nehenehe ia tai’ohia i roto i teie faira."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Fa’aō mai i te tahi atu mau plugin"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "A fa’anu’u mai i tā ’oe mau parau mai te tahi atu plugin parau, ’e te mau numerara’a ato’a, ma te ’aufau ’ore nō te hāponora’a. E hōho’ahia te mau parau ’ei parau ’āpī; ’aita e mea e tauihia ’aore rā e tūmāhia i roto i te tahi atu plugin."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Fa’aō mai i te mau parau i tāpa’ohia"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "’Aita e parau nō Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ’aore rā Ninja Forms i ’itehia i ni’a i teie tahua."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "A fa’atomo ia SmokyForms i ni’a i te tahua e parau tōna, ’aore rā a fa’aō mai i te hō’ē faira hāponora’a i raro nei."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Fa’aō mai i te faira hāponora’a"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "A mā’iti i te faira .json i hāmanihia nā roto i te hāponora’a o WPForms ’aore rā Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Fa’aō mai"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Ua oti te fa’aōra’a mai."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "’Aita i tae"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (hōho’a)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "Mau parau"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "Fa’anahora’a SmokyForms"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "Hāponora’a rata uira"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "Pārurura’a spam"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "Tē vai ra i roto i te parau tāta’itahi te hō’ē vāhi hereti’a hunahia ’e te hō’ē hi’opo’ara’a hora. E nehenehe tā ’oe e tāpiri i te CAPTCHA; e fa’a’ohipahia i ni’a i te mau parau i reira tōna fa’aorara’ahia i roto i te fa’anahora’a."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "Uira’a numera"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "Ui i te hō’ē uira’a numera ’ōhie"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "E numera te mau manihini i te hō’ē numerara’a iti mai te 7 + 4. ’Aita e tītauhia te tāpe’a moni ’aore rā te tāviri, ’e e tere ’oia ana’e ’aore rā ’e te CAPTCHA."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "Tāviri tahua"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "Tāviri huna"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "Ua fa’ahereherehia. Vaiiho vata nō te tāpe’a."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "Hi’opo’ara’a hora"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "tetoni"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "E tai’ohia ’ei spam te mau parau i hāpono-’oi’oi-hia i teie i muri i te ’īritira’a o te ’api. E tūpohe te 0 i te hi’opo’ara’a."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "’Ohipa hi’opo’ara’a"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Hāpono i te mau ’ohipa o te parau ia Google Analytics ’e Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "E hāponohia te mau ’ohipa smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit ’e smokyforms_error i tā ’oe tāpa’o hi’opo’ara’a mai te peu e tei ni’a i te ’api (gtag ’aore rā dataLayer). ’Aita e mea e ’īritihia ’e ’aita e ha’amāramaramara’a e haere i te tahi atu vāhi."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "Parau ’ōpanihia"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "Hō’ē parau ’aore rā pereota i te reni hō’ē. ’Aita e hāponohia te parau mai te peu e tei roto te hō’ē o rātou i te mau pahonora’a pāpa’i."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "Hi’opo’a i te mau pahonora’a pāpa’i nā roto ia Akismet"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "E hāponohia te mau pahonora’a pāpa’i ’e te vāhi o te manihini ia Akismet nō te hi’opo’a."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "A fa’atomo ’e a fa’anaho i te plugin Akismet nō te fa’a’ohipa i te reira."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "Fa’aārara’a ’aita i tae"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "E hāpono te SmokyForms tāmoni ’ore i te mau fa’aōra’a ato’a ia ’oe nā roto i te rata uira, ’aita rā e fa’aherehere. E fa’aherehere o SmokyForms Pro (fātata i te tae mai) i te mau fa’aōra’a ato’a i roto i tā ’oe pū fa’aterera’a, ma te ’imira’a ’e te hāponora’a CSV. Mai te peu ’aita te rata uira fa’aārara’a i nehenehe ia hāponohia, e tāpe’ahia te fa’aōra’a ’ia ’ore ’ia mo’e, ’e e nehenehe tā ’oe e hāpono fa’ahou i raro a’e ia SmokyForms > ’Aita i tae."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "Tāpe’a e"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "mahana"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "Faira fa’autahia"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "E fa’ahereherehia te mau faira ’e te mau tārimara’a i hāponohia ’e te parau i roto i te vaira’a uploads/smokyforms ma te mau tū’ati fifi ia mana’o, ’e tei roto i te rata uira te mau tū’ati."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "Tūmā i te mau faira fa’autahia i muri i te"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "E tāpe’a te 0 i te mau faira e tae roa i te taime e tūmā ai ’oe iho."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: e %s fa’aōra’a ’aita i nehenehe ia hāponohia ia ’oe nā roto i te rata uira."
+msgstr[1] "SmokyForms: e %s fa’aōra’a ’aita i nehenehe ia hāponohia ia ’oe nā roto i te rata uira."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "Fa’a’ite"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "Ua hāponohia te fa’aōra’a ’e ua tātarahia i roto i teie tāpura."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "’Aita ā te fa’aōra’a i nehenehe ia hāponohia. A hi’opo’a i te fa’anahora’a hāponora’a rata uira."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "Ua tūmāhia te fa’aōra’a."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "Fa’aōra’a ’aita i tae"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "Ua hāponohia teie mau fa’aōra’a nā roto i tā ’oe mau parau, ’aita rā te rata uira fa’aārara’a ia ’oe i manuia. E tāpe’ahia rātou i ’ō nei ’ia ’ore ’ia mo’e, ’e e tūmāhia i muri i te rahira’a mahana i fa’anahohia i roto i te Fa’anahora’a."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "’Aita e mea i ’ō nei. Ua tae te mau fa’aārara’a ato’a."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "Hi’opo’a i te fa’anahora’a hāponora’a rata uira"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "Parau tūmāhia"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "Tumu:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "Hāpono fa’ahou"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "Tūmā roa i teie fa’aōra’a?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "’Ē, tūmā"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "’Aita i nehenehe ia hi’opo’a i te parau. A ’īriti fa’ahou i te ’api ’e a tāmata fa’ahou."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "A pahono i te uira’a numera."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "E ’ere te pahonora’a i te uira’a numera i te mea ti’a."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "A ha’apāpū mai ē e ’ere ’oe i te rōpoti."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "’Aita te hi’opo’ara’a rōpoti i manuia. A tāmata fa’ahou."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "Pāpa’i reni hō’ē"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "Pāpa’i pararafa"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "Rata uira"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "Niuniu"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "Tahua uira"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "Tāpura topa"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "Mā’itira’a rau"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "’Āfata tāpa’o"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "Fa’ahe’e"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "Hōro’ara’a tāpa’o"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "Fāito Likert"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Tāpura topa tū’atihia"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "Fa’anahora’a fāito"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "Tai’o mahana"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "Vāhi nohora’a"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "Vāhi hunahia"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "’Āfata fa’ati’ara’a"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "Fa’autara’a faira"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "Tārimara’a"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "Hi’o fa’ahou i te mau pahonora’a"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "Tāpūra’a ’api"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "E tītauhia ia fa’a’ī i teie vāhi."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "A fa’a’ī mai i te %s reni i te iti roa a’e."
+msgstr[1] "A fa’a’ī mai e %s reni i te iti roa a’e."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "A fa’a’ī mai i te %s reni i te rahi roa a’e."
+msgstr[1] "A fa’a’ī mai e %s reni i te rahi roa a’e."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "A pahono i te mau reni ato’a."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "A mā’iti i te mau mā’itira’a ato’a."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "A fa’a’ī i te vāhi nohora’a tā’āto’a."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "’Aita i nehenehe ia tai’o i te tārimara’a. A tārima fa’ahou."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "A pāpa’i i te hō’ē rata uira ti’a."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "A pāpa’i i te hō’ē vāhi tahua uira ti’a."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "A pāpa’i i te hō’ē nūmera niuniu ti’a."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "A pāpa’i i te hō’ē nūmera."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "A pāpa’i i te nūmera ’aita i raro a’e i te %s."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "A pāpa’i i te nūmera ’aita i ni’a a’e i te %s."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "A pāpa’i i te hō’ē tai’o mahana ti’a."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "A mā’iti i te hō’ē o te mau mā’itira’a."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "’Ē"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "’Aita"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "’Imi i te mau parau"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "’Aita ā e parau."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "’Aita e parau i roto i te vaira’a pehu."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "Tu’u atu"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "Māuruuru! Ua hāponohia tā ’oe poro’i."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "Fa’aōra’a ’āpī: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "Māuruuru nō tā ’oe poro’i"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"’Ia ora na,\n"
+"\n"
+"māuruuru nō te fa’aārara’a mai ia mātou. Ua tae mai tā ’oe poro’i ’e e pahono ’oi’oi atu mātou.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "’Aita i nehenehe ia taui i te hō’ē titaura’a o te pupu \"%s\"."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "E rave rahi mau huru titaura’a tō te pupu \"%s\"; te mea mātāmua ana’e tei tāpe’ahia."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "’Aita e tū’atira’a tō te tāpa’o \"%s\", ua vaiihohia."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "’Aita e tū’atira’a tō te vāhi \"%1$s\" (%2$s), ua vaiihohia."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "’Aita te mau ture titaura’a o \"%s\" i afa’ihia mai. A tāpiri i roto i te hāmanira’a."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "E faufa’a e ’ere i te nūmera tō te tahi mau mā’itira’a o \"%s\"; e 0 tō rātou faufa’a i roto i te numerara’a."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "’Aita te ture numera o \"%1$s\" i nehenehe ia tauihia, ua vaiihohia ia vata. Matamua: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "’Aita te tahi mau ture titaura’a o \"%s\" i nehenehe ia afa’ihia mai. A hi’opo’a i roto i te hāmanira’a."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Ua riro te tao’a \"%s\" ’ei vāhi nūmera. ’Aita te mau ’aufaura’a e afa’ihia mai."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Te fa’aārara’a mātāmua ana’e tei afa’ihia mai."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "’Aita te mau ture titaura’a ’e te mau numerara’a a Ninja Forms i afa’ihia mai. A tāpiri i roto i te hāmanira’a."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Ua vaiihohia te tā’āto’ara’a ’aufaura’a \"%s\". A fa’a’ohipa i te vāhi numerara’a nō te ’āmui i te mau moni ho’o."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Ua vaiihohia te vāhi ’aufaura’a \"%s\". E fāri’i o SmokyForms Pro i te ’aufaura’a nā roto ia PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "’Aita te vāhi pahonora’a o te fa’aārara’a i afa’ihia mai."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "’Aita e vāhi i nehenehe ia tai’ohia i roto i teie parau."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Parau i fa’aōhia mai"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "Rata uira tāmatara’a"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "E rata uira tāmatara’a teie. Mai te peu e nehenehe tā ’oe e tai’o, tē tere ra te hāponora’a rata uira."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "Ua fa’ahereherehia te fa’anahora’a."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "Ua hāponohia te rata uira tāmatara’a ia %s. A hi’o i te ’āfata rata ’e te vaira’a spam."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "’Aita i nehenehe ia hāpono i te rata uira tāmatara’a."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "E rave rahi mau fatu server e hāpono tāere i te mau rata uira a WordPress, ’aore rā i roto i te vaira’a spam. Nā te hāponora’a nā roto i te tāpe’a SMTP o tā ’oe taiete rata uira e fa’atītī’aifaro i te reira, ma te plugin SMTP ’ē ’ore."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "Tē ora nei o %s ’e nāna e hāpono i te rata uira, nō reira ’aita teie fa’anahora’a e fa’a’ohipahia."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "Hāpono i te rata uira nā roto i te hō’ē tāpe’a SMTP"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "Te mau rata uira ana’e a te mau plugin SmokySystems"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "Te mau rata uira ato’a o teie tahua"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "Server SMTP"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "Port"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "Fa’ahunara’a"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "’Aita e fa’ahunara’a"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "I’oa tomora’a"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "Parau huna"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "Ua fa’anahohia te parau huna i roto i te wp-config.php."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "Ua fa’ahereherehia te hō’ē parau huna. Vaiiho vata nō te tāpe’a."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "Tātara i te parau huna i fa’ahereherehia"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "Rata uira o te ta’ata hāpono"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "A fa’a’ohipa i te hō’ē vāhi o te tāpe’a SMTP, ’aita ana’e, e rave rahi mau taiete e pāto’i i te rata uira."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "I’oa o te ta’ata hāpono"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "Hāpono i te rata uira tāmatara’a"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "Te mau pahonora’a ato’a"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "Faufa’a ta’a ’ē (nūmera fa’ahitira’a nō te fa’aōra’a tāta’itahi)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Uiuira’a: tāpa’o noa’a"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Uiuira’a: tāpa’o hope"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Uiuira’a: hanere"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Uiuira’a: reta fāito (A e tae atu i te F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Uiuira’a: poro’i manuia ’aore rā ’aita"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "ID o te parau"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "Tai’o mahana ’e te hora"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "Tai’o mahana ia au i tā ’oe huru"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "I’oa o te tahua"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "Vāhi o te tahua"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "Rata uira o te fa’atere tahua"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "’Api o te parau"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "Upo’o o te ’api parau"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "ID o te ’api parau"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "Parameter i roto i te vāhi o te ’api"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "’Api i tae mai ai te manihini"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "Ta’ata pāpa’i o te ’api parau"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "Rata uira o te ta’ata pāpa’i ’api"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "ID o te ta’ata pāpa’i ’api"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "Fenua o te manihini (e piti reta, mai te peu e fa’a’ite mai tā ’oe fatu server)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "Vāhi IP o te manihini"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "Ta’ata i tomo: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "Ta’ata i tomo: i’oa fa’a’itehia"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "Ta’ata i tomo: i’oa tā’āto’a"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "Ta’ata i tomo: i’oa topa"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "Ta’ata i tomo: i’oa fēti’i"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "Ta’ata i tomo: rata uira"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "Ta’ata i tomo: vāhi ha’amāramaramara’a"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "Vāhi tomora’a"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "Vāhi haerera’a i rāpae"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "Vāhi tāpa’ora’a i’oa"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "Vāhi parau huna mo’e"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "’Aita te tahua i nehenehe e hāpono i te rata uira."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "’E’e, ’aita ’oe i fa’ati’ahia ia tomo i teie ’api."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "’Aita i ’itehia"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Maita’i roa, ua manuia ’oe!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "’Aita ’oe i manuia i teie taime."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: ’aita teie parau e vai ra."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "Vaiiho noa i teie vāhi"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "A hi’opo’a i te parau ’e a tāmata fa’ahou."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "%s feti’a"
+msgstr[1] "%s feti’a"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "A mā’iti…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "Fa’anu’u i ni’a: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "Fa’anu’u i raro: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "Tei te nūmera %2$s o te %3$s o %1$s i teienei."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "Huru faira fa’ati’ahia: %1$s. E tae atu i te %2$s MB nō te faira hō’ē."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "E nehenehe tā ’oe e fa’auta e %s faira i te rahi roa a’e."
+msgstr[1] "E nehenehe tā ’oe e fa’auta e %s faira i te rahi roa a’e."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "E tītauhia o JavaScript nō te tārima. A fa’aora i roto i tā ’oe ’imira’a uira."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "Tātara i teie reni"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "Uira’a pāruru"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "Te hāponohia nei…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "’Aita i nehenehe ia hāpono i te parau. A tāmata fa’ahou."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "Ta’ahira’a %1$s o te %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "E rahi a’e o %1$s i te %2$s MB."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: ’aita teie huru faira i fa’ati’ahia."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "’Aita"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "’Aita i nehenehe ia hāpono i tā ’oe poro’i nō te mea tē vai ra te hō’ē parau ’aita i fa’ati’ahia."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Ua tāpa’ohia tā ’oe poro’i ’ei spam, ’aita i nehenehe ia hāpono."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "’Ua vitiviti roa. A tīa’i ri’i ’e a hāpono fa’ahou i te parau."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "’Ua rahi roa te mau hāponora’a. A tīa’i hō’ē miniti ’e a tāmata fa’ahou."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "Parau vata"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "A ha’amata i te hō’ē parau vata."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "Parau fa’aārara’a"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "I’oa, rata uira, niuniu ’e poro’i."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "Anira’a moni fa’ata’a"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "Nā te tāvinira’a, te mau tāpirira’a ’e te rahira’a e hōro’a i te moni ho’o mana’ohia."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "Tāvinira’a"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "Tāmāra’a ’ōhie"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "Tāmāra’a hōhonu"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "Rahira’a (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "Tāpirira’a"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "Ha’amāramarama"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "Taupe’e"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "Umu"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "Moni ho’o mana’ohia"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "Parau anira’a tao’a"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "Tao’a ’e te rahira’a, te afa’ira’a ’e te fa’aitira’a moni ’ia hau i te hō’ē faito."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "Tao’a A – 12.00 te hō’ē"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "Tao’a B – 18.50 te hō’ē"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "Afa’ira’a"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "Haere e ti’i"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "Matauhia"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "’Oi’oi"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "’Āmuira’a hou"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "Fa’aitira’a moni (10% i ni’a a’e i te 100)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "Tā’āto’ara’a"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "Tāpe’ara’a piha ’e te mau pō"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "Nā te mahana taera’a mai ’e te mahana revara’a e hōro’a i te rahira’a pō ’e te moni ho’o."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "Anira’a tāpe’ara’a piha"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "Taera’a mai"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "Revara’a"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "Piha"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "Matauhia – 80 i te pō hō’ē"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "Suite – 140 i te pō hō’ē"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "Pō"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "Moni ho’o"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "Moni afa’ira’a mai te tāpura o te mau tuha’a fenua ’e te rahira’a pū’ohu."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "Moni afa’ira’a"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "Tuha’a"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "Tuha’a 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "Tuha’a 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "Tuha’a 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "Pū’ohu"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "Iti"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "Au noa"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "Rahi"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "Mau moni afa’ira’a"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "Mātini numera BMI"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "Fāito o te tino mai te roa ’e te teimaha."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "Roa (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "Teimaha (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "Tā ’oe BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "Hāpono"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "Mātini numera tārahu"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "’Aufaura’a ’āva’e mai te rahira’a moni, te tāpa’o hau ’e te roa o te taime."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "Rahira’a moni tārahu"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "Tāpa’o hau i te matahiti (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "Roa o te taime (’āva’e)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "’Aufaura’a ’āva’e"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "Mana’o o te mau ta’ata ho’o"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "Hōro’ara’a feti’a ’e te mau uira’a i muri iho ia au i te rahira’a feti’a."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "E aha tā ’oe fāito nō tā ’oe ’ohipa i ’ite?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "E aha tā ’oe i au roa a’e?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "E aha te mea e ti’a ia mātou ia ha’amaita’i?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "E parau ānei ’oe i tō ’oe hoa nō ni’a ia mātou?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "Māuruuru nō tō ’oe mana’o!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Uiuira’a Net Promoter Score"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Tāpa’o fa’aitoitora’a mai te 0 i te 10 ’e te hō’ē uira’a i muri iho ia au i te tāpa’o."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "E tupu ānei ’ia parau ’oe i tō ’oe hoa ’aore rā hoa ’ohipa nō ni’a ia mātou?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "E aha tā ’oe e au roa a’e nō ni’a ia mātou?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "E aha tā mātou e nehenehe e ha’amaita’i?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "Rata uira (’aita e fa’ahepohia)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Uiuira’a māuruurura’a"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Fāito Likert, fa’anahora’a fāito ’e te hō’ē uira’a matara."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "E aha te rahira’a o tō ’oe fa’ati’ara’a i teie mau parau?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "Ua tū’ati te tāvinira’a i tā’u i mana’o."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "E mea tauturu maita’i te mau rave ’ohipa."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "E mea ti’a te moni ho’o."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "A fa’anaho i teie mau mea ia au i tō rātou faufa’a nō ’oe."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Huru maita’i"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Vitiviti"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Tauturura’a"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "E mea atu ā ānei tā ’oe e hina’aro e parau mai?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "Anira’a ’ohipa"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "E piti ’api ’e te fa’autara’a CV."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "Tā ’oe anira’a"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "Tōro’a tā ’oe e ani nei"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "Tā ’oe CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "Rata anira’a"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "Māuruuru! Ua tae mai tā ’oe anira’a."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "Tāpa’ora’a i’oa nō te ’ōro’a"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "A tāpa’o i te i’oa o te mau ta’ata e rave rahi i te hō’ē taime; e pe’e te tā’āto’ara’a i te mau tītē."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "Mau ta’ata tae mai"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "Tāpiri i te ta’ata"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "I’oa tā’āto’a"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "Tītē"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "Ta’ata pa’ari – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "Tamari’i – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Ō"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Moni fa’ata’ahia ’aore rā mā’itihia, hō’ē taime ’aore rā tāmau."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Rahira’a moni ō"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Tahi atu rahira’a"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "E hia taime?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Hō’ē taime"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "I te ’āva’e tāta’itahi"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "I te matahiti tāta’itahi"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Māuruuru nō tā ’oe tauturu ’aau maita’i!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Tāpa’ora’a i’oa nō te rata ’āpī"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "A ’ohi i te mau rata uira ’e te hō’ē ’āfata fa’ati’ara’a."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "I’oa topa"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "E aha tā ’oe e hina’aro ia fa’aro’o?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Parau ’āpī"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Ho’o māmā"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "’Ōro’a"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Tē fa’ati’a nei au ia fāri’i i te mau rata uira ’e e nehenehe tā’u e fa’aea i te mau taime ato’a."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Ua tāpa’ohia tō ’oe i’oa. Māuruuru!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Anira’a mero"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Ha’amāramaramara’a, vāhi nohora’a ’e te huru mero."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Huru mero"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Ta’ata hō’ē"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "’Utuāfare"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Piahi"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Nō te aha ’oe i hina’aro ai e tomo mai?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Parau fa’ati’ara’a"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Hō’ē parau nō te tai’o, hō’ē ’āfata tāpa’o, hō’ē tārimara’a ’e te hō’ē tai’o mahana."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "A pāpa’i i ’ō nei i te parau e ti’a i te ta’ata ia tai’o."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Ua tai’o vau ’e tē fa’ati’a nei au i te parau i ni’a nei."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Māuruuru. Ua pāpa’ihia tā ’oe fa’ati’ara’a."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Parau fa’a’itera’a"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Hō’ē fāito ’e te tahi mau parau nō ’ō mai i tā ’oe mau ta’ata ho’o."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "E aha tā ’oe fāito nō mātou?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Tā ’oe parau fa’a’itera’a"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "E nehenehe tā ’outou e ha’aparare i tā’u parau fa’a’itera’a i ni’a i tā ’outou tahua uira."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Māuruuru nō tā ’oe parau fa’a’itera’a!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Tomora’a i roto i te tata’ura’a"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Tomora’a ’e te fa’ati’ara’a i te mau ture tata’ura’a."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Tā ’oe tomora’a"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Tē fāri’i nei au i te mau ture o te tata’ura’a."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Ua tae mai tā ’oe tomora’a. ’Ia manuia!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Anira’a parau hōro’a"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Te rahira’a moni, te ta’ata fāri’i ’e te hō’ē poro’i nāna."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Rahira’a moni"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "I’oa o te ta’ata fāri’i"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "Rata uira o te ta’ata fāri’i"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Poro’i iho"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Tāpa’ora’a i’oa nō te webinar"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "I’oa, rata uira, taiete ’e te hō’ē uira’a i te ta’ata a’o."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Taiete"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Nāhea ’oe i fa’aro’o ai nō ni’a ia mātou?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Mātini ’imira’a"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Reva tōtiare"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Hoa ’aore rā hoa ’ohipa"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Hō’ē uira’a i te ta’ata a’o"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Ua tāpa’ohia tō ’oe i’oa. E hāpono atu mātou i te mau ha’amāramaramara’a nā roto i te rata uira."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Anira’a tauturu"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Tumu parau, fāito faufa’a, fa’ata’ara’a ’e te hōho’a o te ’opi."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Tumu parau"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "’Aufaura’a parau"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Fifi rorouira"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Tāpe’a"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Fāito faufa’a"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Ha’eha’a"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Matauhia"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Teitei"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Hōho’a o te ’opi"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Māuruuru! Ua tae mai tā ’oe anira’a ’e e pahono ’oi’oi atu mātou."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Tāpa’ora’a i’oa nō te ha’api’ira’a"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "A mā’iti i te hō’ē ha’api’ira’a ’e te hora tā ’oe e hina’aro."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Ha’api’ira’a"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Ha’api’ira’a nō te feiā ha’amata"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Ha’api’ira’a rōpū"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Ha’api’ira’a teitei"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Hora hina’arohia"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Mahana ’ohipa"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Ahiahi"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Hope’a hepetoma"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "E mea ānei e ti’a ia mātou ia ’ite?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Māuruuru! Ua tae mai tā ’oe tāpa’ora’a i’oa."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Uira’a nō te ’ōpuara’a"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Huru ’ōpuara’a, moni, mahana ha’amata ’e te mau ha’amāramaramara’a."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Huru ’ōpuara’a"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Tahua uira ’āpī"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Fa’a’āpīra’a hōho’a"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Fare toa uira"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Mahana ha’amata hina’arohia"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Moni fa’ata’ahia"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Ha’amāramaramara’a ’ōpuara’a"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Fa’ata’ara’a poto (’aita e fa’ahepohia)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Māuruuru! E hi’opo’a mātou i tā ’oe ’ōpuara’a ’e e pahono atu."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Anira’a turura’a moni"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Nō te mau fa’anahonahora’a e hina’aro e turu ia ’oe."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Fa’anahonahora’a"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Pū’ohu turura’a"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Veo"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Ārio"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "’Auro"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "A fa’a’ite mai nō ni’a i tā ’oe fa’anahonahora’a"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Māuruuru! E fa’aāra atu mātou ia ’oe nō ni’a i te turura’a."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Uiuira’a"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Pahonora’a ti’a, tāpa’o ’e te tāpa’o manuia. E ’ite te manihini i te mau tāpa’o."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "E aha te ’oire pū nō Farāni?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Teihea o teie mau nūmera e nūmera premier?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "E hia mahana i roto i te hepetoma?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Ua noa’a ia ’oe {quiz_score} o te {quiz_total} tāpa’o ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Vāhi afa’ira’a"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Tāpura topa tū’atihia: e pe’e te tāpura ’oire i te fenua."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "I hea mātou e afa’i ai?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "Hāpono i rāpae"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "E %d parau i fa’aōhia mai."
+msgstr[1] "E %d parau i fa’aōhia mai."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "E %d parau i ’ōu’ahia nō te mea ’aita e vāhi."
+msgstr[1] "E %d parau i ’ōu’ahia nō te mea ’aita e vāhi."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "E ’ere teie i te faira hāponora’a SmokyForms. A mā’iti i te faira .json i hāmanihia nā roto i te Hāpono i rāpae."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "Fa’aō mai i te mau parau"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "A mā’iti i te faira .json i hāmanihia nā roto i te Hāpono i rāpae i ni’a i teie tahua ’aore rā te tahi atu. E tāpirihia te mau parau ’ei parau ’āpī; ’aita e mea e mono."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "’Aita i nehenehe ia fa’auta ia %s. A tāmata fa’ahou."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – Hāmanira’a parau ’e te mau numerara’a"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "Hāmanira’a parau nā roto i te tōra’a ’e te tu’ura’a, ’e te mau numerara’a tāmoni ’ore. A hāmani i te mau parau fa’aārara’a, moni fa’ata’a ’e anira’a tao’a ’e te mau mātini numera ma te pāpa’i ’ore i te ture numera."
