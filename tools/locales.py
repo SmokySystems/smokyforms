@@ -82,4 +82,5 @@ LOCALES = {
     'te': {'module': 'te', 'plural': 'n != 1'},
     'kn': {'module': 'kn', 'plural': 'n != 1'},
     'ml_IN': {'module': 'ml', 'plural': 'n != 1'},
+    'mr': {'module': 'mr', 'plural': 'n != 1'},
 }
