@@ -114,4 +114,5 @@ LOCALES = {
     'haz': {'module': 'haz', 'plural': 'n != 1'},
     'skr': {'module': 'skr', 'plural': 'n != 1'},
     'bcc': {'module': 'bcc', 'plural': 'n != 1'},
+    'sah': {'module': 'sah', 'plural': 'one'},
 }
