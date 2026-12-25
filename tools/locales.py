@@ -108,4 +108,5 @@ LOCALES = {
     'gd': {'module': 'gd', 'plural': 'one'},
     'szl': {'module': 'szl', 'plural': 'pl'},
     'arg': {'module': 'arg', 'plural': 'n != 1'},
+    'fo': {'module': 'fo', 'plural': 'n != 1'},
 }
