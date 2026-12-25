@@ -95,4 +95,5 @@ LOCALES = {
     'ps': {'module': 'ps', 'plural': 'n != 1'},
     'tt_RU': {'module': 'tt', 'plural': 'one'},
     'kir': {'module': 'kir', 'plural': 'one'},
+    'ug_CN': {'module': 'ug', 'plural': 'one'},
 }
