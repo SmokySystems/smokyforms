@@ -117,4 +117,5 @@ LOCALES = {
     'sah': {'module': 'sah', 'plural': 'one'},
     'kab': {'module': 'kab', 'plural': 'n > 1'},
     'lug': {'module': 'lug', 'plural': 'n != 1'},
+    'bo': {'module': 'bo', 'plural': 'one'},
 }
