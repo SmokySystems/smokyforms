@@ -1,0 +1,3039 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: dsb\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "Wubjeŕśo formular"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "Formular"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "Titel formulara pokazaś"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "Wopisanje formulara pokazaś"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "Napišćo wopisanje w nastajenjach formulara."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "Hyšći njamaśo formulary. Napórajśo jaden pód SmokyForms w administraciskem meniju."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "Wubjeŕśo formular, kótaryž ma se how pokazaś."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "Zakładne póla"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "Wuběrki"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "Specialne póla"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "Wugótowanje"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "jolic … pótom … howacej"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(wuměnjenje, gódnota jolic wěrno, gódnota jolic njewěrno)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "Wobkulowaś"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(gódnota, decimalne městna)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "Nejmjeńša"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "Nejwětša"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "Dny mjazy datumoma"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(zachopny datum, kóńcny datum)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "Wótkulowaś"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "Górjej kulowaś"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "Bźez znamuška"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "Kwadratny kórjeń"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "Prědna móžnosć"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "Druga móžnosć"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "Tśeśa móžnosć"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "Zwólenje"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "Som z tym wobjadny(a), až toś ten websedło móje daty składujo a pśeźěłujo."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "Tekstowy blok"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "Titel wótrězka"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "Pśekontrolěrujśo swóje wótegrona"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "Cele njepšawdźepódobne"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "Wjelgin pšawdźepódobne"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "Prědne wugronjenje"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "Druge wugronjenje"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "Tśeśe wugronjenje"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "Scełego njepśizwólijom"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "Njepśizwólijom"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "Neutralne"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "Pśizwólijom"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "Połnje pśizwólijom"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "Stat"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "Město"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "Prědny zapisk"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "Drugi zapisk"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "Tśeśi zapisk"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "Wóspjetujuca se kupka"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: licba smužkow"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: suma wót %2$s"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: licba datajow"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "a"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "abo"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "Prozny tekstowy blok"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "Hyšći žedna formula"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "Pśiducy bok"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "Droga a numer"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "Bydlenje, śpa atd."
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "Kraj / Prowinca / Region"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "Postowa licba"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "Hyšći žedne póla"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "Bźez pópisanja"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "Wuměnjeńska logika"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "Klikniśo na póla w lisćinje nalěwo abo śěgniśo je."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "Pólo: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "Górjej pśesunuś"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "Dołoj pśesunuś"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "Duplicěrowaś"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "Wulašowaś"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "Móžnosć"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "Gódnota za woblicenje"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "Standard"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "Pšawe wótegrono"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "Wobraz wubraś"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "Wobraz"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "Móžnosć wótwónoźeś"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "Móžnosć %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "Móžnosć pśidaś"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "Gódnota jo to, což se toś ta móžnosć we woblicenju licy, na pśikład jeje płaśizna. Pla kontrolnych kašćikow se gódnoty wšych wubranych móžnosćow suměruju."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "Felujuce pólo: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "Klikniśo dołojce na póla a operatory, aby woblicenje natwarił(a)."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "Z kliknjenim natwariś"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "Formulu pisaś"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "Anulěrowaś"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "Wuprozniś"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "Póla"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "Pśidajśo nejpjerwjej licbowe, wuběrańske abo datumowe póla; pótom se how pokazuju."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "Operatory"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "Potenca"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "Zbytk"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "Koma (mjazy gódnotami funkcije)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "Licba"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "Licbu pśidaś"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "Wuměnjenja"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "Funkcije"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "Tabela płaśiznow"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "Tabela"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "Smužka z wótegrona na"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "Słup z wótegrona na"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "Jano jaden słup"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "Zapódajśo płaśiznu"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "Formula"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "Pišćo póla ako {field_id}. Pśikład: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "Formula hyšći njejo dopołna. Pśekontrolěrujśo spinki, komy a operatory."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "Formula jo w pórěźe."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "Wopytajśo"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "Wuslědk:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "jo rowny"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "njejo rowny"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "jo prozny"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "njejo prozny"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "jo wětšy ako"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "jo mjeńšy ako"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "wopśimujo"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "Pokažćo abo schowajśo toś to pólo wótwisujucy wót drugich wótegronow."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "Akcija"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "Toś to pólo pokazaś"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "Toś to pólo schowaś"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "Pśitrjefjenje"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "jolic wšykne pšawidła pśitrjefjuju"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "jolic někake pšawidło pśitrjefjujo"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "Gódnota"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "Pólo"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "Pśirownanje"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "Pšawidło wótwónoźeś"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "Pšawidło pśidaś"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "Pópisanje"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "Typ"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "Trěbne"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "Połojca šyrokosći"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "Pólo pśidaś"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "Wubjeŕśo pólo, aby jogo nastajenja změnił(a)."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "Titel"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "Titel pśiducego boka"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "Opcionalne. Wšykno wót toś togo łamanja boka až k pśiducemu jo jaden bok formulara."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "Tekst pśed wuběrkom"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "Pśikładowy tekst"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "Standardna gódnota"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "Móžnosći ako wobraze pokazaś"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "Wubjeŕśo wobraz za kuždu móžnosć. Woglědarje klikaju na wobraz, aby wótegronili."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "Dypki za pšawe wótegrono"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "Wóznamjeńśo górjejce pšawe móžnosći. Pólo bźez pšaweje móžnosći se njegódnośi."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "Kšac"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "Tekst pódla kontrolnego kašćika"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "Wótkaze su dowólone, na pśikład k wašomu wuzjawjenju wó šćiśe datow."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "Tekst"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "Jadnory HTML jo dowólony."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "Licba gwězdkow"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "Tekst pód 0"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "Tekst pód 10"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "Wugronjenja (smužki)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "Wugronjenje"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "Wugronjenje wótwónoźeś"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "Wugronjenje pśidaś"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "Wugronjenje %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "Wótegrona (słupy)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "Wótegrono"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "Wótegrono wótwónoźeś"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "Wótegrono pśidaś"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "Wótegrono %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "Pópisanja padajucych lisćinow"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "Zapisk wótwónoźeś"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "Padajucu lisćinu pśidaś"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "Rownina %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "Jadna sćažka na smužku, źěle su z > źělone, na pśikład: Nimska > Barliń. Kužda sćažka ma dwa až styri źěle."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "Zapiski za pórědowanje"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "Zapisk"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "Zapisk pśidaś"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "Zapisk %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "Za bydlenim abo śpu pšašaś"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "Za krajom, prowincu abo regionom pšašaś"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "Za statom pšašaś"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "Dowólone datajowe typy"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "Datajowe kóńcowki, z komami źělone. Móžne su jano typy, kótarež teke WordPress sam dowólujo."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "Nejwětša dataja (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "Waš serwer dowólujo až do %s MB."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "Licba datajow"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "K powěźeńskej e-mailce pśipowjesyś"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "E-mailka pśecej wótkaz k dataji wopśimujo. Mailowe serwery mógu wjelike pśidanki wótpokazaś."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "Póla w kuždej smužce"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "Nejmjeńša licba smužkow"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "Nejwětša licba smužkow"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "Tekst tłocaška za pśidanje"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "Hyšći jaden pśidaś"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "Tłocašk Dalej"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "Dalej"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "Tłocašk Slědk"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "Wobstane"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "Woblicenje"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "Pśed wuslědkom"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "Na pśikład $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "Za wuslědkom"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "Na pśikład € abo kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "Decimalne městna"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "Wuslědk we formularje pokazaś"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "Wušaltujśo to za mjazykšac, kótaryž jano druge woblicenja wužywaju. Wuslědk wóstanjo w e-mailce."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "Tekst pomocy"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "Šyrokosć"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "Połna šyrokosć"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "Jadna tśeśina"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "Dwě tśeśinje"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "Jadna stwórśina"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "Tśi stwórśiny"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "ID póla"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "Wužywa se we formulach ako {%1$s} a w e-mailkach ako {field:%1$s}. Gaž jo změnijośo, se formuly toś togo formulara aktualizěruju."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "Tabela płaśiznow dajo gódnotu za kužde wótegrono abo za kuždu kombinaciju dweju wótegronowu (na pśikład cona a wjelikosć paketa). Wužywajśo ju we woblicenju z \"Tabela płaśiznow\". Mjenja smužkow a słupow muse rowno tak napisane byś ako móžnosći póla."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "Mě"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "Smužki z móžnosćow wót"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "Słupy z móžnosćow wót"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "Mě słupa"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "Mě smužki"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "Smužka %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "Smužku pśidaś"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "Słup %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "Słup pśidaś"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "Slědnu smužku wótwónoźeś"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "Slědny słup wótwónoźeś"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "Tabelu wulašowaś"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "Smužka 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "Tabelu płaśiznow pśidaś"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "Smart tagi schowaś"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "Smart tagi pokazaś"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "Smart tagi"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "Druge"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "Bok pytaś abo adresu zasajźiś"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "Drastwa"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "Stil drastwy wužywaś"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "Stil tłocaška"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "Standardnje tłocaški ako tłocaški wašeje drastwy wuglědaju. Wubjeŕśo barwy jano, gaž cośo něco druge."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "Slězyna"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "Slězyna pśi pśejěźenju"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "Tekst pśi pśejěźenju"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "Pśeglěd"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "K bokoju pó wótegronje hyś"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "Płaśi prědne pšawidło, kótarež pśitrjefjujo. Jolic žedno njepśitrjefjujo, se bok abo powěsć górjejce wužywa."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "Adresa boka"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "Powšykne"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "Wopisanje formulara"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "Opcionalne. Pokazujo se nad formularom, gaž jo \"Wopisanje formulara pokazaś\" w bloku zašaltowane, abo z %s. HTML jo dowólony."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "Tekst tłocaška"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "Powěsć pó wótpósłanju"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML jo dowólony, na pśikład <strong>, <a href=\"...\"> abo <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "Modus kwisa"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "Wóznamjeńśo pšawe móžnosći w pólach z jadnym wuběrkom, padajuceju lisćinu a kontrolnymi kašćikami. Woglědarje dostanu wuslědk, kótaryž móžośo z {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} a {quiz_result} pokazaś."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "Wuslědk za wobstaśe (procent)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "Powěsć pśi wobstaśu"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "Powěsć, gaž njejo wobstane"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "Abo pó wótpósłanju k toś tomu bokoju hyś"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "Wóstajśo prozne, aby se město togo powěsć pokazała."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "Póstupowu rědku pokazaś"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "Za formulary z łamanim boka: \"Kšac 1 z 3\" nad formularom."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "Jano pśizjawjone wužywarje směju toś ten formular wupołniś"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "Gronidło formulara"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "Opcionalne. Woglědarje jo zapódaju, nježli až formular wiźe. Wóstajśo prozne za žedno gronidło."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "Toś ten formular z CAPTCHA z nastajenjow šćitaś."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "Hyšći žedna CAPTCHA njejo zarědowana. Móžośo ju pód SmokyForms > Nastajenja pśidaś. Kuždy formular jo weto z pastwowym pólom a kontrolu casa šćitany."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "Powěźeńka za was"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "Dermotna wersija SmokyForms sćelo wam kuždy zapisk pśez e-mail a njewobchowa jen. SmokyForms Pro (skóro) wobchowa wšykne zapiski we wašom dashboardźe, z pytanim a CSV-eksportom. Jolic e-mailka njedajo se pósłaś, se zapisk pód SmokyForms > Njedorucone wobchowa."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "Pósćelśo mě e-mailku za kuždy zapisk"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "Pósłaś na"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "Źělśo někotare adrese z komami."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "Tema"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "Powěsć"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "Wobkšuśenje za woglědarja"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "Woglědarjeju wobkšuśeńsku e-mailku pósłaś"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "Adresa z póla"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "Pśidajśo formularoju nejpjerwjej e-mailowe pólo."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "Nowy formular pśidaś"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "Zachopśo z gótowym formularom abo z proznym. Kužda pśedłoga, teke woblicowaki, jo dermotna."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "Formular njejo dał se składowaś."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "Wšykne formulary"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "Mě formulara"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "Krotki kod"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "Naglěd"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "Składujo se…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "Formular składowaś"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "Tabele płaśiznow"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "Nastajenja"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "Pśidajśo jen bokoju z blokom SmokyForms abo z krotkim kodom."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "Maśo njeskładowane změny."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "Pšosym pśizjawśo se, aby toś ten formular wupołnił."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "Pśizjawiś"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "Gronidło njejo pšawe."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "Toś ten formular jo šćitany. Zapódajśo gronidło, aby jen wócynił."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "Formular wócyniś"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "Toś ten formular njeeksistěrujo."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "Formular bźez titela"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "Formular jo se składował."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "Formular wobźěłaś &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "Njesmějośo to cyniś."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "Formular wobźěłaś"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "Formularowy twarc se zacytujo…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "Formularowy twarc trjeba JavaScript."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "Wóznamjeńśo nanejmjenjej jaden formular za import."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "Wubjeŕśo dataju za import."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "Dataja jo pśewjelika. Eksportowa dataja jo mjeńša ako 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "Z toś teje dataje njejo dał se žeden formular cytaś."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "Z drugego tykaca importěrowaś"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "Pśewześo swóje formulary z drugego formularowego tykaca, teke z woblicenjami, bźez togo, aby za jogo eksport płaśił(a). Formulary se ako nowe kopěruju; w drugem tykacu se nic njezměnijo a njewulašujo."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "Wóznamjenjone formulary importěrowaś"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "Na toś tom sedle njejsu se žedne formulary z Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms abo Ninja Forms namakali."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "Instalěrujśo SmokyForms na sedle, na kótaremž waše formulary su, abo importěrujśo dołojce eksportowu dataju."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "Eksportowu dataju importěrowaś"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "Wubjeŕśo .json-dataju, kótaraž jo se z eksportom WPForms abo Gravity Forms napórała."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "Importěrowaś"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "Import jo gótowy."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "Njedorucone"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (kopija)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "Formulary"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "Nastajenja SmokyForms"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "Słanje e-mailkow"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "Šćit pśeśiwo spamoju"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "Kuždy formular ma schowane pastwowe pólo a kontrolu casa. Móžośo CAPTCHA pśidaś; wužywa se w kuždem formularje, w kótaremž jo w nastajenjach zašaltowana."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "Matematiske pšašanje"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "Jadnore matematiske pšašanje stajiś"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "Woglědarje rozwězuju mały nadawk ako 7 + 4. Bźez konta a bźez kluca, funkcioněrujo samo abo gromaźe z CAPTCHA."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "Kluc sedła"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "Tajny kluc"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "Składowany. Wóstajśo prozne, aby jen wobchował(a)."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "Kontrola casa"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "sekundow"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "Formulary, kótarež se spěšnjej ako to pó zacytanju boka póscelu, płaśe ako spam. 0 kontrolu wušaltujo."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "Analyzowe tšojenja"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "Tšojenja formulara na Google Analytics a Google Tag Manager słaś"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "Jolic bok analyzowy tag ma (gtag abo dataLayer), se tšojenja smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit a smokyforms_error jomu sćelu. Nic se njezacytujo a daty njejdu nikula drugi."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "Blokěrowane słowa"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "Jadno słowo abo fraza na smužku. Formular, kótaryž jadno z nich w swójich tekstowych wótegronach ma, se njepósćelo."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "Tekstowe wótegrona z Akismet pśekontrolěrowaś"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "Tekstowe wótegrona a adresa woglědarja se Akismetoju za kontrolu sćelu."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "Instalěrujśo a zarědujśo tykac Akismet, aby to wužywał(a)."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "Njedorucone powěźeńki"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "Dermotna wersija SmokyForms sćelo wam kuždy zapisk pśez e-mail a njewobchowa jen. SmokyForms Pro (skóro) wobchowa wšykne zapiski we wašom dashboardźe, z pytanim a CSV-eksportom. Jolic powěźeńska e-mailka njedajo se pósłaś, se zapisk wobchowa, aby se nic njezgubiło, a móžośo jen pód SmokyForms > Njedorucone hyšći raz pósłaś."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "Wobchowaś"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "dnjow"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "Nagrate dataje"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "Dataje a pódpisma, kótarež se z formularami sćelu, se w zarědniku uploads/smokyforms z wótkazami składuju, kótarež daju se śěžko wugódaś, a e-mailki wopśimuju wótkaze k nim."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "Nagrate dataje wulašowaś pó"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 dataje wobchowa, až je sam(a) njewulašujośo."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: licba zapiskow, kótarež njejsu dali se wam pśez e-mail pósłaś: %s."
+msgstr[1] "SmokyForms: licba zapiskow, kótarež njejsu dali se wam pśez e-mail pósłaś: %s."
+msgstr[2] "SmokyForms: licba zapiskow, kótarež njejsu dali se wam pśez e-mail pósłaś: %s."
+msgstr[3] "SmokyForms: licba zapiskow, kótarež njejsu dali se wam pśez e-mail pósłaś: %s."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "Pokazaś"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "Zapisk jo se pósłał a z toś teje lisćiny wótwónoźeł."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "Zapisk hyšći njedajo se pósłaś. Pśekontrolěrujśo nastajenja za słanje e-mailkow."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "Zapisk jo se wulašował."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "Njedorucone zapiski"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "Toś te zapiski su se pśez waše formulary pósłali, ale powěźeńska e-mailka njejo dała se wam doruciś. Wobchowaju se how, aby se nic njezgubiło, a se pó licbje dnjow z nastajenjow awtomatiski wulašuju."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "How nic njejo. Wšykne powěźeńki su se dorucyli."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "E-mailowe nastajenja pśekontrolěrowaś"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "Wulašowany formular"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "Pśicyna:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "Hyšći raz pósłaś"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "Toś ten zapisk na pśecej wulašowaś?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "Jo, wulašowaś"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "Formular njejo dał se pśekontrolěrowaś. Pšosym zacytajśo bok znowego a wopytajśo hyšći raz."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "Pšosym wótegrońśo na matematiske pšašanje."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "Wótegrono na matematiske pšašanje njejo pšawe."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "Pšosym wobkšuśćo, až njejsćo robot."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "Kontrola pśeśiwo robotam njejo se raźiła. Pšosym wopytajśo hyšći raz."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "Jadnosmužkowy tekst"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "Wěcejsmužkowy tekst"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "Websedło"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "Padajuca lisćina"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "Jaden wuběrk"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "Kontrolne kašćiki"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "Suwak"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "Pógódnośenje"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "Likertowa skala"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "Zwězane padajuce lisćiny"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "Pórědowanje"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "Datum"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "Adresa"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "Schowane pólo"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "Kašćik za zwólenje"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "Nagraśe datajow"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "Pódpismo"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "Kontrola wótegronow"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "Łamanje boka"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "Toś to pólo jo trěbne."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "Pšosym wupołniśo nanejmjenjej toś tu licbu smužkow: %s."
+msgstr[1] "Pšosym wupołniśo nanejmjenjej toś tu licbu smužkow: %s."
+msgstr[2] "Pšosym wupołniśo nanejmjenjej toś tu licbu smužkow: %s."
+msgstr[3] "Pšosym wupołniśo nanejmjenjej toś tu licbu smužkow: %s."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "Pšosym wupołniśo maksimalnje toś tu licbu smužkow: %s."
+msgstr[1] "Pšosym wupołniśo maksimalnje toś tu licbu smužkow: %s."
+msgstr[2] "Pšosym wupołniśo maksimalnje toś tu licbu smužkow: %s."
+msgstr[3] "Pšosym wupołniśo maksimalnje toś tu licbu smužkow: %s."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "Pšosym wótegrońśo w kuždej smužce."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "Pšosym wubjeŕśo kuždu móžnosć."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "Pšosym zapódajśo dopołnu adresu."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "Pódpismo njejo dało se cytaś. Pšosym pódpišćo hyšći raz."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "Pšosym zapódajśo płaśiwu e-mailowu adresu."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "Pšosym zapódajśo płaśiwu webadresu."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "Pšosym zapódajśo płaśiwy telefonowy numer."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "Pšosym zapódajśo licbu."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "Pšosym zapódajśo licbu, kótaraž jo nanejmjenjej %s."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "Pšosym zapódajśo licbu, kótaraž jo maksimalnje %s."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "Pšosym zapódajśo płaśiwy datum."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "Pšosym wubjeŕśo jadnu z móžnosćow."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "Jo"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "Ně"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "Formulary pytaś"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "Hyšći žedne formulary."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "W papjerniku njejsu formulary."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "Wótpósłaś"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "Źěkujomy se! Waša powěsć jo se pósłała."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "Nowy zapisk: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "Źěkujomy se za wašu powěsć"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"Dobry źeń,\n"
+"\n"
+"źěkujomy se, až sćo se na nas wobrośił(a). Smy dostali wašu powěsć a buźomy skóro wótegroniś.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "Wuměnjenje kupki \"%s\" njejo dało se pśetwóriś."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "Kupka \"%s\" jo měła někotare sajźby wuměnjenjow; jano prědna jo se wobchowała."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "Tag \"%s\" njama wótpowědnik a jo se wuwóstajił."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "Pólo \"%1$s\" (%2$s) njama wótpowědnik a jo se wuwóstajiło."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "Wuměnjeńske pšawidła póla \"%s\" njejsu se kopěrowali. Pśidajśo je w twarcu."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "Někotare móžnosći póla \"%s\" maju gódnotu, kótaraž njejo licba; we woblicenju se ako 0 licy."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "Formula wót \"%1$s\" njejo dała se pśetwóriś a jo prozna wóstała. Original: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "Někotare wuměnjeńske pšawidła póla \"%s\" njejsu dali se kopěrowaś. Pśekontrolěrujśo je w twarcu."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "Produkt \"%s\" jo se licbowe pólo stał. Płaśenja se njekopěruju."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "Jano prědna powěźeńka jo se kopěrowała."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Wuměnjeńske pšawidła a woblicenja z Ninja Forms njejsu se kopěrowali. Pśidajśo je w twarcu."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "Płaśeńska suma \"%s\" jo se wuwóstajiła. Wužywajśo woblicowańske pólo, aby płaśizny suměrował(a)."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "Płaśeńske pólo \"%s\" jo se wuwóstajiło. SmokyForms Pro płaśenja pśez PayPal pśiwzejo."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "Wótegroneńska adresa powěźeńki njejo se kopěrowała."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "Toś ten formular njama póla, kótarež daju se cytaś."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "Importěrowany formular"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "Testowa e-mailka"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "To jo testowa e-mailka. Gaž ju cytaśo, słanje e-mailkow funkcioněrujo."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "Nastajenja su se składowali."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "Testowa e-mailka jo se na %s pósłała. Pśekontrolěrujśo postowy kašćik a spamowy zarědnik."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "Testowa e-mailka njejo dała se pósłaś."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "Wjele hosterow doruca e-mailki z WordPress pózdźe abo do spamowego zarědnika. Słanje pśez SMTP-konto wašogo e-mailowego póbitowarja to rozwězujo, bźez drugego SMTP-tykaca."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s jo aktiwny a stara se wó słanje e-mailkow, togodla se toś te nastajenja njewužywaju."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "E-mailki pśez SMTP-konto słaś"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "Jano e-mailki tykacow SmokySystems"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "Wšykne e-mailki toś togo sedła"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP-serwer"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "Port"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "Koděrowanje"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "Bźez koděrowanja"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "Wužywaŕske mě"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "Gronidło"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "Gronidło jo w wp-config.php nastajone."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "Gronidło jo składowane. Wóstajśo prozne, aby jo wobchował(a)."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "Składowane gronidło wulašowaś"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "E-mail wótpósłarja"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "Wužywajśo adresu SMTP-konta, howacej wjele póbitowarjow e-mailku wótpokazujo."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "Mě wótpósłarja"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "Testowu e-mailku pósłaś"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "Wšykne wótegrona"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "Jadnorazowa gódnota (referencny numer na zapisk)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "Kwis: dostane dypki"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "Kwis: móžne dypki"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "Kwis: procent"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "Kwis: censura ako pismik (A až F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "Kwis: powěsć, lěc jo wobstane abo nic"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "ID formulara"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "Datum a cas"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "Datum we wašom formaśe"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "Mě sedła"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "Adresa sedła"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "E-mail administratora sedła"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "Bok z formularom"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "Titel boka z formularom"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "ID boka z formularom"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "Parameter adrese boka"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "Bok, z kótaregož jo woglědaŕ pśišeł"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "Awtor boka z formularom"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "E-mail awtora boka"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "ID awtora boka"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "Stat woglědarja (dwa pismika, jolic jen hoster pósrědnijo)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "IP-adresa woglědarja"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "Pśizjawjony wužywaŕ: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "Pśizjawjony wužywaŕ: pokazane mě"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "Pśizjawjony wužywaŕ: dopołne mě"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "Pśizjawjony wužywaŕ: pśedmě"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "Pśizjawjony wužywaŕ: swójźbne mě"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "Pśizjawjony wužywaŕ: e-mail"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "Pśizjawjony wužywaŕ: pólo profila"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "Adresa za pśizjawjenje"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "Adresa za wótzjawjenje"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "Adresa za registrěrowanje"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "Adresa za slědkstajenje gronidła"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "Sedło njejo mógło e-mailku pósłaś."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Bóžko njamaśo pśistup k toś tomu bokoju."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "Njejo se namakało"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "Wjelicnje, sćo wobstał(a)!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "Toś ten raz njejsćo wobstał(a)."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: toś ten formular njeeksistěrujo."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "Wóstajśo toś to pólo prozne"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "Pšosym pśekontrolěrujśo formular a wopytajśo hyšći raz."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "Gwězdki: %s"
+msgstr[1] "Gwězdki: %s"
+msgstr[2] "Gwězdki: %s"
+msgstr[3] "Gwězdki: %s"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "Pšosym wubjeŕśo…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "Górjej pśesunuś: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "Dołoj pśesunuś: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s jo něnto na městnje %2$s z %3$s."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "Dowólone datajowe typy: %1$s. Až do %2$s MB na dataju."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "Móžośo maksimalnje toś tu licbu datajow nagraś: %s."
+msgstr[1] "Móžośo maksimalnje toś tu licbu datajow nagraś: %s."
+msgstr[2] "Móžośo maksimalnje toś tu licbu datajow nagraś: %s."
+msgstr[3] "Móžośo maksimalnje toś tu licbu datajow nagraś: %s."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "Pódpismo trjeba JavaScript. Pšosym zašaltujśo jen w swójom browserje."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "Toś tu smužku wótwónoźeś"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "Wěstotne pšašanje"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "Sćelo se…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "Formular njejo dał se pósłaś. Pšosym wopytajśo hyšći raz."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "Kšac %1$s z %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "Dataja %1$s jo wětša ako %2$s MB."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: toś ten datajowy typ njejo dowólony."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "Žeden"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "Waša powěsć njejo se pósłała, dokulaž wopśimujo słowo, kótarež njejo dowólone."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "Waša powěsć jo se ako spam wóznamjeniła a njejo se pósłała."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "To jo było pśespěšnje. Pšosym cakajśo wokognuśe a pósćelśo formular hyšći raz."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "Pśewjele wótpósłanjow. Pšosym cakajśo minutu a wopytajśo hyšći raz."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "Prozny formular"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "Zachopśo z proznym formularom."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "Kontaktny formular"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "Mě, e-mail, telefon a powěsć."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "Napšašowanje za płaśiznu"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "Słužba, pśidanki a wjelikosć dadu trjechowanu płaśiznu."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "Słužba"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "Standardne rěšenje"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "Dłymoke rěšenje"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "Wjelikosć (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "Pśidanki"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "Wokna"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "Balkon"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "Pjac"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "Trjechowana płaśizna"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "Skazański formular"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "Produkty z licbu, dorucenim a rabatom wót wěsteje sumy."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "Produkt A – 12.00 za kus"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "Produkt B – 18.50 za kus"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "Dorucenje"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "Wótwześe"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "Standard"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "Ekspres"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "Mjazysuma"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "Rabat (10% pśez 100)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "Dogromady"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "Rezerwacija pó nocach"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "Pśijězd a wótjězd dadu nocy a płaśiznu."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "Napšašowanje za rezerwaciju"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "Pśijězd"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "Wótjězd"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "Śpa"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "Standard – 80 za noc"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "Suita – 140 za noc"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "Nocy"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "Płaśizna"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "Płaśizna rozesłanja z tabele z conami a wjelikosćami paketow."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "Płaśizna rozesłanja"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "Cona"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "Cona 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "Cona 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "Cona 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "Paket"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "Mały"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "Srědny"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "Wjeliki"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "Płaśizny rozesłanja"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "BMI-woblicowak"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "Indeks śělneje masy z wusokosći a wagi."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "Wusokosć (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "Waga (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "Waš BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "Pósłaś"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "Kreditowy woblicowak"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "Mjasecna rata ze sumy, danje a cas trajanja."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "Suma kredita"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "Danje na lěto (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "Cas trajanja (mjasece)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "Mjasecna rata"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "Měnjenje klientow"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "Pógódnośenje z gwězdkami a dalšne pšašanja, kótarež se pógódnośenjeju pśiměrju."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "Kak pógódnośijośo swójo nazgónjenje?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "Co jo se wam nejlěpjej spódobało?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "Co mamy pólěpšyś?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "By nas pśijaśeloju dopórucył(a)?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "Źěkujomy se za wašo měnjenje!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Woprašowanje Net Promoter Score"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "Gódnota dopórucenja wót 0 do 10 z dalšnym pšašanim, kótarež se gódnośe pśiměrjujo."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "Kak pšawdźepódobnje jo, až nas pśijaśeloju abo kolegoju dopórucyjośo?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "Co se wam pla nas nejlěpjej spódoba?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "Co mógli my lěpjej cyniś?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "E-mail (opcionalne)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "Woprašowanje wó spokojnosći"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "Likertowa skala, pórědowanje a wócynjone pšašanje."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "Kak wjelgin toś tym wugronjenjam pśizwólijośo?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "Słužba jo mójim wócakowanjam wótpowědowała."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "Sobuźěłaśerje su pomocne byli."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "Płaśizna jo spšawna."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "Pórědujśo to pó tom, kak wažne jo to za was."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "Kwalita"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "Spěšnosć"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "Pódpěra"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "Cośo nam hyšći něco druge groniś?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "Póžedanje wó źěło"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "Dwa boka z nagraśim žywjenjoběga."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "Wašo póžedanje"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "Městno, wó kótarež se póžedaśo"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "Waš žywjenjoběg"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "Pśewódne pismo"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "Źěkujomy se! Smy dostali wašo póžedanje."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "Pśizjawjenje na zarědowanje"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "Pśizjawśo někotare wósoby naraz; suma lisćikow se awtomatiski woblicujo."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "Wobźělniki"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "Wósobu pśidaś"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "Dopołne mě"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "Lisćik"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "Dorosćony – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "Źiśe – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "Dar"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "Kšute abo swójske sumy, jaden raz abo pšawidłownje."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "Suma dara"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "Druga suma"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "Kak cesto?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "Jaden raz"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "Kuždy mjasec"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "Kužde lěto"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "Źěkujomy se za wašu šćodru pódpěru!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "Pśizjawjenje za newsletter"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "Zběrajśo e-mailowe adrese z kašćikom za zwólenje."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "Mě"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "Wó com cośo se informěrowaś daś?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "Nowosći"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "Póbitowanja"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "Zarědowanja"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "Som z tym wobjadny(a), až e-mailki dostanu, a mógu se kuždy cas wótzjawiś."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "Sćo pśizjawjony(a). Źěkujomy se!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "Póžedanje wó cłonkojstwo"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "Kontaktne daty, adresa a typ cłonkojstwa."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "Typ cłonkojstwa"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "Jadnotliwa wósoba"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "Familija"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "Student"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "Cogodla cośo pśistupiś?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "Formular za zwólenje"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "Tekst za cytanje, kontrolny kašćik, pódpismo a datum."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "Napišćo how tekst, kótaryž luźe muse cytaś."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "Som tekst górjejce pśecytał(a) a pśizwólijom."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "Źěkujomy se. Wašo zwólenje jo se zapisało."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "Wugronjenje klienta"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "Pógódnośenje a někotare słowa wót wašych klientow."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "Kak nas pógódnośijośo?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "Waša recensija"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "Smějośo móju recensiju na swójom websedle wózjawiś."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "Źěkujomy se za wašu recensiju!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "Wobźělenje na wubědowanju"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "Wobźělenja z akceptěrowanim pšawidłow."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "Waš pśinosk"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "Akceptěrujom pšawidła wubědowanja."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "Waš pśinosk jo dojšeł. Wjele gluki!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "Skazanka daroweje šeki"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "Suma, dostawaŕ a wósobinska powěsć."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "Suma"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "Mě dostawarja"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "E-mail dostawarja"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "Wósobinska powěsć"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "Pśizjawjenje za webinar"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "Mě, e-mail, pśedewześe a pšašanje na referenta."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "Pśedewześe"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "Kak sćo wó nas zgónił(a)?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "Pytnica"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "Socialne medije"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "Pśijaśel abo kolega"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "Pšašanje na referenta"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "Sćo pśizjawjony(a). Pósćelomy wam drobnostki pśez e-mail."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "Napšašowanje na pódpěru"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "Tema, prioritet, wopisanje a foto wobrazowki."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "Tema"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "Zlicbowanje"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "Techniski problem"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "Konto"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "Prioritet"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "Niska"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "Normalna"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "Wusoka"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "Foto wobrazowki"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "Źěkujomy se! Smy dostali wašo napšašowanje a buźomy skóro wótegroniś."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "Pśizjawjenje na kurs"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "Wubjeŕśo kurs a cas, kótaryž se góźi."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "Kurs"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "Kurs za zachopjeńkarjow"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "Srědny kurs"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "Kurs za póstupjonych"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "Preferěrowany cas"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "Źěłowe dny"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "Wjacory"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "Kóńc tyźenja"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "Jo něco, což my měli wěźeś?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "Źěkujomy se! Smy dostali wašo pśizjawjenje."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "Projektowe napšašowanje"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "Typ projekta, budget, zachopny datum a drobnostki."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "Typ projekta"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "Nowe websedło"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "Nowe wugótowanje"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "Webpśedank"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "Póžedany zachopny datum"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "Budget"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "Drobnostki projekta"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "Briefing (opcionalne)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "Źěkujomy se! Woglědamy se waš projekt a buźomy se pla was zjawiś."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "Napšašowanje wó sponsorstwo"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "Za organizacije, kótarež kśě was sponsorowaś."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "Organizacija"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "Paket"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "Bronca"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "Slobro"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "Złoto"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "Powědajśo nam wó swójej organizaciji"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "Źěkujomy se! Buźomy se dla sponsorstwa pla was zjawiś."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "Kwis"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "Pšawe wótegrona, dypki a wuslědk za wobstaśe. Woglědaŕ swój wuslědk wiźi."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "Kótare město jo głowne město Francojskeje?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "Kótare z toś tych licbow su primowe licby?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "Wjele dnjow ma tyźeń?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "Sćo dostał(a) {quiz_score} z {quiz_total} dypkow ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "Městno dorucenja"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "Zwězane padajuce lisćiny: lisćina městow se statoju pśiměrjujo."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "Źo mamy doruciś?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "Eksportěrowaś"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "Licba importěrowanych formularow: %d."
+msgstr[1] "Licba importěrowanych formularow: %d."
+msgstr[2] "Licba importěrowanych formularow: %d."
+msgstr[3] "Licba importěrowanych formularow: %d."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "Licba pśeskóconych formularow, dokulaž njejsu měli póla: %d."
+msgstr[1] "Licba pśeskóconych formularow, dokulaž njejsu měli póla: %d."
+msgstr[2] "Licba pśeskóconych formularow, dokulaž njejsu měli póla: %d."
+msgstr[3] "Licba pśeskóconych formularow, dokulaž njejsu měli póla: %d."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "To njejo eksportowa dataja SmokyForms. Wubjeŕśo .json-dataju, kótaraž jo se z \"Eksportěrowaś\" napórała."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "Formulary importěrowaś"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "Wubjeŕśo .json-dataju, kótaraž jo se z \"Eksportěrowaś\" napórała, na toś tom abo drugem sedle. Formulary se ako nowe pśidaju; nic se njewuměnijo."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "Dataja %s njejo dała se nagraś. Pšosym wopytajśo hyšći raz."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – formularowy twarc z woblicenjami"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "Formularowy twarc za śěgnjenje a pušćenje z dermotnymi woblicenjami. Napórajśo kontaktne, płaśiznowe a skazańske formulary a woblicowaki bźez pisanja formulow."

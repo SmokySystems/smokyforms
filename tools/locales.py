@@ -103,4 +103,5 @@ LOCALES = {
     'oci': {'module': 'oci', 'plural': 'n > 1'},
     'ceb': {'module': 'ceb', 'plural': 'one'},
     'fur': {'module': 'fur', 'plural': 'n != 1'},
+    'dsb': {'module': 'dsb', 'plural': 'sl'},
 }
