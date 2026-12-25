@@ -112,4 +112,5 @@ LOCALES = {
     'pcm': {'module': 'pcm', 'plural': 'n != 1'},
     'snd': {'module': 'snd', 'plural': 'n != 1'},
     'haz': {'module': 'haz', 'plural': 'n != 1'},
+    'skr': {'module': 'skr', 'plural': 'n != 1'},
 }
