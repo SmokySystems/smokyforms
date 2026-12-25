@@ -98,4 +98,5 @@ LOCALES = {
     'ug_CN': {'module': 'ug', 'plural': 'one'},
     'azb': {'module': 'azb', 'plural': 'one'},
     'as': {'module': 'as', 'plural': 'n != 1'},
+    'jv_ID': {'module': 'jv', 'plural': 'one'},
 }
