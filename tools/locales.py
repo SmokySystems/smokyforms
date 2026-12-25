@@ -102,4 +102,5 @@ LOCALES = {
     'fy': {'module': 'fy', 'plural': 'n != 1'},
     'oci': {'module': 'oci', 'plural': 'n > 1'},
     'ceb': {'module': 'ceb', 'plural': 'one'},
+    'fur': {'module': 'fur', 'plural': 'n != 1'},
 }
