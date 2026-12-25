@@ -116,4 +116,5 @@ LOCALES = {
     'bcc': {'module': 'bcc', 'plural': 'n != 1'},
     'sah': {'module': 'sah', 'plural': 'one'},
     'kab': {'module': 'kab', 'plural': 'n > 1'},
+    'lug': {'module': 'lug', 'plural': 'n != 1'},
 }
