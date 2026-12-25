@@ -120,4 +120,5 @@ LOCALES = {
     'bo': {'module': 'bo', 'plural': 'one'},
     'dzo': {'module': 'dzo', 'plural': 'one'},
     'tah': {'module': 'tah', 'plural': 'n > 1'},
+    'rhg': {'module': 'rhg', 'plural': 'n != 1'},
 }
