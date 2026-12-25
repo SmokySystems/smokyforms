@@ -1,0 +1,3018 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: lo\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "ເລືອກແບບຟອມ"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "ແບບຟອມ"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "ສະແດງຊື່ແບບຟອມ"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "ສະແດງຄຳອະທິບາຍແບບຟອມ"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "ຄຳອະທິບາຍຂຽນຢູ່ໃນການຕັ້ງຄ່າແບບຟອມ."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "ທ່ານຍັງບໍ່ມີແບບຟອມ. ສ້າງແບບຟອມຢູ່ SmokyForms ໃນເມນູຜູ້ດູແລ."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "ເລືອກແບບຟອມທີ່ຈະສະແດງບ່ອນນີ້."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "ຊ່ອງພື້ນຖານ"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "ຕົວເລືອກ"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "ຊ່ອງພິເສດ"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "ການຈັດວາງ"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "ຖ້າ … ແລ້ວ … ບໍ່ດັ່ງນັ້ນ"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(ເງື່ອນໄຂ, ຄ່າເມື່ອຈິງ, ຄ່າເມື່ອບໍ່ຈິງ)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "ປັດເສດ"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(ຄ່າ, ຈຳນວນທົດສະນິຍົມ)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "ນ້ອຍທີ່ສຸດ"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "ໃຫຍ່ທີ່ສຸດ"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "ຈຳນວນວັນລະຫວ່າງວັນທີ"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(ວັນທີເລີ່ມ, ວັນທີສິ້ນສຸດ)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "ປັດລົງ"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "ປັດຂຶ້ນ"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "ບໍ່ມີເຄື່ອງໝາຍ"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "ຮາກຂັ້ນສອງ"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "ຕົວເລືອກທີໜຶ່ງ"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "ຕົວເລືອກທີສອງ"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "ຕົວເລືອກທີສາມ"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "ການຍິນຍອມ"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "ຂ້ອຍຍິນຍອມໃຫ້ເວັບໄຊນີ້ເກັບຮັກສາ ແລະໃຊ້ຂໍ້ມູນຂອງຂ້ອຍ."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "ບລັອກຂໍ້ຄວາມ"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "ຫົວຂໍ້ພາກ"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "ກະລຸນາກວດສອບຄຳຕອບຂອງທ່ານ"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "ເປັນໄປບໍ່ໄດ້ເລີຍ"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "ເປັນໄປໄດ້ຫຼາຍທີ່ສຸດ"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "ຂໍ້ຄວາມທີໜຶ່ງ"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "ຂໍ້ຄວາມທີສອງ"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "ຂໍ້ຄວາມທີສາມ"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "ບໍ່ເຫັນດີຢ່າງຍິ່ງ"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "ບໍ່ເຫັນດີ"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "ເປັນກາງ"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "ເຫັນດີ"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "ເຫັນດີຢ່າງຍິ່ງ"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "ປະເທດ"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "ເມືອງ"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "ລາຍການທີໜຶ່ງ"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "ລາຍການທີສອງ"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "ລາຍການທີສາມ"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "ກຸ່ມຊ້ຳ"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: ຈຳນວນແຖວ"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: ຜົນລວມຂອງ %2$s"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: ຈຳນວນໄຟລ໌"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "ແລະ"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "ຫຼື"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "ບລັອກຂໍ້ຄວາມຫວ່າງ"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "ຍັງບໍ່ມີສູດ"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "ໜ້າຕໍ່ໄປ"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "ທີ່ຢູ່ຖະໜົນ"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "ອາພາດເມັນ, ຊັ້ນ ແລະອື່ນໆ"
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "ລັດ / ແຂວງ / ພາກ"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "ລະຫັດໄປສະນີ"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "ຍັງບໍ່ມີຊ່ອງ"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "ບໍ່ມີປ້າຍ"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "ເງື່ອນໄຂ"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "ຄລິກ ຫຼືລາກຊ່ອງຈາກລາຍການດ້ານຊ້າຍ."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "ຊ່ອງ: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "ຍ້າຍຂຶ້ນ"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "ຍ້າຍລົງ"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "ເຮັດສຳເນົາ"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "ລຶບ"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "ຕົວເລືອກ"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "ຄ່າໃນການຄຳນວນ"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "ຄ່າເລີ່ມຕົ້ນ"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "ຄຳຕອບທີ່ຖືກຕ້ອງ"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "ເລືອກຮູບ"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "ຮູບ"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "ລຶບຕົວເລືອກ"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "ຕົວເລືອກ %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "ເພີ່ມຕົວເລືອກ"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "ຄ່າແມ່ນຈຳນວນທີ່ຕົວເລືອກນີ້ນັບໃນການຄຳນວນ ເຊັ່ນລາຄາຂອງມັນ. ສຳລັບກ່ອງໝາຍ ຄ່າຂອງທຸກຕົວເລືອກທີ່ໝາຍຈະຖືກບວກເຂົ້າກັນ."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "ຊ່ອງທີ່ຂາດ: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "ຄລິກຊ່ອງ ແລະເຄື່ອງໝາຍຄຳນວນຂ້າງລຸ່ມເພື່ອສ້າງການຄຳນວນ."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "ສ້າງໂດຍການຄລິກ"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "ຂຽນສູດ"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "ຍ້ອນກັບ"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "ລ້າງ"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "ຊ່ອງ"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "ເພີ່ມຊ່ອງຕົວເລກ, ຕົວເລືອກ ຫຼືວັນທີກ່ອນ; ມັນຈະປາກົດບ່ອນນີ້."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "ເຄື່ອງໝາຍຄຳນວນ"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "ກຳລັງ"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "ເສດເຫຼືອ"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "ຈຸດຄັ່ນ (ລະຫວ່າງຄ່າຂອງຟັງຊັນ)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "ຕົວເລກ"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "ເພີ່ມຕົວເລກ"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "ເງື່ອນໄຂ"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "ຟັງຊັນ"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "ຕາຕະລາງລາຄາ"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "ຕາຕະລາງ"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "ແຖວຈາກຄຳຕອບຂອງ"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "ຖັນຈາກຄຳຕອບຂອງ"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "ມີຖັນດຽວ"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "ໃສ່ລາຄາ"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "ສູດ"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "ຊ່ອງຂຽນເປັນ {field_id}. ຕົວຢ່າງ: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "ສູດຍັງບໍ່ຄົບຖ້ວນ. ກວດວົງເລັບ, ຈຸດຄັ່ນ ແລະເຄື່ອງໝາຍຄຳນວນ."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "ສູດຖືກຕ້ອງ."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "ທົດລອງ"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "ຜົນ:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "ແມ່ນ"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "ບໍ່ແມ່ນ"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "ຫວ່າງ"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "ບໍ່ຫວ່າງ"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "ໃຫຍ່ກວ່າ"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "ນ້ອຍກວ່າ"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "ມີ"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "ສະແດງ ຫຼືເຊື່ອງຊ່ອງນີ້ຕາມຄຳຕອບອື່ນ."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "ການກະທຳ"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "ສະແດງຊ່ອງນີ້"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "ເຊື່ອງຊ່ອງນີ້"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "ການຈັບຄູ່"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "ຖ້າທຸກກົດກົງກັນ"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "ຖ້າກົດໃດໜຶ່ງກົງກັນ"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "ຄ່າ"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "ຊ່ອງ"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "ການປຽບທຽບ"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "ລຶບກົດ"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "ເພີ່ມກົດ"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "ປ້າຍ"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "ປະເພດ"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "ຈຳເປັນ"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "ກວ້າງເຄິ່ງໜຶ່ງ"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "ເພີ່ມຊ່ອງ"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "ເລືອກຊ່ອງເພື່ອປ່ຽນການຕັ້ງຄ່າ."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "ຫົວຂໍ້"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "ຊື່ຂອງໜ້າຕໍ່ໄປ"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "ບໍ່ບັງຄັບ. ທຸກຢ່າງຢູ່ລຸ່ມຕົວແບ່ງນີ້ ຈົນເຖິງຕົວແບ່ງຕໍ່ໄປ ແມ່ນໜຶ່ງໜ້າຂອງແບບຟອມ."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "ຂໍ້ຄວາມກ່ອນເລືອກ"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "ຂໍ້ຄວາມຕົວຢ່າງ"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "ຄ່າເລີ່ມຕົ້ນ"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "ສະແດງຕົວເລືອກເປັນຮູບ"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "ເລືອກຮູບສຳລັບແຕ່ລະຕົວເລືອກ. ຜູ້ເຂົ້າຊົມແຕະຮູບເພື່ອຕອບ."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "ຄະແນນສຳລັບຄຳຕອບທີ່ຖືກຕ້ອງ"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "ໝາຍຕົວເລືອກທີ່ຖືກຕ້ອງຂ້າງເທິງ. ຊ່ອງທີ່ບໍ່ມີຕົວເລືອກຖືກຕ້ອງຈະບໍ່ໄດ້ຄະແນນ."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "ຂັ້ນ"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "ຂໍ້ຄວາມຂ້າງກ່ອງໝາຍ"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "ອະນຸຍາດໃຫ້ໃຊ້ລິ້ງ ເຊັ່ນໄປຫານະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງທ່ານ."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "ຂໍ້ຄວາມ"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "ອະນຸຍາດ HTML ພື້ນຖານ."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "ຈຳນວນດາວ"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "ຂໍ້ຄວາມລຸ່ມ 0"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "ຂໍ້ຄວາມລຸ່ມ 10"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "ຂໍ້ຄວາມ (ແຖວ)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "ຂໍ້ຄວາມປະເມີນ"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "ລຶບຂໍ້ຄວາມປະເມີນ"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "ເພີ່ມຂໍ້ຄວາມປະເມີນ"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "ຂໍ້ຄວາມປະເມີນ %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "ຄຳຕອບ (ຖັນ)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "ຄຳຕອບ"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "ລຶບຄຳຕອບ"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "ເພີ່ມຄຳຕອບ"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "ຄຳຕອບ %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "ປ້າຍລາຍການເລື່ອນລົງ"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "ລຶບລາຍການ"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "ເພີ່ມລາຍການເລື່ອນລົງ"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "ລະດັບ %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "ໜຶ່ງເສັ້ນທາງຕໍ່ແຖວ ແບ່ງສ່ວນດ້ວຍ > ຕົວຢ່າງ: Germany > Berlin. ແຕ່ລະອັນມີສອງຫາສີ່ສ່ວນ."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "ລາຍການທີ່ຈະຈັດອັນດັບ"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "ລາຍການ"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "ເພີ່ມລາຍການ"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "ລາຍການ %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "ຖາມແຖວອາພາດເມັນ ຫຼືຊັ້ນ"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "ຖາມລັດ, ແຂວງ ຫຼືພາກ"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "ຖາມປະເທດ"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "ປະເພດໄຟລ໌ທີ່ອະນຸຍາດ"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "ນາມສະກຸນໄຟລ໌ ແບ່ງດ້ວຍຈຸດຄັ່ນ. ໃຊ້ໄດ້ສະເພາະປະເພດທີ່ WordPress ເອງອະນຸຍາດ."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "ໄຟລ໌ໃຫຍ່ສຸດ (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "ເຊີບເວີຂອງທ່ານອະນຸຍາດສູງສຸດ %s MB."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "ຈຳນວນໄຟລ໌"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "ແນບກັບອີເມວແຈ້ງເຕືອນ"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "ອີເມວມີລິ້ງໄປຫາໄຟລ໌ສະເໝີ. ເຊີບເວີເມວອາດປະຕິເສດໄຟລ໌ແນບໃຫຍ່."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "ຊ່ອງຂອງແຕ່ລະແຖວ"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "ແຖວໜ້ອຍສຸດ"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "ແຖວຫຼາຍສຸດ"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "ຂໍ້ຄວາມຂອງປຸ່ມເພີ່ມ"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "ເພີ່ມອີກ"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "ປຸ່ມຕໍ່ໄປ"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "ຕໍ່ໄປ"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "ປຸ່ມກັບຄືນ"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "ກ່ອນໜ້າ"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "ການຄຳນວນ"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "ກ່ອນຜົນ"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "ຕົວຢ່າງ $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "ຫຼັງຜົນ"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "ຕົວຢ່າງ € ຫຼື kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "ທົດສະນິຍົມ"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "ສະແດງຜົນໃນແບບຟອມ"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "ປິດສຳລັບຂັ້ນທີ່ມີແຕ່ການຄຳນວນອື່ນໃຊ້. ຜົນຍັງຢູ່ໃນອີເມວ."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "ຂໍ້ຄວາມຊ່ວຍເຫຼືອ"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "ຄວາມກວ້າງ"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "ກວ້າງເຕັມ"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "ໜຶ່ງສ່ວນສາມ"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "ສອງສ່ວນສາມ"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "ໜຶ່ງສ່ວນສີ່"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "ສາມສ່ວນສີ່"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "ID ຊ່ອງ"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "ໃຊ້ໃນສູດເປັນ {%1$s} ແລະໃນອີເມວເປັນ {field:%1$s}. ການປ່ຽນມັນຈະອັບເດດສູດຂອງແບບຟອມນີ້."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "ຕາຕະລາງລາຄາໃຫ້ຄ່າສຳລັບແຕ່ລະຄຳຕອບ ຫຼືສຳລັບແຕ່ລະຄູ່ຂອງສອງຄຳຕອບ (ເຊັ່ນເຂດ ແລະຂະໜາດພັດສະດຸ). ໃຊ້ມັນໃນການຄຳນວນດ້ວຍ \"ຕາຕະລາງລາຄາ\". ຊື່ແຖວ ແລະຖັນຕ້ອງຂຽນໃຫ້ຄືກັບຕົວເລືອກຂອງຊ່ອງທຸກຢ່າງ."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "ຊື່"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "ແຖວຈາກຕົວເລືອກຂອງ"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "ຖັນຈາກຕົວເລືອກຂອງ"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "ຊື່ຖັນ"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "ຊື່ແຖວ"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "ແຖວ %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "ເພີ່ມແຖວ"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "ຖັນ %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "ເພີ່ມຖັນ"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "ລຶບແຖວສຸດທ້າຍ"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "ລຶບຖັນສຸດທ້າຍ"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "ລຶບຕາຕະລາງ"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "ແຖວ 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "ເພີ່ມຕາຕະລາງລາຄາ"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "ເຊື່ອງແທັກອັດສະລິຍະ"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "ສະແດງແທັກອັດສະລິຍະ"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "ແທັກອັດສະລິຍະ"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "ອື່ນໆ"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "ຄົ້ນຫາໜ້າ ຫຼືວາງທີ່ຢູ່"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "ທີມ"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "ໃຊ້ຮູບແບບຂອງທີມ"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "ຮູບແບບປຸ່ມ"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "ໂດຍຄ່າເລີ່ມຕົ້ນ ປຸ່ມຈະຄືກັບປຸ່ມຂອງທີມທ່ານ. ເລືອກສີສະເພາະເມື່ອຢາກໃຫ້ຕ່າງ."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "ພື້ນຫຼັງ"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "ພື້ນຫຼັງເມື່ອຊີ້ເມົາສ໌"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "ຂໍ້ຄວາມເມື່ອຊີ້ເມົາສ໌"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "ຕົວຢ່າງ"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "ໄປທີ່ໜ້າຕາມຄຳຕອບ"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "ໃຊ້ກົດທຳອິດທີ່ກົງກັນ. ຖ້າບໍ່ມີ ຈະໃຊ້ໜ້າ ຫຼືຂໍ້ຄວາມຂ້າງເທິງ."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "ທີ່ຢູ່ໜ້າ"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "ທົ່ວໄປ"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "ຄຳອະທິບາຍແບບຟອມ"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "ບໍ່ບັງຄັບ. ສະແດງເທິງແບບຟອມເມື່ອເປີດ \"ສະແດງຄຳອະທິບາຍແບບຟອມ\" ໃນບລັອກ ຫຼືດ້ວຍ %s. ອະນຸຍາດ HTML."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "ຂໍ້ຄວາມປຸ່ມ"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "ຂໍ້ຄວາມຫຼັງສົ່ງ"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "ອະນຸຍາດ HTML ເຊັ່ນ <strong>, <a href=\"...\"> ຫຼື <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "ໂໝດແບບທົດສອບ"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "ໝາຍຕົວເລືອກທີ່ຖືກຕ້ອງຂອງຊ່ອງເລືອກອັນດຽວ, ລາຍການເລື່ອນລົງ ແລະກ່ອງໝາຍ. ຜູ້ເຂົ້າຊົມໄດ້ຄະແນນ ແລະທ່ານສາມາດສະແດງດ້ວຍ {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} ແລະ {quiz_result}."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "ຄະແນນຜ່ານ (ເປີເຊັນ)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "ຂໍ້ຄວາມເມື່ອຜ່ານ"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "ຂໍ້ຄວາມເມື່ອບໍ່ຜ່ານ"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "ຫຼືໄປທີ່ໜ້ານີ້ຫຼັງສົ່ງ"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "ປະຫວ່າງເພື່ອສະແດງຂໍ້ຄວາມແທນ."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "ສະແດງແຖບຄວາມຄືບໜ້າ"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "ສຳລັບແບບຟອມທີ່ມີການແບ່ງໜ້າ: \"ຂັ້ນຕອນທີ 1 ຈາກ 3\" ເທິງແບບຟອມ."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "ສະເພາະຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບຈຶ່ງຕື່ມແບບຟອມນີ້ໄດ້"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "ລະຫັດຜ່ານແບບຟອມ"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "ບໍ່ບັງຄັບ. ຜູ້ເຂົ້າຊົມຕ້ອງປ້ອນກ່ອນເຫັນແບບຟອມ. ປະຫວ່າງຖ້າບໍ່ຕ້ອງການລະຫັດຜ່ານ."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "ປ້ອງກັນແບບຟອມນີ້ດ້ວຍ CAPTCHA ທີ່ຕັ້ງໄວ້ໃນການຕັ້ງຄ່າ."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "ຍັງບໍ່ໄດ້ຕັ້ງ CAPTCHA. ທ່ານສາມາດເພີ່ມໄດ້ທີ່ SmokyForms > ການຕັ້ງຄ່າ. ຊ່ອງກັບດັກ ແລະການກວດເວລາປ້ອງກັນທຸກແບບຟອມຢູ່ແລ້ວ."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "ການແຈ້ງເຕືອນຫາທ່ານ"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "SmokyForms ລຸ້ນຟຣີສົ່ງທຸກລາຍການຫາທ່ານທາງອີເມວ ແລະບໍ່ບັນທຶກໄວ້. SmokyForms Pro (ກຳລັງຈະມາ) ບັນທຶກທຸກລາຍການໃນແຜງຄວບຄຸມຂອງທ່ານ ພ້ອມການຄົ້ນຫາ ແລະການສົ່ງອອກ CSV. ຖ້າອີເມວບໍ່ສຳເລັດ ລາຍການຈະເກັບໄວ້ທີ່ SmokyForms > ສົ່ງບໍ່ເຖິງ."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "ສົ່ງອີເມວຫາຂ້ອຍສຳລັບທຸກລາຍການ"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "ສົ່ງຫາ"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "ແບ່ງຫຼາຍທີ່ຢູ່ດ້ວຍຈຸດຄັ່ນ."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "ຫົວຂໍ້"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "ຂໍ້ຄວາມ"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "ການຢືນຢັນຫາຜູ້ເຂົ້າຊົມ"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "ສົ່ງອີເມວຢືນຢັນຫາຜູ້ເຂົ້າຊົມ"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "ທີ່ຢູ່ຈາກຊ່ອງ"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "ເພີ່ມຊ່ອງອີເມວໃນແບບຟອມກ່ອນ."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "ເພີ່ມແບບຟອມໃໝ່"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "ເລີ່ມດ້ວຍແບບຟອມສຳເລັດຮູບ ຫຼືແບບຟອມຫວ່າງ. ທຸກແມ່ແບບ ລວມທັງເຄື່ອງຄຳນວນ ແມ່ນຟຣີ."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "ບໍ່ສາມາດບັນທຶກແບບຟອມໄດ້."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "ແບບຟອມທັງໝົດ"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "ຊື່ແບບຟອມ"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "ຊັອດໂຄ້ດ"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "ເບິ່ງ"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "ກຳລັງບັນທຶກ…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "ບັນທຶກແບບຟອມ"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "ຕາຕະລາງລາຄາ"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "ການຕັ້ງຄ່າ"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "ເພີ່ມໃສ່ໜ້າດ້ວຍບລັອກ SmokyForms ຫຼືຊັອດໂຄ້ດ."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "ທ່ານມີການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກ."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "ກະລຸນາເຂົ້າສູ່ລະບົບເພື່ອຕື່ມແບບຟອມນີ້."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "ເຂົ້າສູ່ລະບົບ"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "ແບບຟອມນີ້ຖືກປ້ອງກັນໄວ້. ປ້ອນລະຫັດຜ່ານເພື່ອເປີດ."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "ເປີດແບບຟອມ"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "ບໍ່ມີແບບຟອມນີ້."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "ແບບຟອມບໍ່ມີຊື່"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "ບັນທຶກແບບຟອມແລ້ວ."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "ແກ້ໄຂແບບຟອມ &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຮັດສິ່ງນີ້."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "ແກ້ໄຂແບບຟອມ"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "ກຳລັງໂຫຼດຕົວສ້າງແບບຟອມ…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "ຕົວສ້າງແບບຟອມຕ້ອງໃຊ້ JavaScript."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "ໝາຍຢ່າງໜ້ອຍໜຶ່ງແບບຟອມເພື່ອນຳເຂົ້າ."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "ເລືອກໄຟລ໌ເພື່ອນຳເຂົ້າ."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "ໄຟລ໌ໃຫຍ່ເກີນໄປ. ໄຟລ໌ສົ່ງອອກນ້ອຍກວ່າ 2 MB."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "ບໍ່ສາມາດອ່ານແບບຟອມຈາກໄຟລ໌ນີ້ໄດ້."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "ນຳເຂົ້າຈາກປລັກອິນອື່ນ"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "ຍ້າຍແບບຟອມຂອງທ່ານຈາກປລັກອິນແບບຟອມອື່ນ ລວມທັງການຄຳນວນ ໂດຍບໍ່ຕ້ອງຈ່າຍຄ່າສົ່ງອອກ. ແບບຟອມຈະຖືກສຳເນົາເປັນແບບຟອມໃໝ່; ບໍ່ມີຫຍັງຖືກປ່ຽນ ຫຼືລຶບໃນປລັກອິນອື່ນ."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "ນຳເຂົ້າແບບຟອມທີ່ໝາຍໄວ້"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "ບໍ່ພົບແບບຟອມຂອງ Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms ຫຼື Ninja Forms ໃນເວັບໄຊນີ້."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "ຕິດຕັ້ງ SmokyForms ໃນເວັບໄຊທີ່ມີແບບຟອມ ຫຼືນຳເຂົ້າໄຟລ໌ສົ່ງອອກຂ້າງລຸ່ມ."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "ນຳເຂົ້າໄຟລ໌ສົ່ງອອກ"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "ເລືອກໄຟລ໌ .json ທີ່ສ້າງດ້ວຍການສົ່ງອອກຂອງ WPForms ຫຼື Gravity Forms."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "ນຳເຂົ້າ"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "ນຳເຂົ້າສຳເລັດ."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "ສົ່ງບໍ່ເຖິງ"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (ສຳເນົາ)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "ແບບຟອມ"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "ການຕັ້ງຄ່າ SmokyForms"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "ການສົ່ງອີເມວ"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "ການປ້ອງກັນສະແປມ"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "ທຸກແບບຟອມມີຊ່ອງກັບດັກທີ່ເຊື່ອງໄວ້ ແລະການກວດເວລາ. ທ່ານສາມາດເພີ່ມ CAPTCHA ໄດ້ອີກ; ໃຊ້ກັບທຸກແບບຟອມທີ່ເປີດໄວ້ໃນການຕັ້ງຄ່າແບບຟອມ."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "ຄຳຖາມຄະນິດສາດ"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "ຖາມຄຳຖາມຄະນິດສາດງ່າຍໆ"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "ຜູ້ເຂົ້າຊົມແກ້ເລກບວກນ້ອຍໆ ເຊັ່ນ 7 + 4. ບໍ່ຕ້ອງມີບັນຊີ ຫຼືກະແຈ ແລະໃຊ້ໄດ້ຢ່າງດຽວ ຫຼືຮ່ວມກັບ CAPTCHA."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "ກະແຈເວັບໄຊ"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "ກະແຈລັບ"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "ບັນທຶກແລ້ວ. ປະຫວ່າງເພື່ອເກັບໄວ້."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "ການກວດເວລາ"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "ວິນາທີ"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "ແບບຟອມທີ່ສົ່ງໄວກວ່ານີ້ຫຼັງໂຫຼດໜ້າຈະຖືວ່າເປັນສະແປມ. 0 ປິດການກວດ."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "ເຫດການວິເຄາະ"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "ສົ່ງເຫດການແບບຟອມໄປ Google Analytics ແລະ Google Tag Manager"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "ເຫດການ smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit ແລະ smokyforms_error ຈະຖືກສົ່ງໄປແທັກວິເຄາະຂອງທ່ານ ຖ້າໜ້ານັ້ນມີ (gtag ຫຼື dataLayer). ບໍ່ມີການໂຫຼດຫຍັງ ແລະຂໍ້ມູນບໍ່ໄປບ່ອນອື່ນ."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "ຄຳທີ່ບລັອກ"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "ໜຶ່ງຄຳ ຫຼືວະລີຕໍ່ແຖວ. ແບບຟອມທີ່ຄຳຕອບມີຄຳເຫຼົ່ານີ້ຈະບໍ່ຖືກສົ່ງ."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "ກວດຄຳຕອບຂໍ້ຄວາມດ້ວຍ Akismet"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "ຄຳຕອບຂໍ້ຄວາມ ແລະທີ່ຢູ່ຜູ້ເຂົ້າຊົມຈະຖືກສົ່ງໄປ Akismet ເພື່ອກວດສອບ."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "ຕິດຕັ້ງ ແລະຕັ້ງຄ່າປລັກອິນ Akismet ເພື່ອໃຊ້ສິ່ງນີ້."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "ການແຈ້ງເຕືອນທີ່ສົ່ງບໍ່ເຖິງ"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "SmokyForms ລຸ້ນຟຣີສົ່ງທຸກລາຍການຫາທ່ານທາງອີເມວ ແລະບໍ່ບັນທຶກໄວ້. SmokyForms Pro (ກຳລັງຈະມາ) ບັນທຶກທຸກລາຍການໃນແຜງຄວບຄຸມຂອງທ່ານ ພ້ອມການຄົ້ນຫາ ແລະການສົ່ງອອກ CSV. ເມື່ອສົ່ງອີເມວແຈ້ງເຕືອນບໍ່ໄດ້ ລາຍການຈະເກັບໄວ້ບໍ່ໃຫ້ເສຍ ແລະທ່ານສາມາດສົ່ງໃໝ່ທີ່ SmokyForms > ສົ່ງບໍ່ເຖິງ."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "ເກັບໄວ້ເປັນເວລາ"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "ວັນ"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "ໄຟລ໌ທີ່ອັບໂຫຼດ"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "ໄຟລ໌ ແລະລາຍເຊັນທີ່ສົ່ງພ້ອມແບບຟອມຖືກບັນທຶກໃນໂຟນເດີ uploads/smokyforms ດ້ວຍລິ້ງທີ່ເດົາຍາກ ແລະອີເມວມີລິ້ງໄປຫາພວກມັນ."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "ລຶບໄຟລ໌ທີ່ອັບໂຫຼດຫຼັງຈາກ"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 ເກັບໄຟລ໌ໄວ້ຈົນກວ່າທ່ານຈະລຶບເອງ."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: ບໍ່ສາມາດສົ່ງ %s ລາຍການຫາທ່ານທາງອີເມວໄດ້."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "ສະແດງ"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "ສົ່ງລາຍການແລ້ວ ແລະເອົາອອກຈາກລາຍຊື່ນີ້."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "ຍັງສົ່ງລາຍການບໍ່ໄດ້. ກວດການຕັ້ງຄ່າການສົ່ງອີເມວ."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "ລຶບລາຍການແລ້ວ."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "ລາຍການທີ່ສົ່ງບໍ່ເຖິງ"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "ລາຍການເຫຼົ່ານີ້ຖືກສົ່ງຜ່ານແບບຟອມຂອງທ່ານ ແຕ່ອີເມວແຈ້ງເຕືອນຫາທ່ານບໍ່ສຳເລັດ. ພວກມັນເກັບໄວ້ບ່ອນນີ້ບໍ່ໃຫ້ເສຍ ແລະຈະຖືກລຶບອັດຕະໂນມັດຫຼັງຈຳນວນວັນທີ່ຕັ້ງໄວ້ໃນການຕັ້ງຄ່າ."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "ບໍ່ມີຫຍັງບ່ອນນີ້. ການແຈ້ງເຕືອນທັງໝົດສົ່ງເຖິງແລ້ວ."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "ກວດການຕັ້ງຄ່າການສົ່ງອີເມວ"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "ແບບຟອມທີ່ລຶບແລ້ວ"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "ເຫດຜົນ:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "ສົ່ງອີກຄັ້ງ"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "ລຶບລາຍການນີ້ຖາວອນບໍ?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "ແມ່ນ, ລຶບ"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "ບໍ່ສາມາດກວດສອບແບບຟອມໄດ້. ກະລຸນາໂຫຼດໜ້າຄືນໃໝ່ ແລ້ວລອງອີກຄັ້ງ."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "ກະລຸນາຕອບຄຳຖາມຄະນິດສາດ."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "ຄຳຕອບຂອງຄຳຖາມຄະນິດສາດບໍ່ຖືກຕ້ອງ."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "ກະລຸນາຢືນຢັນວ່າທ່ານບໍ່ແມ່ນຫຸ່ນຍົນ."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "ການກວດສອບຫຸ່ນຍົນບໍ່ສຳເລັດ. ກະລຸນາລອງໃໝ່."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "ຂໍ້ຄວາມແຖວດຽວ"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "ຂໍ້ຄວາມຫຼາຍແຖວ"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "ອີເມວ"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "ໂທລະສັບ"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "ເວັບໄຊ"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "ລາຍການເລື່ອນລົງ"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "ເລືອກອັນດຽວ"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "ກ່ອງໝາຍ"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "ແຖບເລື່ອນ"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "ການໃຫ້ຄະແນນ"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "ມາດຕາລິເຄີດ"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "ລາຍການເລື່ອນລົງເຊື່ອມກັນ"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "ການຈັດອັນດັບ"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "ວັນທີ"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "ທີ່ຢູ່"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "ຊ່ອງເຊື່ອງ"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "ກ່ອງໝາຍຍິນຍອມ"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "ອັບໂຫຼດໄຟລ໌"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "ລາຍເຊັນ"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "ທົບທວນຄຳຕອບ"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "ຕົວແບ່ງໜ້າ"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "ຕ້ອງຕື່ມຊ່ອງນີ້."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "ກະລຸນາຕື່ມຢ່າງໜ້ອຍ %s ແຖວ."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "ກະລຸນາຕື່ມບໍ່ເກີນ %s ແຖວ."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "ກະລຸນາຕອບທຸກແຖວ."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "ກະລຸນາເລືອກທຸກຕົວເລືອກ."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "ກະລຸນາຕື່ມທີ່ຢູ່ໃຫ້ຄົບຖ້ວນ."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "ບໍ່ສາມາດອ່ານລາຍເຊັນໄດ້. ກະລຸນາເຊັນໃໝ່."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "ກະລຸນາປ້ອນທີ່ຢູ່ອີເມວທີ່ຖືກຕ້ອງ."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "ກະລຸນາປ້ອນທີ່ຢູ່ເວັບໄຊທີ່ຖືກຕ້ອງ."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "ກະລຸນາປ້ອນເບີໂທລະສັບທີ່ຖືກຕ້ອງ."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "ກະລຸນາປ້ອນຕົວເລກ."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "ກະລຸນາປ້ອນຕົວເລກຢ່າງໜ້ອຍ %s."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "ກະລຸນາປ້ອນຕົວເລກບໍ່ເກີນ %s."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "ກະລຸນາປ້ອນວັນທີທີ່ຖືກຕ້ອງ."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "ກະລຸນາເລືອກໜຶ່ງໃນຕົວເລືອກ."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "ແມ່ນ"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "ບໍ່ແມ່ນ"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "ຄົ້ນຫາແບບຟອມ"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "ຍັງບໍ່ມີແບບຟອມ."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "ບໍ່ມີແບບຟອມໃນຖັງຂີ້ເຫຍື້ອ."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "ສົ່ງຂໍ້ມູນ"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "ຂອບໃຈ! ຂໍ້ຄວາມຂອງທ່ານຖືກສົ່ງແລ້ວ."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "ລາຍການໃໝ່: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "ຂອບໃຈສຳລັບຂໍ້ຄວາມຂອງທ່ານ"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"ສະບາຍດີ,\n"
+"\n"
+"ຂອບໃຈທີ່ຕິດຕໍ່ຫາພວກເຮົາ. ພວກເຮົາໄດ້ຮັບຂໍ້ຄວາມຂອງທ່ານແລ້ວ ແລະຈະຕອບກັບໃນໄວໆນີ້.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "ບໍ່ສາມາດແປງເງື່ອນໄຂໜຶ່ງຂອງກຸ່ມ \"%s\" ໄດ້."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "ກຸ່ມ \"%s\" ມີເງື່ອນໄຂຫຼາຍຊຸດ; ເກັບໄວ້ສະເພາະຊຸດທຳອິດ."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "ແທັກ \"%s\" ບໍ່ມີສິ່ງທຽບເທົ່າ ແລະຖືກຂ້າມໄປ."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "ຊ່ອງ \"%1$s\" (%2$s) ບໍ່ມີສິ່ງທຽບເທົ່າ ແລະຖືກຂ້າມໄປ."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "ກົດເງື່ອນໄຂຂອງ \"%s\" ບໍ່ໄດ້ຖືກນຳມາ. ເພີ່ມໃນຕົວສ້າງ."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "ບາງຕົວເລືອກຂອງ \"%s\" ມີຄ່າທີ່ບໍ່ແມ່ນຕົວເລກ; ຄ່າຄຳນວນແມ່ນ 0."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "ບໍ່ສາມາດແປງສູດຂອງ \"%1$s\" ໄດ້ ແລະປະຫວ່າງໄວ້. ຕົ້ນສະບັບ: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "ບໍ່ສາມາດນຳກົດເງື່ອນໄຂບາງອັນຂອງ \"%s\" ມາໄດ້. ກວດໃນຕົວສ້າງ."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "ສິນຄ້າ \"%s\" ກາຍເປັນຊ່ອງຕົວເລກ. ການຊຳລະເງິນບໍ່ໄດ້ຖືກນຳມາ."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "ນຳມາສະເພາະການແຈ້ງເຕືອນທຳອິດ."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "ກົດເງື່ອນໄຂ ແລະການຄຳນວນຂອງ Ninja Forms ບໍ່ໄດ້ຖືກນຳມາ. ເພີ່ມໃນຕົວສ້າງ."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "ຍອດຊຳລະລວມ \"%s\" ຖືກຂ້າມໄປ. ໃຊ້ຊ່ອງຄຳນວນເພື່ອບວກລາຄາ."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "ຊ່ອງຊຳລະເງິນ \"%s\" ຖືກຂ້າມໄປ. SmokyForms Pro ຮັບການຊຳລະຜ່ານ PayPal."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "ທີ່ຢູ່ຕອບກັບ (reply-to) ຂອງການແຈ້ງເຕືອນບໍ່ໄດ້ຖືກນຳມາ."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "ແບບຟອມນີ້ບໍ່ມີຊ່ອງທີ່ອ່ານໄດ້."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "ແບບຟອມທີ່ນຳເຂົ້າ"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "ອີເມວທົດສອບ"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "ນີ້ແມ່ນອີເມວທົດສອບ. ຖ້າທ່ານອ່ານໄດ້ ການສົ່ງອີເມວໃຊ້ງານໄດ້."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "ບັນທຶກການຕັ້ງຄ່າແລ້ວ."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "ສົ່ງອີເມວທົດສອບໄປ %s ແລ້ວ. ກວດກ່ອງຂາເຂົ້າ ແລະໂຟນເດີສະແປມ."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "ບໍ່ສາມາດສົ່ງອີເມວທົດສອບໄດ້."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "ຜູ້ໃຫ້ບໍລິການໂຮສຫຼາຍລາຍສົ່ງອີເມວຂອງ WordPress ຊ້າ ຫຼືເຂົ້າໂຟນເດີສະແປມ. ການສົ່ງຜ່ານບັນຊີ SMTP ຂອງຜູ້ໃຫ້ບໍລິການອີເມວແກ້ບັນຫານີ້ ໂດຍບໍ່ຕ້ອງມີປລັກອິນ SMTP ແຍກ."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s ເປີດໃຊ້ຢູ່ ແລະຈັດການການສົ່ງອີເມວ ດັ່ງນັ້ນບໍ່ໃຊ້ການຕັ້ງຄ່າເຫຼົ່ານີ້."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "ສົ່ງອີເມວຜ່ານບັນຊີ SMTP"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "ສະເພາະອີເມວຂອງປລັກອິນ SmokySystems"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "ອີເມວທັງໝົດຂອງເວັບໄຊນີ້"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "ເຊີບເວີ SMTP"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "ພອດ"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "ການເຂົ້າລະຫັດ"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "ບໍ່ເຂົ້າລະຫັດ"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "ຊື່ຜູ້ໃຊ້"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "ລະຫັດຜ່ານ"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "ລະຫັດຜ່ານຕັ້ງໄວ້ໃນ wp-config.php."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "ບັນທຶກລະຫັດຜ່ານແລ້ວ. ປະຫວ່າງເພື່ອເກັບໄວ້."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "ລຶບລະຫັດຜ່ານທີ່ບັນທຶກໄວ້"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "ອີເມວຜູ້ສົ່ງ"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "ໃຊ້ທີ່ຢູ່ຂອງບັນຊີ SMTP ບໍ່ດັ່ງນັ້ນຜູ້ໃຫ້ບໍລິການຫຼາຍລາຍຈະປະຕິເສດອີເມວ."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "ຊື່ຜູ້ສົ່ງ"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "ສົ່ງອີເມວທົດສອບ"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "ຄຳຕອບທັງໝົດ"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "ຄ່າບໍ່ຊ້ຳ (ເລກອ້າງອີງສຳລັບແຕ່ລະລາຍການ)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "ແບບທົດສອບ: ຄະແນນທີ່ໄດ້"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "ແບບທົດສອບ: ຄະແນນເຕັມ"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "ແບບທົດສອບ: ເປີເຊັນ"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "ແບບທົດສອບ: ເກຣດ (A ຫາ F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "ແບບທົດສອບ: ຂໍ້ຄວາມຜ່ານ ຫຼືບໍ່ຜ່ານ"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "ID ແບບຟອມ"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "ວັນທີ ແລະເວລາ"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "ວັນທີໃນຮູບແບບຂອງທ່ານ"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "ຊື່ເວັບໄຊ"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "ທີ່ຢູ່ເວັບໄຊ"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "ອີເມວຜູ້ດູແລເວັບໄຊ"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "ໜ້າຂອງແບບຟອມ"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "ຊື່ໜ້າແບບຟອມ"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "ID ໜ້າແບບຟອມ"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "ພາຣາມິເຕີໃນທີ່ຢູ່ໜ້າ"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "ໜ້າທີ່ຜູ້ເຂົ້າຊົມມາຈາກ"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "ຜູ້ຂຽນໜ້າແບບຟອມ"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "ອີເມວຜູ້ຂຽນໜ້າ"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "ID ຜູ້ຂຽນໜ້າ"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "ປະເທດຂອງຜູ້ເຂົ້າຊົມ (ສອງຕົວອັກສອນ ເມື່ອໂຮສບອກ)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "ທີ່ຢູ່ IP ຜູ້ເຂົ້າຊົມ"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ຊື່ທີ່ສະແດງ"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ຊື່ເຕັມ"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ຊື່ແທ້"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ນາມສະກຸນ"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ອີເມວ"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "ຜູ້ໃຊ້ທີ່ເຂົ້າສູ່ລະບົບ: ຊ່ອງໂປຣໄຟລ໌"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "ທີ່ຢູ່ເຂົ້າສູ່ລະບົບ"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "ທີ່ຢູ່ອອກຈາກລະບົບ"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "ທີ່ຢູ່ລົງທະບຽນ"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "ທີ່ຢູ່ລືມລະຫັດຜ່ານ"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "ເວັບໄຊບໍ່ສາມາດສົ່ງອີເມວໄດ້."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "ຂໍອະໄພ, ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າໜ້ານີ້."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "ບໍ່ພົບ"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "ເກັ່ງຫຼາຍ, ທ່ານຜ່ານແລ້ວ!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "ເທື່ອນີ້ທ່ານບໍ່ຜ່ານ."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: ບໍ່ມີແບບຟອມນີ້."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "ປະຊ່ອງນີ້ໃຫ້ຫວ່າງ"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "ກະລຸນາກວດສອບແບບຟອມ ແລ້ວລອງອີກຄັ້ງ."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "%s ດາວ"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "ເລືອກ…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "ຍ້າຍຂຶ້ນ: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "ຍ້າຍລົງ: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "ຕອນນີ້ %1$s ແມ່ນລຳດັບທີ %2$s ຈາກ %3$s."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "ປະເພດໄຟລ໌ທີ່ອະນຸຍາດ: %1$s. ສູງສຸດ %2$s MB ຕໍ່ໄຟລ໌."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "ທ່ານສາມາດອັບໂຫຼດໄດ້ສູງສຸດ %s ໄຟລ໌."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "ການເຊັນຕ້ອງໃຊ້ JavaScript. ກະລຸນາເປີດໃຊ້ໃນບຣາວເຊີຂອງທ່ານ."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "ລຶບແຖວນີ້"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "ຄຳຖາມຄວາມປອດໄພ"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "ກຳລັງສົ່ງ…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "ບໍ່ສາມາດສົ່ງແບບຟອມໄດ້. ກະລຸນາລອງໃໝ່."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "ຂັ້ນຕອນທີ %1$s ຈາກ %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s ໃຫຍ່ກວ່າ %2$s MB."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: ບໍ່ອະນຸຍາດໄຟລ໌ປະເພດນີ້."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "ບໍ່ມີ"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "ບໍ່ສາມາດສົ່ງຂໍ້ຄວາມຂອງທ່ານໄດ້ ເພາະມີຄຳທີ່ບໍ່ອະນຸຍາດ."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "ຂໍ້ຄວາມຂອງທ່ານຖືກໝາຍເປັນສະແປມ ແລະບໍ່ສາມາດສົ່ງໄດ້."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "ໄວເກີນໄປ. ກະລຸນາລໍຖ້າຈັກໜ້ອຍ ແລ້ວສົ່ງແບບຟອມອີກຄັ້ງ."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "ສົ່ງຫຼາຍເທື່ອເກີນໄປ. ກະລຸນາລໍຖ້າໜຶ່ງນາທີ ແລ້ວລອງອີກຄັ້ງ."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "ແບບຟອມຫວ່າງ"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "ເລີ່ມຈາກແບບຟອມຫວ່າງ."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "ແບບຟອມຕິດຕໍ່"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "ຊື່, ອີເມວ, ໂທລະສັບ ແລະຂໍ້ຄວາມ."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "ຂໍໃບສະເໜີລາຄາ"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "ບໍລິການ, ສິ່ງເສີມ ແລະຂະໜາດໃຫ້ລາຄາປະເມີນ."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "ບໍລິການ"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "ທຳຄວາມສະອາດພື້ນຖານ"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "ທຳຄວາມສະອາດຢ່າງລະອຽດ"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "ຂະໜາດ (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "ສິ່ງເສີມ"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "ປ່ອງຢ້ຽມ"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "ລະບຽງ"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "ເຕົາອົບ"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "ລາຄາປະເມີນ"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "ແບບຟອມສັ່ງຊື້"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "ສິນຄ້າພ້ອມຈຳນວນ, ການຈັດສົ່ງ ແລະສ່ວນຫຼຸດເມື່ອເກີນຈຳນວນເງິນ."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "ສິນຄ້າ A – 12.00 ຕໍ່ອັນ"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "ສິນຄ້າ B – 18.50 ຕໍ່ອັນ"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "ການຈັດສົ່ງ"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "ມາຮັບເອງ"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "ມາດຕະຖານ"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "ດ່ວນ"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "ຍອດລວມຍ່ອຍ"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "ສ່ວນຫຼຸດ (10% ເມື່ອເກີນ 100)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "ລວມທັງໝົດ"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "ການຈອງພ້ອມຈຳນວນຄືນ"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "ວັນທີມາຮອດ ແລະວັນທີອອກໃຫ້ຈຳນວນຄືນ ແລະລາຄາ."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "ຄຳຂໍຈອງ"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "ມາຮອດ"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "ອອກ"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "ຫ້ອງ"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "ມາດຕະຖານ – 80 ຕໍ່ຄືນ"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "ຫ້ອງສະວີດ – 140 ຕໍ່ຄືນ"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "ຄືນ"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "ລາຄາ"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "ຄ່າຂົນສົ່ງຈາກຕາຕະລາງເຂດ ແລະຂະໜາດພັດສະດຸ."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "ຄ່າຂົນສົ່ງ"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "ເຂດ"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "ເຂດ 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "ເຂດ 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "ເຂດ 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "ພັດສະດຸ"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "ນ້ອຍ"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "ກາງ"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "ໃຫຍ່"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "ຄ່າຂົນສົ່ງຕ່າງໆ"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "ເຄື່ອງຄຳນວນ BMI"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "ດັດຊະນີມວນກາຍຈາກຄວາມສູງ ແລະນ້ຳໜັກ."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "ຄວາມສູງ (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "ນ້ຳໜັກ (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "BMI ຂອງທ່ານ"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "ສົ່ງ"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "ເຄື່ອງຄຳນວນເງິນກູ້"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "ຍອດຜ່ອນຕໍ່ເດືອນຈາກຈຳນວນເງິນ, ອັດຕາດອກເບ້ຍ ແລະໄລຍະເວລາ."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "ຈຳນວນເງິນກູ້"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "ອັດຕາດອກເບ້ຍຕໍ່ປີ (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "ໄລຍະເວລາ (ເດືອນ)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "ຍອດຜ່ອນຕໍ່ເດືອນ"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "ຄຳຕິຊົມຂອງລູກຄ້າ"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "ການໃຫ້ດາວພ້ອມຄຳຖາມຕໍ່ທີ່ຂຶ້ນກັບຄະແນນ."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "ທ່ານໃຫ້ຄະແນນປະສົບການຂອງທ່ານແນວໃດ?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "ທ່ານມັກຫຍັງທີ່ສຸດ?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "ພວກເຮົາຄວນປັບປຸງຫຍັງ?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "ທ່ານຈະແນະນຳພວກເຮົາໃຫ້ໝູ່ບໍ?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "ຂອບໃຈສຳລັບຄຳຕິຊົມຂອງທ່ານ!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "ແບບສຳຫຼວດ Net Promoter Score"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "ຄະແນນແນະນຳ 0 ຫາ 10 ພ້ອມຄຳຖາມຕໍ່ທີ່ຂຶ້ນກັບຄະແນນ."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "ທ່ານມີໂອກາດແນະນຳພວກເຮົາໃຫ້ໝູ່ ຫຼືເພື່ອນຮ່ວມງານຫຼາຍປານໃດ?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "ທ່ານມັກຫຍັງທີ່ສຸດກ່ຽວກັບພວກເຮົາ?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "ພວກເຮົາເຮັດຫຍັງໃຫ້ດີຂຶ້ນໄດ້?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "ອີເມວ (ບໍ່ບັງຄັບ)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "ແບບສຳຫຼວດຄວາມພໍໃຈ"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "ມາດຕາລິເຄີດ, ການຈັດອັນດັບ ແລະຄຳຖາມເປີດ."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "ທ່ານເຫັນດີກັບຂໍ້ຄວາມເຫຼົ່ານີ້ຫຼາຍປານໃດ?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "ບໍລິການເປັນໄປຕາມຄວາມຄາດຫວັງຂອງຂ້ອຍ."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "ພະນັກງານຊ່ວຍເຫຼືອດີ."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "ລາຄາເໝາະສົມ."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "ຈັດອັນດັບສິ່ງເຫຼົ່ານີ້ຕາມຄວາມສຳຄັນສຳລັບທ່ານ."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "ຄຸນນະພາບ"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "ຄວາມໄວ"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "ການຊ່ວຍເຫຼືອ"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "ມີຫຍັງອີກທີ່ທ່ານຢາກບອກພວກເຮົາບໍ?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "ສະໝັກວຽກ"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "ສອງໜ້າພ້ອມການອັບໂຫຼດ CV."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "ໃບສະໝັກຂອງທ່ານ"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "ຕຳແໜ່ງທີ່ທ່ານສະໝັກ"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "CV ຂອງທ່ານ"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "ຈົດໝາຍສະໝັກງານ"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "ຂອບໃຈ! ພວກເຮົາໄດ້ຮັບໃບສະໝັກຂອງທ່ານແລ້ວ."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "ລົງທະບຽນງານ"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "ລົງທະບຽນຫຼາຍຄົນພ້ອມກັນ; ຍອດລວມປ່ຽນຕາມປີ້."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "ຜູ້ເຂົ້າຮ່ວມ"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "ເພີ່ມຄົນ"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "ຊື່ເຕັມ"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "ປີ້"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "ຜູ້ໃຫຍ່ – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "ເດັກ – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "ການບໍລິຈາກ"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "ຈຳນວນຄົງທີ່ ຫຼືກຳນົດເອງ, ເທື່ອດຽວ ຫຼືເປັນປະຈຳ."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "ຈຳນວນເງິນບໍລິຈາກ"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "ຈຳນວນອື່ນ"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "ເລື້ອຍປານໃດ?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "ເທື່ອດຽວ"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "ທຸກເດືອນ"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "ທຸກປີ"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "ຂອບໃຈສຳລັບການສະໜັບສະໜູນອັນມີນ້ຳໃຈຂອງທ່ານ!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "ສະໝັກຮັບຈົດໝາຍຂ່າວ"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "ເກັບທີ່ຢູ່ອີເມວພ້ອມກ່ອງໝາຍຍິນຍອມ."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "ຊື່ແທ້"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "ທ່ານຢາກຮັບຮູ້ກ່ຽວກັບຫຍັງ?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "ຂ່າວ"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "ຂໍ້ສະເໜີ"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "ງານກິດຈະກຳ"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "ຂ້ອຍຍິນຍອມຮັບອີເມວ ແລະສາມາດຍົກເລີກໄດ້ທຸກເວລາ."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "ທ່ານສະໝັກແລ້ວ. ຂອບໃຈ!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "ໃບສະໝັກສະມາຊິກ"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "ລາຍລະອຽດຕິດຕໍ່, ທີ່ຢູ່ ແລະປະເພດສະມາຊິກ."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "ປະເພດສະມາຊິກ"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "ບຸກຄົນ"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "ຄອບຄົວ"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "ນັກຮຽນ/ນັກສຶກສາ"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "ເປັນຫຍັງທ່ານຢາກເຂົ້າຮ່ວມ?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "ແບບຟອມຍິນຍອມ"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "ຂໍ້ຄວາມໃຫ້ອ່ານ, ກ່ອງໝາຍ, ລາຍເຊັນ ແລະວັນທີ."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "ຂຽນຂໍ້ຄວາມທີ່ຄົນຕ້ອງອ່ານບ່ອນນີ້."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "ຂ້ອຍໄດ້ອ່ານ ແລະເຫັນດີກັບຂໍ້ຄວາມຂ້າງເທິງ."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "ຂອບໃຈ. ບັນທຶກການຍິນຍອມຂອງທ່ານແລ້ວ."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "ຄຳຢືນຢັນຈາກລູກຄ້າ"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "ຄະແນນ ແລະສອງສາມຄຳຈາກລູກຄ້າຂອງທ່ານ."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "ທ່ານໃຫ້ຄະແນນພວກເຮົາແນວໃດ?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "ຄຳຢືນຢັນຂອງທ່ານ"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "ທ່ານສາມາດເຜີຍແຜ່ຄຳຢືນຢັນຂອງຂ້ອຍໃນເວັບໄຊຂອງທ່ານ."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "ຂອບໃຈສຳລັບຄຳຢືນຢັນຂອງທ່ານ!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "ການເຂົ້າປະກວດ"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "ການເຂົ້າປະກວດພ້ອມການຍິນຍອມຕໍ່ກົດລະບຽບ."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "ຜົນງານຂອງທ່ານ"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "ຂ້ອຍຍອມຮັບກົດລະບຽບການປະກວດ."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "ໄດ້ຮັບການເຂົ້າປະກວດຂອງທ່ານແລ້ວ. ໂຊກດີ!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "ສັ່ງຊື້ບັດຂອງຂວັນ"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "ຈຳນວນເງິນ, ຜູ້ຮັບ ແລະຂໍ້ຄວາມສ່ວນຕົວ."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "ຈຳນວນເງິນ"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "ຊື່ຜູ້ຮັບ"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "ອີເມວຜູ້ຮັບ"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "ຂໍ້ຄວາມສ່ວນຕົວ"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "ລົງທະບຽນສຳມະນາອອນລາຍ"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "ຊື່, ອີເມວ, ບໍລິສັດ ແລະຄຳຖາມສຳລັບຜູ້ບັນຍາຍ."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "ບໍລິສັດ"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "ທ່ານຮູ້ຈັກພວກເຮົາໄດ້ແນວໃດ?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "ເຄື່ອງມືຄົ້ນຫາ"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "ສື່ສັງຄົມ"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "ໝູ່ ຫຼືເພື່ອນຮ່ວມງານ"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "ຄຳຖາມສຳລັບຜູ້ບັນຍາຍ"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "ທ່ານລົງທະບຽນແລ້ວ. ພວກເຮົາຈະສົ່ງລາຍລະອຽດທາງອີເມວ."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "ຄຳຂໍຄວາມຊ່ວຍເຫຼືອ"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "ຫົວຂໍ້, ຄວາມສຳຄັນ, ຄຳອະທິບາຍ ແລະພາບໜ້າຈໍ."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "ຫົວຂໍ້"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "ການເກັບເງິນ"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "ບັນຫາທາງເຕັກນິກ"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "ບັນຊີ"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "ຄວາມສຳຄັນ"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "ຕ່ຳ"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "ປົກກະຕິ"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "ສູງ"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "ພາບໜ້າຈໍ"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "ຂອບໃຈ! ພວກເຮົາໄດ້ຮັບຄຳຂໍຂອງທ່ານ ແລະຈະຕອບກັບໃນໄວໆນີ້."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "ລົງທະບຽນຫຼັກສູດ"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "ເລືອກຫຼັກສູດ ແລະເວລາທີ່ຕ້ອງການ."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "ຫຼັກສູດ"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "ຫຼັກສູດເບື້ອງຕົ້ນ"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "ຫຼັກສູດລະດັບກາງ"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "ຫຼັກສູດຂັ້ນສູງ"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "ເວລາທີ່ຕ້ອງການ"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "ວັນເຮັດວຽກ"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "ຕອນແລງ"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "ທ້າຍອາທິດ"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "ມີຫຍັງທີ່ພວກເຮົາຄວນຮູ້ບໍ?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "ຂອບໃຈ! ພວກເຮົາໄດ້ຮັບການລົງທະບຽນຂອງທ່ານແລ້ວ."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "ສອບຖາມໂຄງການ"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "ປະເພດໂຄງການ, ງົບປະມານ, ວັນທີເລີ່ມ ແລະລາຍລະອຽດ."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "ປະເພດໂຄງການ"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "ເວັບໄຊໃໝ່"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "ອອກແບບໃໝ່"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "ຮ້ານຄ້າອອນລາຍ"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "ວັນທີເລີ່ມທີ່ຕ້ອງການ"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "ງົບປະມານ"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "ລາຍລະອຽດໂຄງການ"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "ເອກະສານໂຄງການ (ບໍ່ບັງຄັບ)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "ຂອບໃຈ! ພວກເຮົາຈະສຶກສາໂຄງການຂອງທ່ານ ແລະຕິດຕໍ່ກັບ."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "ຄຳຂໍສະປອນເຊີ"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "ສຳລັບອົງກອນທີ່ຢາກສະໜັບສະໜູນທ່ານ."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "ອົງກອນ"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "ແພັກເກດ"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "ທອງແດງ"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "ເງິນ"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "ທອງ"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "ບອກພວກເຮົາກ່ຽວກັບອົງກອນຂອງທ່ານ"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "ຂອບໃຈ! ພວກເຮົາຈະຕິດຕໍ່ຫາທ່ານກ່ຽວກັບການສະໜັບສະໜູນ."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "ແບບທົດສອບ"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "ຄຳຕອບທີ່ຖືກຕ້ອງ, ຄະແນນ ແລະຄະແນນຜ່ານ. ຜູ້ເຂົ້າຊົມເຫັນຄະແນນ."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "ນະຄອນຫຼວງຂອງຝຣັ່ງແມ່ນຫຍັງ?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "ຕົວເລກໃດເປັນຈຳນວນເສພາະ?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "ໜຶ່ງອາທິດມີຈັກວັນ?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "ທ່ານໄດ້ {quiz_score} ຈາກ {quiz_total} ຄະແນນ ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "ສະຖານທີ່ຈັດສົ່ງ"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "ລາຍການເລື່ອນລົງເຊື່ອມກັນ: ລາຍຊື່ເມືອງປ່ຽນຕາມປະເທດ."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "ພວກເຮົາຄວນຈັດສົ່ງໄປໃສ?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "ສົ່ງອອກ"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "ນຳເຂົ້າ %d ແບບຟອມແລ້ວ."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "ຂ້າມ %d ແບບຟອມ ເພາະບໍ່ມີຊ່ອງ."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "ນີ້ບໍ່ແມ່ນໄຟລ໌ສົ່ງອອກຂອງ SmokyForms. ເລືອກໄຟລ໌ .json ທີ່ສ້າງດ້ວຍ \"ສົ່ງອອກ\"."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "ນຳເຂົ້າແບບຟອມ"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "ເລືອກໄຟລ໌ .json ທີ່ສ້າງດ້ວຍ \"ສົ່ງອອກ\" ໃນເວັບໄຊນີ້ ຫຼືເວັບໄຊອື່ນ. ແບບຟອມຈະຖືກເພີ່ມເປັນແບບຟອມໃໝ່; ບໍ່ມີຫຍັງຖືກຂຽນທັບ."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "ບໍ່ສາມາດອັບໂຫຼດ %s ໄດ້. ກະລຸນາລອງໃໝ່."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – ຕົວສ້າງແບບຟອມພ້ອມການຄຳນວນ"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "ຕົວສ້າງແບບຟອມແບບລາກແລ້ວວາງ ພ້ອມການຄຳນວນຟຣີ. ສ້າງແບບຟອມຕິດຕໍ່, ສະເໜີລາຄາ, ສັ່ງຊື້ ແລະເຄື່ອງຄຳນວນ ໂດຍບໍ່ຕ້ອງຂຽນສູດ."

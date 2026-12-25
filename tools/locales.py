@@ -87,4 +87,5 @@ LOCALES = {
     'ne_NP': {'module': 'ne', 'plural': 'n != 1'},
     'my_MM': {'module': 'my', 'plural': 'one'},
     'km': {'module': 'km', 'plural': 'one'},
+    'lo': {'module': 'lo', 'plural': 'one'},
 }
