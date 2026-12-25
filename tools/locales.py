@@ -88,4 +88,5 @@ LOCALES = {
     'my_MM': {'module': 'my', 'plural': 'one'},
     'km': {'module': 'km', 'plural': 'one'},
     'lo': {'module': 'lo', 'plural': 'one'},
+    'si_LK': {'module': 'si', 'plural': 'n != 1'},
 }

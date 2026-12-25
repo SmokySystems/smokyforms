@@ -1,0 +1,3025 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: si_LK\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "පෝරමයක් තෝරන්න"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "පෝරමය"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "පෝරමයේ මාතෘකාව පෙන්වන්න"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "පෝරමයේ විස්තරය පෙන්වන්න"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "විස්තරය පෝරමයේ සැකසුම් තුළ ලියනු ලැබේ."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "ඔබට තවම පෝරම නැත. පරිපාලක මෙනුවේ SmokyForms යටතේ එකක් සාදන්න."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "මෙහි පෙන්විය යුතු පෝරමය තෝරන්න."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "මූලික ක්ෂේත්‍ර"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "තේරීම්"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "විශේෂ ක්ෂේත්‍ර"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "පිරිසැලසුම"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "නම් … එවිට … නැතහොත්"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(කොන්දේසිය, සත්‍ය විට අගය, අසත්‍ය විට අගය)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "වටයන්න"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(අගය, දශම ස්ථාන)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "කුඩාම"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "විශාලම"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "දින අතර දින ගණන"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(ආරම්භක දිනය, අවසන් දිනය)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "පහළට වටයන්න"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "ඉහළට වටයන්න"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "ලකුණ රහිතව"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "වර්ගමූලය"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "පළමු තේරීම"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "දෙවන තේරීම"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "තෙවන තේරීම"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "එකඟතාව"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "මෙම වෙබ් අඩවිය මගේ දත්ත ගබඩා කර භාවිත කිරීමට මම එකඟ වෙමි."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "පෙළ කොටස"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "කොටස් ශීර්ෂය"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "කරුණාකර ඔබේ පිළිතුරු පරීක්ෂා කරන්න"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "කිසිසේත් ඉඩක් නැත"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "ඉතා ඉහළ ඉඩක් ඇත"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "පළමු ප්‍රකාශය"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "දෙවන ප්‍රකාශය"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "තෙවන ප්‍රකාශය"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "දැඩි ලෙස එකඟ නොවෙමි"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "එකඟ නොවෙමි"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "මධ්‍යස්ථයි"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "එකඟ වෙමි"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "දැඩි ලෙස එකඟ වෙමි"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "රට"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "නගරය"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "පළමු අයිතමය"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "දෙවන අයිතමය"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "තෙවන අයිතමය"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "පුනරාවර්තන සමූහය"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: පේළි ගණන"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: %2$s හි එකතුව"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: ගොනු ගණන"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "සහ"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "හෝ"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "හිස් පෙළ කොටස"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "තවම සූත්‍රයක් නැත"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "ඊළඟ පිටුව"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "වීදි ලිපිනය"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "මහල් නිවාසය, කාමරය ආදිය"
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "ප්‍රාන්තය / පළාත / කලාපය"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "තැපැල් කේතය"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "තවම ක්ෂේත්‍ර නැත"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "ලේබලයක් නැත"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "කොන්දේසි තර්කය"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "වම් පස ලැයිස්තුවෙන් ක්ෂේත්‍ර ක්ලික් කරන්න හෝ අදින්න."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "ක්ෂේත්‍රය: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "ඉහළට ගෙන යන්න"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "පහළට ගෙන යන්න"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "අනුපිටපත් කරන්න"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "මකන්න"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "තේරීම"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "ගණනය කිරීම්වල අගය"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "පෙරනිමි"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "නිවැරදි පිළිතුර"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "පින්තූරයක් තෝරන්න"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "පින්තූරය"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "තේරීම ඉවත් කරන්න"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "තේරීම %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "තේරීමක් එක් කරන්න"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "අගය යනු ගණනය කිරීමකදී මෙම තේරීම ගණන් ගන්නා ප්‍රමාණයයි, උදාහරණයක් ලෙස එහි මිල. සලකුණු කොටු සඳහා, සලකුණු කළ සියලු තේරීම්වල අගයන් එකතු වේ."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "නොමැති ක්ෂේත්‍රය: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "ගණනය කිරීම සෑදීමට පහත ක්ෂේත්‍ර සහ මෙහෙයුම් ලකුණු ක්ලික් කරන්න."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "ක්ලික් කිරීමෙන් සාදන්න"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "සූත්‍රය ලියන්න"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "අහෝසි කරන්න"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "හිස් කරන්න"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "ක්ෂේත්‍ර"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "පළමුව අංක, තේරීම් හෝ දින ක්ෂේත්‍ර එක් කරන්න; ඒවා මෙහි දිස් වේ."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "මෙහෙයුම් ලකුණු"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "බලය"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "ශේෂය"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "කොමාව (ශ්‍රිතයක අගයන් අතර)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "අංකය"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "අංකයක් එක් කරන්න"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "කොන්දේසි"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "ශ්‍රිත"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "මිල වගුව"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "වගුව"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "පේළිය ගන්නේ මෙහි පිළිතුරෙන්"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "තීරුව ගන්නේ මෙහි පිළිතුරෙන්"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "එක් තීරුවක් පමණි"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "මිල ඇතුළු කරන්න"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "සූත්‍රය"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "ක්ෂේත්‍ර {field_id} ලෙස ලියනු ලැබේ. උදාහරණය: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "සූත්‍රය තවම සම්පූර්ණ නැත. වරහන්, කොමා සහ මෙහෙයුම් ලකුණු පරීක්ෂා කරන්න."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "සූත්‍රය වලංගුයි."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "උත්සාහ කර බලන්න"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "ප්‍රතිඵලය:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "සමාන වේ"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "සමාන නොවේ"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "හිස්ය"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "හිස් නැත"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "වඩා විශාලයි"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "වඩා කුඩායි"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "අඩංගු වේ"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "වෙනත් පිළිතුරු මත පදනම්ව මෙම ක්ෂේත්‍රය පෙන්වන්න හෝ සඟවන්න."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "ක්‍රියාව"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "මෙම ක්ෂේත්‍රය පෙන්වන්න"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "මෙම ක්ෂේත්‍රය සඟවන්න"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "ගැළපීම"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "සියලු රීති ගැළපෙන්නේ නම්"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "ඕනෑම රීතියක් ගැළපෙන්නේ නම්"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "අගය"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "ක්ෂේත්‍රය"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "සැසඳීම"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "රීතිය ඉවත් කරන්න"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "රීතියක් එක් කරන්න"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "ලේබලය"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "වර්ගය"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "අවශ්‍යයි"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "අඩ පළල"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "ක්ෂේත්‍රයක් එක් කරන්න"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "සැකසුම් වෙනස් කිරීමට ක්ෂේත්‍රයක් තෝරන්න."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "ශීර්ෂය"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "ඊළඟ පිටුවේ මාතෘකාව"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "විකල්ප. මෙම බිඳීමට පහළින්, ඊළඟ බිඳීම දක්වා ඇති සියල්ල පෝරමයේ එක් පිටුවකි."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "තේරීමකට පෙර පෙළ"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "තැන් දරන පෙළ"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "පෙරනිමි අගය"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "තේරීම් පින්තූර ලෙස පෙන්වන්න"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "එක් එක් තේරීමට පින්තූරයක් තෝරන්න. අමුත්තන් පිළිතුරු දීමට පින්තූරය තට්ටු කරයි."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "නිවැරදි පිළිතුරට ලකුණු"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "ඉහත නිවැරදි තේරීම් සලකුණු කරන්න. නිවැරදි තේරීමක් නැති ක්ෂේත්‍රයකට ලකුණු නොලැබේ."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "පියවර"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "සලකුණු කොටුව අසල පෙළ"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "සබැඳිවලට අවසර ඇත, උදාහරණයක් ලෙස ඔබේ පෞද්ගලිකත්ව ප්‍රතිපත්තියට."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "පෙළ"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "මූලික HTML සඳහා අවසර ඇත."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "තරු ගණන"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "0 යටතේ පෙළ"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "10 යටතේ පෙළ"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "ප්‍රකාශ (පේළි)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "ප්‍රකාශය"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "ප්‍රකාශය ඉවත් කරන්න"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "ප්‍රකාශයක් එක් කරන්න"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "ප්‍රකාශය %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "පිළිතුරු (තීරු)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "පිළිතුර"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "පිළිතුර ඉවත් කරන්න"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "පිළිතුරක් එක් කරන්න"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "පිළිතුර %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "පතන ලැයිස්තු ලේබල"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "අයිතමය ඉවත් කරන්න"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "පතන ලැයිස්තුවක් එක් කරන්න"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "මට්ටම %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "පේළියකට එක් මාර්ගයක්, කොටස් > මගින් වෙන් කරන්න, උදාහරණයක් ලෙස: Germany > Berlin. එක් එක් මාර්ගයට කොටස් දෙකේ සිට හතර දක්වා."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "ශ්‍රේණිගත කළ යුතු අයිතම"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "අයිතමය"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "අයිතමයක් එක් කරන්න"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "අයිතමය %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "මහල් නිවාස හෝ කාමර පේළියක් අසන්න"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "ප්‍රාන්තය, පළාත හෝ කලාපය අසන්න"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "රට අසන්න"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "අවසර ඇති ගොනු වර්ග"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "කොමාවලින් වෙන් කළ ගොනු දිගු. WordPress විසින්ම අවසර දෙන වර්ග පමණක් භාවිත කළ හැක."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "විශාලම ගොනුව (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "ඔබේ සේවාදායකය %s MB දක්වා අවසර දෙයි."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "ගොනු ගණන"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "දැනුම්දීමේ විද්‍යුත් තැපෑලට අමුණන්න"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "විද්‍යුත් තැපෑලේ සැමවිටම ගොනුවට සබැඳියක් ඇත. විශාල ඇමුණුම් තැපැල් සේවාදායක විසින් ප්‍රතික්ෂේප කළ හැක."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "එක් එක් පේළියේ ක්ෂේත්‍ර"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "අවම පේළි"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "උපරිම පේළි"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "එක් කිරීමේ බොත්තමේ පෙළ"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "තවත් එකක් එක් කරන්න"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "ඊළඟ බොත්තම"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "ඊළඟ"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "ආපසු බොත්තම"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "පෙර"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "ගණනය කිරීම"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "ප්‍රතිඵලයට පෙර"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "උදාහරණයක් ලෙස $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "ප්‍රතිඵලයට පසු"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "උදාහරණයක් ලෙස € හෝ kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "දශම ස්ථාන"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "ප්‍රතිඵලය පෝරමයේ පෙන්වන්න"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "වෙනත් ගණනය කිරීම් පමණක් භාවිත කරන පියවරකට මෙය අක්‍රිය කරන්න. ප්‍රතිඵලය තවමත් විද්‍යුත් තැපෑලේ ඇත."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "උදව් පෙළ"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "පළල"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "සම්පූර්ණ පළල"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "තුනෙන් එකක්"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "තුනෙන් දෙකක්"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "හතරෙන් එකක්"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "හතරෙන් තුනක්"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "ක්ෂේත්‍ර ID"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "සූත්‍රවල {%1$s} ලෙසද විද්‍යුත් තැපෑලේ {field:%1$s} ලෙසද භාවිත වේ. එය වෙනස් කළ විට මෙම පෝරමයේ සූත්‍ර යාවත්කාලීන වේ."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "මිල වගුවක් එක් එක් පිළිතුරට, හෝ පිළිතුරු දෙකක එක් එක් සංයෝජනයට අගයක් ලබා දෙයි (උදාහරණයක් ලෙස කලාපය සහ පාර්සල් ප්‍රමාණය). එය ගණනය කිරීමක \"මිල වගුව\" සමඟ භාවිත කරන්න. පේළි සහ තීරු නම් ක්ෂේත්‍රවල තේරීම් මෙන්ම හරියටම ලිවිය යුතුය."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "නම"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "පේළි ගන්නේ මෙහි තේරීම්වලින්"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "තීරු ගන්නේ මෙහි තේරීම්වලින්"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "තීරු නම"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "පේළි නම"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "පේළිය %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "පේළියක් එක් කරන්න"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "තීරුව %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "තීරුවක් එක් කරන්න"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "අවසන් පේළිය ඉවත් කරන්න"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "අවසන් තීරුව ඉවත් කරන්න"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "වගුව මකන්න"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "පේළිය 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "මිල වගුවක් එක් කරන්න"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "ස්මාර්ට් ටැග සඟවන්න"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "ස්මාර්ට් ටැග පෙන්වන්න"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "ස්මාර්ට් ටැග"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "වෙනත්"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "පිටු සොයන්න හෝ ලිපිනයක් අලවන්න"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "තේමාව"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "තේමාවේ විලාසය භාවිත කරන්න"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "බොත්තම් විලාසය"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "පෙරනිමියෙන් බොත්තම් ඔබේ තේමාවේ බොත්තම් මෙන් පෙනේ. වෙනස් කිරීමට අවශ්‍ය නම් පමණක් වර්ණ තෝරන්න."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "පසුබිම"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "මූසිකය ගෙන යන විට පසුබිම"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "මූසිකය ගෙන යන විට පෙළ"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "පෙරදසුන"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "පිළිතුරක් මත පදනම්ව පිටුවකට යන්න"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "ගැළපෙන පළමු රීතිය භාවිත වේ. ගැළපීමක් නැත්නම් ඉහත පිටුව හෝ පණිවිඩය භාවිත වේ."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "පිටු ලිපිනය"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "සාමාන්‍ය"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "පෝරමයේ විස්තරය"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "විකල්ප. කොටසේ \"පෝරමයේ විස්තරය පෙන්වන්න\" සක්‍රිය විට, හෝ %s සමඟ, පෝරමයට ඉහළින් පෙන්වයි. HTML සඳහා අවසර ඇත."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "බොත්තමේ පෙළ"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "යැවීමෙන් පසු පණිවිඩය"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML සඳහා අවසර ඇත, උදාහරණයක් ලෙස <strong>, <a href=\"...\"> හෝ <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "ප්‍රශ්නාවලි ආකාරය"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "තනි තේරීම්, පතන ලැයිස්තු සහ සලකුණු කොටු ක්ෂේත්‍රවල නිවැරදි තේරීම් සලකුණු කරන්න. අමුත්තාට ලකුණු ලැබෙන අතර, ඔබට එය {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} සහ {quiz_result} සමඟ පෙන්විය හැක."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "සමත් ලකුණ (ප්‍රතිශතය)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "සමත් වූ විට පණිවිඩය"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "සමත් නොවූ විට පණිවිඩය"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "නැතහොත් යැවීමෙන් පසු මෙම පිටුවට යන්න"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "ඒ වෙනුවට පණිවිඩය පෙන්වීමට හිස්ව තබන්න."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "ප්‍රගති තීරුව පෙන්වන්න"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "පිටු බිඳීම් ඇති පෝරම සඳහා: පෝරමයට ඉහළින් \"පියවර 1 / 3\"."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "පිවිසුණු පරිශීලකයින්ට පමණක් මෙම පෝරමය පිරවිය හැක"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "පෝරමයේ මුරපදය"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "විකල්ප. අමුත්තන් පෝරමය දැකීමට පෙර එය ඇතුළත් කළ යුතුය. මුරපදයක් අවශ්‍ය නැත්නම් හිස්ව තබන්න."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "සැකසුම් යටතේ සකසා ඇති CAPTCHA මගින් මෙම පෝරමය ආරක්ෂා කරන්න."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "තවම CAPTCHA සකසා නැත. SmokyForms > සැකසුම් යටතේ එකක් එක් කළ හැක. උගුල් ක්ෂේත්‍රය සහ වේලා පරීක්ෂාව කෙසේ වෙතත් සෑම පෝරමයක්ම ආරක්ෂා කරයි."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "ඔබට දැනුම්දීම"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "SmokyForms නොමිලේ අනුවාදය සෑම ඇතුළත් කිරීමක්ම ඔබට විද්‍යුත් තැපෑලෙන් එවන අතර එය සුරකින්නේ නැත. SmokyForms Pro (ඉක්මනින්) සියලු ඇතුළත් කිරීම් සෙවීම සහ CSV නිර්යාතය සමඟ ඔබේ උපකරණ පුවරුවේ සුරකියි. විද්‍යුත් තැපෑලක් අසාර්ථක වුවහොත්, ඇතුළත් කිරීම SmokyForms > බෙදා නොහැරුණු යටතේ තබා ගනී."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "සෑම ඇතුළත් කිරීමකටම මට විද්‍යුත් තැපෑලක් එවන්න"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "යැවිය යුතු ලිපිනය"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "ලිපින කිහිපයක් කොමාවලින් වෙන් කරන්න."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "මාතෘකාව"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "පණිවිඩය"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "අමුත්තාට තහවුරු කිරීම"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "අමුත්තාට තහවුරු කිරීමේ විද්‍යුත් තැපෑලක් යවන්න"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "ලිපිනය ගන්නා ක්ෂේත්‍රය"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "පළමුව පෝරමයට විද්‍යුත් තැපැල් ක්ෂේත්‍රයක් එක් කරන්න."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "නව පෝරමයක් එක් කරන්න"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "සූදානම් කළ පෝරමයකින් හෝ හිස් එකකින් අරඹන්න. ගණක යන්ත්‍ර ඇතුළු සෑම අච්චුවක්ම නොමිලේ."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "පෝරමය සුරැකිය නොහැකි විය."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "සියලු පෝරම"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "පෝරමයේ නම"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "කෙටි කේතය"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "බලන්න"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "සුරකිමින්…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "පෝරමය සුරකින්න"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "මිල වගු"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "සැකසුම්"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "SmokyForms කොටස හෝ කෙටි කේතය සමඟ එය පිටුවකට එක් කරන්න."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "ඔබට නොසුරැකි වෙනස්කම් ඇත."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "මෙම පෝරමය පිරවීමට කරුණාකර පිවිසෙන්න."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "පිවිසෙන්න"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "මුරපදය නිවැරදි නැත."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "මෙම පෝරමය ආරක්ෂිතයි. එය විවෘත කිරීමට මුරපදය ඇතුළත් කරන්න."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "පෝරමය විවෘත කරන්න"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "මෙම පෝරමය නොපවතී."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "මාතෘකාවක් නැති පෝරමය"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "පෝරමය සුරකින ලදී."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "පෝරමය සංස්කරණය &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "ඔබට මෙය කිරීමට අවසර නැත."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "පෝරමය සංස්කරණය"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "පෝරම සාදනය පූරණය වෙමින්…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "පෝරම සාදනයට JavaScript අවශ්‍යයි."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "ආයාත කිරීමට අවම වශයෙන් එක් පෝරමයක් සලකුණු කරන්න."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "ආයාත කිරීමට ගොනුවක් තෝරන්න."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "ගොනුව ඉතා විශාලයි. නිර්යාත ගොනුවක් 2 MB ට වඩා කුඩාය."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "මෙම ගොනුවෙන් පෝරමයක් කියවිය නොහැකි විය."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "වෙනත් ප්ලගිනවලින් ආයාත කරන්න"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "ගණනය කිරීම්ද ඇතුළුව, ඔබේ පෝරම වෙනත් පෝරම ප්ලගිනයකින් එහි නිර්යාතයට මුදල් නොගෙවා ගෙන එන්න. පෝරම නව පෝරම ලෙස පිටපත් වේ; අනෙක් ප්ලගිනයේ කිසිවක් වෙනස් වන්නේ හෝ මැකෙන්නේ නැත."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "සලකුණු කළ පෝරම ආයාත කරන්න"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "මෙම අඩවියේ Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms හෝ Ninja Forms පෝරම හමු නොවීය."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "පෝරම ඇති අඩවියේ SmokyForms ස්ථාපනය කරන්න, නැතහොත් පහතින් නිර්යාත ගොනුවක් ආයාත කරන්න."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "නිර්යාත ගොනුවක් ආයාත කරන්න"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "WPForms හෝ Gravity Forms නිර්යාතයෙන් සෑදූ .json ගොනුව තෝරන්න."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "ආයාත කරන්න"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "ආයාතය අවසන්."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "බෙදා නොහැරුණු"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (පිටපත)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "පෝරම"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "SmokyForms සැකසුම්"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "විද්‍යුත් තැපැල් යැවීම"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "අයාචිත තැපැල් ආරක්ෂාව"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "සෑම පෝරමයකම සැඟවුණු උගුල් ක්ෂේත්‍රයක් සහ වේලා පරීක්ෂාවක් ඇත. ඊට අමතරව CAPTCHA එකක් එක් කළ හැක; පෝරමයේ සැකසුම් තුළ එය සක්‍රිය කර ඇති සෑම පෝරමයකම එය භාවිත වේ."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "ගණිත ප්‍රශ්නය"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "සරල ගණිත ප්‍රශ්නයක් අසන්න"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "අමුත්තන් 7 + 4 වැනි කුඩා එකතු කිරීමක් විසඳයි. එයට ගිණුමක් හෝ යතුරක් අවශ්‍ය නැති අතර, තනිව හෝ CAPTCHA එකක් සමඟ ක්‍රියා කරයි."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "අඩවි යතුර"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "රහස් යතුර"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "සුරකින ලදී. එය තබා ගැනීමට හිස්ව තබන්න."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "වේලා පරීක්ෂාව"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "තත්පර"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "පිටුව පූරණය වූ පසු මෙයට වඩා වේගයෙන් යවන පෝරම අයාචිත ලෙස සැලකේ. 0 පරීක්ෂාව අක්‍රිය කරයි."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "විශ්ලේෂණ සිදුවීම්"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "පෝරම සිදුවීම් Google Analytics සහ Google Tag Manager වෙත යවන්න"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "පිටුවේ විශ්ලේෂණ ටැගයක් (gtag හෝ dataLayer) තිබේ නම්, smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit සහ smokyforms_error සිදුවීම් ඒ වෙත යවනු ලැබේ. කිසිවක් පූරණය නොවන අතර දත්ත වෙනත් කොතැනකටවත් නොයයි."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "අවහිර කළ වචන"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "පේළියකට එක් වචනයක් හෝ වාක්‍ය ඛණ්ඩයක්. පෙළ පිළිතුරුවල ඒවායින් එකක් අඩංගු පෝරමයක් යවනු නොලැබේ."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "Akismet සමඟ පෙළ පිළිතුරු පරීක්ෂා කරන්න"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "පරීක්ෂා කිරීම සඳහා පෙළ පිළිතුරු සහ අමුත්තාගේ ලිපිනය Akismet වෙත යවනු ලැබේ."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "මෙය භාවිත කිරීමට Akismet ප්ලගිනය ස්ථාපනය කර සකසන්න."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "බෙදා නොහැරුණු දැනුම්දීම්"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "SmokyForms නොමිලේ අනුවාදය සෑම ඇතුළත් කිරීමක්ම ඔබට විද්‍යුත් තැපෑලෙන් එවන අතර එය සුරකින්නේ නැත. SmokyForms Pro (ඉක්මනින්) සියලු ඇතුළත් කිරීම් සෙවීම සහ CSV නිර්යාතය සමඟ ඔබේ උපකරණ පුවරුවේ සුරකියි. දැනුම්දීමේ විද්‍යුත් තැපෑලක් යැවිය නොහැකි වූ විට, ඇතුළත් කිරීම නැති නොවන පරිදි තබා ගන්නා අතර, ඔබට එය SmokyForms > බෙදා නොහැරුණු යටතේ නැවත යැවිය හැක."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "තබා ගන්නා කාලය"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "දින"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "උඩුගත කළ ගොනු"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "පෝරමයක් සමඟ යවන ගොනු සහ අත්සන්, අනුමාන කිරීමට අපහසු සබැඳි සමඟ uploads/smokyforms ෆෝල්ඩරයේ සුරැකෙන අතර, විද්‍යුත් තැපෑලේ ඒවාට සබැඳි ඇත."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "උඩුගත කළ ගොනු මකන්නේ මෙයට පසුවය"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 විට ඔබ විසින්ම මකන තුරු ගොනු තබා ගනී."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: ඇතුළත් කිරීම් %s ක් ඔබට විද්‍යුත් තැපෑලෙන් එවිය නොහැකි විය."
+msgstr[1] "SmokyForms: ඇතුළත් කිරීම් %s ක් ඔබට විද්‍යුත් තැපෑලෙන් එවිය නොහැකි විය."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "පෙන්වන්න"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "ඇතුළත් කිරීම යවා මෙම ලැයිස්තුවෙන් ඉවත් කරන ලදී."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "ඇතුළත් කිරීම තවමත් යැවිය නොහැකි විය. විද්‍යුත් තැපැල් යැවීමේ සැකසුම් පරීක්ෂා කරන්න."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "ඇතුළත් කිරීම මකන ලදී."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "බෙදා නොහැරුණු ඇතුළත් කිරීම්"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "මෙම ඇතුළත් කිරීම් ඔබේ පෝරම හරහා යවන ලද නමුත් ඔබට එවන දැනුම්දීමේ විද්‍යුත් තැපෑල අසාර්ථක විය. නැති නොවන පරිදි ඒවා මෙහි තබා ගන්නා අතර, සැකසුම් යටතේ සකසා ඇති දින ගණනට පසු ස්වයංක්‍රීයව මැකේ."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "මෙහි කිසිවක් නැත. සියලු දැනුම්දීම් බෙදා හරින ලදී."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "විද්‍යුත් තැපැල් යැවීමේ සැකසුම් පරීක්ෂා කරන්න"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "මකන ලද පෝරමය"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "හේතුව:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "නැවත යවන්න"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "මෙම ඇතුළත් කිරීම සදහටම මකන්නද?"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "ඔව්, මකන්න"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "පෝරමය පරීක්ෂා කළ නොහැකි විය. කරුණාකර පිටුව නැවත පූරණය කර නැවත උත්සාහ කරන්න."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "කරුණාකර ගණිත ප්‍රශ්නයට පිළිතුරු දෙන්න."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "ගණිත ප්‍රශ්නයේ පිළිතුර නිවැරදි නැත."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "ඔබ රොබෝවක් නොවන බව කරුණාකර තහවුරු කරන්න."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "රොබෝ පරීක්ෂාව අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "තනි පේළි පෙළ"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "ඡේද පෙළ"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "විද්‍යුත් තැපෑල"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "දුරකථනය"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "වෙබ් අඩවිය"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "පතන ලැයිස්තුව"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "තනි තේරීම"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "සලකුණු කොටු"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "ස්ලයිඩරය"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "ශ්‍රේණිගත කිරීම"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "ලිකර්ට් පරිමාණය"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "සම්බන්ධිත පතන ලැයිස්තු"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "පෙළගැස්වීම"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "දිනය"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "ලිපිනය"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "සැඟවුණු ක්ෂේත්‍රය"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "එකඟතා සලකුණු කොටුව"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "ගොනු උඩුගත කිරීම"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "අත්සන"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "පිළිතුරු සමාලෝචනය"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "පිටු බිඳීම"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "මෙම ක්ෂේත්‍රය අවශ්‍යයි."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "කරුණාකර අවම වශයෙන් පේළි %s ක් පුරවන්න."
+msgstr[1] "කරුණාකර අවම වශයෙන් පේළි %s ක් පුරවන්න."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "කරුණාකර උපරිම වශයෙන් පේළි %s ක් පුරවන්න."
+msgstr[1] "කරුණාකර උපරිම වශයෙන් පේළි %s ක් පුරවන්න."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "කරුණාකර සෑම පේළියකටම පිළිතුරු දෙන්න."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "කරුණාකර සෑම විකල්පයක්ම තෝරන්න."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "කරුණාකර සම්පූර්ණ ලිපිනය පුරවන්න."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "අත්සන කියවිය නොහැකි විය. කරුණාකර නැවත අත්සන් කරන්න."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "කරුණාකර වලංගු විද්‍යුත් තැපැල් ලිපිනයක් ඇතුළත් කරන්න."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "කරුණාකර වලංගු වෙබ් අඩවි ලිපිනයක් ඇතුළත් කරන්න."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "කරුණාකර වලංගු දුරකථන අංකයක් ඇතුළත් කරන්න."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "කරුණාකර අංකයක් ඇතුළත් කරන්න."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "කරුණාකර අවම වශයෙන් %s වන අංකයක් ඇතුළත් කරන්න."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "කරුණාකර උපරිම වශයෙන් %s වන අංකයක් ඇතුළත් කරන්න."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "කරුණාකර වලංගු දිනයක් ඇතුළත් කරන්න."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "කරුණාකර විකල්පවලින් එකක් තෝරන්න."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "ඔව්"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "නැත"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "පෝරම සොයන්න"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "තවම පෝරම නැත."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "කුණු කූඩයේ පෝරම නැත."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "යොමු කරන්න"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "ස්තුතියි! ඔබේ පණිවිඩය යවා ඇත."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "නව ඇතුළත් කිරීම: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "ඔබේ පණිවිඩයට ස්තුතියි"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"ආයුබෝවන්,\n"
+"\n"
+"අප හා සම්බන්ධ වූවාට ස්තුතියි. ඔබේ පණිවිඩය අපට ලැබුණි, ඉක්මනින් පිළිතුරු දෙන්නෙමු.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "\"%s\" සමූහයේ කොන්දේසියක් පරිවර්තනය කළ නොහැකි විය."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "\"%s\" සමූහයේ කොන්දේසි කට්ටල කිහිපයක් ඇත; පළමුවැන්න පමණක් තබා ගන්නා ලදී."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "\"%s\" ටැගයට සමාන දෙයක් නැති අතර එය අත්හරින ලදී."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "\"%1$s\" (%2$s) ක්ෂේත්‍රයට සමාන දෙයක් නැති අතර එය අත්හරින ලදී."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "\"%s\" හි කොන්දේසි රීති ගෙන නොආවේය. ඒවා සාදනයේ එක් කරන්න."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "\"%s\" හි සමහර තේරීම්වල අගයන් අංක නොවේ; ඒවායේ ගණනය කිරීමේ අගය 0 වේ."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "\"%1$s\" හි සූත්‍රය පරිවර්තනය කළ නොහැකි වූ අතර හිස්ව තබන ලදී. මුල් පිටපත: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "\"%s\" හි සමහර කොන්දේසි රීති ගෙන ආ නොහැකි විය. ඒවා සාදනයේ පරීක්ෂා කරන්න."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "\"%s\" නිෂ්පාදනය අංක ක්ෂේත්‍රයක් බවට පත් විය. ගෙවීම් ගෙන එන්නේ නැත."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "පළමු දැනුම්දීම පමණක් ගෙන එන ලදී."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Ninja Forms හි කොන්දේසි රීති සහ ගණනය කිරීම් ගෙන නොආවේය. ඒවා සාදනයේ එක් කරන්න."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "\"%s\" ගෙවීම් එකතුව අත්හරින ලදී. මිල ගණන් එකතු කිරීමට ගණනය කිරීමේ ක්ෂේත්‍රයක් භාවිත කරන්න."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "\"%s\" ගෙවීම් ක්ෂේත්‍රය අත්හරින ලදී. SmokyForms Pro ගෙවීම් ගන්නේ PayPal හරහාය."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "දැනුම්දීමේ පිළිතුරු ලිපිනය (reply-to) ගෙන නොආවේය."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "මෙම පෝරමයේ කියවිය හැකි ක්ෂේත්‍ර නැත."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "ආයාත කළ පෝරමය"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "පරීක්ෂණ විද්‍යුත් තැපෑල"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "මෙය පරීක්ෂණ විද්‍යුත් තැපෑලකි. ඔබට එය කියවිය හැකි නම්, විද්‍යුත් තැපැල් යැවීම ක්‍රියා කරයි."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "සැකසුම් සුරකින ලදී."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "පරීක්ෂණ විද්‍යුත් තැපෑල %s වෙත යවන ලදී. එන ලිපි සහ අයාචිත ෆෝල්ඩරය පරීක්ෂා කරන්න."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "පරීක්ෂණ විද්‍යුත් තැපෑල යැවිය නොහැකි විය."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "බොහෝ සත්කාරක සේවා WordPress හි විද්‍යුත් තැපැල් ප්‍රමාද වී හෝ අයාචිත ෆෝල්ඩරයට බෙදා හරියි. ඔබේ විද්‍යුත් තැපැල් සැපයුම්කරුගේ SMTP ගිණුම හරහා ඒවා යැවීමෙන්, වෙනම SMTP ප්ලගිනයක් නොමැතිව මෙය විසඳේ."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s සක්‍රිය අතර විද්‍යුත් තැපැල් යැවීම හසුරුවයි, එබැවින් මෙම සැකසුම් භාවිත නොවේ."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "SMTP ගිණුමක් හරහා විද්‍යුත් තැපැල් යවන්න"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "SmokySystems ප්ලගිනවල විද්‍යුත් තැපැල් පමණි"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "මෙම අඩවියේ සියලු විද්‍යුත් තැපැල්"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP සේවාදායකය"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "පෝටය"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "සංකේතනය"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "සංකේතනයක් නැත"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "පරිශීලක නාමය"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "මුරපදය"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "මුරපදය wp-config.php හි සකසා ඇත."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "මුරපදයක් සුරකින ලදී. එය තබා ගැනීමට හිස්ව තබන්න."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "සුරකින ලද මුරපදය ඉවත් කරන්න"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "යවන්නාගේ විද්‍යුත් තැපෑල"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "SMTP ගිණුමේ ලිපිනයක් භාවිත කරන්න, නැතහොත් බොහෝ සැපයුම්කරුවන් විද්‍යුත් තැපෑල ප්‍රතික්ෂේප කරයි."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "යවන්නාගේ නම"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "පරීක්ෂණ විද්‍යුත් තැපෑල යවන්න"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "සියලු පිළිතුරු"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "අනන්‍ය අගය (එක් එක් ඇතුළත් කිරීමට යොමු අංකයක්)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "ප්‍රශ්නාවලිය: ලබාගත් ලකුණු"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "ප්‍රශ්නාවලිය: ලබාගත හැකි ලකුණු"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "ප්‍රශ්නාවලිය: ප්‍රතිශතය"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "ප්‍රශ්නාවලිය: අකුරු ශ්‍රේණිය (A සිට F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "ප්‍රශ්නාවලිය: සමත් හෝ අසමත් පණිවිඩය"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "පෝරම ID"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "දිනය සහ වේලාව"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "ඔබේම ආකෘතියෙන් දිනය"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "අඩවියේ නම"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "අඩවියේ ලිපිනය"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "අඩවි පරිපාලකගේ විද්‍යුත් තැපෑල"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "පෝරමය ඇති පිටුව"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "පෝරම පිටුවේ මාතෘකාව"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "පෝරම පිටුවේ ID"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "පිටු ලිපිනයේ පරාමිතිය"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "අමුත්තා පැමිණි පිටුව"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "පෝරම පිටුවේ කතුවරයා"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "පිටුවේ කතුවරයාගේ විද්‍යුත් තැපෑල"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "පිටුවේ කතුවරයාගේ ID"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "අමුත්තාගේ රට (අකුරු දෙකක්, ඔබේ සත්කාරක සේවාව එය දන්වන විට)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "අමුත්තාගේ IP ලිපිනය"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "පිවිසුණු පරිශීලකයා: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "පිවිසුණු පරිශීලකයා: පෙන්වන නම"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "පිවිසුණු පරිශීලකයා: සම්පූර්ණ නම"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "පිවිසුණු පරිශීලකයා: මුල් නම"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "පිවිසුණු පරිශීලකයා: අවසන් නම"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "පිවිසුණු පරිශීලකයා: විද්‍යුත් තැපෑල"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "පිවිසුණු පරිශීලකයා: පැතිකඩ ක්ෂේත්‍රය"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "පිවිසුම් ලිපිනය"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "ඉවත් වීමේ ලිපිනය"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "ලියාපදිංචි ලිපිනය"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "නැතිවූ මුරපද ලිපිනය"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "අඩවියට විද්‍යුත් තැපෑල යැවිය නොහැකි විය."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "කණගාටුයි, ඔබට මෙම පිටුවට පිවිසීමට අවසර නැත."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "හමු නොවීය"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "නියමයි, ඔබ සමත්!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "මෙවර ඔබ සමත් වූයේ නැත."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: මෙම පෝරමය නොපවතී."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "මෙම ක්ෂේත්‍රය හිස්ව තබන්න"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "කරුණාකර පෝරමය පරීක්ෂා කර නැවත උත්සාහ කරන්න."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "තරු %s"
+msgstr[1] "තරු %s"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "තෝරන්න…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "ඉහළට ගෙන යන්න: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "පහළට ගෙන යන්න: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s දැන් %3$s න් %2$s වන ස්ථානයේ ඇත."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "අවසර ඇති ගොනු වර්ග: %1$s. ගොනුවකට උපරිම %2$s MB."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "ඔබට උපරිම වශයෙන් ගොනු %s ක් උඩුගත කළ හැක."
+msgstr[1] "ඔබට උපරිම වශයෙන් ගොනු %s ක් උඩුගත කළ හැක."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "අත්සන් කිරීමට JavaScript අවශ්‍යයි. කරුණාකර එය ඔබේ බ්‍රව්සරයේ සක්‍රිය කරන්න."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "මෙම පේළිය ඉවත් කරන්න"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "ආරක්ෂක ප්‍රශ්නය"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "යවමින්…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "පෝරමය යැවිය නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "පියවර %1$s / %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s ගොනුව %2$s MB ට වඩා විශාලයි."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: මෙම ගොනු වර්ගයට අවසර නැත."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "කිසිවක් නැත"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "අවසර නැති වචනයක් අඩංගු බැවින් ඔබේ පණිවිඩය යැවිය නොහැකි විය."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "ඔබේ පණිවිඩය අයාචිත තැපෑලක් ලෙස සලකුණු වූ බැවින් යැවිය නොහැකි විය."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "එය ඉතා වේගවත් විය. කරුණාකර මොහොතක් රැඳී පෝරමය නැවත යවන්න."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "යොමු කිරීම් වැඩියි. කරුණාකර මිනිත්තුවක් රැඳී නැවත උත්සාහ කරන්න."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "හිස් පෝරමය"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "හිස් පෝරමයකින් අරඹන්න."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "සම්බන්ධතා පෝරමය"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "නම, විද්‍යුත් තැපෑල, දුරකථනය සහ පණිවිඩය."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "මිල ගණන් ඉල්ලීම"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "සේවාව, අමතර දේ සහ ප්‍රමාණය ඇස්තමේන්තු මිලක් ලබා දෙයි."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "සේවාව"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "මූලික පිරිසිදු කිරීම"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "ගැඹුරු පිරිසිදු කිරීම"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "ප්‍රමාණය (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "අමතර දේ"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "ජනේල"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "බැල්කනිය"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "උඳුන"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "ඇස්තමේන්තු මිල"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "ඇණවුම් පෝරමය"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "ප්‍රමාණ සහිත නිෂ්පාදන, බෙදාහැරීම සහ නියමිත මුදලකට වැඩි විට වට්ටමක්."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "නිෂ්පාදනය A – එකක් 12.00"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "නිෂ්පාදනය B – එකක් 18.50"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "බෙදාහැරීම"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "පැමිණ රැගෙන යාම"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "සම්මත"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "සීඝ්‍ර"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "උප එකතුව"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "වට්ටම (100 ට වැඩි විට 10%)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "එකතුව"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "රාත්‍රී ගණන සහිත වෙන් කිරීම"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "පැමිණීමේ සහ පිටවීමේ දින රාත්‍රී ගණන සහ මිල ලබා දෙයි."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "වෙන් කිරීමේ ඉල්ලීම"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "පැමිණීම"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "පිටවීම"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "කාමරය"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "සම්මත – රාත්‍රියකට 80"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "සුවිට් – රාත්‍රියකට 140"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "රාත්‍රී ගණන"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "මිල"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "කලාප සහ පාර්සල් ප්‍රමාණ වගුවකින් ප්‍රවාහන මිල."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "ප්‍රවාහන මිල"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "කලාපය"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "කලාපය 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "කලාපය 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "කලාපය 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "පාර්සලය"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "කුඩා"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "මධ්‍යම"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "විශාල"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "ප්‍රවාහන මිල ගණන්"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "BMI ගණකය"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "උස සහ බර අනුව ශරීර ස්කන්ධ දර්ශකය."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "උස (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "බර (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "ඔබේ BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "යවන්න"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "ණය ගණකය"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "මුදල, පොලී අනුපාතය සහ කාලය අනුව මාසික ගෙවීම."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "ණය මුදල"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "වාර්ෂික පොලී අනුපාතය (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "කාලය (මාස)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "මාසික ගෙවීම"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "පාරිභෝගික ප්‍රතිචාර"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "ශ්‍රේණිගත කිරීම මත රඳා පවතින පසු ප්‍රශ්න සහිත තරු ශ්‍රේණිගත කිරීම."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "ඔබේ අත්දැකීම ඔබ ශ්‍රේණිගත කරන්නේ කෙසේද?"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "ඔබ වඩාත්ම කැමති වූයේ කුමකටද?"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "අප වඩා හොඳින් කළ යුත්තේ කුමක්ද?"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "ඔබ අපව මිතුරෙකුට නිර්දේශ කරනවාද?"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "ඔබේ ප්‍රතිචාරයට ස්තුතියි!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score සමීක්ෂණය"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "ලකුණු මත රඳා පවතින පසු ප්‍රශ්නයක් සහිත 0 සිට 10 දක්වා නිර්දේශ ලකුණු."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "ඔබ අපව මිතුරෙකුට හෝ සගයෙකුට නිර්දේශ කිරීමට කොතරම් ඉඩ තිබේද?"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "අප ගැන ඔබ වඩාත්ම කැමති කුමකටද?"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "අපට වඩා හොඳින් කළ හැක්කේ කුමක්ද?"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "විද්‍යුත් තැපෑල (විකල්ප)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "තෘප්තිමත් වීමේ සමීක්ෂණය"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "ලිකර්ට් පරිමාණයක්, පෙළගැස්වීමක් සහ විවෘත ප්‍රශ්නයක්."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "මෙම ප්‍රකාශවලට ඔබ කොතරම් දුරට එකඟද?"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "සේවාව මගේ අපේක්ෂාවන් සපුරාලීය."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "කාර්ය මණ්ඩලය උපකාරශීලී විය."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "මිල සාධාරණ විය."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "මේවා ඔබට ඇති වැදගත්කම අනුව පෙළගස්වන්න."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "ගුණාත්මකභාවය"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "වේගය"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "සහාය"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "ඔබ අපට පැවසීමට කැමති වෙනත් දෙයක් තිබේද?"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "රැකියා අයදුම්පත"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "CV උඩුගත කිරීමක් සහිත පිටු දෙකක්."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "ඔබේ අයදුම්පත"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "ඔබ අයදුම් කරන තනතුර"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "ඔබේ CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "ආවරණ ලිපිය"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "ස්තුතියි! ඔබේ අයදුම්පත අපට ලැබුණි."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "උත්සව ලියාපදිංචිය"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "පුද්ගලයින් කිහිප දෙනෙකු එකවර ලියාපදිංචි කරන්න; එකතුව ප්‍රවේශ පත්‍ර අනුව වෙනස් වේ."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "සහභාගිවන්නන්"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "පුද්ගලයෙකු එක් කරන්න"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "සම්පූර්ණ නම"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "ප්‍රවේශ පත්‍රය"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "වැඩිහිටි – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "ළමා – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "පරිත්‍යාගය"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "ස්ථාවර හෝ අභිරුචි මුදලක්, එක් වරක් හෝ නැවත නැවත."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "පරිත්‍යාග මුදල"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "වෙනත් මුදලක්"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "කොපමණ වාරයක්ද?"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "එක් වරක්"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "මාසිකව"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "වාර්ෂිකව"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "ඔබේ ත්‍යාගශීලී සහායට ස්තුතියි!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "පුවත් ලිපි දායකත්වය"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "එකඟතා සලකුණු කොටුවක් සමඟ විද්‍යුත් තැපැල් ලිපින එක් රැස් කරන්න."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "මුල් නම"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "ඔබ දැන ගැනීමට කැමති කුමක් ගැනද?"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "පුවත්"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "දීමනා"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "උත්සව"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "විද්‍යුත් තැපැල් ලැබීමට මම එකඟ වන අතර ඕනෑම වේලාවක දායකත්වයෙන් ඉවත් විය හැක."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "ඔබ දායක වී ඇත. ස්තුතියි!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "සාමාජිකත්ව අයදුම්පත"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "සම්බන්ධතා තොරතුරු, ලිපිනය සහ සාමාජිකත්ව වර්ගය."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "සාමාජිකත්ව වර්ගය"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "තනි පුද්ගල"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "පවුල"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "ශිෂ්‍ය"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "ඔබ එක් වීමට කැමති ඇයි?"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "එකඟතා පෝරමය"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "කියවීමට ප්‍රකාශයක්, සලකුණු කොටුවක්, අත්සනක් සහ දිනයක්."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "පුද්ගලයින් කියවිය යුතු ප්‍රකාශය මෙහි ලියන්න."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "මම ඉහත ප්‍රකාශය කියවා එයට එකඟ වෙමි."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "ස්තුතියි. ඔබේ එකඟතාව සටහන් කර ඇත."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "පාරිභෝගික සාක්ෂිය"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "ඔබේ පාරිභෝගිකයින්ගෙන් ශ්‍රේණිගත කිරීමක් සහ වචන කිහිපයක්."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "ඔබ අපව ශ්‍රේණිගත කරන්නේ කෙසේද?"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "ඔබේ සාක්ෂිය"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "ඔබට මගේ සාක්ෂිය ඔබේ වෙබ් අඩවියේ පළ කළ හැක."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "ඔබේ සාක්ෂියට ස්තුතියි!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "තරඟ ඇතුළත් කිරීම"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "තරඟ නීතිවලට එකඟතාව සහිත ඇතුළත් කිරීම්."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "ඔබේ ඇතුළත් කිරීම"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "මම තරඟ නීති පිළිගනිමි."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "ඔබේ ඇතුළත් කිරීම ලැබුණි. සුබ පැතුම්!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "තෑගි සහතික ඇණවුම"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "මුදල, ලබන්නා සහ පෞද්ගලික පණිවිඩයක්."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "මුදල"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "ලබන්නාගේ නම"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "ලබන්නාගේ විද්‍යුත් තැපෑල"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "පෞද්ගලික පණිවිඩය"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "වෙබිනාර් ලියාපදිංචිය"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "නම, විද්‍යුත් තැපෑල, සමාගම සහ කථිකයාට ප්‍රශ්නයක්."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "සමාගම"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "ඔබ අප ගැන දැනගත්තේ කෙසේද?"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "සෙවුම් යන්ත්‍රය"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "සමාජ මාධ්‍ය"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "මිතුරෙකු හෝ සගයෙකු"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "කථිකයාට ප්‍රශ්නයක්"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "ඔබ ලියාපදිංචි වී ඇත. අපි විස්තර විද්‍යුත් තැපෑලෙන් එවන්නෙමු."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "සහාය ඉල්ලීම"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "මාතෘකාව, ප්‍රමුඛතාව, විස්තරයක් සහ තිර රුවක්."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "මාතෘකාව"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "බිල්පත්"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "තාක්ෂණික ගැටලුව"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "ගිණුම"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "ප්‍රමුඛතාව"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "අඩු"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "සාමාන්‍ය"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "ඉහළ"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "තිර රුව"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "ස්තුතියි! ඔබේ ඉල්ලීම අපට ලැබුණි, ඉක්මනින් පිළිතුරු දෙන්නෙමු."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "පාඨමාලා ලියාපදිංචිය"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "පාඨමාලාවක් සහ කැමති වේලාවක් තෝරන්න."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "පාඨමාලාව"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "ආරම්භක පාඨමාලාව"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "අතරමැදි පාඨමාලාව"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "උසස් පාඨමාලාව"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "කැමති වේලාව"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "සතියේ දින"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "සවස් කාල"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "සති අන්ත"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "අප දැනගත යුතු යමක් තිබේද?"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "ස්තුතියි! ඔබේ ලියාපදිංචිය අපට ලැබුණි."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "ව්‍යාපෘති විමසීම"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "ව්‍යාපෘති වර්ගය, අයවැය, ආරම්භක දිනය සහ විස්තර."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "ව්‍යාපෘති වර්ගය"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "නව වෙබ් අඩවිය"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "නැවත සැලසුම් කිරීම"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "අන්තර්ජාල සාප්පුව"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "කැමති ආරම්භක දිනය"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "අයවැය"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "ව්‍යාපෘති විස්තර"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "ව්‍යාපෘති සාරාංශ ගොනුව (විකල්ප)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "ස්තුතියි! අපි ඔබේ ව්‍යාපෘතිය අධ්‍යයනය කර ඔබව සම්බන්ධ කර ගන්නෙමු."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "අනුග්‍රාහක ඉල්ලීම"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "ඔබට අනුග්‍රහය දැක්වීමට කැමති සංවිධාන සඳහා."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "සංවිධානය"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "පැකේජය"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "ලෝකඩ"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "රිදී"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "රන්"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "ඔබේ සංවිධානය ගැන අපට කියන්න"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "ස්තුතියි! අනුග්‍රහය ගැන අපි ඔබව සම්බන්ධ කර ගන්නෙමු."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "ප්‍රශ්නාවලිය"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "නිවැරදි පිළිතුරු, ලකුණු සහ සමත් ලකුණක්. අමුත්තා ලකුණු දකියි."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "ප්‍රංශයේ අගනුවර කුමක්ද?"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "මෙම සංඛ්‍යාවලින් ප්‍රථමක සංඛ්‍යා මොනවාද?"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "සතියකට දින කීයක් තිබේද?"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "ඔබ ලකුණු {quiz_total} න් {quiz_score} ක් ලබා ගත්තා ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "බෙදාහැරීමේ ස්ථානය"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "සම්බන්ධිත පතන ලැයිස්තු: නගර ලැයිස්තුව රට අනුව වෙනස් වේ."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "අප බෙදාහැරිය යුත්තේ කොතැනටද?"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "නිර්යාත කරන්න"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "පෝරම %d ක් ආයාත කරන ලදී."
+msgstr[1] "පෝරම %d ක් ආයාත කරන ලදී."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "ක්ෂේත්‍ර නොමැති බැවින් පෝරම %d ක් මඟ හරින ලදී."
+msgstr[1] "ක්ෂේත්‍ර නොමැති බැවින් පෝරම %d ක් මඟ හරින ලදී."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "මෙය SmokyForms නිර්යාත ගොනුවක් නොවේ. \"නිර්යාත කරන්න\" මගින් සෑදූ .json ගොනුවක් තෝරන්න."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "පෝරම ආයාත කරන්න"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "මෙම හෝ වෙනත් අඩවියක \"නිර්යාත කරන්න\" මගින් සෑදූ .json ගොනුවක් තෝරන්න. පෝරම නව පෝරම ලෙස එක් වේ; කිසිවක් උඩින් ලියැවෙන්නේ නැත."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "%s උඩුගත කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – ගණනය කිරීම් සහිත පෝරම සාදනය"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "ගණනය කිරීම් නොමිලේ ඇතුළත් ඇදගෙන යන පෝරම සාදනය. සූත්‍ර නොලියා සම්බන්ධතා පෝරම, මිල ගණන් සහ ඇණවුම් පෝරම සහ ගණක සාදන්න."
