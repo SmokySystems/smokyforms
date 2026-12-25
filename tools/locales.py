@@ -96,4 +96,5 @@ LOCALES = {
     'tt_RU': {'module': 'tt', 'plural': 'one'},
     'kir': {'module': 'kir', 'plural': 'one'},
     'ug_CN': {'module': 'ug', 'plural': 'one'},
+    'azb': {'module': 'azb', 'plural': 'one'},
 }
