@@ -101,4 +101,5 @@ LOCALES = {
     'jv_ID': {'module': 'jv', 'plural': 'one'},
     'fy': {'module': 'fy', 'plural': 'n != 1'},
     'oci': {'module': 'oci', 'plural': 'n > 1'},
+    'ceb': {'module': 'ceb', 'plural': 'one'},
 }
