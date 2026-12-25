@@ -105,4 +105,5 @@ LOCALES = {
     'fur': {'module': 'fur', 'plural': 'n != 1'},
     'dsb': {'module': 'dsb', 'plural': 'sl'},
     'hsb': {'module': 'hsb', 'plural': 'sl'},
+    'gd': {'module': 'gd', 'plural': 'one'},
 }
