@@ -52,7 +52,7 @@ msgstr "Özel alanlar"
 
 #: assets/js/builder.js:26
 msgid "Layout"
-msgstr "Düzen"
+msgstr "Yerleşim"
 
 #: assets/js/builder.js:30
 msgid "if … then … else"
@@ -128,7 +128,7 @@ msgstr "Onay"
 
 #: assets/js/builder.js:106
 msgid "I agree to the storage and handling of my data by this website."
-msgstr "Verilerimin bu web sitesi tarafından saklanmasını ve işlenmesini kabul ediyorum."
+msgstr "Verilerimin bu site tarafından saklanmasını ve işlenmesini kabul ediyorum."
 
 #: assets/js/builder.js:110 includes/Fields.php:51
 msgid "Text block"
@@ -140,7 +140,7 @@ msgstr "Bölüm başlığı"
 
 #: assets/js/builder.js:117
 msgid "Please check your answers"
-msgstr "Cevaplarınızı kontrol edin"
+msgstr "Yanıtlarınızı kontrol edin"
 
 #: assets/js/builder.js:123 includes/Templates.php:350
 msgid "Not at all likely"
@@ -192,19 +192,19 @@ msgstr "Şehir"
 
 #: assets/js/builder.js:135
 msgid "First item"
-msgstr "Birinci öğe"
+msgstr "Birinci öge"
 
 #: assets/js/builder.js:135
 msgid "Second item"
-msgstr "İkinci öğe"
+msgstr "İkinci öge"
 
 #: assets/js/builder.js:135
 msgid "Third item"
-msgstr "Üçüncü öğe"
+msgstr "Üçüncü öge"
 
 #: assets/js/builder.js:152 includes/Fields.php:48
 msgid "Repeating group"
-msgstr "Tekrarlanan grup"
+msgstr "Yinelenen grup"
 
 #: assets/js/builder.js:185
 #, php-format
@@ -308,7 +308,7 @@ msgstr "Varsayılan"
 
 #: assets/js/builder.js:556 assets/js/builder.js:587
 msgid "Right answer"
-msgstr "Doğru cevap"
+msgstr "Doğru yanıt"
 
 #: assets/js/builder.js:562 assets/js/builder.js:566
 msgid "Choose a picture"
@@ -410,11 +410,11 @@ msgstr "Tablo"
 
 #: assets/js/builder.js:836
 msgid "Row from the answer of"
-msgstr "Satır, şu alanın cevabından"
+msgstr "Satır, şu alanın yanıtından"
 
 #: assets/js/builder.js:847
 msgid "Column from the answer of"
-msgstr "Sütun, şu alanın cevabından"
+msgstr "Sütun, şu alanın yanıtından"
 
 #: assets/js/builder.js:849
 msgid "Only one column"
@@ -478,11 +478,11 @@ msgstr "içerir"
 
 #: assets/js/builder.js:959
 msgid "Show or hide this field depending on other answers."
-msgstr "Bu alanı diğer cevaplara göre gösterin ya da gizleyin."
+msgstr "Bu alanı diğer yanıtlara göre gösterin ya da gizleyin."
 
 #: assets/js/builder.js:978
 msgid "Action"
-msgstr "İşlem"
+msgstr "Eylem"
 
 #: assets/js/builder.js:981
 msgid "Show this field"
@@ -534,7 +534,7 @@ msgstr "Tür"
 
 #: assets/js/builder.js:1137 assets/js/builder.js:1187
 msgid "Required"
-msgstr "Zorunlu"
+msgstr "Gerekli"
 
 #: assets/js/builder.js:1140 assets/js/builder.js:1372
 msgid "Half width"
@@ -566,7 +566,7 @@ msgstr "Seçim yapılmadan önceki metin"
 
 #: assets/js/builder.js:1192
 msgid "Placeholder"
-msgstr "Yer tutucu"
+msgstr "Yer belirtici"
 
 #: assets/js/builder.js:1197
 msgid "Default value"
@@ -578,11 +578,11 @@ msgstr "Seçenekleri resim olarak göster"
 
 #: assets/js/builder.js:1203
 msgid "Choose a picture for each choice. Visitors tap the picture to answer."
-msgstr "Her seçenek için bir resim seçin. Ziyaretçiler resme dokunarak cevap verir."
+msgstr "Her seçenek için bir resim seçin. Ziyaretçiler resme dokunarak yanıt verir."
 
 #: assets/js/builder.js:1209
 msgid "Points for the right answer"
-msgstr "Doğru cevabın puanı"
+msgstr "Doğru yanıtın puanı"
 
 #: assets/js/builder.js:1209
 msgid "Tick the right choices above. A field without a right choice is not graded."
@@ -668,7 +668,7 @@ msgstr "Açılır liste başlıkları"
 
 #: assets/js/builder.js:1272 assets/js/builder.js:1280
 msgid "Remove item"
-msgstr "Öğeyi kaldır"
+msgstr "Ögeyi kaldır"
 
 #: assets/js/builder.js:1272
 msgid "Add dropdown"
@@ -678,7 +678,7 @@ msgstr "Açılır liste ekle"
 #: assets/js/builder.js:1272 includes/Renderer.php:440
 #, php-format
 msgid "Level %d"
-msgstr "Seviye %d"
+msgstr "Düzey %d"
 
 #: assets/js/builder.js:1275
 msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
@@ -686,20 +686,20 @@ msgstr "Her satıra bir yol yazın, parçaları > ile ayırın. Örnek: Almanya 
 
 #: assets/js/builder.js:1280
 msgid "Items to rank"
-msgstr "Sıralanacak öğeler"
+msgstr "Sıralanacak ögeler"
 
 #: assets/js/builder.js:1280
 msgid "Item"
-msgstr "Öğe"
+msgstr "Öge"
 
 #: assets/js/builder.js:1280
 msgid "Add item"
-msgstr "Öğe ekle"
+msgstr "Öge ekle"
 
 #: assets/js/builder.js:1280
 #, php-format
 msgid "Item %d"
-msgstr "Öğe %d"
+msgstr "Öge %d"
 
 #: assets/js/builder.js:1285
 msgid "Ask for an apartment or suite line"
@@ -740,7 +740,7 @@ msgstr "Bildirim e-postasına ekle"
 
 #: assets/js/builder.js:1309
 msgid "The email always links to the file. Large attachments can be refused by mail servers."
-msgstr "E-posta her zaman dosyanın bağlantısını içerir. Büyük ekler e-posta sunucuları tarafından reddedilebilir."
+msgstr "E-posta her zaman dosyanın bağlantısını içerir. Büyük ek dosyalar e-posta sunucuları tarafından reddedilebilir."
 
 #: assets/js/builder.js:1314
 msgid "Fields of each row"
@@ -849,7 +849,7 @@ msgstr "Formüllerde {%1$s}, e-postalarda {field:%1$s} olarak kullanılır. Değ
 
 #: assets/js/builder.js:1442
 msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
-msgstr "Fiyat tablosu her cevap için ya da iki cevabın her birleşimi için (örneğin bölge ve paket boyutu) bir değer verir. Bir hesaplamada \"Fiyat tablosu\" ile kullanın. Satır ve sütun adları, alanların seçenekleriyle birebir aynı yazılmalıdır."
+msgstr "Fiyat tablosu her yanıt için ya da iki yanıtın her birleşimi için (örneğin bölge ve paket boyutu) bir değer verir. Bir hesaplamada \"Fiyat tablosu\" ile kullanın. Satır ve sütun adları, alanların seçenekleriyle birebir aynı yazılmalıdır."
 
 #: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
 msgid "Name"
@@ -960,11 +960,11 @@ msgstr "Üzerine gelince arka plan"
 
 #: assets/js/builder.js:1851
 msgid "Text on hover"
-msgstr "Üzerine gelince yazı"
+msgstr "Üzerine gelindiğinde metin"
 
 #: assets/js/builder.js:1854
 msgid "Preview"
-msgstr "Önizleme"
+msgstr "Ön izleme"
 
 #: assets/js/builder.js:1885
 msgid "Go to a page depending on an answer"
@@ -972,7 +972,7 @@ msgstr "Yanıta göre bir sayfaya git"
 
 #: assets/js/builder.js:1886
 msgid "The first rule that matches wins. Without a match, the page above or the message is used."
-msgstr "Eşleşen ilk kural geçerli olur. Eşleşme yoksa yukarıdaki sayfa veya mesaj kullanılır."
+msgstr "Eşleşen ilk kural geçerli olur. Eşleşme yoksa yukarıdaki sayfa veya ileti kullanılır."
 
 #: assets/js/builder.js:1939
 msgid "Page address"
@@ -997,7 +997,7 @@ msgstr "Düğme metni"
 
 #: assets/js/builder.js:1988
 msgid "Message after sending"
-msgstr "Gönderimden sonraki mesaj"
+msgstr "Gönderimden sonraki ileti"
 
 #: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
 msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
@@ -1005,7 +1005,7 @@ msgstr "HTML kullanılabilir, örneğin <strong>, <a href=\"...\"> ya da <img sr
 
 #: assets/js/builder.js:1991
 msgid "Quiz mode"
-msgstr "Sınav modu"
+msgstr "Test kipi"
 
 #: assets/js/builder.js:1991
 msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
@@ -1017,11 +1017,11 @@ msgstr "Geçme notu (yüzde)"
 
 #: assets/js/builder.js:1998
 msgid "Message when passed"
-msgstr "Geçince gösterilecek mesaj"
+msgstr "Geçince gösterilecek ileti"
 
 #: assets/js/builder.js:2001
 msgid "Message when not passed"
-msgstr "Geçemeyince gösterilecek mesaj"
+msgstr "Geçemeyince gösterilecek ileti"
 
 #: assets/js/builder.js:2005
 msgid "Or go to this page after sending"
@@ -1029,7 +1029,7 @@ msgstr "Ya da gönderimden sonra bu sayfaya git"
 
 #: assets/js/builder.js:2005
 msgid "Leave empty to show the message instead."
-msgstr "Bunun yerine mesajı göstermek için boş bırakın."
+msgstr "Bunun yerine iletiyi göstermek için boş bırakın."
 
 #: assets/js/builder.js:2013
 msgid "Show the progress bar"
@@ -1041,7 +1041,7 @@ msgstr "Sayfa sonu olan formlar için: formun üstünde \"Adım 1 / 3\"."
 
 #: assets/js/builder.js:2017
 msgid "Only logged-in users can fill in this form"
-msgstr "Bu formu yalnızca giriş yapmış kullanıcılar doldurabilir"
+msgstr "Bu formu yalnızca oturum açmış kullanıcılar doldurabilir"
 
 #: assets/js/builder.js:2025
 msgid "Form password"
@@ -1061,7 +1061,7 @@ msgstr "Bu formu Ayarlar altında kurulan CAPTCHA ile koruyun."
 
 #: assets/js/builder.js:2035
 msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
-msgstr "Henüz bir CAPTCHA kurulmadı. SmokyForms > Ayarlar altından ekleyebilirsiniz. Tuzak alan ve süre kontrolü her formu zaten korur."
+msgstr "Henüz bir CAPTCHA kurulmadı. SmokyForms > Ayarlar altından ekleyebilirsiniz. Tuzak alan ve süre denetimi her formu zaten korur."
 
 #: assets/js/builder.js:2048
 msgid "Notification to you"
@@ -1069,11 +1069,11 @@ msgstr "Size bildirim"
 
 #: assets/js/builder.js:2049
 msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
-msgstr "SmokyForms'un ücretsiz sürümü her gönderimi size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm gönderimleri arama ve CSV dışa aktarma ile panelinizde saklar. E-posta gönderilemezse gönderim SmokyForms > Ulaşmayanlar altında tutulur."
+msgstr "SmokyForms'un ücretsiz sürümü her kaydı size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm kayıtları arama ve CSV dışa aktarma ile başlangıç ekranınızda saklar. E-posta gönderilemezse kayıt SmokyForms > Ulaşmayanlar altında tutulur."
 
 #: assets/js/builder.js:2050
 msgid "Send me an email for every entry"
-msgstr "Her gönderim için bana e-posta gönder"
+msgstr "Her kayıt için bana e-posta gönder"
 
 #: assets/js/builder.js:2056 includes/Mail.php:428
 msgid "Send to"
@@ -1089,7 +1089,7 @@ msgstr "Konu"
 
 #: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
 msgid "Message"
-msgstr "Mesaj"
+msgstr "İleti"
 
 #: assets/js/builder.js:2069
 msgid "Confirmation to the visitor"
@@ -1161,11 +1161,11 @@ msgstr "Kaydedilmemiş değişiklikleriniz var."
 
 #: includes/Access.php:108 includes/Access.php:133
 msgid "Please log in to fill in this form."
-msgstr "Bu formu doldurmak için giriş yapın."
+msgstr "Bu formu doldurmak için oturum açın."
 
 #: includes/Access.php:108
 msgid "Log in"
-msgstr "Giriş yap"
+msgstr "Oturum aç"
 
 #: includes/Access.php:115 includes/Access.php:135
 msgid "The password is not correct."
@@ -1293,7 +1293,7 @@ msgstr "İstenmeyen gönderimlere karşı koruma"
 
 #: includes/Admin/Settings.php:67
 msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
-msgstr "Her formda gizli bir tuzak alan ve süre kontrolü vardır. Bunlara ek olarak CAPTCHA kullanabilirsiniz; form ayarlarında açık olan her formda kullanılır."
+msgstr "Her formda gizli bir tuzak alan ve süre denetimi vardır. Bunlara ek olarak CAPTCHA kullanabilirsiniz; form ayarlarında açık olan her formda kullanılır."
 
 #: includes/Admin/Settings.php:80
 msgid "Math question"
@@ -1321,7 +1321,7 @@ msgstr "Kaydedildi. Korumak için boş bırakın."
 
 #: includes/Admin/Settings.php:97
 msgid "Time check"
-msgstr "Süre kontrolü"
+msgstr "Süre denetimi"
 
 #: includes/Admin/Settings.php:100
 msgid "seconds"
@@ -1329,7 +1329,7 @@ msgstr "saniye"
 
 #: includes/Admin/Settings.php:101
 msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
-msgstr "Sayfa yüklendikten sonra bundan daha hızlı gönderilen formlar istenmeyen gönderim sayılır. 0 kontrolü kapatır."
+msgstr "Sayfa yüklendikten sonra bundan daha hızlı gönderilen formlar istenmeyen gönderim sayılır. 0 denetimi kapatır."
 
 #: includes/Admin/Settings.php:105
 msgid "Analytics events"
@@ -1349,7 +1349,7 @@ msgstr "Yasaklı sözcükler"
 
 #: includes/Admin/Settings.php:118
 msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
-msgstr "Her satıra bir sözcük veya ifade. Metin cevaplarında bunlardan biri geçen form gönderilmez."
+msgstr "Her satıra bir sözcük veya ifade. Metin yanıtlarında bunlardan biri geçen form gönderilmez."
 
 #: includes/Admin/Settings.php:122
 msgid "Akismet"
@@ -1357,11 +1357,11 @@ msgstr "Akismet"
 
 #: includes/Admin/Settings.php:124
 msgid "Check the text answers with Akismet"
-msgstr "Metin cevaplarını Akismet ile denetle"
+msgstr "Metin yanıtlarını Akismet ile denetle"
 
 #: includes/Admin/Settings.php:125
 msgid "The text answers and the visitor address are sent to Akismet to check them."
-msgstr "Metin cevapları ve ziyaretçi adresi denetlenmek üzere Akismet'e gönderilir."
+msgstr "Metin yanıtları ve ziyaretçi adresi denetlenmek üzere Akismet'e gönderilir."
 
 #: includes/Admin/Settings.php:125
 msgid "Install and set up the Akismet plugin to use this."
@@ -1373,7 +1373,7 @@ msgstr "Ulaşmayan bildirimler"
 
 #: includes/Admin/Settings.php:130
 msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
-msgstr "SmokyForms'un ücretsiz sürümü her gönderimi size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm gönderimleri arama ve CSV dışa aktarma ile panelinizde saklar. Bir bildirim e-postası gönderilemezse gönderim kaybolmasın diye tutulur ve SmokyForms > Ulaşmayanlar altından tekrar gönderebilirsiniz."
+msgstr "SmokyForms'un ücretsiz sürümü her kaydı size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm kayıtları arama ve CSV dışa aktarma ile panelinizde saklar. Bir bildirim e-postası gönderilemezse kayıt kaybolmasın diye tutulur ve SmokyForms > Ulaşmayanlar altından yeniden gönderebilirsiniz."
 
 #: includes/Admin/Settings.php:133
 msgid "Keep for"
@@ -1404,8 +1404,8 @@ msgstr "0, dosyaları siz silene kadar saklar."
 #, php-format
 msgid "SmokyForms: %s entry could not be emailed to you."
 msgid_plural "SmokyForms: %s entries could not be emailed to you."
-msgstr[0] "SmokyForms: %s gönderim size e-postayla iletilemedi."
-msgstr[1] "SmokyForms: %s gönderim size e-postayla iletilemedi."
+msgstr[0] "SmokyForms: %s kayıt size e-postayla iletilemedi."
+msgstr[1] "SmokyForms: %s kayıt size e-postayla iletilemedi."
 
 #: includes/Admin/UndeliveredPage.php:51
 msgid "Show"
@@ -1413,23 +1413,23 @@ msgstr "Göster"
 
 #: includes/Admin/UndeliveredPage.php:84
 msgid "The entry was sent and removed from this list."
-msgstr "Gönderim iletildi ve bu listeden kaldırıldı."
+msgstr "Kayıt iletildi ve bu listeden kaldırıldı."
 
 #: includes/Admin/UndeliveredPage.php:85
 msgid "The entry could still not be sent. Check the email sending settings."
-msgstr "Gönderim yine iletilemedi. E-posta gönderimi ayarlarını kontrol edin."
+msgstr "Kayıt yine iletilemedi. E-posta gönderimi ayarlarını kontrol edin."
 
 #: includes/Admin/UndeliveredPage.php:86
 msgid "The entry was deleted."
-msgstr "Gönderim silindi."
+msgstr "Kayıt silindi."
 
 #: includes/Admin/UndeliveredPage.php:91
 msgid "Undelivered entries"
-msgstr "Ulaşmayan gönderimler"
+msgstr "Ulaşmayan kayıtlar"
 
 #: includes/Admin/UndeliveredPage.php:92
 msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
-msgstr "Bu gönderimler formlarınız üzerinden geldi, ancak size giden bildirim e-postası gönderilemedi. Kaybolmasınlar diye burada tutulur ve Ayarlar'da belirlenen gün sayısından sonra otomatik olarak silinir."
+msgstr "Bu kayıtlar formlarınız üzerinden geldi, ancak size giden bildirim e-postası gönderilemedi. Kaybolmasınlar diye burada tutulur ve Ayarlar'da belirlenen gün sayısından sonra otomatik olarak silinir."
 
 #: includes/Admin/UndeliveredPage.php:97
 msgid "Nothing here. All notifications were delivered."
@@ -1449,11 +1449,11 @@ msgstr "Neden:"
 
 #: includes/Admin/UndeliveredPage.php:133
 msgid "Send again"
-msgstr "Tekrar gönder"
+msgstr "Yeniden gönder"
 
 #: includes/Admin/UndeliveredPage.php:141
 msgid "Delete this entry for good?"
-msgstr "Bu gönderim kalıcı olarak silinsin mi?"
+msgstr "Bu kayıt kalıcı olarak silinsin mi?"
 
 #: includes/Admin/UndeliveredPage.php:142
 msgid "Yes, delete"
@@ -1461,7 +1461,7 @@ msgstr "Evet, sil"
 
 #: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
 msgid "The form could not be checked. Please reload the page and try again."
-msgstr "Form kontrol edilemedi. Lütfen sayfayı yenileyip tekrar deneyin."
+msgstr "Form kontrol edilemedi. Lütfen sayfayı yenileyip yeniden deneyin."
 
 #: includes/Captcha.php:94
 msgid "Please answer the math question."
@@ -1469,7 +1469,7 @@ msgstr "Lütfen matematik sorusunu yanıtlayın."
 
 #: includes/Captcha.php:106
 msgid "The answer to the math question is not right."
-msgstr "Matematik sorusunun cevabı doğru değil."
+msgstr "Matematik sorusunun yanıtı doğru değil."
 
 #: includes/Captcha.php:152
 msgid "Please confirm that you are not a robot."
@@ -1477,7 +1477,7 @@ msgstr "Lütfen robot olmadığınızı doğrulayın."
 
 #: includes/Captcha.php:171
 msgid "The robot check failed. Please try again."
-msgstr "Robot kontrolü başarısız oldu. Lütfen tekrar deneyin."
+msgstr "Robot kontrolü başarısız oldu. Lütfen yeniden deneyin."
 
 #: includes/Fields.php:27
 msgid "Single line text"
@@ -1497,7 +1497,7 @@ msgstr "Telefon"
 
 #: includes/Fields.php:31 includes/Templates.php:613
 msgid "Website"
-msgstr "Web sitesi"
+msgstr "Site"
 
 #: includes/Fields.php:33
 msgid "Dropdown"
@@ -1521,7 +1521,7 @@ msgstr "Puanlama"
 
 #: includes/Fields.php:38
 msgid "Net Promoter Score"
-msgstr "Net Promoter Score"
+msgstr "Net Tavsiye Skoru"
 
 #: includes/Fields.php:39
 msgid "Likert scale"
@@ -1561,7 +1561,7 @@ msgstr "İmza"
 
 #: includes/Fields.php:52
 msgid "Review answers"
-msgstr "Cevapları gözden geçir"
+msgstr "Yanıtları gözden geçir"
 
 #: includes/Fields.php:53
 msgid "Page break"
@@ -1569,7 +1569,7 @@ msgstr "Sayfa sonu"
 
 #: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
 msgid "This field is required."
-msgstr "Bu alan zorunludur."
+msgstr "Bu alan gereklidir."
 
 #. translators: %s: number of rows
 #: includes/Fields.php:458
@@ -1601,7 +1601,7 @@ msgstr "Lütfen adresin tamamını doldurun."
 
 #: includes/Fields.php:565
 msgid "The signature could not be read. Please sign again."
-msgstr "İmza okunamadı. Lütfen tekrar imzalayın."
+msgstr "İmza okunamadı. Lütfen yeniden imzalayın."
 
 #: includes/Fields.php:582 includes/Renderer.php:760
 msgid "Please enter a valid email address."
@@ -1609,7 +1609,7 @@ msgstr "Lütfen geçerli bir e-posta adresi girin."
 
 #: includes/Fields.php:590 includes/Renderer.php:761
 msgid "Please enter a valid website address."
-msgstr "Lütfen geçerli bir web sitesi adresi girin."
+msgstr "Lütfen geçerli bir site adresi girin."
 
 #: includes/Fields.php:596
 msgid "Please enter a valid phone number."
@@ -1665,15 +1665,15 @@ msgstr "Gönder"
 
 #: includes/Forms.php:93 includes/Translate.php:202
 msgid "Thank you! Your message has been sent."
-msgstr "Teşekkürler! Mesajınız gönderildi."
+msgstr "Teşekkürler! İletiniz gönderildi."
 
 #: includes/Forms.php:100
 msgid "New entry: {form_title}"
-msgstr "Yeni gönderim: {form_title}"
+msgstr "Yeni kayıt: {form_title}"
 
 #: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
 msgid "Thank you for your message"
-msgstr "Mesajınız için teşekkürler"
+msgstr "İletiniz için teşekkürler"
 
 #: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
 msgid ""
@@ -1685,7 +1685,7 @@ msgid ""
 msgstr ""
 "Merhaba,\n"
 "\n"
-"bizimle iletişime geçtiğiniz için teşekkür ederiz. Mesajınızı aldık, en kısa sürede yanıt vereceğiz.\n"
+"bizimle iletişime geçtiğiniz için teşekkür ederiz. İletinizi aldık, en kısa sürede yanıt vereceğiz.\n"
 "\n"
 "{all_fields}"
 
@@ -1729,7 +1729,7 @@ msgstr "\"%s\" alanının bazı seçeneklerinin değeri sayı değil; hesaplama 
 #: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
 #, php-format
 msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
-msgstr "\"%1$s\" alanının formülü dönüştürülemedi ve boş bırakıldı. Orijinal: %2$s"
+msgstr "\"%1$s\" alanının formülü dönüştürülemedi ve boş bırakıldı. Özgün: %2$s"
 
 #. translators: %s: field label
 #: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
@@ -1877,31 +1877,31 @@ msgstr "Deneme e-postası gönder"
 
 #: includes/Notifications.php:39
 msgid "All answers"
-msgstr "Tüm cevaplar"
+msgstr "Tüm yanıtlar"
 
 #: includes/Notifications.php:40
 msgid "Unique value (a reference number for each entry)"
-msgstr "Eşsiz değer (her gönderim için bir referans numarası)"
+msgstr "Eşsiz değer (her kayıt için bir başvuru numarası)"
 
 #: includes/Notifications.php:41
 msgid "Quiz: points scored"
-msgstr "Sınav: alınan puan"
+msgstr "Test: alınan puan"
 
 #: includes/Notifications.php:42
 msgid "Quiz: points possible"
-msgstr "Sınav: toplam puan"
+msgstr "Test: toplam puan"
 
 #: includes/Notifications.php:43
 msgid "Quiz: percentage"
-msgstr "Sınav: yüzde"
+msgstr "Test: yüzde"
 
 #: includes/Notifications.php:44
 msgid "Quiz: letter grade (A to F)"
-msgstr "Sınav: harf notu (A–F)"
+msgstr "Test: harf notu (A–F)"
 
 #: includes/Notifications.php:45
 msgid "Quiz: pass or fail message"
-msgstr "Sınav: geçti veya kaldı mesajı"
+msgstr "Test: geçti veya kaldı iletisi"
 
 #: includes/Notifications.php:47
 msgid "Form ID"
@@ -1961,7 +1961,7 @@ msgstr "Sayfa yazarının kimliği"
 
 #: includes/Notifications.php:61
 msgid "Country of the visitor (two letters, when your host tells it)"
-msgstr "Ziyaretçinin ülkesi (iki harf, barındırma sağlayıcınız bildirirse)"
+msgstr "Ziyaretçinin ülkesi (iki harf, sunucunuz bildirirse)"
 
 #: includes/Notifications.php:62
 msgid "Visitor IP address"
@@ -1969,31 +1969,31 @@ msgstr "Ziyaretçinin IP adresi"
 
 #: includes/Notifications.php:63
 msgid "Logged-in user: ID"
-msgstr "Giriş yapmış kullanıcı: kimlik"
+msgstr "Oturum açmış kullanıcı: kimlik"
 
 #: includes/Notifications.php:64
 msgid "Logged-in user: display name"
-msgstr "Giriş yapmış kullanıcı: görünen ad"
+msgstr "Oturum açmış kullanıcı: görünen ad"
 
 #: includes/Notifications.php:65
 msgid "Logged-in user: full name"
-msgstr "Giriş yapmış kullanıcı: ad soyad"
+msgstr "Oturum açmış kullanıcı: ad soyad"
 
 #: includes/Notifications.php:66
 msgid "Logged-in user: first name"
-msgstr "Giriş yapmış kullanıcı: ad"
+msgstr "Oturum açmış kullanıcı: ad"
 
 #: includes/Notifications.php:67
 msgid "Logged-in user: last name"
-msgstr "Giriş yapmış kullanıcı: soyad"
+msgstr "Oturum açmış kullanıcı: soyad"
 
 #: includes/Notifications.php:68
 msgid "Logged-in user: email"
-msgstr "Giriş yapmış kullanıcı: e-posta"
+msgstr "Oturum açmış kullanıcı: e-posta"
 
 #: includes/Notifications.php:69
 msgid "Logged-in user: profile field"
-msgstr "Giriş yapmış kullanıcı: profil alanı"
+msgstr "Oturum açmış kullanıcı: profil alanı"
 
 #: includes/Notifications.php:70
 msgid "Login address"
@@ -2041,7 +2041,7 @@ msgstr "Bu alanı boş bırakın"
 
 #: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
 msgid "Please check the form and try again."
-msgstr "Lütfen formu kontrol edip tekrar deneyin."
+msgstr "Lütfen formu kontrol edip yeniden deneyin."
 
 #. translators: %s: number of stars
 #: includes/Renderer.php:416
@@ -2071,7 +2071,7 @@ msgstr "Aşağı taşı: %s"
 #: includes/Renderer.php:482
 #, php-format
 msgid "%1$s is now number %2$s of %3$s."
-msgstr "%1$s artık %3$s öğe içinde %2$s. sırada."
+msgstr "%1$s artık %3$s öge içinde %2$s. sırada."
 
 #. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
 #: includes/Renderer.php:509
@@ -2105,7 +2105,7 @@ msgstr "Gönderiliyor…"
 
 #: includes/Renderer.php:765
 msgid "The form could not be sent. Please try again."
-msgstr "Form gönderilemedi. Lütfen tekrar deneyin."
+msgstr "Form gönderilemedi. Lütfen yeniden deneyin."
 
 #. translators: 1: number of the current step, 2: number of steps
 #: includes/Renderer.php:767
@@ -2131,19 +2131,19 @@ msgstr "Yok"
 
 #: includes/Spam.php:73
 msgid "Your message could not be sent because it contains a word that is not allowed."
-msgstr "Mesajınız izin verilmeyen bir sözcük içerdiği için gönderilemedi."
+msgstr "İletiniz izin verilmeyen bir sözcük içerdiği için gönderilemedi."
 
 #: includes/Spam.php:79
 msgid "Your message was marked as spam and could not be sent."
-msgstr "Mesajınız spam olarak işaretlendi ve gönderilemedi."
+msgstr "İletiniz istenmeyen olarak işaretlendi ve gönderilemedi."
 
 #: includes/Submission.php:392
 msgid "That was very fast. Please wait a moment and send the form again."
-msgstr "Bu çok hızlıydı. Lütfen biraz bekleyip formu tekrar gönderin."
+msgstr "Bu çok hızlıydı. Lütfen biraz bekleyip formu yeniden gönderin."
 
 #: includes/Submission.php:400
 msgid "Too many submissions. Please wait a minute and try again."
-msgstr "Çok fazla gönderim. Lütfen bir dakika bekleyip tekrar deneyin."
+msgstr "Çok fazla gönderim. Lütfen bir dakika bekleyip yeniden deneyin."
 
 #: includes/Templates.php:105
 msgid "Blank form"
@@ -2159,7 +2159,7 @@ msgstr "İletişim formu"
 
 #: includes/Templates.php:114
 msgid "Name, email, phone and message."
-msgstr "Ad, e-posta, telefon ve mesaj."
+msgstr "Ad, e-posta, telefon ve ileti."
 
 #: includes/Templates.php:127 includes/Templates.php:130
 msgid "Quote request"
@@ -2175,7 +2175,7 @@ msgstr "Hizmet"
 
 #: includes/Templates.php:140
 msgid "Basic cleaning"
-msgstr "Standart temizlik"
+msgstr "Temel temizlik"
 
 #: includes/Templates.php:141
 msgid "Deep cleaning"
@@ -2461,7 +2461,7 @@ msgstr "Fiyat makuldü."
 
 #: includes/Templates.php:376
 msgid "Rank these by how important they are to you."
-msgstr "Bu öğeleri sizin için önem sırasına göre sıralayın."
+msgstr "Bu ögeleri sizin için önem sırasına göre sıralayın."
 
 #: includes/Templates.php:376
 msgid "Quality"
@@ -2661,7 +2661,7 @@ msgstr "Teşekkürler. Onayınız kaydedildi."
 
 #: includes/Templates.php:491 includes/Templates.php:494
 msgid "Testimonial"
-msgstr "Referans"
+msgstr "Müşteri deneyimi"
 
 #: includes/Templates.php:492
 msgid "A rating and a few words from your customers."
@@ -2673,15 +2673,15 @@ msgstr "Bizi nasıl değerlendirirsiniz?"
 
 #: includes/Templates.php:499
 msgid "Your testimonial"
-msgstr "Yorumunuz"
+msgstr "Deneyiminiz"
 
 #: includes/Templates.php:500
 msgid "You may publish my testimonial on your website."
-msgstr "Yorumumu web sitenizde yayımlayabilirsiniz."
+msgstr "Deneyimimi sitenizde yayınlayabilirsiniz."
 
 #: includes/Templates.php:502
 msgid "Thank you for your testimonial!"
-msgstr "Yorumunuz için teşekkürler!"
+msgstr "Deneyiminiz için teşekkürler!"
 
 #: includes/Templates.php:506 includes/Templates.php:509
 msgid "Contest entry"
@@ -2709,7 +2709,7 @@ msgstr "Hediye çeki siparişi"
 
 #: includes/Templates.php:522
 msgid "The amount, the recipient and a personal message."
-msgstr "Tutar, alıcı ve kişisel bir mesaj."
+msgstr "Tutar, alıcı ve kişisel bir ileti."
 
 #: includes/Templates.php:526
 msgid "Amount"
@@ -2725,7 +2725,7 @@ msgstr "Alıcının e-postası"
 
 #: includes/Templates.php:530
 msgid "Personal message"
-msgstr "Kişisel mesaj"
+msgstr "Kişisel ileti"
 
 #: includes/Templates.php:538 includes/Templates.php:541
 msgid "Webinar registration"
@@ -2829,11 +2829,11 @@ msgstr "Başlangıç kursu"
 
 #: includes/Templates.php:578
 msgid "Intermediate course"
-msgstr "Orta seviye kurs"
+msgstr "Orta düzey kurs"
 
 #: includes/Templates.php:578
 msgid "Advanced course"
-msgstr "İleri seviye kurs"
+msgstr "İleri düzey kurs"
 
 #: includes/Templates.php:579
 msgid "Preferred time"
@@ -2873,7 +2873,7 @@ msgstr "Proje türü"
 
 #: includes/Templates.php:594
 msgid "New website"
-msgstr "Yeni web sitesi"
+msgstr "Yeni site"
 
 #: includes/Templates.php:594
 msgid "Redesign"
@@ -2881,7 +2881,7 @@ msgstr "Yeniden tasarım"
 
 #: includes/Templates.php:594
 msgid "Online shop"
-msgstr "Online mağaza"
+msgstr "Çevrim içi mağaza"
 
 #: includes/Templates.php:595
 msgid "Desired start date"
@@ -2941,11 +2941,11 @@ msgstr "Teşekkürler! Sponsorluk için sizinle iletişime geçeceğiz."
 
 #: includes/Templates.php:621 includes/Templates.php:624
 msgid "Quiz"
-msgstr "Sınav"
+msgstr "Test"
 
 #: includes/Templates.php:622
 msgid "Right answers, points and a pass mark. The visitor sees the score."
-msgstr "Doğru cevaplar, puanlar ve geçme notu. Ziyaretçi puanını görür."
+msgstr "Doğru yanıtlar, puanlar ve geçme notu. Ziyaretçi puanını görür."
 
 #: includes/Templates.php:627
 msgid "What is the capital of France?"
@@ -3012,12 +3012,12 @@ msgstr "Bu sitede veya başka bir sitede \"Dışa aktar\" ile oluşturulmuş bir
 #: includes/Uploads.php:216
 #, php-format
 msgid "%s could not be uploaded. Please try again."
-msgstr "%s yüklenemedi. Lütfen tekrar deneyin."
+msgstr "%s yüklenemedi. Lütfen yeniden deneyin."
 
 #. Name of the plugin
 #: smokyforms.php:3
 msgid "SmokyForms – Form Builder with Calculations"
-msgstr "SmokyForms – Hesaplamalı Form Oluşturucu"
+msgstr "SmokyForms – Hesaplamalı form oluşturucu"
 
 #. Description of the plugin
 #: smokyforms.php:5

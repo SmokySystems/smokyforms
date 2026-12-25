@@ -5,7 +5,7 @@ e0a02c|Henüz formunuz yok. Yönetim menüsündeki SmokyForms altından bir form
 a86405|Temel alanlar
 6ef697|Seçenekler
 5939b5|Özel alanlar
-ebd9be|Düzen
+ebd9be|Yerleşim
 f56462|eğer … ise … değilse
 7f7bde|if(koşul, doğruysa değer, yanlışsa değer)
 b7f41f|Yuvarla
@@ -24,7 +24,7 @@ c17f8d|Yukarı yuvarla
 580834|İkinci seçenek
 c1dd36|Üçüncü seçenek
 1bbdf1|Onay
-a816e9|Verilerimin bu web sitesi tarafından saklanmasını ve işlenmesini kabul ediyorum.
+a816e9|Verilerimin bu site tarafından saklanmasını ve işlenmesini kabul ediyorum.
 7ef25f|Metin bloğu
 3b4836|Bölüm başlığı
 be5d5d|ve
@@ -63,8 +63,8 @@ ca3aeb|Sayı ekle
 e93acb|Fonksiyonlar
 9551cd|Fiyat tablosu
 51c45b|Tablo
-9db33f|Satır, şu alanın cevabından
-7876f8|Sütun, şu alanın cevabından
+9db33f|Satır, şu alanın yanıtından
+7876f8|Sütun, şu alanın yanıtından
 38dded|Tek sütun
 2c4e05|Fiyatı ekle
 313a6a|Formül
@@ -76,9 +76,9 @@ cc3a57|Formül geçerli.
 1767e5|Ayarlarını değiştirmek için bir alan seçin.
 010131|Başlık
 b021df|Etiket
-b651ef|Zorunlu
+b651ef|Gerekli
 6224e6|Seçim yapılmadan önceki metin
-68753d|Yer tutucu
+68753d|Yer belirtici
 31ce3c|Varsayılan değer
 48c7c4|Artış
 56eb52|Onay kutusunun yanındaki metin
@@ -99,7 +99,7 @@ c10b7d|Yardım metni
 e4bb63|Yarım genişlik
 42aa94|Alan kimliği
 98fa53|Formüllerde {%1$s}, e-postalarda {field:%1$s} olarak kullanılır. Değiştirirseniz bu formdaki formüller de güncellenir.
-08aeea|Fiyat tablosu her cevap için ya da iki cevabın her birleşimi için (örneğin bölge ve paket boyutu) bir değer verir. Bir hesaplamada "Fiyat tablosu" ile kullanın. Satır ve sütun adları, alanların seçenekleriyle birebir aynı yazılmalıdır.
+08aeea|Fiyat tablosu her yanıt için ya da iki yanıtın her birleşimi için (örneğin bölge ve paket boyutu) bir değer verir. Bir hesaplamada "Fiyat tablosu" ile kullanın. Satır ve sütun adları, alanların seçenekleriyle birebir aynı yazılmalıdır.
 49ee30|Ad
 6c3798|Kimlik: %s
 c0dd3a|Satırları şu alanın seçeneklerinden al
@@ -118,18 +118,18 @@ b61b8f|Sütun ekle
 450423|Fiyat tablosu ekle
 0db377|Genel
 111082|Düğme metni
-8da5e2|Gönderimden sonraki mesaj
+8da5e2|Gönderimden sonraki ileti
 f52ff0|Ya da gönderimden sonra bu sayfaya git
-aac08d|Bunun yerine mesajı göstermek için boş bırakın.
+aac08d|Bunun yerine iletiyi göstermek için boş bırakın.
 291d69|CAPTCHA
 86dc8e|Bu formu Ayarlar altında kurulan CAPTCHA ile koruyun.
-539ec8|Henüz bir CAPTCHA kurulmadı. SmokyForms > Ayarlar altından ekleyebilirsiniz. Tuzak alan ve süre kontrolü her formu zaten korur.
+539ec8|Henüz bir CAPTCHA kurulmadı. SmokyForms > Ayarlar altından ekleyebilirsiniz. Tuzak alan ve süre denetimi her formu zaten korur.
 74b72d|Size bildirim
-d245dd|Her gönderim için bana e-posta gönder
+d245dd|Her kayıt için bana e-posta gönder
 c973ca|Alıcı
 61739f|Birden fazla adresi virgülle ayırın.
 c7892e|Konu
-4c2a8f|Mesaj
+4c2a8f|İleti
 8970db|Ziyaretçiye onay
 71baeb|Ziyaretçiye onay e-postası gönder
 b6c0d5|Adresi şu alandan al
@@ -160,46 +160,46 @@ c50eda|Ulaşmayanlar
 cc06ee|SmokyForms ayarları
 cb7fd7|E-posta gönderimi
 2932b4|İstenmeyen gönderimlere karşı koruma
-ef7330|Her formda gizli bir tuzak alan ve süre kontrolü vardır. Bunlara ek olarak CAPTCHA kullanabilirsiniz; form ayarlarında açık olan her formda kullanılır.
+ef7330|Her formda gizli bir tuzak alan ve süre denetimi vardır. Bunlara ek olarak CAPTCHA kullanabilirsiniz; form ayarlarında açık olan her formda kullanılır.
 f75d8f|Site anahtarı
 952bf8|Gizli anahtar
 6b2bed|Kaydedildi. Korumak için boş bırakın.
-3827d8|Süre kontrolü
+3827d8|Süre denetimi
 783e8e|saniye
-615249|Sayfa yüklendikten sonra bundan daha hızlı gönderilen formlar istenmeyen gönderim sayılır. 0 kontrolü kapatır.
+615249|Sayfa yüklendikten sonra bundan daha hızlı gönderilen formlar istenmeyen gönderim sayılır. 0 denetimi kapatır.
 4def17|Ulaşmayan bildirimler
 f24a17|Saklama süresi
 44fdec|gün
-c89567|SmokyForms: %s gönderim size e-postayla iletilemedi. ¦ SmokyForms: %s gönderim size e-postayla iletilemedi.
+c89567|SmokyForms: %s kayıt size e-postayla iletilemedi. ¦ SmokyForms: %s kayıt size e-postayla iletilemedi.
 498f79|Göster
-effa85|Gönderim iletildi ve bu listeden kaldırıldı.
-f9eafc|Gönderim yine iletilemedi. E-posta gönderimi ayarlarını kontrol edin.
-80da2c|Gönderim silindi.
-24c070|Ulaşmayan gönderimler
-c0d482|Bu gönderimler formlarınız üzerinden geldi, ancak size giden bildirim e-postası gönderilemedi. Kaybolmasınlar diye burada tutulur ve Ayarlar'da belirlenen gün sayısından sonra otomatik olarak silinir.
+effa85|Kayıt iletildi ve bu listeden kaldırıldı.
+f9eafc|Kayıt yine iletilemedi. E-posta gönderimi ayarlarını kontrol edin.
+80da2c|Kayıt silindi.
+24c070|Ulaşmayan kayıtlar
+c0d482|Bu kayıtlar formlarınız üzerinden geldi, ancak size giden bildirim e-postası gönderilemedi. Kaybolmasınlar diye burada tutulur ve Ayarlar'da belirlenen gün sayısından sonra otomatik olarak silinir.
 5a569c|Burada bir şey yok. Tüm bildirimler iletildi.
 0426b1|E-posta gönderimi ayarlarını kontrol edin
 ef546f|Silinmiş form
 ccb168|Neden:
-50ab1d|Tekrar gönder
-50d0b5|Bu gönderim kalıcı olarak silinsin mi?
+50ab1d|Yeniden gönder
+50d0b5|Bu kayıt kalıcı olarak silinsin mi?
 b21c60|Evet, sil
 ccf88f|Lütfen robot olmadığınızı doğrulayın.
-296449|Robot kontrolü başarısız oldu. Lütfen tekrar deneyin.
+296449|Robot kontrolü başarısız oldu. Lütfen yeniden deneyin.
 cd72d3|Tek satır metin
 c5a5c5|Paragraf metni
 ce8ae9|E-posta
 bcc254|Telefon
-15bbb9|Web sitesi
+15bbb9|Site
 7498c4|Açılır liste
 6893e5|Çoktan seçmeli
 c425f2|Onay kutuları
 447497|Tarih
 019003|Gizli alan
 00b768|Onay kutusu (izin)
-9303c9|Bu alan zorunludur.
+9303c9|Bu alan gereklidir.
 b5bccd|Lütfen geçerli bir e-posta adresi girin.
-86062b|Lütfen geçerli bir web sitesi adresi girin.
+86062b|Lütfen geçerli bir site adresi girin.
 772407|Lütfen geçerli bir telefon numarası girin.
 c2cb00|Lütfen bir sayı girin.
 69dfa7|Lütfen en az %s olan bir sayı girin.
@@ -212,11 +212,11 @@ a6c2b9|Formlarda ara
 60caa9|Henüz form yok.
 6a1885|Çöp kutusunda form yok.
 a4d3b1|Gönder
-279099|Teşekkürler! Mesajınız gönderildi.
-48b55f|Yeni gönderim: {form_title}
-81a012|Mesajınız için teşekkürler
-d93e6b|Merhaba,\n\nbizimle iletişime geçtiğiniz için teşekkür ederiz. Mesajınızı aldık, en kısa sürede yanıt vereceğiz.\n\n{all_fields}
-1d6990|Tüm cevaplar
+279099|Teşekkürler! İletiniz gönderildi.
+48b55f|Yeni kayıt: {form_title}
+81a012|İletiniz için teşekkürler
+d93e6b|Merhaba,\n\nbizimle iletişime geçtiğiniz için teşekkür ederiz. İletinizi aldık, en kısa sürede yanıt vereceğiz.\n\n{all_fields}
+1d6990|Tüm yanıtlar
 816667|Site adı
 e91f72|Site yöneticisi e-postası
 2b0b7c|Tarih ve saat
@@ -224,22 +224,22 @@ e91f72|Site yöneticisi e-postası
 151dca|Site e-postayı gönderemedi.
 6ac40c|SmokyForms: bu form mevcut değil.
 7a4842|Bu alanı boş bırakın
-28b263|Lütfen formu kontrol edip tekrar deneyin.
+28b263|Lütfen formu kontrol edip yeniden deneyin.
 3f6c9a|Seçin…
 4d01e8|Gönderiliyor…
-f83b39|Form gönderilemedi. Lütfen tekrar deneyin.
+f83b39|Form gönderilemedi. Lütfen yeniden deneyin.
 6adf97|Yok
-5bf1f6|Form kontrol edilemedi. Lütfen sayfayı yenileyip tekrar deneyin.
-5934a3|Bu çok hızlıydı. Lütfen biraz bekleyip formu tekrar gönderin.
-453e43|Çok fazla gönderim. Lütfen bir dakika bekleyip tekrar deneyin.
+5bf1f6|Form kontrol edilemedi. Lütfen sayfayı yenileyip yeniden deneyin.
+5934a3|Bu çok hızlıydı. Lütfen biraz bekleyip formu yeniden gönderin.
+453e43|Çok fazla gönderim. Lütfen bir dakika bekleyip yeniden deneyin.
 57c955|Boş form
 dc8972|Boş bir formla başlayın.
 c661cf|İletişim formu
-dabe9b|Ad, e-posta, telefon ve mesaj.
+dabe9b|Ad, e-posta, telefon ve ileti.
 5d1cbd|Fiyat teklifi talebi
 0269ab|Hizmet, ekstralar ve büyüklük tahmini bir fiyat verir.
 c2ba7e|Hizmet
-9986c1|Standart temizlik
+9986c1|Temel temizlik
 cc16d7|Detaylı temizlik
 e285c9|Büyüklük (m²)
 0a3f08|Ekstralar
@@ -316,7 +316,7 @@ d7381f|Kayıtlı parolayı kaldır
 c3a7ea|Gönderen adı
 ee1851|Deneme e-postası gönder
 9958f8|Hesaplamaların ücretsiz olduğu sürükle bırak form oluşturucu. İletişim formları, fiyat teklifi ve sipariş formları ile hesaplayıcıları formül yazmadan oluşturun.
-b37875|Tekrarlanan grup
+b37875|Yinelenen grup
 d9f5f2|%s: satır sayısı
 16a3ac|%1$s: %2$s toplamı
 1415c1|%s: dosya sayısı
@@ -330,8 +330,8 @@ bf943a|boştur
 3609cb|büyüktür
 bed162|küçüktür
 857af2|içerir
-7bfdce|Bu alanı diğer cevaplara göre gösterin ya da gizleyin.
-004bf6|İşlem
+7bfdce|Bu alanı diğer yanıtlara göre gösterin ya da gizleyin.
+004bf6|Eylem
 3b2035|Bu alanı göster
 c739ca|Bu alanı gizle
 6da892|Eşleşme
@@ -352,7 +352,7 @@ d8b894|En büyük dosya (MB)
 7d8c41|Sunucunuz en fazla %s MB'a izin veriyor.
 18de35|Dosya sayısı
 fc09de|Bildirim e-postasına ekle
-b8c34f|E-posta her zaman dosyanın bağlantısını içerir. Büyük ekler e-posta sunucuları tarafından reddedilebilir.
+b8c34f|E-posta her zaman dosyanın bağlantısını içerir. Büyük ek dosyalar e-posta sunucuları tarafından reddedilebilir.
 91d907|Her satırın alanları
 cb5ffd|En az satır
 161252|En çok satır
@@ -374,7 +374,7 @@ c42655|Dosya yükleme
 fdd64f|Sayfa sonu
 86757c|Lütfen en az %s satır doldurun. ¦ Lütfen en az %s satır doldurun.
 2c2c5c|Lütfen en fazla %s satır doldurun. ¦ Lütfen en fazla %s satır doldurun.
-739100|İmza okunamadı. Lütfen tekrar imzalayın.
+739100|İmza okunamadı. Lütfen yeniden imzalayın.
 54e7ab|%s yıldız ¦ %s yıldız
 0bd3e3|İzin verilen dosya türleri: %1$s. Dosya başına en fazla %2$s MB.
 2e24c6|En fazla %s dosya yükleyebilirsiniz. ¦ En fazla %s dosya yükleyebilirsiniz.
@@ -405,7 +405,7 @@ f11b36|Ad soyad
 c75143|Bilet
 abce00|Yetişkin – 25
 2d337d|Çocuk – 10
-ccdac9|%s yüklenemedi. Lütfen tekrar deneyin.
+ccdac9|%s yüklenemedi. Lütfen yeniden deneyin.
 0869e1|Akıllı etiketleri gizle
 1e8fdb|Akıllı etiketleri göster
 6311ae|Diğer
@@ -420,16 +420,16 @@ ce7fc3|Açıklama, form ayarlarında yazılır.
 477bdd|Düğmeler varsayılan olarak temanızın düğmeleri gibi görünür. Farklı olmasını istiyorsanız renk seçin.
 a9ded1|Arka plan
 578392|Üzerine gelince arka plan
-1f58ec|Üzerine gelince yazı
-31fde7|Önizleme
+1f58ec|Üzerine gelindiğinde metin
+31fde7|Ön izleme
 6d7da2|Temanın stilini kullan
 7df0ae|Form açıklaması
 ffb213|İsteğe bağlı. Blokta "Form açıklamasını göster" açıkken ya da %s ile formun üstünde gösterilir. HTML kullanılabilir.
 31671a|Sayfa arayın ya da adres yapıştırın
-6cf0ea|SmokyForms'un ücretsiz sürümü her gönderimi size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm gönderimleri arama ve CSV dışa aktarma ile panelinizde saklar. E-posta gönderilemezse gönderim SmokyForms > Ulaşmayanlar altında tutulur.
-babed6|SmokyForms'un ücretsiz sürümü her gönderimi size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm gönderimleri arama ve CSV dışa aktarma ile panelinizde saklar. Bir bildirim e-postası gönderilemezse gönderim kaybolmasın diye tutulur ve SmokyForms > Ulaşmayanlar altından tekrar gönderebilirsiniz.
+6cf0ea|SmokyForms'un ücretsiz sürümü her kaydı size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm kayıtları arama ve CSV dışa aktarma ile başlangıç ekranınızda saklar. E-posta gönderilemezse kayıt SmokyForms > Ulaşmayanlar altında tutulur.
+babed6|SmokyForms'un ücretsiz sürümü her kaydı size e-postayla iletir, kaydetmez. SmokyForms Pro (yakında) tüm kayıtları arama ve CSV dışa aktarma ile panelinizde saklar. Bir bildirim e-postası gönderilemezse kayıt kaybolmasın diye tutulur ve SmokyForms > Ulaşmayanlar altından yeniden gönderebilirsiniz.
 d72175|Tema
-8488fd|Eşsiz değer (her gönderim için bir referans numarası)
+8488fd|Eşsiz değer (her kayıt için bir başvuru numarası)
 7f33b6|Form kimliği
 20fb21|Kendi biçiminizde tarih
 81d3fe|Form sayfasının kimliği
@@ -438,13 +438,13 @@ ec0c43|Ziyaretçinin geldiği sayfa
 787602|Form sayfasının yazarı
 5b77c1|Sayfa yazarının e-postası
 48f19a|Sayfa yazarının kimliği
-316c29|Giriş yapmış kullanıcı: kimlik
-46154b|Giriş yapmış kullanıcı: görünen ad
-7bc7f8|Giriş yapmış kullanıcı: ad soyad
-e30b67|Giriş yapmış kullanıcı: ad
-d46f2b|Giriş yapmış kullanıcı: soyad
-2b1fed|Giriş yapmış kullanıcı: e-posta
-2fe616|Giriş yapmış kullanıcı: profil alanı
+316c29|Oturum açmış kullanıcı: kimlik
+46154b|Oturum açmış kullanıcı: görünen ad
+7bc7f8|Oturum açmış kullanıcı: ad soyad
+e30b67|Oturum açmış kullanıcı: ad
+d46f2b|Oturum açmış kullanıcı: soyad
+2b1fed|Oturum açmış kullanıcı: e-posta
+2fe616|Oturum açmış kullanıcı: profil alanı
 45fb2d|Giriş adresi
 a1782e|Çıkış adresi
 500aa5|Kayıt adresi
@@ -454,7 +454,7 @@ ae5c96|Matematik sorusu
 d551e9|Basit bir matematik sorusu sor
 e3c30f|Ziyaretçiler 7 + 4 gibi küçük bir toplama çözer. Hesap ya da anahtar gerekmez; tek başına veya CAPTCHA ile birlikte çalışır.
 c74c74|Lütfen matematik sorusunu yanıtlayın.
-fa4e2a|Matematik sorusunun cevabı doğru değil.
+fa4e2a|Matematik sorusunun yanıtı doğru değil.
 1b1e7a|Güvenlik sorusu
 0095a9|Dışa aktar
 fd537c|İçe aktarılan form
@@ -477,9 +477,9 @@ f2a312|Kesinlikle katılmıyorum
 e9bb53|Kararsızım
 1f4a3c|Katılıyorum
 2383b3|Kesinlikle katılıyorum
-f1ef59|Birinci öğe
-4e864a|İkinci öğe
-1267f9|Üçüncü öğe
+f1ef59|Birinci öge
+4e864a|İkinci öge
+1267f9|Üçüncü öge
 669a90|Açık adres (cadde ve numara)
 dedefe|Daire, kat vb.
 57d056|Şehir
@@ -498,15 +498,15 @@ d5786e|İfadeler (satırlar)
 e91e8c|Yanıtı kaldır
 7485f6|Yanıt ekle
 8553c0|Yanıt %d
-3d3f24|Sıralanacak öğeler
-7d74f3|Öğe
-3a5ff2|Öğeyi kaldır
-ff19c9|Öğe ekle
-258c80|Öğe %d
+3d3f24|Sıralanacak ögeler
+7d74f3|Öge
+3a5ff2|Ögeyi kaldır
+ff19c9|Öge ekle
+258c80|Öge %d
 fc8df5|Daire veya kat satırı sor
 edbee9|İl, eyalet veya bölge sor
 0d730a|Ülke sor
-2b748e|Net Promoter Score
+2b748e|Net Tavsiye Skoru
 3c2aa9|Likert ölçeği
 37ae66|Sıralama
 dd7bf2|Adres
@@ -514,7 +514,7 @@ a9b7a9|Lütfen her satırı yanıtlayın.
 f4d474|Lütfen adresin tamamını doldurun.
 0a0a15|Yukarı taşı: %s
 6e2945|Aşağı taşı: %s
-3307d4|%1$s artık %3$s öğe içinde %2$s. sırada.
+3307d4|%1$s artık %3$s öge içinde %2$s. sırada.
 970517|Net Promoter Score anketi
 91b450|0 ile 10 arasında öneri puanı ve puana göre değişen bir ek soru.
 20cd0e|Bizi bir arkadaşınıza veya meslektaşınıza tavsiye etme olasılığınız nedir?
@@ -527,7 +527,7 @@ f6e1a6|Bu ifadelere ne ölçüde katılıyorsunuz?
 2d4011|Hizmet beklentilerimi karşıladı.
 2d6c5e|Çalışanlar yardımseverdi.
 c4061f|Fiyat makuldü.
-717016|Bu öğeleri sizin için önem sırasına göre sıralayın.
+717016|Bu ögeleri sizin için önem sırasına göre sıralayın.
 571094|Kalite
 44877c|Hız
 db5eb8|Destek
@@ -546,7 +546,7 @@ b658d1|Dışa aktarma dosyasını içe aktar
 bb4489|"%1$s" alanının (%2$s) karşılığı yok, atlandı.
 653d3a|"%s" alanının koşul kuralları aktarılmadı. Bunları oluşturucuda ekleyin.
 363ac6|"%s" alanının bazı seçeneklerinin değeri sayı değil; hesaplama değerleri 0.
-7d4919|"%1$s" alanının formülü dönüştürülemedi ve boş bırakıldı. Orijinal: %2$s
+7d4919|"%1$s" alanının formülü dönüştürülemedi ve boş bırakıldı. Özgün: %2$s
 9aac42|"%s" alanının bazı koşul kuralları aktarılamadı. Bunları oluşturucuda kontrol edin.
 ad2afc|"%s" ürünü sayı alanı oldu. Ödemeler aktarılmaz.
 f47eb4|Yalnızca ilk bildirim aktarıldı.
@@ -555,64 +555,64 @@ fcf0d4|"%s" ödeme toplamı atlandı. Fiyatları toplamak için bir hesaplama al
 4f93cb|"%s" ödeme alanı atlandı. SmokyForms Pro ödemeleri PayPal ile alır.
 0d7962|Bildirimin yanıt adresi aktarılmadı.
 094a6d|Bu formda okunabilen alan yok.
-fb65b2|SmokyForms – Hesaplamalı Form Oluşturucu
-c51529|Bu formu doldurmak için giriş yapın.
-bffe9a|Giriş yap
+fb65b2|SmokyForms – Hesaplamalı form oluşturucu
+c51529|Bu formu doldurmak için oturum açın.
+bffe9a|Oturum aç
 986b31|Parola doğru değil.
 1162b4|Bu form korumalıdır. Açmak için parolayı girin.
 2cdeeb|Formu aç
-3a510b|Mesajınız izin verilmeyen bir sözcük içerdiği için gönderilemedi.
-f86f98|Mesajınız spam olarak işaretlendi ve gönderilemedi.
-9499a5|Cevaplarınızı kontrol edin
+3a510b|İletiniz izin verilmeyen bir sözcük içerdiği için gönderilemedi.
+f86f98|İletiniz istenmeyen olarak işaretlendi ve gönderilemedi.
+9499a5|Yanıtlarınızı kontrol edin
 400553|Resim seç
 8ae581|Resim
 b4033f|Seçenekleri resim olarak göster
-55099e|Her seçenek için bir resim seçin. Ziyaretçiler resme dokunarak cevap verir.
-b8c076|Bu formu yalnızca giriş yapmış kullanıcılar doldurabilir
+55099e|Her seçenek için bir resim seçin. Ziyaretçiler resme dokunarak yanıt verir.
+b8c076|Bu formu yalnızca oturum açmış kullanıcılar doldurabilir
 154221|Form parolası
 b0e4ac|İsteğe bağlı. Ziyaretçiler formu görmeden önce bunu girmelidir. Parola istemiyorsanız boş bırakın.
 5d9ae3|Yasaklı sözcükler
-484ee6|Her satıra bir sözcük veya ifade. Metin cevaplarında bunlardan biri geçen form gönderilmez.
+484ee6|Her satıra bir sözcük veya ifade. Metin yanıtlarında bunlardan biri geçen form gönderilmez.
 daab5d|Akismet
-c218b2|Metin cevaplarını Akismet ile denetle
-4f9233|Metin cevapları ve ziyaretçi adresi denetlenmek üzere Akismet'e gönderilir.
+c218b2|Metin yanıtlarını Akismet ile denetle
+4f9233|Metin yanıtları ve ziyaretçi adresi denetlenmek üzere Akismet'e gönderilir.
 2722a5|Bunu kullanmak için Akismet eklentisini kurup ayarlayın.
-8bcecb|Cevapları gözden geçir
+8bcecb|Yanıtları gözden geçir
 6c8a06|Yanıta göre bir sayfaya git
-279038|Eşleşen ilk kural geçerli olur. Eşleşme yoksa yukarıdaki sayfa veya mesaj kullanılır.
+279038|Eşleşen ilk kural geçerli olur. Eşleşme yoksa yukarıdaki sayfa veya ileti kullanılır.
 368d9e|Sayfa adresi
 2d9b9a|Kaydırıcı
 4e0256|"%s" grubunun bir koşulu dönüştürülemedi.
 abd31e|"%s" grubunda birden çok koşul kümesi var; yalnızca ilki korundu.
-2d5370|Ziyaretçinin ülkesi (iki harf, barındırma sağlayıcınız bildirirse)
+2d5370|Ziyaretçinin ülkesi (iki harf, sunucunuz bildirirse)
 8f83de|Üzgünüz, bu sayfaya erişme izniniz yok.
 9e076f|Bulunamadı
-89dc55|Doğru cevap
-0051cd|Doğru cevabın puanı
+89dc55|Doğru yanıt
+0051cd|Doğru yanıtın puanı
 13cdac|Doğru seçenekleri yukarıdan işaretleyin. Doğru seçeneği olmayan alan puanlanmaz.
 692a25|Açılır liste başlıkları
 354596|Açılır liste ekle
-c111f2|Seviye %d
+c111f2|Düzey %d
 884f8e|Her satıra bir yol yazın, parçaları > ile ayırın. Örnek: Almanya > Berlin. Her yolda iki ile dört parça olabilir.
 945cb9|Üçte bir
 0c7482|Üçte iki
 2c5184|Dörtte bir
 934ecf|Dörtte üç
-285b0d|Sınav modu
+285b0d|Test kipi
 07040d|Radyo, açılır liste ve onay kutusu alanlarında doğru seçenekleri işaretleyin. Ziyaretçi bir puan alır; {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} ve {quiz_result} ile gösterebilirsiniz.
 f19610|Geçme notu (yüzde)
-98f8d9|Geçince gösterilecek mesaj
-874319|Geçemeyince gösterilecek mesaj
+98f8d9|Geçince gösterilecek ileti
+874319|Geçemeyince gösterilecek ileti
 b08a6c|Analytics olayları
 b6d6f6|Form olaylarını Google Analytics ve Google Tag Manager'a gönder
 120a0e|smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit ve smokyforms_error olayları, sayfada analytics etiketi (gtag veya dataLayer) varsa ona gönderilir. Hiçbir şey yüklenmez, veri başka bir yere gitmez.
 685d8b|Bağlı açılır listeler
 50bea5|Lütfen tüm seçenekleri seçin.
-6a5038|Sınav: alınan puan
-bfdfc7|Sınav: toplam puan
-8eccc6|Sınav: yüzde
-e117e8|Sınav: harf notu (A–F)
-eacf79|Sınav: geçti veya kaldı mesajı
+6a5038|Test: alınan puan
+bfdfc7|Test: toplam puan
+8eccc6|Test: yüzde
+e117e8|Test: harf notu (A–F)
+eacf79|Test: geçti veya kaldı iletisi
 e44380|Tebrikler, geçtiniz!
 592622|Bu sefer geçemediniz.
 4c5fb9|Bağış
@@ -645,23 +645,23 @@ f76b4d|Okunacak bir metin, bir onay kutusu, imza ve tarih.
 a1371f|Kişilerin okuması gereken metni buraya yazın.
 92997e|Yukarıdaki metni okudum ve kabul ediyorum.
 f2969d|Teşekkürler. Onayınız kaydedildi.
-5289f1|Referans
+5289f1|Müşteri deneyimi
 c65996|Müşterilerinizden bir puan ve birkaç söz.
 99b729|Bizi nasıl değerlendirirsiniz?
-2ee64e|Yorumunuz
-bc12d8|Yorumumu web sitenizde yayımlayabilirsiniz.
-b1e709|Yorumunuz için teşekkürler!
+2ee64e|Deneyiminiz
+bc12d8|Deneyimimi sitenizde yayınlayabilirsiniz.
+b1e709|Deneyiminiz için teşekkürler!
 c1db6b|Yarışma başvurusu
 40ae90|Yarışma kurallarının onayıyla başvurular.
 eb3641|Başvurunuz
 d1fca0|Yarışma kurallarını kabul ediyorum.
 145d28|Başvurunuz alındı. Bol şans!
 c24f9e|Hediye çeki siparişi
-07686b|Tutar, alıcı ve kişisel bir mesaj.
+07686b|Tutar, alıcı ve kişisel bir ileti.
 b2f406|Tutar
 e53280|Alıcının adı
 094fba|Alıcının e-postası
-17e9ad|Kişisel mesaj
+17e9ad|Kişisel ileti
 a25120|Web semineri kaydı
 331f97|Ad, e-posta, şirket ve konuşmacıya bir soru.
 1c76cb|Şirket
@@ -687,8 +687,8 @@ cb9282|Kaydınız alındı. Ayrıntıları e-postayla göndereceğiz.
 caf20f|Bir kurs ve tercih ettiğiniz zamanı seçin.
 3730c9|Kurs
 bdae87|Başlangıç kursu
-c8d0e9|Orta seviye kurs
-34d963|İleri seviye kurs
+c8d0e9|Orta düzey kurs
+34d963|İleri düzey kurs
 e756c3|Tercih edilen zaman
 e69f4a|Hafta içi
 ff5338|Akşamlar
@@ -698,9 +698,9 @@ d1a9e1|Bilmemizi istediğiniz bir şey var mı?
 3af76c|Proje talebi
 da7616|Proje türü, bütçe, başlangıç tarihi ve ayrıntılar.
 ad6b4d|Proje türü
-96009b|Yeni web sitesi
+96009b|Yeni site
 7c8111|Yeniden tasarım
-153b50|Online mağaza
+153b50|Çevrim içi mağaza
 fdcda9|İstenen başlangıç tarihi
 822bea|Bütçe
 5a3f1a|Proje ayrıntıları
@@ -715,8 +715,8 @@ f96e34|Gümüş
 9768fe|Altın
 04602f|Kuruluşunuzdan bahsedin
 a7ed57|Teşekkürler! Sponsorluk için sizinle iletişime geçeceğiz.
-ab458f|Sınav
-937cbb|Doğru cevaplar, puanlar ve geçme notu. Ziyaretçi puanını görür.
+ab458f|Test
+937cbb|Doğru yanıtlar, puanlar ve geçme notu. Ziyaretçi puanını görür.
 cb0b4a|Fransa'nın başkenti neresidir?
 22b870|Aşağıdaki sayılardan hangileri asaldır?
 fefeef|Bir haftada kaç gün vardır?
