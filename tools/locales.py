@@ -99,4 +99,5 @@ LOCALES = {
     'azb': {'module': 'azb', 'plural': 'one'},
     'as': {'module': 'as', 'plural': 'n != 1'},
     'jv_ID': {'module': 'jv', 'plural': 'one'},
+    'fy': {'module': 'fy', 'plural': 'n != 1'},
 }
