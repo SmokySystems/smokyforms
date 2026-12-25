@@ -90,4 +90,5 @@ LOCALES = {
     'lo': {'module': 'lo', 'plural': 'one'},
     'si_LK': {'module': 'si', 'plural': 'n != 1'},
     'am': {'module': 'am', 'plural': 'n > 1'},
+    'ckb': {'module': 'ckb', 'plural': 'n != 1'},
 }
