@@ -115,4 +115,5 @@ LOCALES = {
     'skr': {'module': 'skr', 'plural': 'n != 1'},
     'bcc': {'module': 'bcc', 'plural': 'n != 1'},
     'sah': {'module': 'sah', 'plural': 'one'},
+    'kab': {'module': 'kab', 'plural': 'n > 1'},
 }
