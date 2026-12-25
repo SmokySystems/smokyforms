@@ -107,4 +107,5 @@ LOCALES = {
     'hsb': {'module': 'hsb', 'plural': 'sl'},
     'gd': {'module': 'gd', 'plural': 'one'},
     'szl': {'module': 'szl', 'plural': 'pl'},
+    'arg': {'module': 'arg', 'plural': 'n != 1'},
 }
