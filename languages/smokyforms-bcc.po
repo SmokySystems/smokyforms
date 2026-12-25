@@ -1,0 +1,3025 @@
+# Copyright (C) 2026 SmokySystems
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyForms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: smokyforms\n"
+"Language: bcc\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: assets/js/block.js:28
+msgid "Choose a form"
+msgstr "فارمے گچین کن اِت"
+
+#: assets/js/block.js:36 assets/js/block.js:51 includes/Admin/Menu.php:155 includes/Forms.php:29
+msgid "Form"
+msgstr "فارم"
+
+#: assets/js/block.js:53
+msgid "Show the form title"
+msgstr "فارم ءِ سرحال ءَ پیش دار اِت"
+
+#: assets/js/block.js:56
+msgid "Show the form description"
+msgstr "فارم ءِ وضاحت ءَ پیش دار اِت"
+
+#: assets/js/block.js:56
+msgid "The description is written in the form settings."
+msgstr "وضاحت فارم ءِ سیٹنگ ءِ تہا نبشتہ بیت."
+
+#: assets/js/block.js:69
+msgid "You have no forms yet. Create one under SmokyForms in the admin menu."
+msgstr "شمارا انگت فارم نیست. ایڈمن مینو ءَ SmokyForms ءِ چیرا یکّے جوڑ کن اِت."
+
+#: assets/js/block.js:69
+msgid "Choose the form to show here."
+msgstr "آ فارم ءَ گچین کن اِت کہ ادا پیش دارگ بہ بیت."
+
+#: assets/js/builder.js:23
+msgid "Basic fields"
+msgstr "بنیادی خانہ"
+
+#: assets/js/builder.js:24 assets/js/builder.js:1207 assets/js/builder.js:1275
+msgid "Choices"
+msgstr "گچین"
+
+#: assets/js/builder.js:25
+msgid "Special fields"
+msgstr "خاصیں خانہ"
+
+#: assets/js/builder.js:26
+msgid "Layout"
+msgstr "ترتیب"
+
+#: assets/js/builder.js:30
+msgid "if … then … else"
+msgstr "if … then … else"
+
+#: assets/js/builder.js:30
+msgid "if(condition, value when true, value when false)"
+msgstr "if(شرط، قدر اگاں راست، قدر اگاں رد)"
+
+#: assets/js/builder.js:31
+msgid "Round"
+msgstr "گِرد کن اِت"
+
+#: assets/js/builder.js:31
+msgid "round(value, decimals)"
+msgstr "round(قدر، اعشاریہ)"
+
+#: assets/js/builder.js:32 assets/js/builder.js:1218
+msgid "Smallest"
+msgstr "چہ درستاں کستر"
+
+#: assets/js/builder.js:32
+msgid "min(a, b, …)"
+msgstr "min(a, b, …)"
+
+#: assets/js/builder.js:33 assets/js/builder.js:1218
+msgid "Largest"
+msgstr "چہ درستاں مستر"
+
+#: assets/js/builder.js:33
+msgid "max(a, b, …)"
+msgstr "max(a, b, …)"
+
+#: assets/js/builder.js:34
+msgid "Days between dates"
+msgstr "تاریخانی نیام ءِ روچ"
+
+#: assets/js/builder.js:34
+msgid "days(start date, end date)"
+msgstr "days(بندات ءِ تاریخ، ھلاسی ءِ تاریخ)"
+
+#: assets/js/builder.js:35
+msgid "Round down"
+msgstr "جہلا گِرد کن اِت"
+
+#: assets/js/builder.js:36
+msgid "Round up"
+msgstr "بُرزا گِرد کن اِت"
+
+#: assets/js/builder.js:37
+msgid "Without sign"
+msgstr "بے نشان"
+
+#: assets/js/builder.js:38
+msgid "Square root"
+msgstr "جذر"
+
+#: assets/js/builder.js:82
+msgid "First choice"
+msgstr "اولی گچین"
+
+#: assets/js/builder.js:83
+msgid "Second choice"
+msgstr "دومی گچین"
+
+#: assets/js/builder.js:84
+msgid "Third choice"
+msgstr "سیمی گچین"
+
+#: assets/js/builder.js:105 includes/Templates.php:453 includes/Templates.php:483 includes/Templates.php:500 includes/Templates.php:515
+msgid "Consent"
+msgstr "رضا"
+
+#: assets/js/builder.js:106
+msgid "I agree to the storage and handling of my data by this website."
+msgstr "من منّ آں کہ اے ویبسائٹ منی ڈیٹا ءَ بہ داریت ءُ کارمرز بہ کنت."
+
+#: assets/js/builder.js:110 includes/Fields.php:51
+msgid "Text block"
+msgstr "نبشتانک بلاک"
+
+#: assets/js/builder.js:114 includes/Fields.php:50
+msgid "Section heading"
+msgstr "بہر ءِ سرحال"
+
+#: assets/js/builder.js:117
+msgid "Please check your answers"
+msgstr "مہربانی کن اِت وتی جواباں بچار اِت"
+
+#: assets/js/builder.js:123 includes/Templates.php:350
+msgid "Not at all likely"
+msgstr "ھچ امکان نیست"
+
+#: assets/js/builder.js:124 includes/Templates.php:350
+msgid "Extremely likely"
+msgstr "باز امکان است"
+
+#: assets/js/builder.js:127
+msgid "Statement one"
+msgstr "بیان یک"
+
+#: assets/js/builder.js:127
+msgid "Statement two"
+msgstr "بیان دو"
+
+#: assets/js/builder.js:127
+msgid "Statement three"
+msgstr "بیان سئے"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly disagree"
+msgstr "سک نامنّ آں"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Disagree"
+msgstr "نامنّ آں"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Neutral"
+msgstr "نیامجی"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Agree"
+msgstr "منّ آں"
+
+#: assets/js/builder.js:128 includes/Templates.php:373
+msgid "Strongly agree"
+msgstr "سک منّ آں"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:385 includes/Templates.php:645
+msgid "Country"
+msgstr "ملک"
+
+#: assets/js/builder.js:131 assets/js/builder.js:393 includes/Fields.php:382 includes/Templates.php:645
+msgid "City"
+msgstr "شہر"
+
+#: assets/js/builder.js:135
+msgid "First item"
+msgstr "اولی چیز"
+
+#: assets/js/builder.js:135
+msgid "Second item"
+msgstr "دومی چیز"
+
+#: assets/js/builder.js:135
+msgid "Third item"
+msgstr "سیمی چیز"
+
+#: assets/js/builder.js:152 includes/Fields.php:48
+msgid "Repeating group"
+msgstr "پدا پدا آیوکیں ٹولی"
+
+#: assets/js/builder.js:185
+#, php-format
+msgid "%s: number of rows"
+msgstr "%s: ردانی کساس"
+
+#: assets/js/builder.js:188
+#, php-format
+msgid "%1$s: total of %2$s"
+msgstr "%1$s: %2$s ءِ سرجم"
+
+#: assets/js/builder.js:194
+#, php-format
+msgid "%s: number of files"
+msgstr "%s: فائلانی کساس"
+
+#: assets/js/builder.js:253
+msgid "and"
+msgstr "ءُ"
+
+#: assets/js/builder.js:253
+msgid "or"
+msgstr "یا"
+
+#: assets/js/builder.js:312
+msgid "Empty text block"
+msgstr "ھورکیں نبشتانک بلاک"
+
+#: assets/js/builder.js:328
+msgid "No formula yet"
+msgstr "انگت فارمولا نیست"
+
+#: assets/js/builder.js:336
+msgid "Next page"
+msgstr "دیمی تاکدیم"
+
+#: assets/js/builder.js:393 includes/Fields.php:380 includes/Templates.php:646
+msgid "Street address"
+msgstr "دَمک ءِ ڈس"
+
+#: assets/js/builder.js:393 includes/Fields.php:381
+msgid "Apartment, suite, etc."
+msgstr "اپارٹمنٹ، سویٹ ءُ دگہ"
+
+#: assets/js/builder.js:393 includes/Fields.php:383
+msgid "State / Province / Region"
+msgstr "ریاست / صوبہ / دمگ"
+
+#: assets/js/builder.js:393 includes/Fields.php:384
+msgid "ZIP / Postal code"
+msgstr "زِپ / پوسٹل کوڈ"
+
+#: assets/js/builder.js:403
+msgid "No fields yet"
+msgstr "انگت خانہ نیست"
+
+#: assets/js/builder.js:422
+msgid "No label"
+msgstr "لیبل نیست"
+
+#: assets/js/builder.js:429 assets/js/builder.js:958
+msgid "Conditional logic"
+msgstr "شرطی منطق"
+
+#: assets/js/builder.js:453
+msgid "Click or drag fields from the list on the left."
+msgstr "چہ چپّی نیمگ ءِ لڑ ءَ خانہاں کلک کن اِت یا بکشّ اِت."
+
+#: assets/js/builder.js:500
+#, php-format
+msgid "Field: %s"
+msgstr "خانہ: %s"
+
+#: assets/js/builder.js:508 assets/js/builder.js:628 assets/js/builder.js:1144
+msgid "Move up"
+msgstr "بُرزا بر اِت"
+
+#: assets/js/builder.js:511 assets/js/builder.js:631
+msgid "Move down"
+msgstr "جہلا بر اِت"
+
+#: assets/js/builder.js:514 includes/Admin/Menu.php:191
+msgid "Duplicate"
+msgstr "نقل جوڑ کن اِت"
+
+#: assets/js/builder.js:517 assets/js/builder.js:1149 includes/Admin/UndeliveredPage.php:136
+msgid "Delete"
+msgstr "ڈیلیٹ کن اِت"
+
+#: assets/js/builder.js:553 assets/js/builder.js:573
+msgid "Choice"
+msgstr "گچین"
+
+#: assets/js/builder.js:554 assets/js/builder.js:576
+msgid "Value in calculations"
+msgstr "حساب ءِ تہا قدر"
+
+#: assets/js/builder.js:555 assets/js/builder.js:579
+msgid "Default"
+msgstr "ڈیفالٹ"
+
+#: assets/js/builder.js:556 assets/js/builder.js:587
+msgid "Right answer"
+msgstr "راستیں جواب"
+
+#: assets/js/builder.js:562 assets/js/builder.js:566
+msgid "Choose a picture"
+msgstr "عکسے گچین کن اِت"
+
+#: assets/js/builder.js:572
+msgid "Picture"
+msgstr "عکس"
+
+#: assets/js/builder.js:590
+msgid "Remove choice"
+msgstr "گچین ءَ دور کن اِت"
+
+#: assets/js/builder.js:598
+#, php-format
+msgid "Choice %d"
+msgstr "گچین %d"
+
+#: assets/js/builder.js:599
+msgid "Add choice"
+msgstr "گچین گیش کن اِت"
+
+#: assets/js/builder.js:600
+msgid "The value is what this choice counts as in a calculation, for example its price. For checkboxes the values of all ticked choices are added up."
+msgstr "قدر ھما اِنت کہ اے گچین حساب ءِ تہا لیکگ بیت، پہ مثال آئی ءِ قیمت. پہ چیک باکساں درستیں نشان کتگیں گچینانی قدر جمع بنت."
+
+#: assets/js/builder.js:724 assets/js/builder.js:1040
+#, php-format
+msgid "Missing field: %s"
+msgstr "گاریں خانہ: %s"
+
+#: assets/js/builder.js:732
+msgid "Click fields and operators below to build the calculation."
+msgstr "پہ حساب ءِ جوڑ کنگ ءَ جہلا خانہ ءُ آپریٹراں کلک کن اِت."
+
+#: assets/js/builder.js:744
+msgid "Build by clicking"
+msgstr "گوں کلک ءَ جوڑ کن اِت"
+
+#: assets/js/builder.js:747
+msgid "Write the formula"
+msgstr "فارمولا ءَ نبشتہ کن اِت"
+
+#: assets/js/builder.js:756
+msgid "Undo"
+msgstr "پدا گردین اِت"
+
+#: assets/js/builder.js:759 includes/Renderer.php:525
+msgid "Clear"
+msgstr "پاک کن اِت"
+
+#: assets/js/builder.js:761 assets/js/builder.js:1698 assets/js/builder.js:2256 includes/Admin/Menu.php:157
+msgid "Fields"
+msgstr "خانہ"
+
+#: assets/js/builder.js:770
+msgid "Add number, choice or date fields first; they appear here."
+msgstr "پیسر ءَ نمبر، گچین یا تاریخ ءِ خانہ گیش کن اِت؛ آ ادا زاھر بنت."
+
+#: assets/js/builder.js:771
+msgid "Operators"
+msgstr "آپریٹر"
+
+#: assets/js/builder.js:776
+msgid "Power"
+msgstr "طاقت"
+
+#: assets/js/builder.js:776
+msgid "Remainder"
+msgstr "پشت کپتگیں"
+
+#: assets/js/builder.js:776
+msgid "Comma (between values of a function)"
+msgstr "کاما (فنکشن ءِ قدرانی نیام ءَ)"
+
+#: assets/js/builder.js:781 assets/js/builder.js:792 includes/Fields.php:32
+msgid "Number"
+msgstr "نمبر"
+
+#: assets/js/builder.js:795
+msgid "Add number"
+msgstr "نمبر گیش کن اِت"
+
+#: assets/js/builder.js:797
+msgid "Conditions"
+msgstr "شرط"
+
+#: assets/js/builder.js:807
+msgid "Functions"
+msgstr "فنکشن"
+
+#: assets/js/builder.js:820 assets/js/builder.js:1565 includes/Templates.php:242
+msgid "Price table"
+msgstr "قیمت ءِ جدول"
+
+#: assets/js/builder.js:825
+msgid "Table"
+msgstr "جدول"
+
+#: assets/js/builder.js:836
+msgid "Row from the answer of"
+msgstr "رد چہ اے جواب ءَ"
+
+#: assets/js/builder.js:847
+msgid "Column from the answer of"
+msgstr "کالم چہ اے جواب ءَ"
+
+#: assets/js/builder.js:849
+msgid "Only one column"
+msgstr "تہنا یک کالم"
+
+#: assets/js/builder.js:859
+msgid "Insert price"
+msgstr "قیمت ءَ مان کن اِت"
+
+#: assets/js/builder.js:863
+msgid "Formula"
+msgstr "فارمولا"
+
+#: assets/js/builder.js:864
+msgid "Fields are written as {field_id}. Example: {price} * {quantity} + 5"
+msgstr "خانہ پہ {field_id} ءِ ڈول ءَ نبشتہ بنت. مثال: {price} * {quantity} + 5"
+
+#: assets/js/builder.js:874
+msgid "The formula is not complete yet. Check brackets, commas and operators."
+msgstr "فارمولا انگت سرجم نہ اِنت. بریکٹ، کاما ءُ آپریٹراں بچار اِت."
+
+#: assets/js/builder.js:874
+msgid "The formula is valid."
+msgstr "فارمولا راست اِنت."
+
+#: assets/js/builder.js:879
+msgid "Try it"
+msgstr "چکّاس اِت"
+
+#: assets/js/builder.js:928
+msgid "Result:"
+msgstr "نتیجہ:"
+
+#: assets/js/builder.js:936
+msgid "is"
+msgstr "اِنت"
+
+#: assets/js/builder.js:937
+msgid "is not"
+msgstr "نہ اِنت"
+
+#: assets/js/builder.js:938
+msgid "is empty"
+msgstr "ھورک اِنت"
+
+#: assets/js/builder.js:939
+msgid "is not empty"
+msgstr "ھورک نہ اِنت"
+
+#: assets/js/builder.js:940
+msgid "is greater than"
+msgstr "مستر اِنت چہ"
+
+#: assets/js/builder.js:941
+msgid "is less than"
+msgstr "کستر اِنت چہ"
+
+#: assets/js/builder.js:942
+msgid "contains"
+msgstr "آئی ءِ تہا است"
+
+#: assets/js/builder.js:959
+msgid "Show or hide this field depending on other answers."
+msgstr "اے خانہ ءَ دگہ جوابانی رد ءَ پیش دار اِت یا چیر دئے اِت."
+
+#: assets/js/builder.js:978
+msgid "Action"
+msgstr "کار"
+
+#: assets/js/builder.js:981
+msgid "Show this field"
+msgstr "اے خانہ ءَ پیش دار اِت"
+
+#: assets/js/builder.js:981
+msgid "Hide this field"
+msgstr "اے خانہ ءَ چیر دئے اِت"
+
+#: assets/js/builder.js:988
+msgid "Match"
+msgstr "ھمدپی"
+
+#: assets/js/builder.js:991
+msgid "if all rules match"
+msgstr "اگاں درستیں راہبند راست بہ بنت"
+
+#: assets/js/builder.js:991
+msgid "if any rule matches"
+msgstr "اگاں ھر یک راہبندے راست بہ بیت"
+
+#: assets/js/builder.js:1006 assets/js/builder.js:1023 assets/js/builder.js:1025 assets/js/builder.js:1513 assets/js/builder.js:1530 assets/js/builder.js:1919 assets/js/builder.js:1930
+msgid "Value"
+msgstr "قدر"
+
+#: assets/js/builder.js:1037 assets/js/builder.js:1895
+msgid "Field"
+msgstr "خانہ"
+
+#: assets/js/builder.js:1049 assets/js/builder.js:1907
+msgid "Comparison"
+msgstr "دیم پہ دیمی"
+
+#: assets/js/builder.js:1061 assets/js/builder.js:1947
+msgid "Remove rule"
+msgstr "راہبند ءَ دور کن اِت"
+
+#: assets/js/builder.js:1072 assets/js/builder.js:1956
+msgid "Add rule"
+msgstr "راہبند گیش کن اِت"
+
+#: assets/js/builder.js:1110 assets/js/builder.js:1176 assets/js/builder.js:1272
+msgid "Label"
+msgstr "لیبل"
+
+#: assets/js/builder.js:1120
+msgid "Type"
+msgstr "دروشم"
+
+#: assets/js/builder.js:1137 assets/js/builder.js:1187
+msgid "Required"
+msgstr "المی"
+
+#: assets/js/builder.js:1140 assets/js/builder.js:1372
+msgid "Half width"
+msgstr "نیم پراھی"
+
+#: assets/js/builder.js:1159
+msgid "Add field"
+msgstr "خانہ گیش کن اِت"
+
+#: assets/js/builder.js:1168
+msgid "Select a field to change its settings."
+msgstr "پہ سیٹنگ ءِ بدل کنگ ءَ خانہے گچین کن اِت."
+
+#: assets/js/builder.js:1176
+msgid "Heading"
+msgstr "سرحال"
+
+#: assets/js/builder.js:1176
+msgid "Title of the next page"
+msgstr "دیمی تاکدیم ءِ سرحال"
+
+#: assets/js/builder.js:1176
+msgid "Optional. Everything below this break, up to the next one, is one page of the form."
+msgstr "اختیاری. اے سِندگ ءِ چیر ءَ، تاں دیمی سِندگ ءَ، ھر چیز فارم ءِ یک تاکدیمے اِنت."
+
+#: assets/js/builder.js:1192
+msgid "Text before a choice is made"
+msgstr "گچین کنگ ءَ پیسر ءِ نبشتانک"
+
+#: assets/js/builder.js:1192
+msgid "Placeholder"
+msgstr "نمونہ ءِ نبشتانک"
+
+#: assets/js/builder.js:1197
+msgid "Default value"
+msgstr "ڈیفالٹ قدر"
+
+#: assets/js/builder.js:1203
+msgid "Show the choices as pictures"
+msgstr "گچیناں پہ عکس ءَ پیش دار اِت"
+
+#: assets/js/builder.js:1203
+msgid "Choose a picture for each choice. Visitors tap the picture to answer."
+msgstr "پہ ھر گچین ءَ عکسے گچین کن اِت. مہمان پہ جواب ءَ عکس ءَ دست جننت."
+
+#: assets/js/builder.js:1209
+msgid "Points for the right answer"
+msgstr "راستیں جواب ءِ نمبر"
+
+#: assets/js/builder.js:1209
+msgid "Tick the right choices above. A field without a right choice is not graded."
+msgstr "بُرزا راستیں گچیناں نشان کن اِت. آ خانہ کہ راستیں گچین ءِ نیست، نمبر نہ گیپت."
+
+#: assets/js/builder.js:1218
+msgid "Step"
+msgstr "گام"
+
+#: assets/js/builder.js:1228
+msgid "Text next to the checkbox"
+msgstr "چیک باکس ءِ کش ءِ نبشتانک"
+
+#: assets/js/builder.js:1228
+msgid "Links are allowed, for example to your privacy policy."
+msgstr "لنک ءِ اجازت است، پہ مثال شمئے رازداری پالیسی ءِ لنک."
+
+#: assets/js/builder.js:1233 assets/js/builder.js:1850
+msgid "Text"
+msgstr "نبشتانک"
+
+#: assets/js/builder.js:1233
+msgid "Basic HTML is allowed."
+msgstr "سادگیں HTML ءِ اجازت است."
+
+#: assets/js/builder.js:1240
+msgid "Number of stars"
+msgstr "استالانی کساس"
+
+#: assets/js/builder.js:1255
+msgid "Text under 0"
+msgstr "0 ءِ چیر ءِ نبشتانک"
+
+#: assets/js/builder.js:1258
+msgid "Text under 10"
+msgstr "10 ءِ چیر ءِ نبشتانک"
+
+#: assets/js/builder.js:1264
+msgid "Statements (rows)"
+msgstr "بیان (رد)"
+
+#: assets/js/builder.js:1264 includes/Templates.php:480
+msgid "Statement"
+msgstr "بیان"
+
+#: assets/js/builder.js:1264
+msgid "Remove statement"
+msgstr "بیان ءَ دور کن اِت"
+
+#: assets/js/builder.js:1264
+msgid "Add statement"
+msgstr "بیان گیش کن اِت"
+
+#: assets/js/builder.js:1264
+#, php-format
+msgid "Statement %d"
+msgstr "بیان %d"
+
+#: assets/js/builder.js:1267
+msgid "Answers (columns)"
+msgstr "جواب (کالم)"
+
+#: assets/js/builder.js:1267
+msgid "Answer"
+msgstr "جواب"
+
+#: assets/js/builder.js:1267
+msgid "Remove answer"
+msgstr "جواب ءَ دور کن اِت"
+
+#: assets/js/builder.js:1267
+msgid "Add answer"
+msgstr "جواب گیش کن اِت"
+
+#: assets/js/builder.js:1267
+#, php-format
+msgid "Answer %d"
+msgstr "جواب %d"
+
+#: assets/js/builder.js:1272
+msgid "Dropdown labels"
+msgstr "ڈراپ ڈاؤن ءِ لیبل"
+
+#: assets/js/builder.js:1272 assets/js/builder.js:1280
+msgid "Remove item"
+msgstr "چیز ءَ دور کن اِت"
+
+#: assets/js/builder.js:1272
+msgid "Add dropdown"
+msgstr "ڈراپ ڈاؤن گیش کن اِت"
+
+#. translators: %d: position of the dropdown
+#: assets/js/builder.js:1272 includes/Renderer.php:440
+#, php-format
+msgid "Level %d"
+msgstr "تبک %d"
+
+#: assets/js/builder.js:1275
+msgid "One path per line, parts separated by >, for example: Germany > Berlin. Two to four parts each."
+msgstr "ھر رد ءَ یک راھے، بہر گوں > ءَ جتا، پہ مثال: Germany > Berlin. ھر یکّے دو تاں چار بہر."
+
+#: assets/js/builder.js:1280
+msgid "Items to rank"
+msgstr "رتبہ بندی ءِ چیز"
+
+#: assets/js/builder.js:1280
+msgid "Item"
+msgstr "چیز"
+
+#: assets/js/builder.js:1280
+msgid "Add item"
+msgstr "چیز گیش کن اِت"
+
+#: assets/js/builder.js:1280
+#, php-format
+msgid "Item %d"
+msgstr "چیز %d"
+
+#: assets/js/builder.js:1285
+msgid "Ask for an apartment or suite line"
+msgstr "اپارٹمنٹ یا سویٹ ءِ رد ءَ جُست کن اِت"
+
+#: assets/js/builder.js:1285
+msgid "Ask for a state, province or region"
+msgstr "ریاست، صوبہ یا دمگ ءَ جُست کن اِت"
+
+#: assets/js/builder.js:1285
+msgid "Ask for the country"
+msgstr "ملک ءَ جُست کن اِت"
+
+#: assets/js/builder.js:1294
+msgid "Allowed file types"
+msgstr "اجازت داتگیں فائل ءِ دروشم"
+
+#: assets/js/builder.js:1294
+msgid "File extensions, separated by commas. Only types WordPress itself allows can be used."
+msgstr "فائل ایکسٹینشن، گوں کاما ءَ جتا. تہنا ھما دروشم کارمرز بنت کہ WordPress وت اجازت دنت."
+
+#: assets/js/builder.js:1300
+msgid "Largest file (MB)"
+msgstr "چہ درستاں مستریں فائل (MB)"
+
+#: assets/js/builder.js:1300
+#, php-format
+msgid "Your server allows up to %s MB."
+msgstr "شمئے سرور تاں %s MB ءَ اجازت دنت."
+
+#: assets/js/builder.js:1303
+msgid "Number of files"
+msgstr "فائلانی کساس"
+
+#: assets/js/builder.js:1309
+msgid "Attach to the notification email"
+msgstr "گوں سہی دیگ ءِ ایمیل ءَ ھوار کن اِت"
+
+#: assets/js/builder.js:1309
+msgid "The email always links to the file. Large attachments can be refused by mail servers."
+msgstr "ایمیل ءِ تہا مدام فائل ءِ لنک است. میل سرور مزنیں ھوار کتگیں فائلاں رد کُت کننت."
+
+#: assets/js/builder.js:1314
+msgid "Fields of each row"
+msgstr "ھر رد ءِ خانہ"
+
+#: assets/js/builder.js:1318
+msgid "Fewest rows"
+msgstr "چہ درستاں کمتریں رد"
+
+#: assets/js/builder.js:1321
+msgid "Most rows"
+msgstr "چہ درستاں گیشتریں رد"
+
+#: assets/js/builder.js:1325
+msgid "Text of the add button"
+msgstr "گیش کنگ ءِ بٹن ءِ نبشتانک"
+
+#: assets/js/builder.js:1325 includes/Renderer.php:536
+msgid "Add another"
+msgstr "دگرے گیش کن اِت"
+
+#: assets/js/builder.js:1333
+msgid "Next button"
+msgstr "دیمی بٹن"
+
+#: assets/js/builder.js:1333 includes/Renderer.php:255
+msgid "Next"
+msgstr "دیمی"
+
+#: assets/js/builder.js:1336
+msgid "Back button"
+msgstr "پدا بٹن"
+
+#: assets/js/builder.js:1336 includes/Renderer.php:256
+msgid "Previous"
+msgstr "پیسری"
+
+#: assets/js/builder.js:1342 assets/js/builder.js:2150 includes/Fields.php:49
+msgid "Calculation"
+msgstr "حساب"
+
+#: assets/js/builder.js:1346
+msgid "Before the result"
+msgstr "نتیجہ ءَ پیسر"
+
+#: assets/js/builder.js:1346
+msgid "For example $"
+msgstr "پہ مثال $"
+
+#: assets/js/builder.js:1349
+msgid "After the result"
+msgstr "نتیجہ ءَ رند"
+
+#: assets/js/builder.js:1349
+msgid "For example € or kg"
+msgstr "پہ مثال € یا kg"
+
+#: assets/js/builder.js:1352
+msgid "Decimals"
+msgstr "اعشاریہ"
+
+#: assets/js/builder.js:1356
+msgid "Show the result in the form"
+msgstr "نتیجہ ءَ فارم ءَ پیش دار اِت"
+
+#: assets/js/builder.js:1356
+msgid "Switch off for a step that only other calculations use. The result is still in the email."
+msgstr "پہ ھما گام ءَ بند کن اِت کہ تہنا دگہ حساب کارمرز کننت. نتیجہ انگت ایمیل ءِ تہا اِنت."
+
+#: assets/js/builder.js:1361
+msgid "Help text"
+msgstr "کمک ءِ نبشتانک"
+
+#: assets/js/builder.js:1368
+msgid "Width"
+msgstr "پراھی"
+
+#: assets/js/builder.js:1371
+msgid "Full width"
+msgstr "سرجمیں پراھی"
+
+#: assets/js/builder.js:1373
+msgid "One third"
+msgstr "سئے یک"
+
+#: assets/js/builder.js:1374
+msgid "Two thirds"
+msgstr "سئے دو"
+
+#: assets/js/builder.js:1375
+msgid "One quarter"
+msgstr "چار یک"
+
+#: assets/js/builder.js:1376
+msgid "Three quarters"
+msgstr "چار سئے"
+
+#: assets/js/builder.js:1392
+msgid "Field ID"
+msgstr "خانہ ءِ ID"
+
+#: assets/js/builder.js:1393
+#, php-format
+msgid "Used in formulas as {%1$s} and in emails as {field:%1$s}. Changing it updates the formulas of this form."
+msgstr "فارمولاہانی تہا پہ {%1$s} ءُ ایمیلانی تہا پہ {field:%1$s} ءِ ڈول ءَ کارمرز بیت. آئی ءِ بدل کنگ اے فارم ءِ فارمولاہاں ھم نوک کنت."
+
+#: assets/js/builder.js:1442
+msgid "A price table gives a value for each answer, or for each combination of two answers (for example zone and parcel size). Use it in a calculation with \"Price table\". Row and column names must be written exactly like the choices of the fields."
+msgstr "قیمت ءِ جدول پہ ھر جواب ءَ، یا پہ دو جواب ءِ ھر ھوار ءَ (پہ مثال زون ءُ پارسل ءِ کساس) قدرے دنت. آئی ءَ حساب ءِ تہا گوں \"قیمت ءِ جدول\" ءَ کارمرز کن اِت. رد ءُ کالمانی نام باید اِنت ھما ڈول ءَ نبشتہ بہ بنت کہ خانہانی گچین اَنت."
+
+#: assets/js/builder.js:1450 includes/Templates.php:89 includes/Templates.php:336
+msgid "Name"
+msgstr "نام"
+
+#: assets/js/builder.js:1453
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: assets/js/builder.js:1459
+msgid "Rows from the choices of"
+msgstr "رد چہ اے گچیناں"
+
+#: assets/js/builder.js:1477
+msgid "Columns from the choices of"
+msgstr "کالم چہ اے گچیناں"
+
+#: assets/js/builder.js:1509
+msgid "Column name"
+msgstr "کالم ءِ نام"
+
+#: assets/js/builder.js:1524
+msgid "Row name"
+msgstr "رد ءِ نام"
+
+#: assets/js/builder.js:1545
+#, php-format
+msgid "Row %d"
+msgstr "رد %d"
+
+#: assets/js/builder.js:1546
+msgid "Add row"
+msgstr "رد گیش کن اِت"
+
+#: assets/js/builder.js:1548
+#, php-format
+msgid "Column %d"
+msgstr "کالم %d"
+
+#: assets/js/builder.js:1549
+msgid "Add column"
+msgstr "کالم گیش کن اِت"
+
+#: assets/js/builder.js:1552
+msgid "Remove last row"
+msgstr "گڈّی رد ءَ دور کن اِت"
+
+#: assets/js/builder.js:1555
+msgid "Remove last column"
+msgstr "گڈّی کالم ءَ دور کن اِت"
+
+#: assets/js/builder.js:1560
+msgid "Delete table"
+msgstr "جدول ءَ ڈیلیٹ کن اِت"
+
+#: assets/js/builder.js:1565
+msgid "Row 1"
+msgstr "رد 1"
+
+#: assets/js/builder.js:1566
+msgid "Add price table"
+msgstr "قیمت ءِ جدول گیش کن اِت"
+
+#: assets/js/builder.js:1687
+msgid "Hide smart tags"
+msgstr "سمارٹ ٹیگاں چیر دئے اِت"
+
+#: assets/js/builder.js:1687
+msgid "Show smart tags"
+msgstr "سمارٹ ٹیگاں پیش دار اِت"
+
+#: assets/js/builder.js:1693
+msgid "Smart tags"
+msgstr "سمارٹ ٹیگ"
+
+#: assets/js/builder.js:1706 includes/Templates.php:437 includes/Templates.php:438 includes/Templates.php:546 includes/Templates.php:560 includes/Templates.php:594
+msgid "Other"
+msgstr "دگہ"
+
+#: assets/js/builder.js:1753
+msgid "Search pages or paste an address"
+msgstr "تاکدیماں شوھاز اِت یا ڈس ءَ پیسٹ کن اِت"
+
+#: assets/js/builder.js:1823
+msgid "Theme"
+msgstr "تھیم"
+
+#: assets/js/builder.js:1837 assets/js/builder.js:1863
+msgid "Use the theme style"
+msgstr "تھیم ءِ دروشم ءَ کارمرز کن اِت"
+
+#: assets/js/builder.js:1845
+msgid "Button style"
+msgstr "بٹن ءِ دروشم"
+
+#: assets/js/builder.js:1846
+msgid "By default the buttons look like the buttons of your theme. Choose colours only if you want them different."
+msgstr "بٹن وت شمئے تھیم ءِ بٹنانی ڈول ءَ اَنت. رنگ ءَ تہنا ھما وھد ءَ گچین کن اِت کہ شما جتائیں رنگ لوٹ اِت."
+
+#: assets/js/builder.js:1848
+msgid "Background"
+msgstr "پُشت زمین"
+
+#: assets/js/builder.js:1849
+msgid "Background on hover"
+msgstr "ماؤس ءِ سر ءَ آیگ ءِ پُشت زمین"
+
+#: assets/js/builder.js:1851
+msgid "Text on hover"
+msgstr "ماؤس ءِ سر ءَ آیگ ءِ نبشتانک"
+
+#: assets/js/builder.js:1854
+msgid "Preview"
+msgstr "پیش چار"
+
+#: assets/js/builder.js:1885
+msgid "Go to a page depending on an answer"
+msgstr "جواب ءِ رد ءَ تاکدیمے ءَ برو اِت"
+
+#: assets/js/builder.js:1886
+msgid "The first rule that matches wins. Without a match, the page above or the message is used."
+msgstr "اولی راہبند کہ راست بہ بیت کارمرز بیت. اگاں یکّے ھم نہ بیت، بُرزی تاکدیم یا کُلوہ کارمرز بیت."
+
+#: assets/js/builder.js:1939
+msgid "Page address"
+msgstr "تاکدیم ءِ ڈس"
+
+#: assets/js/builder.js:1981 includes/Admin/Settings.php:58
+msgid "General"
+msgstr "عام"
+
+#: assets/js/builder.js:1982
+msgid "Form description"
+msgstr "فارم ءِ وضاحت"
+
+#: assets/js/builder.js:1982
+#, php-format
+msgid "Optional. Shown above the form when \"Show the form description\" is on in the block, or with %s. HTML is allowed."
+msgstr "اختیاری. فارم ءِ سر ءَ پیش دارگ بیت وھدے بلاک ءَ \"فارم ءِ وضاحت ءَ پیش دار اِت\" چالان بہ بیت، یا گوں %s ءَ. HTML ءِ اجازت است."
+
+#: assets/js/builder.js:1985
+msgid "Button text"
+msgstr "بٹن ءِ نبشتانک"
+
+#: assets/js/builder.js:1988
+msgid "Message after sending"
+msgstr "دیم دیگ ءَ رند ءِ کُلوہ"
+
+#: assets/js/builder.js:1988 assets/js/builder.js:2062 assets/js/builder.js:2090
+msgid "HTML is allowed, for example <strong>, <a href=\"...\"> or <img src=\"...\">."
+msgstr "HTML ءِ اجازت است، پہ مثال <strong>، <a href=\"...\"> یا <img src=\"...\">."
+
+#: assets/js/builder.js:1991
+msgid "Quiz mode"
+msgstr "کوئز موڈ"
+
+#: assets/js/builder.js:1991
+msgid "Mark the right choices of radio, dropdown and checkbox fields. The visitor gets a score, and you can show it with {quiz_score}, {quiz_total}, {quiz_percent}, {quiz_grade} and {quiz_result}."
+msgstr "ریڈیو، ڈراپ ڈاؤن ءُ چیک باکس خانہانی راستیں گچیناں نشان کن اِت. مہمان نمبر گیپت، ءُ شما آئی ءَ گوں {quiz_score}، {quiz_total}، {quiz_percent}، {quiz_grade} ءُ {quiz_result} ءَ پیش داشت کن اِت."
+
+#: assets/js/builder.js:1995
+msgid "Pass mark (percent)"
+msgstr "پاس ءِ نمبر (سدی)"
+
+#: assets/js/builder.js:1998
+msgid "Message when passed"
+msgstr "پاس بوھگ ءِ کُلوہ"
+
+#: assets/js/builder.js:2001
+msgid "Message when not passed"
+msgstr "پاس نہ بوھگ ءِ کُلوہ"
+
+#: assets/js/builder.js:2005
+msgid "Or go to this page after sending"
+msgstr "یا دیم دیگ ءَ رند اے تاکدیم ءَ برو اِت"
+
+#: assets/js/builder.js:2005
+msgid "Leave empty to show the message instead."
+msgstr "ھورک بِل اِت کہ کُلوہ پیش دارگ بہ بیت."
+
+#: assets/js/builder.js:2013
+msgid "Show the progress bar"
+msgstr "دیمروی ءِ پٹّی ءَ پیش دار اِت"
+
+#: assets/js/builder.js:2013
+msgid "For forms with page breaks: \"Step 1 of 3\" above the form."
+msgstr "پہ ھما فارماں کہ تاکدیم سِندگ ءِ است: فارم ءِ سر ءَ \"گام 1 چہ 3\"."
+
+#: assets/js/builder.js:2017
+msgid "Only logged-in users can fill in this form"
+msgstr "تہنا لاگ ان بوتگیں کارمرزکنوک اے فارم ءَ پُر کُت کننت"
+
+#: assets/js/builder.js:2025
+msgid "Form password"
+msgstr "فارم ءِ پاسورڈ"
+
+#: assets/js/builder.js:2026
+msgid "Optional. Visitors must enter it before they see the form. Leave empty for no password."
+msgstr "اختیاری. مہمان باید اِنت فارم ءِ گندگ ءَ پیسر اے ءَ نبشتہ بہ کننت. پہ بے پاسورڈی ءَ ھورک بِل اِت."
+
+#: assets/js/builder.js:2034 includes/Admin/Settings.php:70
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: assets/js/builder.js:2035
+msgid "Protect this form with the CAPTCHA set up under Settings."
+msgstr "اے فارم ءَ گوں ھما CAPTCHA ءَ بہ رکّین اِت کہ سیٹنگ ءَ جوڑ اِنت."
+
+#: assets/js/builder.js:2035
+msgid "No CAPTCHA is set up yet. You can add one under SmokyForms > Settings. The trap field and time check protect every form anyway."
+msgstr "انگت CAPTCHA جوڑ نہ اِنت. شما SmokyForms > سیٹنگ ءَ یکّے گیش کُت کن اِت. دام ءِ خانہ ءُ وھد ءِ چارگ ھر فارم ءَ ھر ڈول ءَ رکّیننت."
+
+#: assets/js/builder.js:2048
+msgid "Notification to you"
+msgstr "شمارا سہی دیگ"
+
+#: assets/js/builder.js:2049
+msgid "The free version of SmokyForms emails every entry to you and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. If an email fails, the entry is kept under SmokyForms > Undelivered."
+msgstr "SmokyForms ءِ مفتیں ورژن ھر داخلہ ءَ شمارا ایمیل کنت ءُ آئی ءَ ذخیرہ نہ کنت. SmokyForms Pro (زوت کئیت) درستیں داخلہاں شمئے ڈیش بورڈ ءَ، گوں شوھاز ءُ CSV ایکسپورٹ ءَ، ذخیرہ کنت. اگاں ایمیلے ناکام بہ بیت، داخلہ SmokyForms > نہ رَستگیں ءِ چیرا دارگ بیت."
+
+#: assets/js/builder.js:2050
+msgid "Send me an email for every entry"
+msgstr "پہ ھر داخلہ ءَ منا ایمیل دیم دئے اِت"
+
+#: assets/js/builder.js:2056 includes/Mail.php:428
+msgid "Send to"
+msgstr "دیم دئے اِت پہ"
+
+#: assets/js/builder.js:2056
+msgid "Separate several addresses with commas."
+msgstr "بازیں ڈساں گوں کاما ءَ جتا کن اِت."
+
+#: assets/js/builder.js:2059 assets/js/builder.js:2087 includes/Templates.php:562
+msgid "Subject"
+msgstr "سرگپ"
+
+#: assets/js/builder.js:2062 assets/js/builder.js:2090 includes/Templates.php:92
+msgid "Message"
+msgstr "کُلوہ"
+
+#: assets/js/builder.js:2069
+msgid "Confirmation to the visitor"
+msgstr "مہمان ءَ پکّا کنگ"
+
+#: assets/js/builder.js:2070
+msgid "Send the visitor a confirmation email"
+msgstr "مہمان ءَ پکّا کنگ ءِ ایمیل دیم دئے اِت"
+
+#: assets/js/builder.js:2077
+msgid "Address from the field"
+msgstr "ڈس چہ اے خانہ ءَ"
+
+#: assets/js/builder.js:2086
+msgid "Add an Email field to the form first."
+msgstr "پیسر ءَ فارم ءَ ایمیل خانہے گیش کن اِت."
+
+#: assets/js/builder.js:2137 includes/Admin/Menu.php:87 includes/Admin/Menu.php:87 includes/Forms.php:30 includes/Forms.php:31
+msgid "Add New Form"
+msgstr "نوکیں فارم گیش کن اِت"
+
+#: assets/js/builder.js:2138
+msgid "Start with a ready-made form or an empty one. Every template, calculators included, is free."
+msgstr "چہ تیاریں فارم یا ھورکیں فارم ءَ بندات کن اِت. ھر نمونہ، کیلکولیٹر ھم، مفت اِنت."
+
+#: assets/js/builder.js:2230 includes/Importer.php:65
+msgid "The form could not be saved."
+msgstr "فارم ذخیرہ نہ بوت."
+
+#: assets/js/builder.js:2241 includes/Admin/Menu.php:86 includes/Admin/Menu.php:86 includes/Forms.php:33
+msgid "All Forms"
+msgstr "درستیں فارم"
+
+#: assets/js/builder.js:2242 assets/js/builder.js:2242 includes/Notifications.php:46
+msgid "Form name"
+msgstr "فارم ءِ نام"
+
+#: assets/js/builder.js:2246 includes/Admin/Menu.php:156 includes/Admin/Menu.php:170
+msgid "Shortcode"
+msgstr "شارٹ کوڈ"
+
+#: assets/js/builder.js:2249 includes/Admin/Menu.php:192
+msgid "View"
+msgstr "بچار اِت"
+
+#: assets/js/builder.js:2250
+msgid "Saving…"
+msgstr "ذخیرہ بوھگ ءَ اِنت…"
+
+#: assets/js/builder.js:2250
+msgid "Save form"
+msgstr "فارم ءَ ذخیرہ کن اِت"
+
+#: assets/js/builder.js:2256
+msgid "Price tables"
+msgstr "قیمت ءِ جدول"
+
+#: assets/js/builder.js:2256 includes/Admin/Menu.php:88 includes/Admin/Menu.php:88 includes/Admin/Menu.php:225
+msgid "Settings"
+msgstr "سیٹنگ"
+
+#: assets/js/builder.js:2379
+msgid "Add it to a page with the SmokyForms block or the shortcode."
+msgstr "آئی ءَ گوں SmokyForms بلاک یا شارٹ کوڈ ءَ تاکدیمے ءَ گیش کن اِت."
+
+#: assets/js/builder.js:2380
+msgid "You have unsaved changes."
+msgstr "شمئے مٹ ءُ بدلی انگت ذخیرہ نہ اَنت."
+
+#: includes/Access.php:108 includes/Access.php:133
+msgid "Please log in to fill in this form."
+msgstr "مہربانی کن اِت پہ اے فارم ءِ پُر کنگ ءَ لاگ ان کن اِت."
+
+#: includes/Access.php:108
+msgid "Log in"
+msgstr "لاگ ان"
+
+#: includes/Access.php:115 includes/Access.php:135
+msgid "The password is not correct."
+msgstr "پاسورڈ راست نہ اِنت."
+
+#: includes/Access.php:116
+msgid "This form is protected. Enter the password to open it."
+msgstr "اے فارم رکّینتگیں اِنت. پہ پچ کنگ ءَ پاسورڈ نبشتہ کن اِت."
+
+#: includes/Access.php:118
+msgid "Open the form"
+msgstr "فارم ءَ پچ کن اِت"
+
+#: includes/Admin/Builder.php:68 includes/Admin/Builder.php:222 includes/Submission.php:226
+msgid "This form does not exist."
+msgstr "اے فارم نیست."
+
+#: includes/Admin/Builder.php:71 includes/Admin/Builder.php:105 includes/Templates.php:108
+msgid "Untitled form"
+msgstr "بے سرحالیں فارم"
+
+#: includes/Admin/Builder.php:81
+msgid "Form saved."
+msgstr "فارم ذخیرہ بوت."
+
+#. translators: %s: name of the site
+#: includes/Admin/Builder.php:140
+#, php-format
+msgid "Edit Form &lsaquo; %s"
+msgstr "فارم ءَ ایڈٹ کن اِت &lsaquo; %s"
+
+#: includes/Admin/Builder.php:218 includes/Admin/ImportPage.php:58 includes/Admin/ImportPage.php:76 includes/Admin/Menu.php:204 includes/Admin/Settings.php:48 includes/Admin/UndeliveredPage.php:60 includes/Admin/UndeliveredPage.php:80 includes/Mail.php:271 includes/Mail.php:306 includes/Transfer.php:119 includes/Transfer.php:132 includes/Transfer.php:180
+msgid "You are not allowed to do this."
+msgstr "شمارا اے کار ءِ اجازت نیست."
+
+#: includes/Admin/Builder.php:222 includes/Forms.php:32
+msgid "Edit Form"
+msgstr "فارم ءَ ایڈٹ کن اِت"
+
+#: includes/Admin/Builder.php:225
+msgid "Loading the form builder…"
+msgstr "فارم بلڈر لوڈ بوھگ ءَ اِنت…"
+
+#: includes/Admin/Builder.php:225
+msgid "The form builder needs JavaScript."
+msgstr "فارم بلڈر ءَ JavaScript پکار اِنت."
+
+#: includes/Admin/ImportPage.php:102
+msgid "Tick at least one form to import."
+msgstr "پہ امپورٹ ءَ کم چہ کم یک فارمے نشان کن اِت."
+
+#: includes/Admin/ImportPage.php:103 includes/Transfer.php:245
+msgid "Choose a file to import."
+msgstr "پہ امپورٹ ءَ فائلے گچین کن اِت."
+
+#: includes/Admin/ImportPage.php:104 includes/Transfer.php:243
+msgid "The file is too large. An export file is smaller than 2 MB."
+msgstr "فائل باز مزن اِنت. ایکسپورٹ فائل چہ 2 MB ءَ کستر اِنت."
+
+#: includes/Admin/ImportPage.php:105
+msgid "No form could be read from this file."
+msgstr "چہ اے فائل ءَ ھچ فارم وانگ نہ بوت."
+
+#: includes/Admin/ImportPage.php:107 includes/Admin/Menu.php:89
+msgid "Import from other plugins"
+msgstr "چہ دگہ پلگ اناں امپورٹ کن اِت"
+
+#: includes/Admin/ImportPage.php:108
+msgid "Move your forms from another form plugin, calculations included, without paying for its export. The forms are copied as new forms; nothing is changed or deleted in the other plugin."
+msgstr "وتی فارماں، گوں حساباں، چہ دگہ فارم پلگ ان ءَ بے آئی ءِ ایکسپورٹ ءِ زرّ دیگ ءَ بیار اِت. فارم پہ نوکیں فارم ءِ ڈول ءَ کاپی بنت؛ دگہ پلگ ان ءَ ھچ بدل یا ڈیلیٹ نہ بیت."
+
+#: includes/Admin/ImportPage.php:130
+msgid "Import the ticked forms"
+msgstr "نشان کتگیں فارماں امپورٹ کن اِت"
+
+#: includes/Admin/ImportPage.php:133
+msgid "No forms of Calculated Fields Form, Contact Form 7, WPForms, Gravity Forms, Fluent Forms or Ninja Forms were found on this site."
+msgstr "اے سائٹ ءَ Calculated Fields Form، Contact Form 7، WPForms، Gravity Forms، Fluent Forms یا Ninja Forms ءِ ھچ فارم در نہ اتک."
+
+#: includes/Admin/ImportPage.php:134
+msgid "Install SmokyForms on the site that has the forms, or import an export file below."
+msgstr "SmokyForms ءَ ھما سائٹ ءَ انسٹال کن اِت کہ فارم اودا اَنت، یا جہلا ایکسپورٹ فائلے امپورٹ کن اِت."
+
+#: includes/Admin/ImportPage.php:137
+msgid "Import an export file"
+msgstr "ایکسپورٹ فائلے امپورٹ کن اِت"
+
+#: includes/Admin/ImportPage.php:141
+msgid "Choose the .json file made with the export of WPForms or Gravity Forms."
+msgstr "ھما .json فائل ءَ گچین کن اِت کہ گوں WPForms یا Gravity Forms ءِ ایکسپورٹ ءَ جوڑ بوتگ."
+
+#: includes/Admin/ImportPage.php:143 includes/Admin/Menu.php:89 includes/Transfer.php:255
+msgid "Import"
+msgstr "امپورٹ"
+
+#: includes/Admin/ImportPage.php:158
+msgid "Import finished."
+msgstr "امپورٹ ھلاس بوت."
+
+#: includes/Admin/Menu.php:90 includes/Admin/Menu.php:94
+msgid "Undelivered"
+msgstr "نہ رَستگیں"
+
+#. translators: %s: name of the copied form
+#: includes/Admin/Menu.php:209
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (کاپی)"
+
+#: includes/Admin/Menu.php:224 includes/Forms.php:28
+msgid "Forms"
+msgstr "فارم"
+
+#: includes/Admin/Settings.php:56
+msgid "SmokyForms Settings"
+msgstr "SmokyForms سیٹنگ"
+
+#: includes/Admin/Settings.php:59
+msgid "Email sending"
+msgstr "ایمیل دیم دیگ"
+
+#: includes/Admin/Settings.php:66
+msgid "Spam protection"
+msgstr "چہ اسپام ءَ رکّینگ"
+
+#: includes/Admin/Settings.php:67
+msgid "Every form has a hidden trap field and a time check. You can add a CAPTCHA on top; it is used on every form where it is switched on in the form settings."
+msgstr "ھر فارم ءَ چیریں دام ءِ خانہ ءُ وھد ءِ چارگ است. شما سر ءَ CAPTCHA ھم گیش کُت کن اِت؛ آ ھر ھما فارم ءَ کار کنت کہ آئی ءِ سیٹنگ ءَ چالان اِنت."
+
+#: includes/Admin/Settings.php:80
+msgid "Math question"
+msgstr "حساب ءِ جُست"
+
+#: includes/Admin/Settings.php:82
+msgid "Ask a simple math question"
+msgstr "سادگیں حساب ءِ جُستے بکن اِت"
+
+#: includes/Admin/Settings.php:83
+msgid "Visitors solve a small sum such as 7 + 4. It needs no account or key, and works on its own or together with a CAPTCHA."
+msgstr "مہمان 7 + 4 ءِ ڈولیں کسانیں حسابے گیشیننت. آئی ءَ اکاؤنٹ یا کلیت پکار نہ اِنت، ءُ تہنا یا گوں CAPTCHA ءَ ھوار کار کنت."
+
+#: includes/Admin/Settings.php:87
+msgid "Site key"
+msgstr "سائٹ کلیت"
+
+#: includes/Admin/Settings.php:91
+msgid "Secret key"
+msgstr "رازی کلیت"
+
+#: includes/Admin/Settings.php:93
+msgid "Saved. Leave empty to keep it."
+msgstr "ذخیرہ اِنت. پہ دارگ ءَ ھورک بِل اِت."
+
+#: includes/Admin/Settings.php:97
+msgid "Time check"
+msgstr "وھد ءِ چارگ"
+
+#: includes/Admin/Settings.php:100
+msgid "seconds"
+msgstr "سیکنڈ"
+
+#: includes/Admin/Settings.php:101
+msgid "Forms sent faster than this after the page loaded are treated as spam. 0 switches the check off."
+msgstr "فارمے کہ تاکدیم ءِ لوڈ بوھگ ءَ رند چہ اے وھد ءَ زوتر دیم دیگ بیت اسپام لیکگ بیت. 0 چارگ ءَ بند کنت."
+
+#: includes/Admin/Settings.php:105
+msgid "Analytics events"
+msgstr "اینالیٹکس ویل"
+
+#: includes/Admin/Settings.php:109
+msgid "Send form events to Google Analytics and Google Tag Manager"
+msgstr "فارم ءِ ویلاں Google Analytics ءُ Google Tag Manager ءَ دیم دئے اِت"
+
+#: includes/Admin/Settings.php:111
+msgid "The events smokyforms_view, smokyforms_start, smokyforms_step, smokyforms_submit and smokyforms_error are sent to your analytics tag if the page has one (gtag or dataLayer). Nothing is loaded and no data goes anywhere else."
+msgstr "smokyforms_view، smokyforms_start، smokyforms_step، smokyforms_submit ءُ smokyforms_error شمئے اینالیٹکس ٹیگ ءَ دیم دیگ بنت اگاں تاکدیم ءَ بہ بیت (gtag یا dataLayer). ھچ لوڈ نہ بیت ءُ ھچ ڈیٹا دگہ جاھے نہ روت."
+
+#: includes/Admin/Settings.php:115
+msgid "Blocked words"
+msgstr "بند کتگیں لبز"
+
+#: includes/Admin/Settings.php:118
+msgid "One word or phrase per line. A form whose text answers contain one of them is not sent."
+msgstr "ھر رد ءَ یک لبز یا گالے. فارمے کہ آئی ءِ نبشتہیں جوابانی تہا چہ اے لبزاں یکّے بہ بیت، دیم دیگ نہ بیت."
+
+#: includes/Admin/Settings.php:122
+msgid "Akismet"
+msgstr "Akismet"
+
+#: includes/Admin/Settings.php:124
+msgid "Check the text answers with Akismet"
+msgstr "نبشتہیں جواباں گوں Akismet ءَ بچار اِت"
+
+#: includes/Admin/Settings.php:125
+msgid "The text answers and the visitor address are sent to Akismet to check them."
+msgstr "نبشتہیں جواب ءُ مہمان ءِ ڈس پہ چارگ ءَ Akismet ءَ دیم دیگ بنت."
+
+#: includes/Admin/Settings.php:125
+msgid "Install and set up the Akismet plugin to use this."
+msgstr "پہ اشی ءِ کارمرزی ءَ Akismet پلگ ان ءَ انسٹال ءُ تیار کن اِت."
+
+#: includes/Admin/Settings.php:129
+msgid "Undelivered notifications"
+msgstr "نہ رَستگیں سہی دیگ"
+
+#: includes/Admin/Settings.php:130
+msgid "The free version of SmokyForms sends every entry to you by email and does not save it. SmokyForms Pro (coming soon) saves all entries in your dashboard, with search and CSV export. When a notification email cannot be sent, the entry is kept so it is not lost, and you can send it again under SmokyForms > Undelivered."
+msgstr "SmokyForms ءِ مفتیں ورژن ھر داخلہ ءَ گوں ایمیل ءَ شمارا دیم دنت ءُ ذخیرہ نہ کنت. SmokyForms Pro (زوت کئیت) درستیں داخلہاں شمئے ڈیش بورڈ ءَ، گوں شوھاز ءُ CSV ایکسپورٹ ءَ، ذخیرہ کنت. وھدے سہی دیگ ءِ ایمیل دیم دیگ نہ بیت، داخلہ دارگ بیت کہ گار مہ بیت، ءُ شما آئی ءَ SmokyForms > نہ رَستگیں ءِ چیرا پدا دیم دات کن اِت."
+
+#: includes/Admin/Settings.php:133
+msgid "Keep for"
+msgstr "دارگ ءِ وھد"
+
+#: includes/Admin/Settings.php:136 includes/Admin/Settings.php:147
+msgid "days"
+msgstr "روچ"
+
+#: includes/Admin/Settings.php:140
+msgid "Uploaded files"
+msgstr "اپلوڈ کتگیں فائل"
+
+#: includes/Admin/Settings.php:141
+msgid "Files and signatures sent with a form are saved in the folder uploads/smokyforms with hard-to-guess links, and the email links to them."
+msgstr "فائل ءُ دزحط کہ گوں فارم ءَ دیم دیگ بنت uploads/smokyforms فولڈر ءَ گوں گرانیں لنکاں ذخیرہ بنت، ءُ ایمیل ءِ تہا آھانی لنک است."
+
+#: includes/Admin/Settings.php:144
+msgid "Delete uploaded files after"
+msgstr "اپلوڈ کتگیں فائلاں ڈیلیٹ کن اِت رند چہ"
+
+#: includes/Admin/Settings.php:148
+msgid "0 keeps the files until you delete them yourself."
+msgstr "0 فائلاں تاں ھما وھد ءَ داریت کہ شما وت ڈیلیٹ بکن اِت."
+
+#. translators: %s: number of entries
+#: includes/Admin/UndeliveredPage.php:50
+#, php-format
+msgid "SmokyForms: %s entry could not be emailed to you."
+msgid_plural "SmokyForms: %s entries could not be emailed to you."
+msgstr[0] "SmokyForms: %s داخلہ شمارا ایمیل نہ بوت."
+msgstr[1] "SmokyForms: %s داخلہ شمارا ایمیل نہ بوتنت."
+
+#: includes/Admin/UndeliveredPage.php:51
+msgid "Show"
+msgstr "پیش دار اِت"
+
+#: includes/Admin/UndeliveredPage.php:84
+msgid "The entry was sent and removed from this list."
+msgstr "داخلہ دیم دیگ بوت ءُ چہ اے لڑ ءَ دور کنگ بوت."
+
+#: includes/Admin/UndeliveredPage.php:85
+msgid "The entry could still not be sent. Check the email sending settings."
+msgstr "داخلہ انگت دیم دیگ نہ بوت. ایمیل دیم دیگ ءِ سیٹنگ ءَ بچار اِت."
+
+#: includes/Admin/UndeliveredPage.php:86
+msgid "The entry was deleted."
+msgstr "داخلہ ڈیلیٹ بوت."
+
+#: includes/Admin/UndeliveredPage.php:91
+msgid "Undelivered entries"
+msgstr "نہ رَستگیں داخلہ"
+
+#: includes/Admin/UndeliveredPage.php:92
+msgid "These entries were sent through your forms, but the notification email to you failed. They are kept here so they are not lost, and deleted automatically after the number of days set under Settings."
+msgstr "اے داخلہ چہ شمئے فارماں دیم دیگ بوتنت، بلے شمارا سہی دیگ ءِ ایمیل ناکام بوت. آ ادا دارگ بنت کہ گار مہ بنت، ءُ سیٹنگ ءَ گیشینتگیں روچاں رند وت ڈیلیٹ بنت."
+
+#: includes/Admin/UndeliveredPage.php:97
+msgid "Nothing here. All notifications were delivered."
+msgstr "ادا ھچ نیست. درستیں سہی دیگ رَستگ اَنت."
+
+#: includes/Admin/UndeliveredPage.php:99
+msgid "Check the email sending settings"
+msgstr "ایمیل دیم دیگ ءِ سیٹنگ ءَ بچار اِت"
+
+#: includes/Admin/UndeliveredPage.php:109
+msgid "Deleted form"
+msgstr "ڈیلیٹ بوتگیں فارم"
+
+#: includes/Admin/UndeliveredPage.php:113
+msgid "Reason:"
+msgstr "سبب:"
+
+#: includes/Admin/UndeliveredPage.php:133
+msgid "Send again"
+msgstr "پدا دیم دئے اِت"
+
+#: includes/Admin/UndeliveredPage.php:141
+msgid "Delete this entry for good?"
+msgstr "اے داخلہ مدامی ڈیلیٹ بہ بیت؟"
+
+#: includes/Admin/UndeliveredPage.php:142
+msgid "Yes, delete"
+msgstr "ھو، ڈیلیٹ کن اِت"
+
+#: includes/Captcha.php:87 includes/Captcha.php:91 includes/Submission.php:389
+msgid "The form could not be checked. Please reload the page and try again."
+msgstr "فارم چارگ نہ بوت. مہربانی کن اِت تاکدیم ءَ پدا لوڈ کن اِت ءُ پدا کوشست کن اِت."
+
+#: includes/Captcha.php:94
+msgid "Please answer the math question."
+msgstr "مہربانی کن اِت حساب ءِ جُست ءِ جواب ءَ دئے اِت."
+
+#: includes/Captcha.php:106
+msgid "The answer to the math question is not right."
+msgstr "حساب ءِ جُست ءِ جواب راست نہ اِنت."
+
+#: includes/Captcha.php:152
+msgid "Please confirm that you are not a robot."
+msgstr "مہربانی کن اِت پکّا کن اِت کہ شما روبوٹ نہ اِت."
+
+#: includes/Captcha.php:171
+msgid "The robot check failed. Please try again."
+msgstr "روبوٹ ءِ چارگ ناکام بوت. مہربانی کن اِت پدا کوشست کن اِت."
+
+#: includes/Fields.php:27
+msgid "Single line text"
+msgstr "یک ردی نبشتانک"
+
+#: includes/Fields.php:28
+msgid "Paragraph text"
+msgstr "پیراگراف نبشتانک"
+
+#: includes/Fields.php:29 includes/Templates.php:90 includes/Templates.php:337 includes/Templates.php:391
+msgid "Email"
+msgstr "ایمیل"
+
+#: includes/Fields.php:30 includes/Templates.php:91 includes/Templates.php:392
+msgid "Phone"
+msgstr "فون"
+
+#: includes/Fields.php:31 includes/Templates.php:613
+msgid "Website"
+msgstr "ویبسائٹ"
+
+#: includes/Fields.php:33
+msgid "Dropdown"
+msgstr "ڈراپ ڈاؤن"
+
+#: includes/Fields.php:34
+msgid "Multiple choice"
+msgstr "بازیں گچین"
+
+#: includes/Fields.php:35
+msgid "Checkboxes"
+msgstr "چیک باکس"
+
+#: includes/Fields.php:36
+msgid "Slider"
+msgstr "سلائیڈر"
+
+#: includes/Fields.php:37
+msgid "Rating"
+msgstr "درجہ"
+
+#: includes/Fields.php:38
+msgid "Net Promoter Score"
+msgstr "Net Promoter Score"
+
+#: includes/Fields.php:39
+msgid "Likert scale"
+msgstr "لیکرٹ اسکیل"
+
+#: includes/Fields.php:40
+msgid "Linked dropdowns"
+msgstr "ھوار بستگیں ڈراپ ڈاؤن"
+
+#: includes/Fields.php:41
+msgid "Ranking"
+msgstr "رتبہ بندی"
+
+#: includes/Fields.php:42 includes/Templates.php:485
+msgid "Date"
+msgstr "تاریخ"
+
+#: includes/Fields.php:43 includes/Templates.php:467
+msgid "Address"
+msgstr "ڈس"
+
+#: includes/Fields.php:44
+msgid "Hidden field"
+msgstr "چیریں خانہ"
+
+#: includes/Fields.php:45
+msgid "Consent checkbox"
+msgstr "رضا ءِ چیک باکس"
+
+#: includes/Fields.php:46
+msgid "File upload"
+msgstr "فائل اپلوڈ"
+
+#: includes/Fields.php:47 includes/Templates.php:484
+msgid "Signature"
+msgstr "دزحط"
+
+#: includes/Fields.php:52
+msgid "Review answers"
+msgstr "جوابانی چارگ"
+
+#: includes/Fields.php:53
+msgid "Page break"
+msgstr "تاکدیم ءِ سِندگ"
+
+#: includes/Fields.php:455 includes/Fields.php:476 includes/Renderer.php:759 includes/Uploads.php:203
+msgid "This field is required."
+msgstr "اے خانہ ءِ پُر کنگ المی اِنت."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:458
+#, php-format
+msgid "Please fill in at least %s row."
+msgid_plural "Please fill in at least %s rows."
+msgstr[0] "مہربانی کن اِت کم چہ کم %s رد پُر کن اِت."
+msgstr[1] "مہربانی کن اِت کم چہ کم %s رد پُر کن اِت."
+
+#. translators: %s: number of rows
+#: includes/Fields.php:461
+#, php-format
+msgid "Please fill in at most %s row."
+msgid_plural "Please fill in at most %s rows."
+msgstr[0] "مہربانی کن اِت گیش چہ گیش %s رد پُر کن اِت."
+msgstr[1] "مہربانی کن اِت گیش چہ گیش %s رد پُر کن اِت."
+
+#: includes/Fields.php:501 includes/Renderer.php:773
+msgid "Please answer every row."
+msgstr "مہربانی کن اِت ھر رد ءِ جواب ءَ دئے اِت."
+
+#: includes/Fields.php:520 includes/Renderer.php:774
+msgid "Please choose every option."
+msgstr "مہربانی کن اِت ھر گچین ءَ بزور اِت."
+
+#: includes/Fields.php:552 includes/Renderer.php:775
+msgid "Please fill in the whole address."
+msgstr "مہربانی کن اِت سرجمیں ڈس ءَ نبشتہ کن اِت."
+
+#: includes/Fields.php:565
+msgid "The signature could not be read. Please sign again."
+msgstr "دزحط وانگ نہ بوت. مہربانی کن اِت پدا دزحط کن اِت."
+
+#: includes/Fields.php:582 includes/Renderer.php:760
+msgid "Please enter a valid email address."
+msgstr "مہربانی کن اِت راستیں ایمیل ڈس ءِ نبشتہ کن اِت."
+
+#: includes/Fields.php:590 includes/Renderer.php:761
+msgid "Please enter a valid website address."
+msgstr "مہربانی کن اِت راستیں ویبسائٹ ڈس ءِ نبشتہ کن اِت."
+
+#: includes/Fields.php:596
+msgid "Please enter a valid phone number."
+msgstr "مہربانی کن اِت راستیں فون نمبر ءِ نبشتہ کن اِت."
+
+#: includes/Fields.php:603 includes/Renderer.php:762
+msgid "Please enter a number."
+msgstr "مہربانی کن اِت نمبرے نبشتہ کن اِت."
+
+#. translators: %s: smallest allowed number
+#: includes/Fields.php:608
+#, php-format
+msgid "Please enter a number of at least %s."
+msgstr "مہربانی کن اِت کم چہ کم %s ءِ نمبرے نبشتہ کن اِت."
+
+#. translators: %s: largest allowed number
+#: includes/Fields.php:612
+#, php-format
+msgid "Please enter a number of at most %s."
+msgstr "مہربانی کن اِت گیش چہ گیش %s ءِ نمبرے نبشتہ کن اِت."
+
+#: includes/Fields.php:619
+msgid "Please enter a valid date."
+msgstr "مہربانی کن اِت راستیں تاریخے نبشتہ کن اِت."
+
+#: includes/Fields.php:625 includes/Fields.php:630 includes/Fields.php:636 includes/Renderer.php:772
+msgid "Please choose one of the options."
+msgstr "مہربانی کن اِت چہ گچیناں یکّے بزور اِت."
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "Yes"
+msgstr "ھو"
+
+#: includes/Fields.php:747 includes/Templates.php:335
+msgid "No"
+msgstr "نہ"
+
+#: includes/Forms.php:34
+msgid "Search Forms"
+msgstr "فارماں شوھاز اِت"
+
+#: includes/Forms.php:35
+msgid "No forms yet."
+msgstr "انگت فارم نیست."
+
+#: includes/Forms.php:36
+msgid "No forms in the Trash."
+msgstr "کچرہ دان ءَ فارم نیست."
+
+#: includes/Forms.php:92 includes/Translate.php:200
+msgid "Submit"
+msgstr "دیم دئے اِت"
+
+#: includes/Forms.php:93 includes/Translate.php:202
+msgid "Thank you! Your message has been sent."
+msgstr "منّتوار! شمئے کُلوہ دیم دیگ بوت."
+
+#: includes/Forms.php:100
+msgid "New entry: {form_title}"
+msgstr "نوکیں داخلہ: {form_title}"
+
+#: includes/Forms.php:106 includes/Templates.php:97 includes/Translate.php:204
+msgid "Thank you for your message"
+msgstr "پہ شمئے کُلوہ ءَ منّتوار"
+
+#: includes/Forms.php:107 includes/Templates.php:98 includes/Translate.php:206
+msgid ""
+"Hello,\n"
+"\n"
+"thank you for contacting us. We received your message and will reply soon.\n"
+"\n"
+"{all_fields}"
+msgstr ""
+"سلام،\n"
+"\n"
+"منّتوار کہ شما گوں ما سیادی کُت. مارا شمئے کُلوہ رَست ءُ ما زوت جواب دئیں.\n"
+"\n"
+"{all_fields}"
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:117
+#, php-format
+msgid "A condition of the group \"%s\" could not be converted."
+msgstr "\"%s\" ٹولی ءِ یک شرطے بدل نہ بوت."
+
+#. translators: %s: group name
+#: includes/Import/Cf7.php:133
+#, php-format
+msgid "The group \"%s\" has several sets of conditions; only the first was kept."
+msgstr "\"%s\" ٹولی ءَ شرطانی بازیں دستہ است؛ تہنا اولی دارگ بوت."
+
+#. translators: %s: tag type of the other plugin
+#: includes/Import/Cf7.php:212
+#, php-format
+msgid "The tag \"%s\" has no equivalent and was left out."
+msgstr "\"%s\" ٹیگ ءِ ھمدپیں چیز نیست ءُ یلہ دیگ بوت."
+
+#. translators: 1: field label, 2: field type of the other plugin
+#: includes/Import/Cff.php:126 includes/Import/Fluent.php:157 includes/Import/Gravity.php:168 includes/Import/Ninja.php:124 includes/Import/Wpforms.php:155
+#, php-format
+msgid "Field \"%1$s\" (%2$s) has no equivalent and was left out."
+msgstr "\"%1$s\" خانہ (%2$s) ءِ ھمدپیں چیز نیست ءُ یلہ دیگ بوت."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:163
+#, php-format
+msgid "The conditional rules of \"%s\" were not carried over. Add them in the builder."
+msgstr "\"%s\" ءِ شرطی راہبند نہ اتکنت. آھاں بلڈر ءَ گیش کن اِت."
+
+#. translators: %s: field label
+#: includes/Import/Cff.php:236
+#, php-format
+msgid "Some choices of \"%s\" have values that are not numbers; their calculation value is 0."
+msgstr "\"%s\" ءِ لھتیں گچین ءِ قدر نمبر نہ اِنت؛ آھانی حسابی قدر 0 اِنت."
+
+#. translators: 1: field label, 2: original formula
+#: includes/Import/Cff.php:266 includes/Import/Gravity.php:311 includes/Import/Wpforms.php:281
+#, php-format
+msgid "The formula of \"%1$s\" could not be converted and was left empty. Original: %2$s"
+msgstr "\"%1$s\" ءِ فارمولا بدل نہ بوت ءُ ھورک یلہ دیگ بوت. اصلی: %2$s"
+
+#. translators: %s: field label
+#: includes/Import/Fluent.php:280 includes/Import/Gravity.php:354 includes/Import/Wpforms.php:339
+#, php-format
+msgid "Some conditional rules of \"%s\" could not be carried over. Check them in the builder."
+msgstr "\"%s\" ءِ لھتیں شرطی راہبند نہ اتکنت. آھاں بلڈر ءَ بچار اِت."
+
+#. translators: %s: field label
+#: includes/Import/Gravity.php:199
+#, php-format
+msgid "The product \"%s\" became a number field. Payments are not carried over."
+msgstr "\"%s\" سامان نمبر ءِ خانہے بوت. زرّ دیگ نہ کاینت."
+
+#: includes/Import/Gravity.php:272 includes/Import/Wpforms.php:240
+msgid "Only the first notification was carried over."
+msgstr "تہنا اولی سہی دیگ اتک."
+
+#: includes/Import/Ninja.php:184
+msgid "Conditional rules and calculations of Ninja Forms were not carried over. Add them in the builder."
+msgstr "Ninja Forms ءِ شرطی راہبند ءُ حساب نہ اتکنت. آھاں بلڈر ءَ گیش کن اِت."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:143
+#, php-format
+msgid "The payment total \"%s\" was left out. Use a calculation field to add up prices."
+msgstr "زرّ ءِ سرجم \"%s\" یلہ دیگ بوت. پہ قیمتانی جمع کنگ ءَ حساب ءِ خانہ کارمرز کن اِت."
+
+#. translators: %s: field label
+#: includes/Import/Wpforms.php:152
+#, php-format
+msgid "The payment field \"%s\" was left out. SmokyForms Pro takes payments through PayPal."
+msgstr "زرّ ءِ خانہ \"%s\" یلہ دیگ بوت. SmokyForms Pro گوں PayPal ءَ زرّ گیپت."
+
+#: includes/Import/Wpforms.php:232
+msgid "The reply-to address of the notification was not carried over."
+msgstr "سہی دیگ ءِ جواب ڈس نہ اتک."
+
+#: includes/Importer.php:57
+msgid "This form has no fields that could be read."
+msgstr "اے فارم ءَ انچیں خانہ نیست کہ وانگ بہ بیت."
+
+#: includes/Importer.php:61 includes/Importer.php:100 includes/Transfer.php:158
+msgid "Imported form"
+msgstr "امپورٹ بوتگیں فارم"
+
+#: includes/Mail.php:321 includes/Mail.php:423
+msgid "Test email"
+msgstr "چکّاسی ایمیل"
+
+#: includes/Mail.php:322
+msgid "This is a test email. If you can read it, email sending works."
+msgstr "اے چکّاسی ایمیلے. اگاں شما اشی ءَ وانت کن اِت، ایمیل دیم دیگ کار کنت."
+
+#: includes/Mail.php:343
+msgid "Settings saved."
+msgstr "سیٹنگ ذخیرہ بوتنت."
+
+#. translators: %s: email address
+#: includes/Mail.php:349
+#, php-format
+msgid "The test email was sent to %s. Check the inbox and the spam folder."
+msgstr "چکّاسی ایمیل %s ءَ دیم دیگ بوت. انباکس ءُ اسپام فولڈر ءَ بچار اِت."
+
+#: includes/Mail.php:351
+msgid "The test email could not be sent."
+msgstr "چکّاسی ایمیل دیم دیگ نہ بوت."
+
+#: includes/Mail.php:356
+msgid "Many hosts deliver the emails of WordPress late, or into the spam folder. Sending them through the SMTP account of your email provider fixes that, without a separate SMTP plugin."
+msgstr "بازیں ھوسٹ WordPress ءِ ایمیلاں دیر ءَ یا اسپام فولڈر ءَ رسیننت. گوں شمئے ایمیل کمپنی ءِ SMTP اکاؤنٹ ءَ دیم دیگ اے جیڑہ ءَ گیشینیت، بے جتائیں SMTP پلگ ان ءَ."
+
+#. translators: %s: name of another SMTP plugin
+#: includes/Mail.php:359
+#, php-format
+msgid "%s is active and handles email sending, so these settings are not used."
+msgstr "%s چالان اِنت ءُ ایمیل دیم دنت، پمیشکا اے سیٹنگ کارمرز نہ بنت."
+
+#: includes/Mail.php:367
+msgid "SMTP"
+msgstr "SMTP"
+
+#: includes/Mail.php:369
+msgid "Send emails through an SMTP account"
+msgstr "ایمیلاں گوں SMTP اکاؤنٹ ءَ دیم دئے اِت"
+
+#: includes/Mail.php:371
+msgid "Only the emails of SmokySystems plugins"
+msgstr "تہنا SmokySystems پلگ انانی ایمیل"
+
+#: includes/Mail.php:372
+msgid "All emails of this site"
+msgstr "اے سائٹ ءِ درستیں ایمیل"
+
+#: includes/Mail.php:377
+msgid "SMTP server"
+msgstr "SMTP سرور"
+
+#: includes/Mail.php:381
+msgid "Port"
+msgstr "پورٹ"
+
+#: includes/Mail.php:384
+msgid "Encryption"
+msgstr "انکرپشن"
+
+#: includes/Mail.php:387
+msgid "No encryption"
+msgstr "بے انکرپشن"
+
+#: includes/Mail.php:392
+msgid "Username"
+msgstr "کارمرزکنوک ءِ نام"
+
+#: includes/Mail.php:396
+msgid "Password"
+msgstr "پاسورڈ"
+
+#: includes/Mail.php:399
+msgid "The password is set in wp-config.php."
+msgstr "پاسورڈ wp-config.php ءَ گیشینتگ."
+
+#: includes/Mail.php:403
+msgid "A password is saved. Leave this empty to keep it."
+msgstr "پاسورڈے ذخیرہ اِنت. پہ دارگ ءَ اے ءَ ھورک بِل اِت."
+
+#: includes/Mail.php:404
+msgid "Remove the saved password"
+msgstr "ذخیرہ بوتگیں پاسورڈ ءَ دور کن اِت"
+
+#: includes/Mail.php:410
+msgid "From email"
+msgstr "دیم دیوک ءِ ایمیل"
+
+#: includes/Mail.php:413
+msgid "Use an address of the SMTP account, otherwise many providers refuse the email."
+msgstr "SMTP اکاؤنٹ ءِ ڈس ءَ کارمرز کن اِت، اگاں نہ بازیں کمپنی ایمیل ءَ رد کننت."
+
+#: includes/Mail.php:417
+msgid "From name"
+msgstr "دیم دیوک ءِ نام"
+
+#: includes/Mail.php:430
+msgid "Send test email"
+msgstr "چکّاسی ایمیل دیم دئے اِت"
+
+#: includes/Notifications.php:39
+msgid "All answers"
+msgstr "درستیں جواب"
+
+#: includes/Notifications.php:40
+msgid "Unique value (a reference number for each entry)"
+msgstr "یکتائیں قدر (پہ ھر داخلہ ءَ حوالہ نمبرے)"
+
+#: includes/Notifications.php:41
+msgid "Quiz: points scored"
+msgstr "کوئز: گپتگیں نمبر"
+
+#: includes/Notifications.php:42
+msgid "Quiz: points possible"
+msgstr "کوئز: بوت کنوکیں نمبر"
+
+#: includes/Notifications.php:43
+msgid "Quiz: percentage"
+msgstr "کوئز: سدی"
+
+#: includes/Notifications.php:44
+msgid "Quiz: letter grade (A to F)"
+msgstr "کوئز: گریڈ (A تاں F)"
+
+#: includes/Notifications.php:45
+msgid "Quiz: pass or fail message"
+msgstr "کوئز: پاس یا ناکامی ءِ کُلوہ"
+
+#: includes/Notifications.php:47
+msgid "Form ID"
+msgstr "فارم ءِ ID"
+
+#: includes/Notifications.php:48
+msgid "Date and time"
+msgstr "تاریخ ءُ وھد"
+
+#: includes/Notifications.php:49
+msgid "Date in your own format"
+msgstr "تاریخ شمئے وتی دروشم ءَ"
+
+#: includes/Notifications.php:50
+msgid "Site name"
+msgstr "سائٹ ءِ نام"
+
+#: includes/Notifications.php:51
+msgid "Site address"
+msgstr "سائٹ ءِ ڈس"
+
+#: includes/Notifications.php:52
+msgid "Site admin email"
+msgstr "سائٹ ایڈمن ءِ ایمیل"
+
+#: includes/Notifications.php:53
+msgid "Page of the form"
+msgstr "فارم ءِ تاکدیم"
+
+#: includes/Notifications.php:54
+msgid "Title of the form page"
+msgstr "فارم ءِ تاکدیم ءِ سرحال"
+
+#: includes/Notifications.php:55
+msgid "ID of the form page"
+msgstr "فارم ءِ تاکدیم ءِ ID"
+
+#: includes/Notifications.php:56
+msgid "Parameter in the page address"
+msgstr "تاکدیم ءِ ڈس ءِ پیرامیٹر"
+
+#: includes/Notifications.php:57
+msgid "Page the visitor came from"
+msgstr "تاکدیمے کہ مہمان چہ آئی ءَ اتک"
+
+#: includes/Notifications.php:58
+msgid "Author of the form page"
+msgstr "فارم ءِ تاکدیم ءِ نبشتہ کار"
+
+#: includes/Notifications.php:59
+msgid "Email of the page author"
+msgstr "تاکدیم ءِ نبشتہ کار ءِ ایمیل"
+
+#: includes/Notifications.php:60
+msgid "ID of the page author"
+msgstr "تاکدیم ءِ نبشتہ کار ءِ ID"
+
+#: includes/Notifications.php:61
+msgid "Country of the visitor (two letters, when your host tells it)"
+msgstr "مہمان ءِ ملک (دو حرف، وھدے شمئے ھوسٹ آئی ءَ بگوشیت)"
+
+#: includes/Notifications.php:62
+msgid "Visitor IP address"
+msgstr "مہمان ءِ IP ڈس"
+
+#: includes/Notifications.php:63
+msgid "Logged-in user: ID"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: ID"
+
+#: includes/Notifications.php:64
+msgid "Logged-in user: display name"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: پیش دارگی نام"
+
+#: includes/Notifications.php:65
+msgid "Logged-in user: full name"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: سرجمیں نام"
+
+#: includes/Notifications.php:66
+msgid "Logged-in user: first name"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: اولی نام"
+
+#: includes/Notifications.php:67
+msgid "Logged-in user: last name"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: گڈّی نام"
+
+#: includes/Notifications.php:68
+msgid "Logged-in user: email"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: ایمیل"
+
+#: includes/Notifications.php:69
+msgid "Logged-in user: profile field"
+msgstr "لاگ ان بوتگیں کارمرزکنوک: پروفائل خانہ"
+
+#: includes/Notifications.php:70
+msgid "Login address"
+msgstr "لاگ ان ءِ ڈس"
+
+#: includes/Notifications.php:71
+msgid "Logout address"
+msgstr "لاگ آؤٹ ءِ ڈس"
+
+#: includes/Notifications.php:72
+msgid "Registration address"
+msgstr "رجسٹریشن ءِ ڈس"
+
+#: includes/Notifications.php:73
+msgid "Lost password address"
+msgstr "گاریں پاسورڈ ءِ ڈس"
+
+#: includes/Notifications.php:178
+msgid "The site could not send the email."
+msgstr "سائٹ ایمیل ءَ دیم دات نہ کُت."
+
+#: includes/Preview.php:46
+msgid "Sorry, you are not allowed to access this page."
+msgstr "ببخش اِت، شمارا اے تاکدیم ءِ گندگ ءِ اجازت نیست."
+
+#: includes/Preview.php:50
+msgid "Not found"
+msgstr "در نہ اتک"
+
+#: includes/Quiz.php:27
+msgid "Well done, you passed!"
+msgstr "شاباش، شما پاس بوت اِت!"
+
+#: includes/Quiz.php:28
+msgid "You did not pass this time."
+msgstr "اے رند ءَ شما پاس نہ بوت اِت."
+
+#: includes/Renderer.php:117
+msgid "SmokyForms: this form does not exist."
+msgstr "SmokyForms: اے فارم نیست."
+
+#: includes/Renderer.php:273
+msgid "Leave this field empty"
+msgstr "اے خانہ ءَ ھورک بِل اِت"
+
+#: includes/Renderer.php:292 includes/Renderer.php:764 includes/Submission.php:299
+msgid "Please check the form and try again."
+msgstr "مہربانی کن اِت فارم ءَ بچار اِت ءُ پدا کوشست کن اِت."
+
+#. translators: %s: number of stars
+#: includes/Renderer.php:416
+#, php-format
+msgid "%s star"
+msgid_plural "%s stars"
+msgstr[0] "%s استال"
+msgstr[1] "%s استال"
+
+#: includes/Renderer.php:441 includes/Renderer.php:549
+msgid "Choose…"
+msgstr "گچین کن اِت…"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:473
+#, php-format
+msgid "Move up: %s"
+msgstr "بُرزا بر اِت: %s"
+
+#. translators: %s: item of a ranking
+#: includes/Renderer.php:475
+#, php-format
+msgid "Move down: %s"
+msgstr "جہلا بر اِت: %s"
+
+#. translators: 1: item of a ranking, 2: its new place, 3: number of items
+#: includes/Renderer.php:482
+#, php-format
+msgid "%1$s is now number %2$s of %3$s."
+msgstr "%1$s نوں چہ %3$s ءَ نمبر %2$s اِنت."
+
+#. translators: 1: file types, for example "jpg, png, pdf", 2: size in MB
+#: includes/Renderer.php:509
+#, php-format
+msgid "Allowed file types: %1$s. Up to %2$s MB per file."
+msgstr "اجازت داتگیں فائل: %1$s. ھر فائل تاں %2$s MB."
+
+#. translators: %s: number of files
+#: includes/Renderer.php:511 includes/Uploads.php:207
+#, php-format
+msgid "You can upload at most %s file."
+msgid_plural "You can upload at most %s files."
+msgstr[0] "شما گیش چہ گیش %s فائل اپلوڈ کُت کن اِت."
+msgstr[1] "شما گیش چہ گیش %s فائل اپلوڈ کُت کن اِت."
+
+#: includes/Renderer.php:527
+msgid "Signing needs JavaScript. Please switch it on in your browser."
+msgstr "پہ دزحط ءَ JavaScript پکار اِنت. مہربانی کن اِت وتی براؤزر ءَ آئی ءَ چالان کن اِت."
+
+#: includes/Renderer.php:637 includes/Renderer.php:637
+msgid "Remove this row"
+msgstr "اے رد ءَ دور کن اِت"
+
+#: includes/Renderer.php:725
+msgid "Security question"
+msgstr "حفاظت ءِ جُست"
+
+#: includes/Renderer.php:763
+msgid "Sending…"
+msgstr "دیم دیگ بوھگ ءَ اِنت…"
+
+#: includes/Renderer.php:765
+msgid "The form could not be sent. Please try again."
+msgstr "فارم دیم دیگ نہ بوت. مہربانی کن اِت پدا کوشست کن اِت."
+
+#. translators: 1: number of the current step, 2: number of steps
+#: includes/Renderer.php:767
+#, php-format
+msgid "Step %1$s of %2$s"
+msgstr "گام %1$s چہ %2$s"
+
+#. translators: 1: file name, 2: size in MB
+#: includes/Renderer.php:769 includes/Uploads.php:220
+#, php-format
+msgid "%1$s is larger than %2$s MB."
+msgstr "%1$s چہ %2$s MB ءَ مستر اِنت."
+
+#. translators: %s: file name
+#: includes/Renderer.php:771 includes/Uploads.php:225
+#, php-format
+msgid "%s: this file type is not allowed."
+msgstr "%s: اے پیمیں فائل ءِ اجازت نیست."
+
+#: includes/Settings.php:26
+msgid "None"
+msgstr "ھچ یک"
+
+#: includes/Spam.php:73
+msgid "Your message could not be sent because it contains a word that is not allowed."
+msgstr "شمئے کُلوہ دیم دیگ نہ بوت پرچا کہ آئی ءِ تہا انچیں لبزے است کہ آئی ءِ اجازت نیست."
+
+#: includes/Spam.php:79
+msgid "Your message was marked as spam and could not be sent."
+msgstr "شمئے کُلوہ اسپام زانگ بوت ءُ دیم دیگ نہ بوت."
+
+#: includes/Submission.php:392
+msgid "That was very fast. Please wait a moment and send the form again."
+msgstr "اے باز زوت اَت. مہربانی کن اِت کمّے صبر کن اِت ءُ فارم ءَ پدا دیم دئے اِت."
+
+#: includes/Submission.php:400
+msgid "Too many submissions. Please wait a minute and try again."
+msgstr "باز رند ءَ دیم دیگ بوتگ. مہربانی کن اِت یک منٹ صبر کن اِت ءُ پدا کوشست کن اِت."
+
+#: includes/Templates.php:105
+msgid "Blank form"
+msgstr "ھورکیں فارم"
+
+#: includes/Templates.php:106
+msgid "Start from an empty form."
+msgstr "چہ ھورکیں فارمے ءَ بندات کن اِت."
+
+#: includes/Templates.php:113 includes/Templates.php:116
+msgid "Contact form"
+msgstr "سیادی فارم"
+
+#: includes/Templates.php:114
+msgid "Name, email, phone and message."
+msgstr "نام، ایمیل، فون ءُ کُلوہ."
+
+#: includes/Templates.php:127 includes/Templates.php:130
+msgid "Quote request"
+msgstr "نرخ ءِ لوٹ"
+
+#: includes/Templates.php:128
+msgid "Service, extras and size give an estimated price."
+msgstr "خدمت، گیشیں چیز ءُ کساس اندازہی قیمتے دینت."
+
+#: includes/Templates.php:135
+msgid "Service"
+msgstr "خدمت"
+
+#: includes/Templates.php:140
+msgid "Basic cleaning"
+msgstr "سادگیں پاکی"
+
+#: includes/Templates.php:141
+msgid "Deep cleaning"
+msgstr "جہلیں پاکی"
+
+#: includes/Templates.php:146
+msgid "Size (m²)"
+msgstr "کساس (m²)"
+
+#: includes/Templates.php:150
+msgid "Extras"
+msgstr "گیشیں چیز"
+
+#: includes/Templates.php:154
+msgid "Windows"
+msgstr "دریگ"
+
+#: includes/Templates.php:155
+msgid "Balcony"
+msgstr "بالکنی"
+
+#: includes/Templates.php:156
+msgid "Oven"
+msgstr "تنور"
+
+#: includes/Templates.php:164
+msgid "Estimated price"
+msgstr "اندازہی قیمت"
+
+#: includes/Templates.php:180 includes/Templates.php:183
+msgid "Order form"
+msgstr "آرڈر فارم"
+
+#: includes/Templates.php:181
+msgid "Products with quantities, delivery and a discount over an amount."
+msgstr "سامان گوں کساس، رسینگ ءُ چہ مبلگے ءَ بُرز رعایت."
+
+#: includes/Templates.php:185
+msgid "Product A – 12.00 each"
+msgstr "سامان A – ھر یکّے 12.00"
+
+#: includes/Templates.php:186
+msgid "Product B – 18.50 each"
+msgstr "سامان B – ھر یکّے 18.50"
+
+#: includes/Templates.php:190
+msgid "Delivery"
+msgstr "رسینگ"
+
+#: includes/Templates.php:195
+msgid "Pick up"
+msgstr "وت زورگ"
+
+#: includes/Templates.php:196
+msgid "Standard"
+msgstr "عام"
+
+#: includes/Templates.php:197
+msgid "Express"
+msgstr "تیز"
+
+#: includes/Templates.php:202
+msgid "Subtotal"
+msgstr "نیم سرجم"
+
+#: includes/Templates.php:203
+#, php-format
+msgid "Discount (10% over 100)"
+msgstr "رعایت (چہ 100 ءَ بُرز 10%)"
+
+#: includes/Templates.php:204 includes/Templates.php:424 includes/Templates.php:527
+msgid "Total"
+msgstr "سرجم"
+
+#: includes/Templates.php:212
+msgid "Booking with nights"
+msgstr "گوں شپاں بکنگ"
+
+#: includes/Templates.php:213
+msgid "Arrival and departure dates give the number of nights and the price."
+msgstr "آیگ ءُ روگ ءِ تاریخ شپانی کساس ءُ قیمت ءَ دینت."
+
+#: includes/Templates.php:215
+msgid "Booking request"
+msgstr "بکنگ ءِ لوٹ"
+
+#: includes/Templates.php:217
+msgid "Arrival"
+msgstr "آیگ"
+
+#: includes/Templates.php:218
+msgid "Departure"
+msgstr "روگ"
+
+#: includes/Templates.php:222
+msgid "Room"
+msgstr "بان"
+
+#: includes/Templates.php:227
+msgid "Standard – 80 per night"
+msgstr "عام – ھر شپ 80"
+
+#: includes/Templates.php:228
+msgid "Suite – 140 per night"
+msgstr "سویٹ – ھر شپ 140"
+
+#: includes/Templates.php:233
+msgid "Nights"
+msgstr "شپ"
+
+#: includes/Templates.php:234 includes/Templates.php:376
+msgid "Price"
+msgstr "قیمت"
+
+#: includes/Templates.php:243
+msgid "Shipping price from a table of zones and parcel sizes."
+msgstr "دیم دیگ ءِ قیمت چہ زون ءُ پارسل ءِ کساسانی جدول ءَ."
+
+#: includes/Templates.php:245 includes/Templates.php:279
+msgid "Shipping price"
+msgstr "دیم دیگ ءِ قیمت"
+
+#: includes/Templates.php:250
+msgid "Zone"
+msgstr "زون"
+
+#: includes/Templates.php:256 includes/Templates.php:286
+msgid "Zone 1"
+msgstr "زون 1"
+
+#: includes/Templates.php:257 includes/Templates.php:286
+msgid "Zone 2"
+msgstr "زون 2"
+
+#: includes/Templates.php:258 includes/Templates.php:286
+msgid "Zone 3"
+msgstr "زون 3"
+
+#: includes/Templates.php:266
+msgid "Parcel"
+msgstr "پارسل"
+
+#: includes/Templates.php:272 includes/Templates.php:287
+msgid "Small"
+msgstr "کسان"
+
+#: includes/Templates.php:273 includes/Templates.php:287
+msgid "Medium"
+msgstr "نیامی"
+
+#: includes/Templates.php:274 includes/Templates.php:287
+msgid "Large"
+msgstr "مزن"
+
+#: includes/Templates.php:285
+msgid "Shipping prices"
+msgstr "دیم دیگ ءِ قیمت"
+
+#: includes/Templates.php:294 includes/Templates.php:297
+msgid "BMI calculator"
+msgstr "BMI کیلکولیٹر"
+
+#: includes/Templates.php:295
+msgid "Body mass index from height and weight."
+msgstr "چہ قد ءُ وزن ءَ باڈی ماس انڈیکس."
+
+#: includes/Templates.php:299
+msgid "Height (cm)"
+msgstr "قد (cm)"
+
+#: includes/Templates.php:300
+msgid "Weight (kg)"
+msgstr "وزن (kg)"
+
+#: includes/Templates.php:301
+msgid "Your BMI"
+msgstr "شمئے BMI"
+
+#: includes/Templates.php:305 includes/Templates.php:322
+msgid "Send"
+msgstr "دیم دئے"
+
+#: includes/Templates.php:310 includes/Templates.php:313
+msgid "Loan calculator"
+msgstr "وام کیلکولیٹر"
+
+#: includes/Templates.php:311
+msgid "Monthly payment from amount, interest rate and term."
+msgstr "چہ مبلگ، سود ءُ مدّت ءَ ماہی زرّ دیگ."
+
+#: includes/Templates.php:315
+msgid "Loan amount"
+msgstr "وام ءِ مبلگ"
+
+#: includes/Templates.php:316
+#, php-format
+msgid "Yearly interest rate (%)"
+msgstr "سالی سود (%)"
+
+#: includes/Templates.php:317
+msgid "Term (months)"
+msgstr "مدّت (ماہ)"
+
+#: includes/Templates.php:318
+msgid "Monthly payment"
+msgstr "ماہی زرّ دیگ"
+
+#: includes/Templates.php:327 includes/Templates.php:330
+msgid "Customer feedback"
+msgstr "گراک ءِ نظر"
+
+#: includes/Templates.php:328
+msgid "Star rating with follow-up questions that depend on the rating."
+msgstr "استال درجہ گوں دیمی جُستاں کہ درجہ ءِ رد ءَ اَنت."
+
+#: includes/Templates.php:332
+msgid "How would you rate your experience?"
+msgstr "شما وتی تجربہ ءَ چنت درجہ دئے اِت؟"
+
+#: includes/Templates.php:333
+msgid "What did you like most?"
+msgstr "شمارا چہ درستاں گیشتر چے دوست بوت؟"
+
+#: includes/Templates.php:334
+msgid "What should we do better?"
+msgstr "ما چے گہتر بکنیں؟"
+
+#: includes/Templates.php:335
+msgid "Would you recommend us to a friend?"
+msgstr "شما مارا وتی دوستے ءَ پیشنہاد کن اِت؟"
+
+#: includes/Templates.php:340 includes/Templates.php:356 includes/Templates.php:380
+msgid "Thank you for your feedback!"
+msgstr "پہ شمئے نظر ءَ منّتوار!"
+
+#: includes/Templates.php:345 includes/Templates.php:348
+msgid "Net Promoter Score survey"
+msgstr "Net Promoter Score سروے"
+
+#: includes/Templates.php:346
+msgid "0 to 10 recommendation score with a follow-up question that depends on the score."
+msgstr "0 تاں 10 پیشنہاد نمبر گوں یک دیمی جُستے کہ نمبر ءِ رد ءَ اِنت."
+
+#: includes/Templates.php:350
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr "چنکس امکان است کہ شما مارا دوست یا ھمکارے ءَ پیشنہاد بکن اِت؟"
+
+#: includes/Templates.php:351
+msgid "What do you like most about us?"
+msgstr "مئے بابت ءَ شمارا چہ درستاں گیشتر چے دوست بیت؟"
+
+#: includes/Templates.php:352
+msgid "What could we do better?"
+msgstr "ما چے گہتر کُت کنیں؟"
+
+#: includes/Templates.php:353
+msgid "Email (optional)"
+msgstr "ایمیل (اختیاری)"
+
+#: includes/Templates.php:361 includes/Templates.php:364
+msgid "Satisfaction survey"
+msgstr "رضامندی سروے"
+
+#: includes/Templates.php:362
+msgid "A Likert scale, a ranking and an open question."
+msgstr "لیکرٹ اسکیل، رتبہ بندی ءُ یک پچیں جُستے."
+
+#: includes/Templates.php:369
+msgid "How much do you agree with these statements?"
+msgstr "شما گوں اے بیاناں چنکس منّ اِت؟"
+
+#: includes/Templates.php:372
+msgid "The service met my expectations."
+msgstr "خدمت منی امید ءِ رد ءَ اَت."
+
+#: includes/Templates.php:372
+msgid "The staff were helpful."
+msgstr "کارندہ کمک کنوک اَتنت."
+
+#: includes/Templates.php:372
+msgid "The price was fair."
+msgstr "قیمت منصفانہ اَت."
+
+#: includes/Templates.php:376
+msgid "Rank these by how important they are to you."
+msgstr "اشاں پہ وت ءَ اھمیت ءِ رد ءَ ترتیب دئے اِت."
+
+#: includes/Templates.php:376
+msgid "Quality"
+msgstr "جوانی"
+
+#: includes/Templates.php:376
+msgid "Speed"
+msgstr "تیزی"
+
+#: includes/Templates.php:376
+msgid "Support"
+msgstr "کمک"
+
+#: includes/Templates.php:377
+msgid "Anything else you would like to tell us?"
+msgstr "دگہ چیزے است کہ شما مارا گوشگ لوٹ اِت؟"
+
+#: includes/Templates.php:385 includes/Templates.php:388
+msgid "Job application"
+msgstr "کار ءِ درخواست"
+
+#: includes/Templates.php:386
+msgid "Two pages with a CV upload."
+msgstr "دو تاکدیم گوں CV اپلوڈ ءَ."
+
+#: includes/Templates.php:393
+msgid "Your application"
+msgstr "شمئے درخواست"
+
+#: includes/Templates.php:394
+msgid "Position you are applying for"
+msgstr "ھما کار کہ شما پہ آئی ءَ درخواست دئے اِت"
+
+#: includes/Templates.php:395
+msgid "Your CV"
+msgstr "شمئے CV"
+
+#: includes/Templates.php:396
+msgid "Cover letter"
+msgstr "ھمراھی کاگد"
+
+#: includes/Templates.php:398 includes/Templates.php:471
+msgid "Thank you! We received your application."
+msgstr "منّتوار! مارا شمئے درخواست رَست."
+
+#: includes/Templates.php:402 includes/Templates.php:405
+msgid "Event registration"
+msgstr "مراگش ءِ رجسٹریشن"
+
+#: includes/Templates.php:403
+msgid "Register several people at once; the total follows the tickets."
+msgstr "یک وھد ءَ بازیں مردم ءَ رجسٹر کن اِت؛ سرجم ٹکٹانی رد ءَ اِنت."
+
+#: includes/Templates.php:412
+msgid "Attendees"
+msgstr "بہر زوروک"
+
+#: includes/Templates.php:417
+msgid "Add a person"
+msgstr "مردمے گیش کن اِت"
+
+#: includes/Templates.php:419
+msgid "Full name"
+msgstr "سرجمیں نام"
+
+#: includes/Templates.php:420
+msgid "Ticket"
+msgstr "ٹکٹ"
+
+#: includes/Templates.php:420
+msgid "Adult – 25"
+msgstr "مزن – 25"
+
+#: includes/Templates.php:420
+msgid "Child – 10"
+msgstr "زھگ – 10"
+
+#: includes/Templates.php:430 includes/Templates.php:433
+msgid "Donation"
+msgstr "مدد"
+
+#: includes/Templates.php:431
+msgid "A fixed or custom amount, one time or repeating."
+msgstr "گیشینتگیں یا وتی دلی مبلگ، یک رند یا پدا پدا."
+
+#: includes/Templates.php:437
+msgid "Donation amount"
+msgstr "مدد ءِ مبلگ"
+
+#: includes/Templates.php:438
+msgid "Other amount"
+msgstr "دگہ مبلگ"
+
+#: includes/Templates.php:439
+msgid "How often?"
+msgstr "چنت رند؟"
+
+#: includes/Templates.php:439
+msgid "One time"
+msgstr "یک رند"
+
+#: includes/Templates.php:439
+msgid "Monthly"
+msgstr "ھر ماہ"
+
+#: includes/Templates.php:439
+msgid "Yearly"
+msgstr "ھر سال"
+
+#: includes/Templates.php:441
+msgid "Thank you for your generous support!"
+msgstr "پہ شمئے مزنیں کمک ءَ منّتوار!"
+
+#: includes/Templates.php:445 includes/Templates.php:448
+msgid "Newsletter signup"
+msgstr "حال تاک ءِ رجسٹریشن"
+
+#: includes/Templates.php:446
+msgid "Collect email addresses with a consent checkbox."
+msgstr "گوں رضا چیک باکس ءَ ایمیل ڈس مُچ کن اِت."
+
+#: includes/Templates.php:450
+msgid "First name"
+msgstr "اولی نام"
+
+#: includes/Templates.php:452
+msgid "What would you like to hear about?"
+msgstr "شما چے بابت ءَ اشکنگ لوٹ اِت؟"
+
+#: includes/Templates.php:452
+msgid "News"
+msgstr "حال"
+
+#: includes/Templates.php:452
+msgid "Offers"
+msgstr "آفر"
+
+#: includes/Templates.php:452
+msgid "Events"
+msgstr "مراگش"
+
+#: includes/Templates.php:453
+msgid "I agree to receive emails and can unsubscribe at any time."
+msgstr "من منّ آں کہ ایمیل بگراں ءُ ھر وھد ءَ بند کُت کناں."
+
+#: includes/Templates.php:455
+msgid "You are subscribed. Thank you!"
+msgstr "شما سبسکرائب بوت اِت. منّتوار!"
+
+#: includes/Templates.php:459 includes/Templates.php:462
+msgid "Membership application"
+msgstr "باسکی ءِ درخواست"
+
+#: includes/Templates.php:460
+msgid "Contact details, address and the kind of membership."
+msgstr "سیادی ءِ تفصیل، ڈس ءُ باسکی ءِ دروشم."
+
+#: includes/Templates.php:468
+msgid "Membership type"
+msgstr "باسکی ءِ دروشم"
+
+#: includes/Templates.php:468
+msgid "Individual"
+msgstr "تہنائی"
+
+#: includes/Templates.php:468
+msgid "Family"
+msgstr "خاندانی"
+
+#: includes/Templates.php:468
+msgid "Student"
+msgstr "نوآموز"
+
+#: includes/Templates.php:469
+msgid "Why would you like to join?"
+msgstr "شما پرچا ھوار بوھگ لوٹ اِت؟"
+
+#: includes/Templates.php:475 includes/Templates.php:478
+msgid "Consent form"
+msgstr "رضا فارم"
+
+#: includes/Templates.php:476
+msgid "A statement to read, a checkbox, a signature and a date."
+msgstr "وانگ ءِ بیان، چیک باکس، دزحط ءُ تاریخ."
+
+#: includes/Templates.php:480
+msgid "Write the statement that people must read here."
+msgstr "ھما بیان ءَ ادا نبشتہ کن اِت کہ مردم باید اِنت بہ واننت."
+
+#: includes/Templates.php:483
+msgid "I have read and agree to the statement above."
+msgstr "من بُرزی بیان وانتگ ءُ گوں آئی ءَ منّ آں."
+
+#: includes/Templates.php:487
+msgid "Thank you. Your consent has been recorded."
+msgstr "منّتوار. شمئے رضا نبشتہ بوت."
+
+#: includes/Templates.php:491 includes/Templates.php:494
+msgid "Testimonial"
+msgstr "گراک ءِ گپ"
+
+#: includes/Templates.php:492
+msgid "A rating and a few words from your customers."
+msgstr "چہ شمئے گراکاں درجہ ءُ لھتیں لبز."
+
+#: includes/Templates.php:498
+msgid "How would you rate us?"
+msgstr "شما مارا چنت درجہ دئے اِت؟"
+
+#: includes/Templates.php:499
+msgid "Your testimonial"
+msgstr "شمئے گپ"
+
+#: includes/Templates.php:500
+msgid "You may publish my testimonial on your website."
+msgstr "شما منی گپ ءَ وتی ویبسائٹ ءَ شنگ کُت کن اِت."
+
+#: includes/Templates.php:502
+msgid "Thank you for your testimonial!"
+msgstr "پہ شمئے گپ ءَ منّتوار!"
+
+#: includes/Templates.php:506 includes/Templates.php:509
+msgid "Contest entry"
+msgstr "مقابلہ ءِ داخلہ"
+
+#: includes/Templates.php:507
+msgid "Entries with a consent to the contest rules."
+msgstr "داخلہ گوں مقابلہ ءِ راہبندانی منّگ ءَ."
+
+#: includes/Templates.php:514
+msgid "Your entry"
+msgstr "شمئے داخلہ"
+
+#: includes/Templates.php:515
+msgid "I accept the contest rules."
+msgstr "من مقابلہ ءِ راہبنداں منّ آں."
+
+#: includes/Templates.php:517
+msgid "Your entry has been received. Good luck!"
+msgstr "شمئے داخلہ رَست. وشبختی!"
+
+#: includes/Templates.php:521 includes/Templates.php:524
+msgid "Gift certificate order"
+msgstr "ٹیکی سرٹیفکیٹ ءِ آرڈر"
+
+#: includes/Templates.php:522
+msgid "The amount, the recipient and a personal message."
+msgstr "مبلگ، گروک ءُ وتی کُلوہ."
+
+#: includes/Templates.php:526
+msgid "Amount"
+msgstr "مبلگ"
+
+#: includes/Templates.php:528
+msgid "Recipient name"
+msgstr "گروک ءِ نام"
+
+#: includes/Templates.php:529
+msgid "Recipient email"
+msgstr "گروک ءِ ایمیل"
+
+#: includes/Templates.php:530
+msgid "Personal message"
+msgstr "وتی کُلوہ"
+
+#: includes/Templates.php:538 includes/Templates.php:541
+msgid "Webinar registration"
+msgstr "ویبینار ءِ رجسٹریشن"
+
+#: includes/Templates.php:539
+msgid "Name, email, company and a question for the speaker."
+msgstr "نام، ایمیل، کمپنی ءُ پہ تران کنوک ءَ جُستے."
+
+#: includes/Templates.php:545 includes/Templates.php:593
+msgid "Company"
+msgstr "کمپنی"
+
+#: includes/Templates.php:546
+msgid "How did you hear about us?"
+msgstr "شما مئے بابت ءَ چون سرپد بوت اِت؟"
+
+#: includes/Templates.php:546
+msgid "Search engine"
+msgstr "سرچ انجن"
+
+#: includes/Templates.php:546
+msgid "Social media"
+msgstr "سوشل میڈیا"
+
+#: includes/Templates.php:546
+msgid "Friend or colleague"
+msgstr "دوست یا ھمکار"
+
+#: includes/Templates.php:547
+msgid "A question for the speaker"
+msgstr "پہ تران کنوک ءَ جُستے"
+
+#: includes/Templates.php:549
+msgid "You are registered. We will send you the details by email."
+msgstr "شما رجسٹر بوت اِت. ما تفصیلاں گوں ایمیل ءَ شمارا دیم دئیں."
+
+#: includes/Templates.php:553 includes/Templates.php:556
+msgid "Support request"
+msgstr "کمک ءِ لوٹ"
+
+#: includes/Templates.php:554
+msgid "Topic, priority, a description and a screenshot."
+msgstr "سرگپ، اولیت، وضاحت ءُ اسکرین شاٹ."
+
+#: includes/Templates.php:560
+msgid "Topic"
+msgstr "سرگپ"
+
+#: includes/Templates.php:560
+msgid "Billing"
+msgstr "بِل ءُ حساب"
+
+#: includes/Templates.php:560
+msgid "Technical problem"
+msgstr "تکنیکی جیڑہ"
+
+#: includes/Templates.php:560
+msgid "Account"
+msgstr "اکاؤنٹ"
+
+#: includes/Templates.php:561
+msgid "Priority"
+msgstr "اولیت"
+
+#: includes/Templates.php:561
+msgid "Low"
+msgstr "کم"
+
+#: includes/Templates.php:561
+msgid "Normal"
+msgstr "عام"
+
+#: includes/Templates.php:561
+msgid "High"
+msgstr "بُرز"
+
+#: includes/Templates.php:564
+msgid "Screenshot"
+msgstr "اسکرین شاٹ"
+
+#: includes/Templates.php:566
+msgid "Thank you! We received your request and will reply soon."
+msgstr "منّتوار! مارا شمئے لوٹ رَست ءُ ما زوت جواب دئیں."
+
+#: includes/Templates.php:570 includes/Templates.php:573
+msgid "Course registration"
+msgstr "کورس ءِ رجسٹریشن"
+
+#: includes/Templates.php:571
+msgid "Choose a course and a preferred time."
+msgstr "کورس ءُ دوستیں وھد ءَ گچین کن اِت."
+
+#: includes/Templates.php:578
+msgid "Course"
+msgstr "کورس"
+
+#: includes/Templates.php:578
+msgid "Beginner course"
+msgstr "بنداتی کورس"
+
+#: includes/Templates.php:578
+msgid "Intermediate course"
+msgstr "نیامی کورس"
+
+#: includes/Templates.php:578
+msgid "Advanced course"
+msgstr "بُرزیں کورس"
+
+#: includes/Templates.php:579
+msgid "Preferred time"
+msgstr "دوستیں وھد"
+
+#: includes/Templates.php:579
+msgid "Weekdays"
+msgstr "کار ءِ روچ"
+
+#: includes/Templates.php:579
+msgid "Evenings"
+msgstr "بیگاہ"
+
+#: includes/Templates.php:579
+msgid "Weekends"
+msgstr "ھپتگ ءِ گڈّی روچ"
+
+#: includes/Templates.php:580
+msgid "Anything we should know?"
+msgstr "چیزے است کہ ما بزانیں؟"
+
+#: includes/Templates.php:582
+msgid "Thank you! We received your registration."
+msgstr "منّتوار! مارا شمئے رجسٹریشن رَست."
+
+#: includes/Templates.php:586 includes/Templates.php:589
+msgid "Project inquiry"
+msgstr "پروجیکٹ ءِ جُست"
+
+#: includes/Templates.php:587
+msgid "Project type, budget, start date and details."
+msgstr "پروجیکٹ ءِ دروشم، بجٹ، بندات ءِ تاریخ ءُ تفصیل."
+
+#: includes/Templates.php:594
+msgid "Project type"
+msgstr "پروجیکٹ ءِ دروشم"
+
+#: includes/Templates.php:594
+msgid "New website"
+msgstr "نوکیں ویبسائٹ"
+
+#: includes/Templates.php:594
+msgid "Redesign"
+msgstr "نوکیں ڈیزائن"
+
+#: includes/Templates.php:594
+msgid "Online shop"
+msgstr "آنلائن دکان"
+
+#: includes/Templates.php:595
+msgid "Desired start date"
+msgstr "بندات ءِ لوٹتگیں تاریخ"
+
+#: includes/Templates.php:596
+msgid "Budget"
+msgstr "بجٹ"
+
+#: includes/Templates.php:597
+msgid "Project details"
+msgstr "پروجیکٹ ءِ تفصیل"
+
+#: includes/Templates.php:598
+msgid "Brief (optional)"
+msgstr "بریف (اختیاری)"
+
+#: includes/Templates.php:600
+msgid "Thank you! We will study your project and get back to you."
+msgstr "منّتوار! ما شمئے پروجیکٹ ءَ چاریں ءُ گوں شما سیادی کنیں."
+
+#: includes/Templates.php:604 includes/Templates.php:607
+msgid "Sponsorship request"
+msgstr "سپانسری ءِ لوٹ"
+
+#: includes/Templates.php:605
+msgid "For organizations that would like to sponsor you."
+msgstr "پہ ھما گلاں کہ شمارا سپانسر کنگ لوٹنت."
+
+#: includes/Templates.php:609
+msgid "Organization"
+msgstr "گل"
+
+#: includes/Templates.php:614
+msgid "Package"
+msgstr "پیکج"
+
+#: includes/Templates.php:614
+msgid "Bronze"
+msgstr "برنج"
+
+#: includes/Templates.php:614
+msgid "Silver"
+msgstr "نگرہ"
+
+#: includes/Templates.php:614
+msgid "Gold"
+msgstr "سُہر"
+
+#: includes/Templates.php:615
+msgid "Tell us about your organization"
+msgstr "مارا وتی گل ءِ بابت ءَ بگوش اِت"
+
+#: includes/Templates.php:617
+msgid "Thank you! We will contact you about the sponsorship."
+msgstr "منّتوار! ما سپانسری ءِ بابت ءَ گوں شما سیادی کنیں."
+
+#: includes/Templates.php:621 includes/Templates.php:624
+msgid "Quiz"
+msgstr "کوئز"
+
+#: includes/Templates.php:622
+msgid "Right answers, points and a pass mark. The visitor sees the score."
+msgstr "راستیں جواب، نمبر ءُ پاس ءِ نمبر. مہمان نمبراں گندیت."
+
+#: includes/Templates.php:627
+msgid "What is the capital of France?"
+msgstr "فرانس ءِ بُنجاہی شہر کجام اِنت؟"
+
+#: includes/Templates.php:628
+msgid "Which of these numbers are prime?"
+msgstr "چہ اے نمبراں کجام اولی عدد اَنت؟"
+
+#: includes/Templates.php:629
+msgid "How many days are there in a week?"
+msgstr "یک ھپتگ ءَ چنت روچ است؟"
+
+#: includes/Templates.php:632
+#, php-format
+msgid "You scored {quiz_score} of {quiz_total} points ({quiz_percent}%). {quiz_result}"
+msgstr "شما چہ {quiz_total} ءَ {quiz_score} نمبر زُرت ({quiz_percent}%). {quiz_result}"
+
+#: includes/Templates.php:638 includes/Templates.php:641
+msgid "Delivery location"
+msgstr "رسینگ ءِ جاہ"
+
+#: includes/Templates.php:639
+msgid "Linked dropdowns: the city list follows the country."
+msgstr "ھوار بستگیں ڈراپ ڈاؤن: شہرانی لڑ ملک ءِ رد ءَ بدل بیت."
+
+#: includes/Templates.php:645
+msgid "Where should we deliver?"
+msgstr "ما کجا بہ رسینیں؟"
+
+#: includes/Transfer.php:90 includes/Transfer.php:102
+msgid "Export"
+msgstr "ایکسپورٹ"
+
+#. translators: %d: number of imported forms
+#: includes/Transfer.php:234
+#, php-format
+msgid "%d form imported."
+msgid_plural "%d forms imported."
+msgstr[0] "%d فارم امپورٹ بوت."
+msgstr[1] "%d فارم امپورٹ بوتنت."
+
+#. translators: %d: number of forms that could not be imported
+#: includes/Transfer.php:237
+#, php-format
+msgid "%d form was skipped because it had no fields."
+msgid_plural "%d forms were skipped because they had no fields."
+msgstr[0] "%d فارم یلہ دیگ بوت پرچا کہ خانہ ءِ نیست اَت."
+msgstr[1] "%d فارم یلہ دیگ بوتنت پرچا کہ خانہ اِش نیست اَت."
+
+#: includes/Transfer.php:241
+msgid "This is not a SmokyForms export file. Choose a .json file made with Export."
+msgstr "اے SmokyForms ءِ ایکسپورٹ فائل نہ اِنت. ھما .json فائل ءَ گچین کن اِت کہ گوں ایکسپورٹ ءَ جوڑ بوتگ."
+
+#: includes/Transfer.php:249
+msgid "Import forms"
+msgstr "فارماں امپورٹ کن اِت"
+
+#: includes/Transfer.php:253
+msgid "Choose a .json file made with Export on this or another site. The forms are added as new forms; nothing is overwritten."
+msgstr "ھما .json فائل ءَ گچین کن اِت کہ گوں ایکسپورٹ ءَ اے یا دگہ سائٹے ءَ جوڑ بوتگ. فارم پہ نوکیں فارم ءِ ڈول ءَ گیش بنت؛ ھچ چیز ءِ سر ءَ نبشتہ نہ بیت."
+
+#. translators: %s: file name
+#: includes/Uploads.php:216
+#, php-format
+msgid "%s could not be uploaded. Please try again."
+msgstr "%s اپلوڈ نہ بوت. مہربانی کن اِت پدا کوشست کن اِت."
+
+#. Name of the plugin
+#: smokyforms.php:3
+msgid "SmokyForms – Form Builder with Calculations"
+msgstr "SmokyForms – فارم بلڈر گوں حساباں"
+
+#. Description of the plugin
+#: smokyforms.php:5
+msgid "Drag and drop form builder with calculations included for free. Build contact forms, quote and order forms and calculators without writing formulas."
+msgstr "کشّ ءُ یلہ کن فارم بلڈر کہ حساب آئی ءِ تہا مفت اَنت. سیادی، نرخ ءُ آرڈر ءِ فارم ءُ کیلکولیٹراں بے فارمولا نبشتہ کنگ ءَ جوڑ کن اِت."
