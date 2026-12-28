@@ -54,6 +54,7 @@ final class Plugin {
 		add_action( 'wp_mail_failed', array( Notifications::class, 'remember_failure' ) );
 
 		if ( is_admin() ) {
+			SafePost::hooks();
 			Admin\Menu::hooks();
 			Admin\Builder::hooks();
 			Admin\Settings::hooks();

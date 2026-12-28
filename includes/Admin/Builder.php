@@ -10,6 +10,7 @@ namespace SmokySystems\SmokyForms\Admin;
 use SmokySystems\SmokyForms\Fields;
 use SmokySystems\SmokyForms\Forms;
 use SmokySystems\SmokyForms\Notifications;
+use SmokySystems\SmokyForms\SafePost;
 use SmokySystems\SmokyForms\Settings as PluginSettings;
 use SmokySystems\SmokyForms\Templates;
 
@@ -67,7 +68,13 @@ final class Builder {
 		if ( $id && Forms::POST_TYPE !== get_post_type( $id ) ) {
 			return new \WP_Error( 'smokyforms_not_found', __( 'This form does not exist.', 'smokyforms' ), array( 'status' => 404 ) );
 		}
-		$body  = $request->get_json_params();
+		$body = $request->get_json_params();
+		if ( isset( $body['packed'] ) ) {
+			$body = SafePost::decode( $body['packed'] );
+			if ( null === $body ) {
+				return new \WP_Error( 'smokyforms_damaged', __( 'The form could not be saved.', 'smokyforms' ), array( 'status' => 400 ) );
+			}
+		}
 		$title = isset( $body['title'] ) && '' !== trim( (string) $body['title'] ) ? (string) $body['title'] : __( 'Untitled form', 'smokyforms' );
 		$saved = Forms::save( $id, $title, is_array( $body['form'] ?? null ) ? $body['form'] : array() );
 		if ( is_wp_error( $saved ) ) {
@@ -164,7 +171,7 @@ final class Builder {
 		wp_enqueue_script(
 			'smokyforms-builder',
 			SMOKYFORMS_URL . 'assets/js/builder.js',
-			array( 'wp-element', 'wp-components', 'wp-i18n', 'wp-api-fetch', 'wp-url', 'wp-html-entities', 'smokyforms-calc' ),
+			array( 'wp-element', 'wp-components', 'wp-i18n', 'wp-api-fetch', 'wp-url', 'wp-html-entities', 'smokyforms-calc', SafePost::SCRIPT ),
 			SMOKYFORMS_VERSION,
 			true
 		);

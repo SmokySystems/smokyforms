@@ -4,7 +4,7 @@ Tags: form builder, contact form, calculator, calculated fields, quote form
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.6.8
+Stable tag: 0.6.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -150,6 +150,9 @@ The form uses your theme's styles. You can add it with the block, or with the sh
 5. Email sending (SMTP) settings.
 
 == Changelog ==
+
+= 0.6.9 =
+* Forms and settings can now be saved on servers with a strict firewall (ModSecurity). Before, the firewall could answer "403 Forbidden" when a text contained HTML or certain words.
 
 = 0.6.8 =
 * Complete translations into 12 more languages: Balochi, Dzongkha, Hazaragi, Kabyle, Luganda, Nigerian Pidgin, Rohingya, Sakha, Saraiki, Sindhi, Tahitian and Tibetan. 129 languages are complete.

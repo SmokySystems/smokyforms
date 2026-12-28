@@ -2209,12 +2209,14 @@
 		} )[ 0 ];
 
 		function save() {
+			var body = { title: title[ 0 ], form: { fields: list, tables: tables[ 0 ], settings: settings[ 0 ] } },
+				packed = window.smokyformsPack ? window.smokyformsPack( body ) : '';
 			saving[ 1 ]( true );
 			notice[ 1 ]( null );
 			wp.apiFetch( {
 				path: '/smokyforms/v1/forms' + ( id[ 0 ] ? '/' + id[ 0 ] : '' ),
 				method: 'POST',
-				data: { title: title[ 0 ], form: { fields: list, tables: tables[ 0 ], settings: settings[ 0 ] } },
+				data: packed ? { packed: packed } : body,
 			} ).then( function ( res ) {
 				id[ 1 ]( res.id );
 				title[ 1 ]( res.form.title );
